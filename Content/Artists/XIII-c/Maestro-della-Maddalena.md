@@ -1,483 +1,675 @@
 ---
 layout: entry
 title: "Maestro della Maddalena"
-subtitle: "Anonymous Florentine Duecento master"
-dates: "Active ca. 1265-1290 (Florence)"
+subtitle: "Unnamed Florentine painter of the second half of the thirteenth century, named after the panel of Mary Magdalen in the Accademia"
+dates: "Active about 1265–1290"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Maestro della Maddalena, also called the Magdalen Master or the Master of the Magdalen"
-      - label: "Name-piece"
-        value: "Penitent Magdalen with eight scenes from her life, tempera and gold on panel, c. 1280–1285, 178 × 91 cm. Florence, Galleria dell'Accademia, Inv. 1890 no. 8466"
+        value: "Maestro della Maddalena; in English Magdalen Master or Master of the Magdalen. The name was given by Osvald Sirén in 1922"
       - label: "Activity"
-        value: "Florence, c. 1265–1290 according to specialists; the Uffizi gives c. 1250–1300"
-      - label: "Workshop"
-        value: "Head of one of the most important and productive workshops in Florence in the second half of the Duecento, according to the Treccani Enciclopedia dell'Arte Medievale"
+        value: "Unnamed painter in Florence, at the head of a workshop"
+      - label: "Dates"
+        value: "About 1265–1290 (Garrison, Tartuferi); last quarter of the thirteenth century (Santoleri)"
+      - label: "Name panel"
+        value: "Saint Mary Magdalen with eight scenes from her life; Florence, Galleria dell'Accademia, inv. 1890 no. 8466"
       - label: "Documents"
-        value: "None: no document records his name, family, birth or death"
+        value: "None; no work is signed, dated or documented"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "A conventional name, taken from the Magdalen panel in the Accademia; it became standard after the work of Osvald Sirén in 1922"
-      - "Known only through his surviving works; no notarial act, guild registration or testament survives"
-      - "A corpus with several hands of varying quality; collaborators are perceptible in the panels of secondary quality"
-      - "Filippo di Jacopo, known from a Volterra document of 1271, has no documented connection with the master"
-      - "Meliore di Jacopo, documented in Florence in 1271, belongs to the master's formative context and is a different painter"
-      - "The date and cause of his death are unrecorded; attributable works appear to stop around 1290"
+      - "Every work is an attribution; the order of the works rests on style"
+      - "One personality with assistants (Tartuferi, Boggi), a group of painters (Marcucci) or a company of painters (Keach)"
+      - "Palladino removes the Yale dossal and the works around it and gives them to the Master of the Yale Dossal; Tartuferi keeps them"
+      - "Filippo di Jacopo, a painter named in a Volterra contract of 1271 with Grifo di Tancredi, has no documented link with the master"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "c. 1270"
-        value: "Madonna and Child Enthroned (triptych), Metropolitan Museum of Art, New York"
-      - label: "1275–80"
-        value: "Madonna and Child Enthroned with Saints Andrew and James, a donor and six scenes, Paris; likely a little earlier than the Accademia panel"
-      - label: "1279–1280"
-        value: "Discovery and transfer of the relics of Mary Magdalen at Saint-Maximin in Provence; the event seems evoked in the last scene of the Accademia panel"
-      - label: "c. 1280–1285"
-        value: "Penitent Magdalen with eight scenes from her life, Galleria dell'Accademia, Florence"
-      - label: "c. 1290–95"
-        value: "Saints John the Evangelist and James with scenes from the life of John, from San Michele a San Salvi, Florence; date as given on Wikimedia Commons"
-      - label: "1922"
-        value: "Osvald Sirén reconstructs the corpus of the master"
-      - label: "1930"
-        value: "Richter's article 'Megliore di Jacopo and the Magdalen Master' in the Burlington Magazine"
-      - label: "1935"
-        value: "The Saint Luke in the Uffizi is rediscovered beneath a later overpainting"
-      - label: "2014"
-        value: "Kristen Nicole LaTulipe's thesis at the University of Alabama at Birmingham on the destination of the Accademia panel"
+      - label: "1260s"
+        value: "Yale dossal, New York triptych, Fogg Madonna and Esztergom Crucifixion, for Tartuferi"
+      - label: "1270s"
+        value: "Acton, Madrid and Berlin Madonnas, for Tartuferi; Boskovits dates the Madrid panel to about 1290"
+      - label: "About 1280"
+        value: "Paris dossal, for Tartuferi; 1275–80 for Garrison"
+      - label: "1280–85"
+        value: "The Magdalen panel, for Garrison and the national catalogue; other dates run from 1260 to after 1280"
+      - label: "1285–90"
+        value: "Rovezzano Madonna and centre of the San Diego dossal, for Tartuferi"
+      - label: "End of the eighteenth century"
+        value: "The Magdalen panel is first recorded, in the library of the Santissima Annunziata in Florence"
+      - label: "1910"
+        value: "Nello Tarchiani finds the San Salvi panels in use as window shutters"
 
   - title: "KEY WORKS"
     list:
-      - "Penitent Magdalen with eight scenes from her life, Florence, Galleria dell'Accademia"
-      - "Saint Luke the Evangelist, Florence, Galleria degli Uffizi, from the convent of the Santissima Annunziata"
-      - "Madonna and Child Enthroned with Saints Andrew and James, a donor and six scenes, Paris, Musée des Arts Décoratifs, inv. PE 76"
-      - "Madonna and Child Enthroned with Saints Peter and Paul (triptych), New York, Metropolitan Museum of Art, inv. 41.100.8"
-      - "Madonna and Child (fragment with the head of the Virgin), New York, Metropolitan Museum of Art, inv. 64.189.1"
-      - "Virgin and Child Enthroned between Saints Leonard and Peter with six scenes from the life of Saint Peter, New Haven, Yale University Art Gallery (given by the museum to the Master of the Yale Dossal)"
-      - "Saints John the Evangelist and James with scenes from the life of John, from San Michele a San Salvi, Florence"
-      - "Enthroned Madonna with Child and Angels, Poppi, Abbazia di San Fedele; Last Supper (fragment), Avignon, Musée du Petit Palais"
+      - "Saint Mary Magdalen with eight scenes from her life, panel, 165 × 76 cm; Florence, Galleria dell'Accademia"
+      - "Dossal with the Virgin and Child, Saints Andrew and James, a donor and six scenes, panel, 93 × 133 cm; Paris, Musée des Arts Décoratifs"
+      - "Saint Luke the Evangelist with two donors, panel, 132 × 50 cm; Florence, Gallerie degli Uffizi"
+      - "Saints John the Evangelist and James with scenes from the life of John, two parts of a dossal from San Salvi; Florence, Galleria dell'Accademia"
+      - "Virgin and Child enthroned with Saints Dominic and Martin, panel, 177 × 86.5 cm; Madrid, Museo Nacional Thyssen-Bornemisza"
+      - "Virgin and Child enthroned with two angels, panel, 167.5 × 98.4 cm with the frame; Berlin, Gemäldegalerie"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Destination of the Accademia panel: a Franciscan or Dominican house in older scholarship; the convertite house of Santa Maria Maddalena in Florence according to LaTulipe (2014); eighteenth-century sources record a provenance from the Santissima Annunziata"
-      - "Destination of the Saint Luke: it came from the Servite convent of the Santissima Annunziata, but its Franciscan donors suggest a Franciscan church"
-      - "A share in the mosaics of the Florence Baptistery: proposed by Richter in 1930 and supported by several later scholars; still one of the most debated questions"
-      - "Dates of activity: c. 1265–1290 according to specialists; c. 1250–1300 in the Uffizi"
+      - "Saint Luke, Uffizi: rejected by Salmi, Garrison and Kaftal; given to a follower by Weinberger"
+      - "Madonna of Poppi: rejected by Richter and Lavagnino"
+      - "Madonna of Rovezzano: workshop for Coor-Achenbach and Garrison"
+      - "Madonna from the Blumenthal collection, New York, 41.100.21: anonymous Florentine for Garrison; Master of the Magdalen for the museum"
+      - "Yale dossal, New York triptych, Fogg Madonna and La Spezia wings: Master of the Yale Dossal for Palladino"
+      - "San Diego dossal: only the centre is given to him; the Passion scenes are by the Maestro di San Gaggio"
+      - "Mosaics of the Florence Baptistery: most of the attributions are rejected by Tartuferi"
+      - "Madonna of Remole: now given to Corso di Buono"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Formed on Coppo di Marcovaldo and Meliore di Jacopo; Richter (1930) argued for a close link with Meliore"
-      - "From a still Byzantine idiom towards solutions updated on Cimabue, according to the Galleria dell'Accademia"
-      - "Rich, intense, almost enamel-like colours and long, rigid highlights on the drapery (Treccani)"
-      - "Repeated facial formulae: round eyes in lean, dry faces and high foreheads"
-      - "A cuspidal top, possibly derived from Guido da Siena (Treccani)"
-      - "A large central figure with small narrative side scenes, on the model of the Byzantine vita icon"
-      - "Three phases proposed by the Museo Thyssen-Bornemisza catalogue, with the Saint Luke and the Accademia Magdalen in the late phase"
+      - "Starting point in the Maestro del Bigallo and the Maestro di Rovezzano (Tartuferi)"
+      - "Middle phase under the influence of Coppo di Marcovaldo; late phase looking to Cimabue (Offner, Coor-Achenbach)"
+      - "Interest in the young Duccio in the 1280s (Tartuferi)"
+      - "Pointed panels, round eyes in thin faces, Gothic letters, hard thick outlines (Santoleri)"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The Servites of the Santissima Annunziata in Florence: provenance of the Saint Luke and, according to eighteenth-century sources, of the Accademia panel"
-      - "Magdalen devotion in Florence and the Angevin presence in the city, stressed by LaTulipe"
-      - "A kneeling male donor in the Paris altarpiece, whose identity is unknown"
-      - "Two Franciscan donors, a friar and a nun, at the feet of the Saint Luke"
-      - "Works for the Florentine contado and beyond: Rovezzano, San Donato in Torri near Compiobbi, Poppi in the Casentino and Arezzo"
-      - "The Vallombrosan abbey of San Fedele at Poppi, home of the Enthroned Madonna with Child and Angels"
+      - "Small donors appear in the Paris dossal and in the Saint Luke; none is named"
+      - "Boggi speaks of town merchants as clients"
+      - "San Salvi panels: probably from San Giovanni Evangelista, the convent of Saint Humility in Florence"
+      - "Magdalen panel: first home unknown; a church screen (Accademia) and a house of converted prostitutes (LaTulipe) have been suggested"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Grifo di Tancredi trained in his workshop, according to Miklós Boskovits"
-      - "The Paris altarpiece judged his finest work by Sirén, Hautecoeur, Toesca and Offner"
-      - "A transitional figure who widened Florentine Duecento painting without changing its premises"
-      - "Works dispersed to Paris, New York and New Haven; the Last Supper fragment passed from Chambéry to Avignon"
-      - "The Paris altarpiece came from the collection of E. Peyre between 1886 and 1904; the Met fragment was given by Irma N. Straus in 1964"
+      - "Sirén (1922) thought him a typical average painter, trained under Coppo"
+      - "Offner (1927) called the Paris dossal his masterpiece"
+      - "Longhi compared him to Neri di Bicci; Ragghianti called him a great and original artist; Tartuferi compared him to Bernardo Daddi"
+      - "Followed by the Maestro di San Gaggio, now often identified with Grifo di Tancredi, and by the Maestro di Varlungo (Tartuferi)"
 
 scholars:
+  - title: "Bellosi, Luciano"
+    url: "/scholars.html#bellosi-luciano"
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
+  - title: "Coletti, Luigi"
+    url: "/scholars.html#coletti-luigi"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
   - title: "Hautecoeur, Louis-Eugene-Georges"
     url: "/scholars.html#hautecoeur-louis-eugene-georges"
+  - title: "Kaftal, George"
+    url: "/scholars.html#kaftal-george"
+  - title: "Lanzi, Luigi"
+    url: "/scholars.html#lanzi-luigi"
+  - title: "Longhi, Roberto"
+    url: "/scholars.html#longhi-roberto"
+  - title: "Maetzke, Anna Maria"
+    url: "/scholars.html#maetzke-anna-maria"
+  - title: "Marcucci, Luisa"
+    url: "/scholars.html#marcucci-luisa"
+  - title: "Marques, Luiz"
+    url: "/scholars.html#marques-luiz"
   - title: "Offner, Richard"
     url: "/scholars.html#offner-richard"
+  - title: "Palladino, Pia"
+    url: "/scholars.html#palladino-pia"
+  - title: "Parenti, Daniela"
+    url: "/scholars.html#parenti-daniela"
+  - title: "Previtali, Giovanni"
+    url: "/scholars.html#previtali-giovanni"
+  - title: "Procacci, Ugo"
+    url: "/scholars.html#procacci-ugo"
+  - title: "Ragghianti, Carlo Ludovico"
+    url: "/scholars.html#ragghianti-carlo-ludovico"
   - title: "Richter, George Martin"
     url: "/scholars.html#richter-george-martin"
+  - title: "Salmi, Mario"
+    url: "/scholars.html#salmi-mario"
+  - title: "Sandberg-Vavalà, Evelyn"
+    url: "/scholars.html#sandberg-vavala-evelyn"
   - title: "Sirén, Osvald"
     url: "/scholars.html#siren-osvald"
+  - title: "Suida, Wilhelm"
+    url: "/scholars.html#suida-wilhelm"
   - title: "Tartuferi, Angelo"
     url: "/scholars.html#tartuferi-angelo"
   - title: "Toesca, Pietro"
     url: "/scholars.html#toesca-pietro"
+  - title: "Van Marle, Raimond"
+    url: "/scholars.html#van-marle-raimond"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
 ---
 
-The artist known as the *Maestro della Maddalena*, equally referenced in scholarship as the Magdalen Master or the Master of the Magdalen, stands as one of the most consequential and yet enigmatically anonymous figures in the history of Florentine Duecento painting. His conventional designation, standardized in modern art-historical literature following the foundational work of the Swedish scholar [Osvald Sirén](/scholars.html#siren-osvald) in 1922, derives directly from a large altarpiece panel depicting a standing figure of Saint Mary Magdalen flanked by eight narrative scenes from her life, today preserved in the Galleria dell'Accademia in Florence. As is customary with Italian medieval *maestri* of this period whose given names have not survived in any documentary record, the artist is known exclusively through his surviving production, which the Uffizi, custodian of his *Saint Luke the Evangelist*, dates approximately to the years 1250–1300.
+## Introduction
 
-His activity is generally delimited by specialists to the last quarter of the thirteenth century, spanning the years circa 1265 to 1290, a period of intense artistic ferment in Florence that would culminate in the emergence of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and ultimately prepare the ground for the revolutionary achievement of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Far from being a peripheral craftsman, the Maestro della Maddalena was, according to the Treccani *Enciclopedia dell'Arte Medievale*, the head of one of the most important and productive workshops in Florence during the second half of the Duecento. His influence on subsequent generations of Florentine painters was considerable: the distinguished critic [Miklós Boskovits](/scholars.html#boskovits-miklos) has identified the painter [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html) as having received his training in this master's studio, demonstrating the direct transmission of his workshop's methods and visual language.
+The Maestro della Maddalena, in English the Magdalen Master, is an unnamed painter of Florence in the second half of the thirteenth century. [Osvald Sirén](/scholars.html#siren-osvald) gave him this name in 1922, after the panel of the penitent Magdalen in the Galleria dell'Accademia in Florence. In 1915 Sirén had still taken that panel for the work of a follower of [Margarito d'Arezzo](/Content/Artists/XIII-c/Margarito.html).
 
-## Family and Workshop Origins
+No document names the painter, and none of the works given to him is dated. Everything said about him rests on attribution. [Edward Garrison](/scholars.html#garrison-edward) placed his activity between about 1265 and 1290, and [Angelo Tartuferi](/scholars.html#tartuferi-angelo) accepted these limits. Santoleri, in the *Enciclopedia dell'Arte Medievale*, speaks of the last quarter of the century.
 
-The complete absence of documentary evidence pertaining to the Maestro della Maddalena's family, birth, and personal life is a circumstance entirely characteristic of anonymous medieval craftsmen operating in thirteenth-century Italy, a period in which the institutional identity of the workshop frequently overshadowed, or entirely occluded, the biographical particulars of its directing master. The Uffizi records propose the approximate chronological span of Florence, circa 1250–1300, as the frame of his existence, a formulation that gestures at the probability that the artist was born around the mid-century, in a city undergoing dramatic political, economic, and cultural transformation.
+Scholars also disagree on how many painters stand behind the name. Tartuferi sees a single personality at the head of a flourishing workshop with assistants. For Boggi, too, there is now agreement on one head of a workshop. [Luisa Marcucci](/scholars.html#marcucci-luisa) wrote in 1958 of a group of Florentine painters, and Gloria Kury Keach of a *compagnia*, a company of painters working together.
 
-The social world from which a painter of his prominence would have emerged in mid-thirteenth-century Florence was that of the artisan guild system, which regulated artistic practice through the *Arte dei Medici e Speziali*<a href="/endnotes.html#fn-guild-physicians-apothecaries" class="footnote"><sup>1</sup></a>, the physicians' and apothecaries' guild, to which painters belonged, since the grinding and trade of pigments placed them within the same commercial and corporative framework as those dealing in medicinal substances. In the urban fabric of Duecento Florence, such a craftsman's family would have been embedded in a neighbourhood workshop economy, in which sons typically learned their father's trade through direct apprenticeship and the transmission of formulaic models was as much a familial as a professional inheritance.
+The works on this page therefore have different degrees of certainty. The Magdalen panel and the works around it are generally accepted. Others are discussed or given to the workshop. Others again are now given by some scholars to different painters. In the descriptions, left and right are those of the viewer.
 
-The economic precariousness of a painter's existence in this period meant that the workshop was simultaneously a domestic and commercial enterprise: the artist's household would have been organised around the rhythms of production, the sourcing of expensive pigments such as ultramarine and vermilion, and the maintenance of panel supports, gesso grounds, and goldsmiths' tools. Given that the Maestro della Maddalena appears to have directed a substantial atelier, it is probable that this workshop included not only paid *garzoni* and apprentices but also members of the master's own family circle, following the common Duecento practice in which family labour constituted a structurally indispensable component of artistic production. The Treccani encyclopedia confirms that the workshop under the Maestro's direction was responsible for a broad and coherent body of works in which the intervention of collaborators is perceptible, particularly in panels of secondary quality, while the central and most demanding pictorial passages were reserved for the master's own hand.
+## The Magdalen panel in Florence
 
-The training of *Grifo di Tancredi* within this workshop underlines the institutional seriousness of the enterprise: Grifo himself would go on to become a significant figure in late Duecento Florentine painting, suggesting that the pedagogical environment of the Maestro's studio was one of genuine artistic rigour. No documentation survives to identify the master's father, mother, or siblings, nor is there any notarial act, guild registration, or testamentary document that might illuminate his personal estate or familial alliances, a situation that is regrettable but not uncommon for painters active before the diffusion of more systematic civic record-keeping in the fourteenth century. What the surviving works themselves betray, however, is the formation of an artist who absorbed a deeply coherent set of pictorial traditions from a workshop environment, whether that of a family bottega or of an established Florentine atelier, and who possessed sufficient intellectual and creative ambition to transform those inherited conventions into a genuinely distinctive pictorial language.
-
-Filippo di Jacopo is known from a single document of 1271, brought to the attention of scholarship by Bagemihl and reported in the Dizionario Biografico entry on Grifo di Tancredi ([Tartuferi](/scholars.html#tartuferi-angelo), 2002): in that year he and Grifo, another Florentine painter, rented a workshop at Volterra for a year, opposite the residence of the canons of the cathedral. The same entry says that Grifo was formed in a circle close to the Maestro della Maddalena and that the dossal in the Timken Art Gallery at San Diego was painted by Grifo in collaboration with him ([Offner](/scholars.html#offner-richard)). No documented link between Filippo and the Maestro is known. Filippo should also be kept apart from [Meliore di Jacopo](/Content/Artists/XIII-c/Meliore-di-Jacopo.html), documented in Florence in the same year, 1271, who belongs to the master's formative context and is a different painter.
-
-The domestic circumstances of a Florentine painter of the Maestro's generation would have been shaped by the extraordinary political instability of the city during the decades between approximately 1250 and 1290, years marked by the fierce conflict between the *Guelph*<a href="/endnotes.html#fn-guelphs" class="footnote"><sup>2</sup></a> and *Ghibelline*<a href="/endnotes.html#fn-ghibellines" class="footnote"><sup>3</sup></a> factions that resulted in the repeated expulsion of entire social groups and the forcible restructuring of Florentine civic life. The Maestro's apparent continuity of production in Florence, his works betray no obvious rupture suggesting displacement or extended exile, suggests that his family, whatever its social composition, was either politically neutral or sufficiently adaptable to survive the turbulence of the age without catastrophic consequences for the workshop.
-
-The guild framework within which painters operated offered a degree of institutional protection and social continuity that transcended the volatility of civic politics, providing craftsmen with professional identity and corporate solidarity irrespective of the shifting fortunes of political factions. The workshop would have functioned as a training institution for the next generation: the master's obligation to transmit his technical knowledge to pupils, boys typically beginning their apprenticeship between the ages of nine and twelve, was both a professional and, in many cases, a familial duty. In the broader context of medieval Florentine artistic culture, the family workshop was also an instrument of social mobility: a highly regarded master whose panels were sought by the city's most important religious institutions could establish a family reputation that translated into modest but stable prosperity.
-
-The evidence of the Maestro's surviving corpus, encompassing works preserved as far afield as New York, Paris, New Haven, and Cambridge, implies a master who commanded considerable professional respect and whose products were sufficiently prized to be collected and preserved across several centuries. The spatial organisation of the workshop would have been concentrated in a single large room, probably on the ground floor of the family's urban dwelling, where panels were prepared, gessoed, and painted in a shared environment in which master and assistants worked in close proximity. The consumption of expensive materials such as gold leaf, lapis lazuli, and lead white, all amply documented in the Maestro's panels, presupposes an economic infrastructure capable of sustaining recurrent and substantial material costs, suggesting that either the workshop itself generated sufficient income from commissions or that the master benefited from advance payments and material provisions from his patrons.
-
-The workshop's position at the apex of Florentine panel painting in the last quarter of the Duecento was not achieved in isolation: it reflected the cumulative investment of a professional community, including pigment merchants, carpenters who prepared the wooden panel supports, and gilders who prepared the gold ground, all of whose contributions were essential to the production of the luxurious objects that bear the Maestro's name today. In the absence of documentary record, the workshop itself, visible in the consistency of its technical practices, its compositional formulas, and its distinctive facial types, constitutes the most eloquent surviving testimony to the organised labour and collective intelligence that sustained the Maestro della Maddalena's remarkable artistic career.
-
-The question of whether the Maestro himself had biological descendants who continued his workshop traditions after his death is one that scholarship has not been able to resolve, given the complete absence of relevant archival material. The existence of a sizeable and internally differentiated corpus, in which several hands of varying quality have been identified, does suggest a workshop of some longevity and institutional depth, capable of sustaining production even during periods when the master may have been absorbed in major commissions. The attribution of Grifo di Tancredi's formation to the Maestro's studio raises the possibility that the transmission of the workshop's methods proceeded through formal pedagogical relationships rather than blood kinship, a pattern increasingly common in the major urban workshops of later medieval Italy.
-
-The social prestige enjoyed by the Maestro's bottega in the final decades of the century is implicit in the range and ambition of its patrons: from the Franciscan order to the Servants of Mary, from likely Angevin courtly connections to wealthy lay donors whose kneeling figures appear at the base of altarpieces, the workshop served a clientele that spanned the full range of Florentine devotional culture. It is worth emphasising that in Duecento Florence, the distinction between a family workshop and a professional one was frequently blurred: the same spatial and social unit that constituted the family household also organised the labour, managed the accounts, and cultivated the relationships with patrons upon which the enterprise depended.
-
-For the Maestro della Maddalena, the workshop represented the convergence of personal vocation, professional identity, and economic survival, a nexus of relationships that, however invisible to subsequent historiography, was the living engine behind the production of some of the most beautiful religious images in thirteenth-century Italy. The anonymity that obscures the master's personal name has, paradoxically, made the workshop itself more visible: deprived of the biographical personality that documentary evidence might have provided, scholars have been forced to read the works themselves with unusual attentiveness, reconstructing from brushstroke, pigment choice, and compositional formula the collective intelligence of an atelier whose cultural significance is not diminished by its resistance to biographical recuperation.
-
-The lasting impact of the Maestro's formation of Grifo di Tancredi, whose own surviving works demonstrate the direct absorption of the workshop's methods, confirms that the educational dimension of the studio was taken seriously and that the transmission of artistic knowledge was understood as a professional and cultural responsibility. In this sense, whether or not the Maestro had biological children, he was undoubtedly a kind of artistic father, the originating figure of a workshop tradition that shaped the development of Florentine painting in the crucial transitional decades between the Byzantine inheritance and the new visual culture inaugurated by Cimabue and Giotto. The family, broadly conceived to encompass the social organism of the workshop itself, remains the invisible but structurally essential foundation upon which the Maestro della Maddalena's achievement was built.
-
-## Patronage Networks and Commissions
-
-The reconstruction of the Maestro della Maddalena's patronage network, undertaken by successive generations of art historians since Sirén's initial attributions in 1922, reveals an artist whose services were sought by an exceptionally diverse range of commissioning bodies, spanning the major mendicant and conventual religious orders, lay confraternities, urban parish churches, and almost certainly members of the powerful secular elite that governed and administered late Duecento Florence.
-
-The foundational document of this patronage history is the eponymous altarpiece itself, the *Maddalena penitente e otto storie della sua vita* today in the Galleria dell'Accademia in Florence, whose original commissioning institution has been the subject of sustained scholarly debate. For much of the twentieth century, scholarship assumed that the panel was created for a Franciscan<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>4</sup></a> or Dominican<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>5</sup></a> mendicant establishment, given the prominent role of the mendicant orders in promoting the cult of Mary Magdalen and sponsoring large narrative hagiographic panels of this type in central Italy.
-
-The [thesis](https://digitalcommons.library.uab.edu/etd-collection/2228/) defended by Kristen Nicole LaTulipe at the University of Alabama at Birmingham in 2014 represents the most significant recent contribution to this question, arguing with considerable documentary and iconographic force that the panel was originally commissioned for the Florentine *convertite* house of Santa Maria Maddalena<a href="/endnotes.html#fn-convertite-santa-maria-maddalena" class="footnote"><sup>6</sup></a>, an institution founded approximately in 1257 for the housing and reformation of repentant prostitutes. This interpretation fundamentally reframes the panel's devotional function: rather than an image designed to inspire mendicant piety in a male conventual community, it was conceived as a mirror of identity for a female audience of *convertite* women, whose own experience of sin, penitence, and redemption was reflected in the Magdalen's narrative trajectory as depicted in the eight flanking scenes.
-
-The political context surrounding the commission of the Accademia panel further enriches our understanding of the Maestro's patronage environment in the late 1270s and early 1280s. LaTulipe's research emphasises the crucial role of the Angevin court in Florence during this period: Charles I of Anjou<a href="/endnotes.html#fn-charles-i-anjou" class="footnote"><sup>7</sup></a> was podestà of the city from 1267, and in 1279 his son's discovery of what were believed to be the relics of Mary Magdalen in Provence at Saint-Maximin-la-Sainte-Baume dramatically intensified the saint's cultic prestige throughout the Angevin sphere of influence.
-
-The rapid dissemination of Magdalen devotion from Provence to Naples and from Naples to Florence through the mediating agency of the ruling House of Anjou constitutes, in LaTulipe's argument, a strong contextual vector for the commission of a major Magdalen panel in Florence at precisely this historical moment. The Angevin dynasty was a known and enthusiastic patron of Magdalen imagery and institutions elsewhere in their dominions, and their administrative presence in Florence would have created channels through which their aesthetic and devotional preferences could influence local patronage decisions. Whether the Maestro himself had direct contact with Angevin officials or whether the commission was mediated through the *convertite* community remains uncertain, but the confluence of the saint's relics' rediscovery, the Angevin political presence, and the creation of the panel in approximately 1280 is sufficiently suggestive to carry significant evidential weight.
-
-Beyond the Accademia panel, the Maestro's connection to the Florentine Servites<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>8</sup></a>, the Order of the Servants of Mary, whose mother church was the Santissima Annunziata in Florence, is documented by the provenance of at least two works. The *Saint Luke the Evangelist* now in the Uffizi Gallery came from the convent of the Santissima Annunziata, and eighteenth-century sources record the same provenance for the Accademia Magdalen panel, suggesting that the Maestro maintained a sustained working relationship with the Servite community. The Order of the Servants of Mary was founded in Florence in 1233 by seven Florentine merchants who had renounced their commercial activities to pursue a life of communal religious observance, and by the second half of the century their establishment at the Santissima Annunziata had become one of the most prestigious religious institutions in the city. That the Maestro should have produced works for this community aligns with the pattern of his broader patronage: he served institutions whose piety was characterised by intense devotion to the Virgin and to intercessory saints, a devotional sensibility perfectly served by his particular strengths as a painter of tender, hieratic Madonnas and vivid hagiographic narratives.
-
-The altarpiece of the *Virgin Enthroned between Saints Andrew and James with a Donor and Six Scenes* now in the Musée des Arts Décoratifs in Paris represents the Maestro's most complex surviving exercise in patron-directed iconography, in that it incorporates within its compositional programme the kneeling figure of a male donor, an extraordinary rarity in Duecento panel painting, whose specific identity unfortunately remains unestablished. The presence of this donor figure within the panel's sacred space is a formal device that simultaneously serves the patron's need for perpetual intercessory commemoration and confirms the social weight of the commission: only a patron of considerable means and social standing would have been in a position to negotiate the inclusion of a devotional portrait within a large public altarpiece. The choice of Saints Andrew and James as the flanking figures is itself potentially revealing: Saint Andrew was widely venerated throughout the Florentine civic world, while Saint James's prominence in this period reflects both the ongoing importance of the pilgrimage route to Santiago de Compostela and the saint's particular significance within the Angevin devotional world following the Provençal discoveries of the 1270s.
-
-The dossal of the *Virgin and Child Enthroned between Saints Leonard and Peter with Six Scenes from the Life of Saint Peter*, now in the Yale University Art Gallery in New Haven, Connecticut, was almost certainly commissioned by a church or confraternity with a specific devotion to these two saints, and its narrative scenes from Saint Peter's life imply a Petrine dedication that may be associated with a Florentine parish or urban oratory. The museum now gives this dossal to a separate painter, the [Master of the Yale Dossal](/Content/Artists/XIII-c/Maestro-del-Dossale-di-Yale.html).
-
-The tabernacle showing the *Virgin and Child Enthroned with Saints Peter and Paul* in the Metropolitan Museum of Art in New York represents a more intimate form of patronage, the private devotional object or small altar tabernacle intended for chapel or domestic use, and its survival in New York suggests a later history of collection and dispersal that speaks to the enduring prestige attached to works from the Maestro's hand.
-
-The involvement of the Maestro della Maddalena in the pictorial decoration of the Florence Baptistery, the most prestigious ecclesiastical building in the city and the symbol par excellence of Florentine civic and Christian identity, remains one of the most debated questions in the scholarship of late Duecento Florentine art. The hypothesis, advanced by [Richter](/scholars.html#richter-george-martin) as early as 1930 and supported by several subsequent scholars, rests on the stylistic correspondence between the lively narrative manner, the attention to architectural detail, and the degree of formal innovation visible in certain sections of the Baptistery mosaics and the pictorial language of the Maestro's documented panels.
-
-The geographic spread of the Maestro's commissions within and immediately beyond Florence is itself indicative of the reach of his workshop's reputation: works attributed to his hand are preserved in Rovezzano (then a village near Florence), in Poppi in the Casentino (province of Arezzo), at San Donato in Torri near Compiobbi in the Florentine contado, and in Arezzo itself. This distribution pattern implies that religious institutions in the Florentine hinterland, as well as in the minor urban centres of Tuscany's eastern valleys, looked to Florence as the primary source of high-quality devotional panel painting, and specifically to workshops of the calibre of the Maestro's bottega.
-
-The patrons of these provincial commissions, whether rural parish churches, small conventual communities, or local confraternities, would have been motivated by the prestige of a Florentine master's work and by the quality of the pictorial language that his panels offered, which was appreciably more sophisticated than what could be obtained from local craftsmen. In each of these contexts, the Maestro's role was not merely technical but devotional and social: his panels served as focal points for communal worship, individual intercession, and collective religious identity, fulfilling the fundamental liturgical and devotional functions for which medieval altarpieces were designed. The cumulative evidence of this patronage history reveals an artist who was genuinely central to the religious and artistic life of Florence and its surrounding territory in the last quarter of the thirteenth century, and whose workshop constituted a major institutional node in the network of production and distribution through which devotional images reached their audiences.
-
-## Painting Style
-
-The pictorial style of the Maestro della Maddalena occupies a position of singular transitional importance in the history of Florentine Duecento painting, situated precisely at the threshold between the rigorous Byzantine formalism exemplified by his predecessors and the more naturalistic, emotionally expressive approach that would characterise the art of Cimabue and, ultimately, of Giotto. The Galleria dell'Accademia in Florence, custodian of the eponymous altarpiece, describes him as an artist capable of evolving from a still Byzantine-inflected idiom toward solutions updated on the lesson of Cimabue, his contemporary, and praises his remarkable narrative disposition and vivid expressive freshness, which manifest themselves above all in the small hagiographic scenes flanking the central figure.
-
-This twin capacity, for hieratic grandeur in the central image and for lively narrative vivacity in the accessory scenes, is perhaps the most distinctive formal characteristic of the Maestro's mature production, and it sets him apart from his Florentine contemporaries who tended to operate more consistently within a single formal register. The Treccani encyclopedia's critical characterisation notes, with scholarly objectivity, that the master's narrative vivacity and attention to detail serve to compensate for a certain formal disharmony in his figural types and the systematic repetition of physiognomic formulae, round eyes in lean, dry faces, high foreheads treated as a sign of intellectual dignity, and a generalised schema for the rendering of hands and drapery that, once established, was applied with characteristic consistency across the entire corpus. The colors of the Maestro's panels are notably rich and intense, possessing an almost enamel-like quality, a chromatic richness described by the Treccani as "ricchi e intensi, quasi smaltati", that connects his work to the broader tradition of Florentine panel painting as practised by [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html) and Meliore, and that can also be linked stylistically to the chromatic programmes visible in the Florentine Baptistery mosaics.
-
-The drapery convention employed by the Maestro is one of the most immediately recognisable features of his hand, consisting of garments traversed by elongated, rigid highlights that follow the folds of the fabric in parallel, calligraphic lines rather than modelling the cloth in response to an underlying bodily form. This system of drapery, characterised by the Treccani as "solcate nel panneggio da lumeggiature allungate e rigide", represents a Gothicising inflection of the Byzantine linear tradition, in which the gold or white highlights on clothing serve a primarily decorative and symbolic function rather than a naturalistic one.
-
-The compositional organisation of the Maestro's altarpieces follows a highly distinctive and readily identifiable schema: the central devotional image, typically a large standing or enthroned figure of the Virgin or of a saint, is crowned by a cuspidal tympanum, a triangular or pointed termination at the top of the panel that frames the sacred image like a Gothic arch and lends a distinctly architectural quality to the picture field. The Treccani scholars have noted that this cuspidal tympanum element may derive from the influence of Sienese painting, and specifically from the work of [Guido da Siena](/Content/Artists/XIII-c/Guido-da-Siena.html), whose altarpiece formats provided a formal model that the Florentine workshop adapted and made its own. The flanking narrative scenes that accompany the central figure in the major vita panels, most elaborately in the Accademia Magdalen, are framed by thin architectural divisions and populated with small figures that inhabit schematic architectural settings consisting of simplified towers, arcaded loggias, and tiled floors rendered in summary perspective.
-
-The figural typology of the Maestro's central sacred figures is dominated by a distinctive formula for the Virgin's face: a narrow, elongated oval with a high forehead, small lips, and eyes of a distinctive rounded form that several scholars have noted as a kind of personal signature recurring with remarkable consistency across works attributed to the master. This physiognomic formula, rooted in the Byzantine tradition of icon painting but subtly inflected by the local Florentine taste for greater plasticity, allows for a degree of emotional presence that transcends the purely schematic: the Madonna in the Accademia Triptych, the Virgin of Rovezzano, and the fragmental Madonna in the Metropolitan Museum all share a quality of concentrated, inward gravity that constitutes the Maestro's most moving contribution to devotional painting.
-
-In the figure of the Christ Child, the Maestro consistently employs the Byzantine formula of the *Eleusa* type, the Christ child who reaches toward the Virgin's cheek in a gesture of tender human intimacy, modified in the later works by a slightly more relaxed and plastically convincing rendering of the child's body that reflects the growing influence of Cimabue's more naturalistic approach.
-
-The gold grounds of the Maestro's panels function not merely as decorative convention but as a sacred space coordinate: the flat, luminous gold that surrounds his figures creates a field of celestial light from which the holy presences emerge, transforming the physical surface of the panel into a theophanic threshold between the earthly and the divine. The use of gold extends to the highlighting of drapery with chrysography, fine gold lines that follow the ridges and folds of garments, a technique inherited from the Byzantine manuscript tradition that adds to the panels' extraordinary material richness and connects them to the contemporary production of illuminated codices.
-
-The narrative scenes flanking the central figures in the Maestro's major altarpieces reveal an aspect of his artistic personality that is quite distinct from his more constrained central figures: in these small lateral compartments, the painter gives free rein to a lively and sometimes humorous visual intelligence, populating his compositions with gesticulating figures, expressive faces, and incidents of daily or miraculous life rendered with a directness and immediacy that seems to anticipate the narrative energy of early Trecento painting.
-
-The eight scenes from Mary Magdalen's life in the Accademia panel, covering episodes from the Feast at Simon's house, the Noli me tangere, the Ascent to Heaven, and the Last Communion, demonstrate the master's skill in constructing legible and emotionally engaging narrative sequences within very limited pictorial spaces, using compositional simplification and expressive gesture as the primary vehicles of meaning. The architectural settings in these scenes, though highly schematic by any naturalistic standard, perform the important function of establishing spatial zones within which the narrative action unfolds: slender towers and arcaded facades mark indoor and outdoor settings, while the figures' scale in relation to these architectural props creates a visual shorthand for the hierarchical importance of the protagonists.
-
-The six scenes from Saint Peter's life in the Yale dossal show a similar narrative economy. Earlier scholars gave this dossal to the Maestro della Maddalena, while the museum now gives it to the Master of the Yale Dossal. The use of inscription, in Gothic rather than Byzantine letterforms, within the central panels of the major altarpieces constitutes a further distinctive element of the Maestro's visual language: these inscriptions, typically running along the edges of scrolls or books held by the central figures, address the viewer directly in language that is theologically deliberate and devotionally purposive.
-
-The technical infrastructure of the Maestro's panels reflects a high level of craft competence and adherence to the best workshop practices of his time. The wooden panel supports are prepared with multiple layers of gesso, a mixture of chalk or gypsum and animal glue, whose smoothness provides the ideal surface for the application of both gold leaf and pigments in the tempera technique. The gold ground is laid over the gessoed surface in thin sheets of beaten gold leaf, burnished to a reflective brilliance that captures and transforms the flickering candlelight of the ecclesiastical settings for which these panels were designed, creating the luminous effect of divine radiance that Byzantine and Duecento painters understood as the visual expression of heavenly light.
-
-The pigments employed, lapis lazuli for the deep blues of the Virgin's mantle, vermilion for robes, lead white for the brightest highlights, and malachite or verdigris for green passages, are consistent with the palette of the best Florentine workshops of the third quarter of the thirteenth century and confirm the Maestro's access to the finest and most expensive coloristic materials available. The application of color in the Maestro's panels follows the Byzantine method of **modelling from dark to light**: the deepest shadows are painted first in a saturated, relatively dark tone, and successive layers of lighter pigment are built up toward the highlights, with the final illuminations of lead white or gold creating the sharp, calligraphic accents that define the Maestro's distinctive surface appearance.
-
-The question of internal chronological development within the Maestro's corpus, the possibility of distinguishing early, mature, and late phases in his artistic evolution, is one that scholarship has addressed with varying degrees of confidence. The Museo Thyssen-Bornemisza catalogue proposes a broad tripartite chronological sequence: an early phase characterised by works still closely tied to the Byzantine-Florentine tradition of Coppo di Marcovaldo; a middle phase in which the workshop's characteristic formal vocabulary crystallises; and a late phase represented by the *Saint Luke the Evangelist* in the Uffizi and the Accademia *Mary Magdalen*, in which the influence of Cimabue becomes more pronounced.
-
-The Uffizi itself, in its catalogue entry for the *Saint Luke*, confirms that the panel represents a mature work of the master, characterised by the slender, triangulated format with cuspidal termination and by a degree of plasticity and formal refinement that distinguishes it from the more rigidly Byzantine works of the earlier career. In this late phase, the Maestro's handling of the face, still recognisably his own in its formulaic consistency, acquires a slightly greater sense of plastic depth, and the drapery folds, while retaining their characteristic rigidity of highlight, show a marginal loosening that may reflect the painter's awareness of the innovations being introduced into Florentine painting by Cimabue in the 1280s.
-
-The formal development visible across the corpus thus traces a coherent trajectory from the hieratic rigidity of Byzantine convention toward a more nuanced, emotionally present pictorial language, without however achieving the radical break with tradition that characterises the work of Cimabue and the younger generation: the Maestro della Maddalena remains, in the deepest sense, a transitional figure, one who expanded the possibilities of Florentine Duecento painting without fundamentally transforming its premises.
-
-The balance between conservative formal fidelity and selective formal innovation that characterises the Maestro's output is perhaps best understood as a professionally deliberate strategy rather than a simple mark of temperamental limitation. In a devotional culture that valued continuity with received visual tradition, in which the efficacy of a sacred image was understood to derive in part from its conformity with an established iconographic type, the workshop's characteristic repetition of physiognomic formulae, compositional schemata, and coloristic conventions served a specific devotional purpose, signalling to the viewer the image's conformity with an approved and recognisable devotional type. The Maestro's innovations, his vivid narrative scenes, his dramatically expressive Gothic highlights, his architectural compositional framing, were thus incorporated within a conservative formal framework that guaranteed the image's devotional legibility to its audience, producing a synthesis of innovation and tradition that was precisely calibrated to the needs and expectations of the late Duecento Florentine religious environment.
-
-## Artistic Influences
-
-The most immediate and pervasive formative influence on the Maestro della Maddalena's pictorial language was that of Coppo di Marcovaldo, the major Florentine painter of the generation immediately preceding his own, whose work established the dominant visual paradigm for Florentine panel painting in the middle decades of the thirteenth century. *Coppo di Marcovaldo*, born in Florence between approximately 1225 and 1230, and documented in activity until the 1270s, was the artist responsible for establishing the distinctive Florentine version of the Byzantine *Maiestas Virginis* type: the frontal, enthroned Virgin of monumental scale, her garments modelled in a rigorous linear pattern of chrysographic highlights, the Christ Child blessing on her lap, the whole image framed by the hieratic symmetry of Byzantine icon painting but rendered in the larger, more public format appropriate to altarpiece production.
-
-Sirén's foundational 1922 study, which first reconstructed the Maestro's corpus, explicitly emphasised the apparent influence of Coppo di Marcovaldo as the defining characteristic of the early attributions, noting that the three Virgin and Child panels then assembled under the Maestro's name in Berlin, Rovezzano, and Arezzo all shared with Coppo's documented work a common formal vocabulary of frontal monumentality, chrysographic drapery, and iconic gravity. The Treccani encyclopedia confirms this assessment, noting that the colours of the Accademia Magdalen, rich, intense, almost enamel-like, have that characteristic tonality of Florentine painting that refers back to the panel work of Coppo di Marcovaldo and his generation.
-
-Alongside Coppo, the painter known as Meliore di Jacopo, documented in Florence in 1271 and represented by a signed altarpiece now in the Uffizi, constitutes the second major formative reference point for the Maestro's early stylistic formation. Meliore's work, slightly more refined in its treatment of the figure than Coppo's and somewhat more attentive to the decorative organisation of surface pattern, represents a parallel strand of Florentine panel painting in which the Byzantine inheritance is processed through a sensibility acutely attuned to the decorative possibilities of color and linear rhythm.
-
-G. M. Richter's important 1930 article in the *Burlington Magazine*, titled *Megliore di Jacopo and the Magdalen Master*, addressed directly the relationship between the two painters, arguing for a close association between the Maestro's formal habits and those of Meliore's documented oeuvre and suggesting that their respective workshops may have been in direct commercial and artistic contact. The Treccani entry points the same way, tracing the colours of the Accademia panel and of the related works to the panel painting of Coppo di Marcovaldo and Meliore (Richter, 1930), which places the Maestro at the meeting point of two principal currents of Florentine panel painting in the Duecento.
-
-The influence of Cimabue, the great Florentine master who was transforming the inherited Byzantine conventions into a new visual language of greater naturalism and emotional expressiveness during the very years of the Maestro della Maddalena's mature activity, is particularly visible in the later phase of the corpus, notably in the *Saint Luke the Evangelist* in the Uffizi. Cimabue's impact on Florentine painting in the 1270s and 1280s was seismic: his willingness to push the inherited Byzantine formulae toward greater plasticity, to introduce a sense of three-dimensional weight into drapery modelling, and to invest his Madonna types with a degree of psychological interiority that exceeded anything in the preceding tradition, constituted an artistic revolution that no painter working in Florence during this period could have failed to register.
-
-The Galleria dell'Accademia's catalogue entry for the eponymous Magdalen panel describes the Maestro as an artist capable of evolving "da un linguaggio di marca ancora bizantineggiante, come quello di Coppo di Marcovaldo, a soluzioni aggiornate sulla lezione di Cimabue", articulating the precise arc of formal development that defines his career. The specific features of Cimabue's influence that are most legible in the Maestro's later work include a slightly greater softening of the facial modelling, a marginal increase in the plasticity of drapery, and a more flexible handling of compositional space in the central figures, all of which suggest sustained observation of the revolutionary panels that Cimabue was producing for the major Florentine churches in the 1280s.
-
-The Byzantine tradition, transmitted to the Maestro not only through the mediation of Coppo and Meliore but also through the direct presence of Byzantine icons, ivory carvings, and manuscript illuminations in the Florentine ecclesiastical and commercial environment, constitutes the deepest and most structurally persistent layer of his pictorial formation. The Byzantine pictorial system, with its gold grounds signifying divine light, its frontal iconic figures, its symbolic rather than naturalistic rendering of space and anatomy, and its sophisticated coloristic language of layered tempera, was not merely a stylistic starting point for the Maestro but a profound epistemological framework for understanding what a sacred image was, how it functioned devotionally, and what obligations it placed on its maker.
-
-The specific Byzantine model most directly relevant to the Maestro's production was the type of the large, narrative *vita* icon, the icon in which a central image of a saint is surrounded by smaller scenes from the saint's life, a type common in Eastern Mediterranean painting and transmitted to Italy through the commercial and ecclesiastical networks connecting Venice and the Adriatic coast with Constantinople. The structural organisation of the Accademia Magdalen panel, with its dominant central figure flanked by eight narrative compartments, derives directly from this Byzantine *vita* icon format, demonstrating that the Maestro's engagement with the Eastern tradition was not merely stylistic but extended to the deep structural logic of how narrative and devotional functions could be combined within a single pictorial field.
-
-The possible influence of Sienese painting, specifically of *Guido da Siena*, the major Sienese painter of the second half of the Duecento, has been noted by the Treccani in connection with the Maestro's distinctive use of the cuspidal tympanum as the crowning element of his central figures. Guido da Siena's altarpieces, several of which survive in Siena and in the surrounding territory, employ a similarly pointed or rounded upper termination that frames the sacred image with quasi-architectural definiteness, and the possible derivation of this element from Sienese practice suggests a degree of cross-fertilisation between the two major schools of Tuscan panel painting that has not always been adequately emphasised in the scholarship.
-
-Florence and Siena, despite their fierce political rivalry, were connected by active trade and pilgrimage routes, and the movement of panels, craftsmen, and pictorial models between the two cities was a normal feature of artistic life in the Duecento: it is entirely plausible that the Maestro della Maddalena would have been aware of the most important altarpieces being produced in Siena and would have incorporated aspects of their formal vocabulary into his own workshop's developing language. The broader context of Gothic innovation, the progressive infiltration of northern European formal ideas through the medium of French ivory carving, manuscript illumination, and architectural sculpture, also played a role in the Maestro's stylistic formation, visible above all in the elongated, rhythmically patterned drapery highlights that Gothicise his Byzantine inheritance and link his work to the international artistic culture of the late thirteenth century.
-
-## Travels and Geographic Scope
-
-The question of the Maestro della Maddalena's travels, understood in terms of both the geographic range of his commissions and any journeys he may have made beyond Florence in the course of his professional activities, must be approached with the caution appropriate to an artist of whom no direct biographical documentation survives. The geographic distribution of works attributed to his hand or to his workshop provides the most direct evidence of the physical reach of the bottega's activities: panels securely or plausibly attributed to the Maestro are preserved not only in Florence and its immediate environs but in Rovezzano, Compiobbi, Poppi in the Casentino valley, and Arezzo, suggesting a regular pattern of work in the Florentine contado and in the broader Arno valley and its tributaries extending toward the Apennine passes.
-
-The Madonna painted for the church of San Michele at Rovezzano, a village then lying just outside the walls of Florence, would have required at most a short journey from the city workshop, and may represent a commission executed in the bottega and transported to its destination. The altarpiece now in the church of San Fedele at Poppi, in the mountainous Casentino valley some fifty kilometres east of Florence, represents a more ambitious provincial commission: Poppi was the chief town of the Guidi counts' territory, and the presence there of a work attributable to one of Florence's leading workshops in the 1280s testifies to the cultural aspirations of the minor territorial lords who governed the Casentino and who sought to adorn their local churches with images of a quality associated with the Florentine urban milieu.
-
-Whether the Maestro made a journey to Rome, the most important destination for any thirteenth-century Italian painter seeking exposure to the most advanced pictorial ideas of the age, cannot be demonstrated on the basis of surviving evidence, but the possibility is not to be dismissed. The pontificate of Nicholas III<a href="/endnotes.html#fn-nicholas-iii" class="footnote"><sup>9</sup></a> (1277–1280) and the subsequent pontificate of Nicholas IV<a href="/endnotes.html#fn-nicholas-iv" class="footnote"><sup>10</sup></a> (1288–1292) were periods of intense artistic patronage in Rome, where [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html) was at work. The only document that places Cimabue in the city is earlier, a notarial act of June 1272.
-
-If the Maestro's stylistic evolution in the late phase of his career reflects an awareness of Cimabue's innovations, and if Cimabue's innovations were themselves partly stimulated by exposure to Roman and Cosmati pictorial and mosaic practice, then it is possible, though not demonstrable, that the Maestro, like his more famous contemporary, may have made the journey to Rome that was virtually de rigueur for ambitious Italian painters of the later Duecento. The possibility of contact with Pisa and its artistic milieu deserves consideration as well: Pisan painting in the second half of the thirteenth century, represented above all by the work of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) and his successors, constituted an important parallel tradition that engaged with the Byzantine inheritance in ways both similar to and different from the Florentine approach, and the geographical proximity of Pisa to Florence made artistic exchange between the two centres a natural and ongoing phenomenon.
-
-The hypothesis that the Maestro's workshop may have contributed designs to the mosaic programme of the Florence Baptistery implies, if accepted, a form of professional mobility that did not require physical travel but did demand sustained engagement with a monumental architectural enterprise at the heart of the city. Working on the Baptistery mosaics would have placed the Maestro in direct contact with the techniques of large-scale mosaic composition, a medium he did not practice directly, as a panel painter, but whose visual language clearly left traces in the chromatic saturation and formal clarity of his painted panels.
-
-The physical act of transporting large altarpiece panels from the Florence workshop to provincial destinations, to Poppi, to Arezzo, to Rovezzano, would itself have constituted a form of professional travel, requiring the master or his assistants to oversee the safe conveyance of fragile, valuable objects over unpaved roads and through terrain that could be treacherous in poor weather. Medieval altarpieces were typically transported in protective coverings of cloth and basketwork, and their installation in the destination church frequently required the physical presence of the workshop: the panel would need to be positioned on the altar or in the designated retablo frame, any finishing touches applied to the gilding or paint layers that may have been damaged in transit would need to be made on site, and the practical requirements of the installation, the securing of the panel, the provision of lighting, the arrangement of the liturgical surroundings, would need to be coordinated with the commissioning institution. For a workshop as productive and geographically dispersed as the Maestro della Maddalena's, these logistical obligations would have constituted a regular and significant aspect of the professional routine, requiring a degree of physical mobility and practical organisation that is easy to underestimate when viewing the finished objects in the museum or gallery.
-
-## Death and Historical Legacy
-
-The date and cause of the Maestro della Maddalena's death are, like the circumstances of his birth and family, entirely unrecorded in any surviving document. The Uffizi's approximate chronological designation, Florence, circa 1250–1300, suggests that the artist's active life fell entirely within the second half of the thirteenth century, and the apparent cessation of attributable works around 1290 provides the latest plausible boundary for his activity. No source of the period records his passing; no funerary inscription or testamentary document commemorates his name; and his identity dissolves, as it had emerged, in the anonymity of a cultural moment that had not yet developed the biographical consciousness that would lead subsequent generations of Florentine citizens to record and celebrate the lives of their artists.
-
-### Penitent Magdalen with 8 scenes from her life
+### The saint and her scroll
 
 <figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-01.jpg" alt="Penitent Magdalen with 8 scenes from her life">
-  <figcaption>Penitent Magdalen with 8 scenes from her life, 1280-85, tempera and gold on panel, 180 x 91 cm, Galleria dell'Accademia, Florence. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_e_otto_storie_della_sua_vita,_1280-1285_178x90c,.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
-
-Saint Mary Magdalene the Penitent and Eight Scenes from Her Life is a cusp-topped panel (with a pointed top) painted in tempera and gold on wood, dating from around 1280–1285, and housed in the Galleria dell'Accademia in Florence (Inv. 1890 no. 8466).
-
-At the center stands the monumental figure of Mary Magdalene, clothed only in her very long dark brown hair, which envelops her entire body like a natural cloak—a traditional iconographic attribute of the hermit saint derived from the Provençal hagiographic tradition.
-
-In her left hand she holds a scroll with a Latin inscription addressed directly to the faithful: “Pedespe[tis] uos qui peccabe/soletis exemplo meo / dos repentate de[o]” — an invitation to do penance and follow her example as a redeemed sinner. The background is entirely gilded, in accordance with the Byzantine-style tradition still alive in Florentine painting of the late 13th century.
-
-The panel’s original liturgical function was likely to be displayed on the jubé of a church, the partition wall separating the nave for the laity from the presbytery reserved for the clergy. Mary Magdalene, the converted sinner, thus directed her message of redemption directly to the community of the faithful.
-
-#### The eight scenes from the life of Mary Magdalene
-
-The eight vignettes are arranged in four panels on each side, four to the right and four to the left of the central figure, read from top to bottom. The sequence, as reconstructed by the Galleria dell’Accademia, is as follows:
-
-1. The Washing of the Feet (top right)
-This is the Gospel moment in which Mary Magdalene, having entered the house of Simon the Pharisee, prostrates herself at Christ’s feet, wets them with her tears, dries them with her hair, and anoints them with perfumed ointment (Luke 7:36–50). This scene establishes the theme of conversion and repentance that runs throughout the panel.
-
-2. The Raising of Lazarus (second panel on the right)
-It depicts the miracle performed by Christ in Bethany: the raising of Lazarus, the brother of Mary and Martha. Mary Magdalene is present as a witness to the miracle, underscoring her special bond with Jesus.
-
-3. Noli me tangere (third panel on the right)
-This is the scene of the risen Christ’s appearance to Mary Magdalene in the garden of the tomb (John 20:11–18). Christ, recognized by the saint, tells her not to touch him (“Noli me tangere”). It is the culminating moment of her role as the first witness of the Resurrection.
-
-4. Preaching in Marseille (fourth panel on the right)
-According to Provençal hagiographic legend, after Christ’s death, Mary Magdalene arrived by ship on the coast of Provence and evangelized Marseille by preaching before the crowd and the city’s prince. The scene depicts the saint in the act of preaching, with listeners listening.
-
-5. The Saint’s Ecstasy (top left)
-According to Jacopo da Varagine’s<a href="/endnotes.html#fn-jacopo-da-varagine" class="footnote"><sup>11</sup></a> *Golden Legend*, Mary Magdalene spent the last thirty years of her life in solitary penance in a cave in Provence (Sainte-Baume). Every day, at the hour of the canonical prayers, she was lifted up to heaven by angels in mystical ecstasy, nourished by their celestial music.
-
-6. Mary Magdalene Nourished by an Angel (second panel on the left)
-Complementing the previous scene, this depicts the episode in which the saint, deprived of earthly sustenance during her hermitic life, receives food directly from an angel. This episode is also drawn from the Golden Legend.
-
-7. The Saint Receiving Communion from Bishop Maximin (third panel on the left)
-Magdalene, sensing the end of her earthly life approaching, is led by angels to the church in Aix-en-Provence, where Bishop Maximin—one of her traveling companions from the Holy Land—administers Communion to her. The scene takes place before the altar and has a strongly liturgical character.
-
-8. The Saint’s Funeral (bottom left)
-The final scene depicts the death and funeral of Mary Magdalene, presided over by Bishop Maximin himself. Critics have noted that this episode seems to evoke the extraordinary historical event of 1279–1280, when Charles of Anjou's son, the future Charles II of Naples, oversaw the discovery and transfer of the saint’s relics to the church of Saint-Maximin in Provence.
-
-This reference has helped date the panel to the ninth decade of the 13th century.
-
-A comparison with contemporary works reveals how the Master of Mary Magdalene moves with great awareness between tradition and innovation. The central figure of Mary Magdalene, frontal and hieratic, still reflects the solemnity of Byzantine icons; the narrative scenes, on the other hand, display a compositional freedom and a rendering of architectural space that anticipate Cimabue’s explorations and foreshadow Giotto’s achievements. The dating to 1280–1285 places this panel at a crucial moment in the history of Florentine art. The dates proposed for Cimabue’s Maestà for Santa Trinita run from the late 1270s (Carlo Volpe, Ferdinando Bologna) to about 1290–1300 (Uffizi).
-
-### Saint Luke the Evangelist
-
-<figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-02.jpg" alt="Saint Luke the Evangelist">
-  <figcaption>Saint Luke the Evangelist, 1275-90, tempera and gold on panel, 132 x 50 cm, Galleria degli Uffizi, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_s._luca_evangelista,_1280-90_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The Saint Luke the Evangelist in the Uffizi is one of the most refined works by the Master of the Magdalene and stands out from the panel in the Accademia for its monumental composition and the exceptional quality of the drapery.
-
-The painting is a cusp-shaped panel with a triangular top, measuring 132 × 50 cm, executed in tempera and gold on wood and dated to around 1275–1290.
-
-The vertical and slender form, with the cusp reminiscent of 13th-century altar panels, lends the figure of the saint a solemn yet elegant presence. The background is entirely gilded in the Byzantine tradition. The panel came from the convent of the Santissima Annunziata in Florence, belonging to the Servants of Mary, although its original destination is not entirely certain.
-
-At the center of the composition, in a frontal, full-length pose, is depicted Saint Luke the Evangelist, identified by the inscription painted on either side of the halo: S(AN)C(TU)S LUCAS.
-
-He is portrayed as an elderly man, with snow-white hair and beard and a receding hairline—a conventional attribute reserved for scholars and philosophers in the medieval iconographic tradition, which underscores his nature as an intellectual inspired by the Holy Spirit.
-
-In his left hand he holds a bound book—with a dark cover decorated with gold studs—alluding to his Gospel, of which he was the author. With his right hand, raised to chest height, he performs the sign of blessing in the name of Christ, with his fingers arranged according to the traditional liturgical formula.
-
-Although depicted facing forward, the saint’s gaze is slightly turned to the left, a posture that could indicate the panel’s original orientation relative to a side altar in a church, toward which the saint was turned.
-
-Saint Luke’s attire is of great refinement.
-
-He wears a light blue-gray tunic underneath, over which is draped a large carmine-pink pallium that falls in soft, rhythmic folds over his body. Narrow red stripes, known as angusticlavi—a decoration typical of Roman and Byzantine clothing, a sign of distinction and rank—are visible on the shoulder of the tunic. The rendering of the drapery, with its ripples never rigidly schematic but animated by a naturalistic sense, has been noted by critics as one of the work’s highest-quality elements, bringing it close to the mature painting of Cimabue.
-
-At the bottom, at the feet of the figure of Saint Luke, are depicted two small figures of praying devotees—a friar and a nun—depicted in very small proportions compared to the saint, in accordance with the customary medieval hierarchical principle whereby sacred figures are larger in scale than the faithful. The two figures wear the habit of the Franciscan Order. This detail has fueled debate regarding the panel’s original destination: although it came from the convent of the Servants of Mary, the presence of Franciscan donors suggests that the work may have been originally commissioned for a Franciscan church or institution, and only later transferred to the Santissima Annunziata.
-
-Compared to the Penitent Magdalene in the Accademia (1280–1285), the Saint Luke is generally considered a slightly later and stylistically more mature work.
-
-Critical analysis pioneered by Osvald Sirén (1922) identified this panel as the culmination of an evolutionary process in which the painter gradually moved beyond the rigidity of the Greek Mannerist tradition to approach the monumentality of Cimabue. The painting was rediscovered in 1935, when it was unearthed beneath an 18th- or 19th-century overpainting that had completely obscured it.
-
-### Madonna and Child Enthroned with Saints Andrew and James, a Donor, and Six Stories
-
-<figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-08.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-08-zoom.jpg" alt="Madonna and Child Enthroned with Saints Andrew and James, a Donor, and Six Stories">
-  <figcaption>Madonna and Child Enthroned with Saints Andrew and James, a Donor, and Six Stories, 1275-80, tempera and gold on panel, 93 x 133 cm, Musée des Arts Décoratifs, Paris. Perspective corrected. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dalla_maddalena,_altare_della_vergine_col_bambino_tra_i_santi_andrea_e_giacomo,_1275-80_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The Paris panel is considered by many scholars—including Osvald Sirén, [Hautecoeur](/scholars.html#hautecoeur-louis-eugene-georges), [Toesca](/scholars.html#toesca-pietro), and Offner—to be the most beautiful and significant work in the entire oeuvre of the Master of the Magdalene. Its full title in the Zeri catalog is: Madonna and Child Enthroned between Saint Andrew, Saint James, and a Donor, the Annunciation, the Nativity of Jesus, the Adoration of the Magi, the Presentation of Jesus in the Temple, the Flight into Egypt, and the Dormition of the Virgin.
-
-The work is a paliotto—that is, a horizontal altar panel intended to cover the front of the altar—in tempera and gold on fir panel, measuring 93 × 133 cm.
-
-The composition is divided into three parts: a large central figure (the Madonna Enthroned) is flanked by two full-length saints, while six narrative panels are distributed three on each side, arranged in overlapping registers and read from top to bottom. The Latin inscriptions identify the main figures: S(ANCTU)S AN/DRE/AS (on the left), M(ATE)R D(OMI)NI (in the center, at the top of the Virgin’s halo), and S(ANCTU)S IA/CO/BUS (on the right).
-
-In the center of the panel, Mary sits on a solemn throne with a gilded backrest and red cushion, wearing a blue-black maphorion decorated with golden stars on her shoulder and forehead, in accordance with Byzantine iconographic tradition. The stars are the ancient symbol of the perpetual virginity of the Mother of God.
- On her lap she holds the Bambino Gesù, dressed in a red tunic, who makes the sign of blessing with his right hand and holds the scroll of Scripture with his left.
-
-To the left of the Madonna stands Saint Andrew the Apostle, with a white beard and white hair. The saint, elderly and solemn, is identified not only by the inscription but also by his conventional features. His scarlet red cloak falls in broad, rhythmic folds over the blue robe beneath. To the right stands Saint James the Greater (Jacobus), also an apostle and brother of John, with a younger appearance.
-
-He holds the Gospel book in his hand, and his cloak is a bluish-green-gray. At the bottom center, at the foot of the Madonna’s throne, kneels a donor depicted in very small proportions—in accordance with the customary medieval principle of dimensional hierarchy—shown in profile in an act of prayer with his hands clasped. His dark robe and secular attire identify him as the patron of the work, whose identity, unfortunately, is unknown.
-
-The side panels depict episodes from the lives of Christ and the Virgin Mary, arranged in two columns of three panels each, to be read from top to bottom and symmetrically placed on either side of the central figure.
-
-1. Annunciation (upper left panel)
-The angel Gabriel appears to Mary to announce her divine motherhood (Luke 1:26–38). Mary, standing or seated, receives the message with a gesture of surprise and acceptance. The setting is architectural, with stylized arches evoking a domestic interior.
-
-2. Nativity of Jesus (middle left panel)
-The birth of Christ is depicted according to the Italo-Byzantine iconographic scheme: Mary lies on a red couch, the Child is laid in the cradle and adored by his mother, with the ox and the donkey present according to tradition. Joseph sits pensively in a corner. In the upper part of the scene, one or two angels bring the announcement to the shepherds.
-
-3. Adoration of the Magi (lower left panel)
-The three Magi—depicted in procession in their Eastern robes and holding gifts—approach the Virgin and Child on the throne. The eldest Magi is typically shown already kneeling in the act of presenting his gift. The scene also features the Flight into Egypt, or it could be two scenes in a single panel in the iconographic interpretation of the painting.
-
-4. Presentation in the Temple (upper right panel)
-On the fortieth day after the birth, Mary and Joseph present the infant Jesus to the priest Simeon in the Temple of Jerusalem (Luke 2:22–40). Simeon, an elderly man, receives the Child in his arms and recites the famous Nunc dimittis. The altar or the Temple column serves as an architectural backdrop to the scene.
-
-5. Flight into Egypt (middle right panel)
-Mary, holding the Child in her arms, is depicted riding a donkey led by Joseph, who walks ahead. Behind them, one can glimpse the city of Jerusalem left behind, or alternatively the buildings of the Temple.
-
-6. Dormition of the Virgin (Dormitio Virginis) (lower right panel)
-This is the scene of the Virgin’s death, a theme dear to 13th-century medieval devotion. Mary lies on a funeral bed, surrounded by the mourning apostles. Christ appears at the center, receiving his Mother’s soul in the form of a child wrapped in swaddling clothes. The scene draws on the Greco-Oriental iconography of the Koimesis (Dormition of the Virgin).
-
-The Paris panel represents the pinnacle of the Master of the Magdalene’s output, likely predating the large panel in the Accademia in Florence by a short time. Critics have noted an extraordinary balance between the Byzantine-influenced iconographic tradition—visible in the solemn frontal pose of the Madonna and the use of a gold background—and a new narrative sensibility in the side scenes, where the figures display gestural communication and a compositional liveliness that bring the artist closer to Cimabue and the nascent Florentine pictorial revolution. The work is cataloged as inv. PE 76 at the Musée des Arts Décoratifs in Paris, where it arrived from the Parisian collection of E. Peyre between 1886 and 1904.
-
-### Madonna and Child Enthroned (Triptych)
-
-<figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-04.jpg" alt="Madonna and Child Enthroned">
-  <figcaption>Madonna and Child Enthroned, c. 1270, tempera and gold on panel, Central panel 40.6 x 28.3 cm; left wing 38.1 x 14.3 cm; right wing 38.1 x 14 cm, Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/437016">Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
-</figure>
-
-The triptych in the Metropolitan Museum of Art, executed in tempera and gold on panel, measuring 40.6 by 56.6 centimetres, represents the Maestro's most complete surviving exploration of the triptych format, a compositional type that allowed for the juxtaposition of a central devotional image with flanking sacred figures within a single, architecturally organised field.
-
-The central panel presents the Madonna and Child in the hieratic frontal disposition typical of the Maestro's Marian imagery. This triptych is one of the masterpieces of the Master of the Magdalene, an anonymous Florentine painter active between approximately 1265 and 1290, considered one of the most representative artists of Tuscan painting in the second half of the 13th century.
-
-His style is characterized by a lively narrative quality in the secondary scenes, a strong Byzantine influence in the main compositional structure, and a gradual shift toward the style of Cimabue in his more mature works. The triptych is housed at the Metropolitan Museum of Art in New York, inventory number 41.100.8.
-
-The main scene depicts the Madonna Enthroned with the Infant Jesus, the devotional heart of the entire work. The Virgin is seated in a frontal and majestic pose on a monumental throne, with a dark mantle—typical of the maphorion of the Byzantine tradition—enveloping the figure, lending it solemnity and a solemn detachment. The Child, held on his mother’s lap, is depicted in a blessing gesture, dressed in a reddish tunic, with an already adult and aware face according to the convention of the Christus Puer Sapientiae.
-
-On either side of the central throne, in the lower section of the central panel, appear Saints Peter and Paul, recognizable by their traditional attributes (the keys for Peter, the book and the sword for Paul). The upper section of the central panel depicts the Annunciation: the Archangel Gabriel on the left and the Virgin Mary on the right, separated by a golden space.
-
-The left wing is divided into three overlapping narrative registers, to be read from top to bottom. At the top stands Christ in Glory (Christ in Majesty), depicted within a Cosmatesque mandorla on a golden background, seated as the Pantocrator with an open book and a blessing gesture, surrounded by reddish seraphim. The middle register depicts the Last Supper (Cenacolo), with Christ and the apostles gathered around the table in a crowded and dense composition, rendered in the painter’s characteristic linear stylization. The lower section of the left wing depicts the Betrayal of Christ (Kiss of Judas): the scene shows Judas embracing Jesus in Gethsemane, with armed soldiers behind them, in a frantic and gestural narrative.
-
-The right panel is devoted entirely to episodes from the Passion and is read from bottom to top, in the order of the story. In the lower section is the Flagellation of Christ, with Jesus tied to a column while soldiers beat him; the scene is compressed into the confined space of the panel. At the center of the right wing is depicted the Way of the Cross (Ascent to Calvary): Christ carries the cross, escorted by soldiers toward the place of execution, with figures gesturing around him in a relentless movement. At the top of the right panel is the Crucifixion: Christ on the cross with the Sorrowful Virgin and Saint John the Evangelist at his feet, with the Greek inscription IC XC (an abbreviation of Iesus Christus) visible at the top, in accordance with the iconographic tradition of Byzantine origin.
-
-The Master of the Magdalene headed one of the most important workshops active in Florence during the second half of the 13th century. His artistic language moves from a strong Greek-Byzantine tradition—evident in the Madonna’s solemn frontal pose, the gold background, and the stylization of the drapery—toward more dynamic and narrative solutions that foreshadow Giotto’s revolution.
-
-The workshop was acutely aware of the local tradition and produced both large-scale works (such as the eponymous panel depicting Mary Magdalene at the Accademia in Florence, 180 x 91 cm) and small-scale works for private devotional use, such as this portable triptych. The use of gold leaf ground, tempera on panel, and the portable triptych structure reflect the work’s function as a private devotional object, intended for personal use or small chapels—a typical secular or monastic commission of the late 13th century.
-
-### Madonna and Child (fragment)
-
-<figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-05.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, c. 1280, tempera on panel, 74.9 x 46.4 cm, Metropolitan Museum of Art, New York. Image: <a href="https://www.metmuseum.org/art/collection/search/437015">Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
-</figure>
-
-This panel at the Metropolitan Museum (inv. 64.189.1) is actually a fragment of a larger composition: it is the head of the Virgin Mary cut out from a larger Madonna and Child, a work by the Master of the Magdalene dated around 1280.
-
-As the Metropolitan itself notes, it was not uncommon in the Middle Ages to isolate the Virgin’s head from a venerated image in order to incorporate it into another work as an autonomous devotional focal point—a practice that attests to how powerful the cult of the Virgin’s face was in both private and public piety during the 13th century.
-
-The dominant figure is the face of the Virgin, rendered as a bust with a monumental presence despite its modest size. The arched upper contour—visible in the image—is the characteristic profile of the top of the Virgin’s head with the golden nimbus surrounding it, from which emerge the dark maphorion (the dark brownish-black mantle typical of Marian iconography of Byzantine descent) and the light hair visible on either side of the face.
-
-Her gaze is slightly oblique, directed downward and to the left—a pose that, in medieval iconographic language, evokes the Theotokos in Contemplation, the Mother of God aware of her Son’s tragic destiny.
-The Metropolitan Museum explicitly notes that the fragment still reveals the Child’s blessing hand and his knee, elements that confirm the original composition: a half-figure Madonna and Child, where Christ sat on the Virgin’s left arm according to the Hodegetria scheme—“She Who Shows the Way”—typical of 13th-century Italo-Byzantine iconography.
-
-These remnants of the Child’s figure are visible in the lower right part of the panel, almost suggesting the lost presence of the original subject.
-
-The Virgin’s face clearly reveals a stylistic dependence on Cimabue, of whom the Master of the Magdalene was a close follower. The modeling of the face shows cheeks slightly flushed with pink, arched and thin eyebrows, eyes of a glassy green-gray hue with a peculiar contemplative fixity, and thin, parted lips—all elements attributable to Cimabue’s proto-naturalism, which was progressively dissolving the rigidity of Greek-Byzantine iconography toward a greater expressive humanity. The maphorion is adorned with a decorative clasp or rosette on the chest, a motif common in Florentine Madonnas of the period that recalls examples of sacred goldsmithing and the icons brought to Florence through trade with Byzantium. The drapery is rendered with parallel incised lines that recall the technique of Chrysography—Byzantine gold highlights—here reinterpreted using the linear tempera technique.
-
-The practice of cutting out the face of the Madonna from a larger panel belongs to a devotional tradition widespread in the central and late Middle Ages, linked to the cult of acheropite images (not made by human hands) and the veneration of icons as visual relics. The fact that this fragment has survived in this form suggests that the Virgin’s head was separated from the original body of the composition during the medieval or post-medieval period, likely to be placed in a processional frame or a private altar, before entering the Metropolitan’s collection as a gift from Irma N. Straus in 1964.
-
-### Enthroned Madonna with Child and Angels
-
-<figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-06.jpg" alt="Enthroned Madonna with Child and Angels">
-  <figcaption>Enthroned Madonna with Child and Angels, 1280-90, tempera on panel, Abbazia di San Fedele, Poppi, Arezzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_madonna_col_bambino_di_poppi,_1290_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The Enthroned Madonna and Child with Angels preserved in the Abbazia di San Fedele at Poppi, in the Casentino valley of the province of Arezzo, is one of the most geographically remote surviving works attributable to the Maestro's workshop and one of the most revealing for the understanding of the provincial reach of his atelier's reputation and production.
-
-The Abbazia di San Fedele itself is an institution of considerable antiquity and ecclesiastical importance: originally constructed in 1185 by the Abbot Ridolfo, the church and its monastic complex became from 1262 the residence of the Vallombrosan<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>12</sup></a> monks who transferred from the nearby establishment at Strumi, bringing with them the intellectual and devotional culture of the reform branch of Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>13</sup></a> monasticism to which the Vallombrosans belonged. The commission of an altarpiece by one of Florence's leading workshops for the high altar or a principal chapel of the Abbazia di San Fedele reflects the cultural ambition of this monastic community and their capacity to direct financial resources toward the acquisition of quality devotional images from the urban centre of Florentine artistic production.
-
-The panel, life-sized in its central figure, as the Mondi Medievali description confirms, presents the Virgin seated upon a throne whose elaborately carved backrest is visible above her shoulders, a compositional element that reinforces the regal dignity of the enthroned *Theotokos* and connects the image to the long tradition of the *Maiestas Virginis* in Florentine and central Italian panel painting. In the figure of the Christ Child, the Maestro has employed a posture of unusual lateral orientation: the Child turns his face in profile to the right while extending his right arm in the gesture of solemn benediction and holding in his left hand the rolled scroll of the Law, a traditional symbol of his identity as the fulfilment of the Old Testament covenant, an iconographic configuration that gives the figure a dynamic, turning quality somewhat at variance with the strict frontality of the more rigidly Byzantine works.
-
-The Virgin's face, as described by the Mondi Medievali source, already carries the shadow of foreknowledge: her expression, though formally composed within the Maestro's characteristic physiognomic formula, conveys a quality of preemptive grief that transforms the image from a simple celebration of the Incarnation into a meditation on the sacrificial destiny of the Child she holds, a theological deepening consistent with the Maestro's mature manner. Two flanking angels, reduced in scale relative to the central figures in the Byzantine manner that reserves monumental size for sacred hierarchy, extend their arms forward in a presentation gesture, directing the worshipper's attention toward the Madonna and Child as the focal point of devotional address and implicitly mediating between the earthly viewer and the divine presences they attend.
-
-The panel was originally situated in the right transept of the church, where it remained until the second half of the twentieth century, flanked by two sixteenth-century canvases, a juxtaposition that encapsulates, in physical form, the historical depth of the Abbazia's decorative programme. The Mondi Medievali commentary notes that the work's attribution to the Maestro della Maddalena is supported by its stylistic affinity with the broader corpus, the characteristic drapery treatment, the distinctive physiognomic formula of the Madonna's face, and the compositional organisation of the throne, and confirms the workshop's contribution to the artistic culture of the Florentine hinterland beyond the city walls.
-
-### Saints John the Evangelist and James with Scenes from the Life of John
-
-<figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-09.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-09-zoom.jpg" alt="Two panels: Saint John the Evangelist with two scenes from his life, and Saint James with three standing saints and a scene from the life of John">
-  <figcaption>Saints John the Evangelist and James with Scenes from the Life of John, c. 1290-95, from San Michele a San Salvi, Florence. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-These two panels show Saint John the Evangelist and Saint James, each standing beside small scenes. They come from the church of San Michele a San Salvi in Florence. On Wikimedia Commons they are given to the Maestro della Maddalena and dated about 1290–95. The photographs on Wikimedia Commons were taken in the Galleria dell'Accademia in Florence in December 2023.
-
-Beside Saint John are two scenes from his life. Above, Christ entrusts Mary to John. Below, John raises two men who had been poisoned.
-
-Beside Saint James stand three saints: James the Less, Margaret of Antioch and Mary Magdalene. Below them is the failed martyrdom of John in a cauldron. The name of Saint James is painted in red letters beside his head: IACHOPUS.
-
-<figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-10.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-10-zoom.jpg" alt="Christ entrusting the Virgin Mary to Saint John, who kneels before them">
-  <figcaption>Christ Entrusting Mary to John, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._02_maria_affidata_a_giovanni_da_ges%C3%B9.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-01.jpg" alt="A tall gabled panel. Mary Magdalen stands in the middle, covered from head to ankles by her own brown hair, with one hand open before her breast and a long scroll with Latin words in the other. Four small scenes on a gold ground run down each side.">
+  <figcaption>Magdalen Master, Saint Mary Magdalen with eight scenes from her life, 1280–85 (Garrison, national catalogue), tempera and gold on panel, 165 × 76 cm (national catalogue) or 164 × 76 cm (Tartuferi). Florence, Galleria dell'Accademia, inv. 1890 no. 8466. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_e_otto_storie_della_sua_vita,_1280-1285_178x90c,.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-11.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-11-zoom.jpg" alt="Saint John raising two poisoned men">
-  <figcaption>Saint John Raising Two Poisoned Men, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._03_resuscita_due_uomini_avvelenati.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-16.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-16-zoom.jpg" alt="The same panel of Mary Magdalen and eight small scenes, seen whole in a gold frame with a pointed top and a red and gold base, against a grey wall.">
+  <figcaption>The whole panel in its present frame. Florence, Galleria dell'Accademia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-12.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-12-zoom.jpg" alt="Saint John the Evangelist, standing, with one hand raised">
-  <figcaption>Saint John the Evangelist, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._04.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-22.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-22-zoom.jpg" alt="The upper half of the panel. The Magdalen looks straight at the viewer. Her brown hair falls over her shoulders like a cloak, drawn in fine wavy lines. Her right hand is open before her breast and the left holds the top of the scroll.">
+  <figcaption>The Magdalen and the top of her scroll. From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_06.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel is tall and ends in a gable. Mary Magdalen stands in the middle, facing the viewer, and fills almost the whole height. Her only garment is her own hair, which falls to her ankles in dark wavy lines. She holds her right hand open before her breast and a scroll in her left. Four scenes run down each side on a gold ground.
+
+The scroll speaks to the viewer in Latin: "NE DESPERETIS VOS QUI PECCARE SOLETIS EXEMPLOQUE MEO VOS REPARATE DEO". It means: "Do not despair, you who are used to sinning; by my example restore yourselves to God."
+
+The Italian national catalogue of cultural heritage (below, the national catalogue) gives the size as 165 × 76 cm, Tartuferi and the Fondazione [Zeri](/scholars.html#zeri-federico) as 164 × 76 cm.
+
+### The eight scenes
+
+The story does not run down one side and then the other. It moves from left to right, row by row, from the top to the bottom.
+
+#### The supper in the house of Simon (first row, left)
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-23.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-23-zoom.jpg" alt="Four men with haloes sit behind a table laid with food, under a vault. Christ is on the left. The Magdalen lies on the ground in a red mantle and holds his foot.">
+  <figcaption>The supper in the house of Simon. From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_02_unge_i_piedi_di_cristo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ sits at the left end of a table under a vaulted canopy, with three men beside him. The Magdalen, in a red mantle, lies on the ground and holds his foot with both hands.
+
+#### The raising of Lazarus (first row, right)
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-24.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-24-zoom.jpg" alt="Christ raises his hand on the left, with an old disciple behind him. On the right Lazarus stands wrapped in bands between two men, one of whom covers his nose. The lid of the tomb lies on the ground.">
+  <figcaption>The raising of Lazarus. From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_07_resurrezione_di_lazzaro.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ, with a disciple behind him, raises his hand towards Lazarus, who stands upright in his bands beside the open tomb. Two men unwrap him. One of them covers his nose. The Magdalen does not appear in this scene.
+
+#### Christ and the Magdalen in the garden (second row, left)
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-25.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-25-zoom.jpg" alt="The Magdalen kneels in a red mantle among flowering plants and stretches her hands towards Christ. He walks to the right, turns his head back to her and holds a thin red staff with a cross.">
+  <figcaption>Christ and the Magdalen in the garden (Noli me tangere). From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_03_noli_me_tangere.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This is the *Noli me tangere*, "do not touch me". The Magdalen kneels in a garden with flowering plants and a tree. Christ, with the wounds in his hands and feet, holds a thin red staff with a cross and turns back towards her.
+
+#### The Magdalen preaching (second row, right)
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-26.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-26-zoom.jpg" alt="The Magdalen, in a red mantle, stands on the right with a jar and raises one hand. A crowd of men and women, some with crowns or caps, listens on the left before a red building.">
+  <figcaption>The Magdalen preaching. From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_08_predica.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+She stands on the right with a jar in one hand and speaks to a crowd of standing and seated people. Some wear crowns or caps. The Accademia names the place as Marseille.
+
+#### The Magdalen lifted up by angels (third row, left)
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-27.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-27-zoom.jpg" alt="The Magdalen, covered by her hair, floats in the middle with her palms before her breast. Two angels stand on each side and reach out to hold her. A small dark cave opens in the ground below.">
+  <figcaption>The Magdalen lifted up by angels. From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_04_portata_in_cielo_dagli_angeli.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Four angels stand in the air around her, two on each side. She wears only her hair now. Below them is the small dark mouth of her cave.
+
+#### The angel bringing food (third row, right)
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-28.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-28-zoom.jpg" alt="The Magdalen kneels in the dark opening of a cave and stretches out her hands. An angel flies down from the right and gives her a small round loaf.">
+  <figcaption>The angel brings food to the Magdalen. From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_09_sfamata_da_un_angelo_nel_deserto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+She kneels in the opening of a cave in the rock. An angel flies down and gives her a small round loaf or host. Sirén read the scene in another way, as the message of her coming death.
+
+#### The last communion (fourth row, left)
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-29.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-29-zoom.jpg" alt="The Magdalen kneels before a dark cave in the rocks. A man with a halo and a tonsure, in a red chasuble, puts a host to her lips and holds a chalice.">
+  <figcaption>The last communion of the Magdalen. From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_05_ultima_comunione.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+She kneels before the cave, among rocks. A man with a halo and a tonsure, in a red chasuble, puts the host to her lips and holds the chalice in his other hand. There is no altar. The Accademia and Sirén call him Saint Maximinus, the bishop, but he wears no mitre.
+
+#### The funeral (fourth row, right)
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-30.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-30-zoom.jpg" alt="The Magdalen lies on a fluted stone tomb, still covered by her hair. Two bishops in mitres stand behind her under a vault, one with a censer and one with a book, among clerics. Two red wax seals are fixed to the lower edge.">
+  <figcaption>The funeral of the Magdalen. From the panel of Saint Mary Magdalen, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maddalena_penitente_tra_storie_della_sua_vita,_1280-85_ca.,_dalla_ss._annunziata_10_morte_ed_esequie.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The body lies on a fluted sarcophagus under a vault, still covered by the hair. Two bishops in mitres lead the service, one with a censer and one with a book, among clerics.
+
+Two red seals are fixed to the lower edge of this scene. The national catalogue describes them as official stamps with a crown between branches.
+
+### History and purpose
+
+The panel is first recorded in Florence at the end of the eighteenth century, in the convent of the Santissima Annunziata, which belonged to the Servites<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>1</sup></a>. It was in the entrance to the library. The guide by Follini and Rastrelli calls it a Magdalen by a painter earlier than Cimabue. Moreni said the same in 1791. In the edition of 1809 [Luigi Lanzi](/scholars.html#lanzi-luigi) mentions it among the old paintings collected by Father Adami, a former general of the order. Lanzi dated it to the thirteenth century from its drawing and the form of its letters. The convent was suppressed in 1810 and the panel passed to the Accademia, where it was on show by 1817.
+
+Where it stood before Adami is not known. The Accademia thinks that it was probably shown on the screen that divided the laity from the clergy in a church, so that the words of the scroll faced the people. Kristen Nicole LaTulipe, in a master's thesis of 2014, proposed the house of converted prostitutes of Santa Maria Maddalena<a href="/endnotes.html#fn-convertite-santa-maria-maddalena" class="footnote"><sup>2</sup></a> in Florence. She also suggested an influence of the court of Charles I of Anjou<a href="/endnotes.html#fn-charles-i-anjou" class="footnote"><sup>3</sup></a>. She states herself that no document about the commission survives, and the proposal remains a hypothesis.
+
+### Date
+
+The dates proposed cover about twenty-five years:
+
+- [Luiz Marques](/scholars.html#marques-luiz): 1260–70.
+- [Luigi Coletti](/scholars.html#coletti-luigi): an early work.
+- [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico): before 1280.
+- [George Martin Richter](/scholars.html#richter-george-martin): after 1280.
+- Garrison and the national catalogue: 1280–85.
+
+The national catalogue gives two reasons for the later date. One is the gabled shape. The other is the funeral scene, which may recall the finding of the saint's body at Saint-Maximin in Provence, promoted by Charles of Anjou in 1279–80.
+
+## The Paris dossal
+
+### The Virgin, the two saints and the donor
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-08.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-08-zoom.jpg" alt="A wide panel. The crowned Virgin sits on a throne with a gold back and holds the crowned Child, who blesses. Two bearded apostles stand behind the arms of the throne. Three small scenes are painted one above the other at each end, and a small donor kneels beside the throne.">
+  <figcaption>Attributed to the Magdalen Master, dossal with the Virgin and Child, Saints Andrew and James, a donor and six scenes, about 1275–80 (Garrison) or about 1280 (Tartuferi), tempera and gold on panel, 93 × 133 cm. Paris, Musée des Arts Décoratifs, inv. PE 76. Perspective corrected. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dalla_maddalena,_altare_della_vergine_col_bambino_tra_i_santi_andrea_e_giacomo,_1275-80_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-13.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-13-zoom.jpg" alt="Saint James, standing, holding a red book, with the inscription IACHOPUS beside his head">
-  <figcaption>Saint James, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-31.jpg" alt="The crowned Virgin sits on a red and gold throne with the crowned Child, who blesses and holds a scroll. Two bearded apostles lay their hands on the throne. At the lower left a small donor in dark clothes kneels.">
+  <figcaption>The Virgin and Child, Saints Andrew and James and the donor. From the dossal in Paris, Musée des Arts Décoratifs. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dalla_maddalena,_altare_della_vergine_col_bambino_tra_i_santi_andrea_e_giacomo,_1275-80_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This dossal, a low, wide altarpiece, is in the Musée des Arts Décoratifs in Paris. It measures 93 × 133 cm. The crowned Virgin sits facing the viewer on a throne with a gold back. The Child on her lap blesses with his right hand and holds a scroll in his left. He too wears a crown. Greek letters beside the Virgin's head, MR and ΘV, stand for "Mother of God".
+
+Two apostles stand behind the arms of the throne and lay their hands on it. The names are written beside them: Andrew on the left and James on the right. Below, against the left side of the throne, a small man in dark clothes and a cap kneels with raised hands. He is the donor. His name is not known.
+
+### The six scenes
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-55.jpg" alt="Three small scenes one above the other: the angel and the Virgin; two kings under arches and a third kneeling before the Virgin and Child; the Virgin riding before a city gate, where a young figure in red stands, with Joseph and the Child behind her.">
+  <figcaption>The Annunciation, the Adoration of the Magi and the Flight into Egypt. From the dossal in Paris, Musée des Arts Décoratifs. Detail. Perspective corrected. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dalla_maddalena,_altare_della_vergine_col_bambino_tra_i_santi_andrea_e_giacomo,_1275-80_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-14.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-14-zoom.jpg" alt="Saints James the Less, Margaret of Antioch and Mary Magdalene, standing side by side">
-  <figcaption>Saints James the Less, Margaret of Antioch and Mary Magdalene, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._06_ss._giacomo_minore,_margherita_antiochia_e_m._maddalena.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-33.jpg" alt="Three small scenes one above the other: the Virgin lying on a red mattress with Joseph below; a red altar with Simeon holding the Child and the Virgin beside it; the dead Virgin on a bed with Christ and the apostles.">
+  <figcaption>The Nativity, the Presentation in the Temple and the death of the Virgin. From the dossal in Paris, Musée des Arts Décoratifs. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dalla_maddalena,_altare_della_vergine_col_bambino_tra_i_santi_andrea_e_giacomo,_1275-80_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Three small scenes stand on each side:
+
+- on the left, from top to bottom, the Annunciation, the Adoration of the Magi and the Flight into Egypt;
+- on the right, the Nativity, the Presentation in the Temple and the death of the Virgin.
+
+The order again moves from left to right, row by row. Short Latin titles in small letters stand above some of the scenes. "Oblatio magorum" (the offering of the Magi) and "Transitus beate Marie" (the passing of the blessed Mary) can still be made out. Above the Presentation the words "Representatio", "domini" and "templum" can be read: the presentation of the Lord in the temple. In the title above the Flight only the name "maria" is clear.
+
+In the Annunciation the angel and the Virgin stand apart, each before a building. Two of the Magi are seen under arches while the third kneels before the Child. In the Flight, the Virgin rides alone in the centre, in front of a city gate; Joseph walks at the left, with the Child on his shoulders. A young figure in red stands in the gateway. In the Nativity the Virgin lies on a red mattress before a cave, with Joseph seated below. In the last scene Christ stands behind the bed and holds his mother's soul in his arms.
+
+### History and judgement
+
+The dossal belonged to the Auvray collection and then to the Peyre collection. [Louis Hautecoeur](/scholars.html#hautecoeur-louis-eugene-georges) published it in 1925 as Tuscan, probably from Lucca, and dated it to 1230–50. He accepted the Magdalen Master only in 1931. [Pietro Toesca](/scholars.html#toesca-pietro) saw a likeness to the master in 1925, and Sirén gave it to him in 1926.
+
+[Richard Offner](/scholars.html#offner-richard) wrote in 1927 that it "will have to be regarded as his masterpiece", painted before his full maturity. Santoleri records that several other scholars also judged it his best work. Weinberger took another view. For him it was by a follower, who also painted the Saint Luke in the Uffizi.
+
+Its place in the painter's career is disputed. Gertrude Coor-Achenbach put it in his first phase, and Marques dated it about 1270. Garrison proposed 1275–80. Tartuferi places it about 1280, because he sees in it the example of the Santa Trinita Madonna by [Cimabue](/Content/Artists/XIII-c/Cimabue.html), above all in the throne and in the way the two apostles stand around it.
+
+## Saint Luke in the Uffizi
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-56.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-56-zoom.jpg" alt="A narrow gabled panel with a gold ground. An old bald man with a grey beard stands facing the viewer in a blue tunic and a pink mantle. He blesses with one hand and holds a closed book in the other. Two tiny figures kneel at his feet.">
+  <figcaption>Attributed to the Magdalen Master, Saint Luke the Evangelist with two kneeling donors, about 1275–90 (Uffizi), tempera on panel, 132 × 50 cm. The head was repainted in the early fourteenth century. Florence, Gallerie degli Uffizi, inv. 1890 no. 3493. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_s._luca_evangelista,_1280-90_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-15.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-15-zoom.jpg" alt="Saint John in a cauldron over a fire, unharmed, with an angel behind him and two men tending the fire">
-  <figcaption>The Failed Martyrdom of Saint John in the Cauldron, c. 1290-95, from San Michele a San Salvi, Florence. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._07_fallito_martirio_nel_calderone.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-34.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-34-zoom.jpg" alt="The upper half of the panel. Saint Luke, bald with a grey beard, blesses with two fingers and holds a dark book with red clasps. Two red labels beside his head carry his name.">
+  <figcaption>Saint Luke, upper half. The head is an early fourteenth-century repainting. Florence, Gallerie degli Uffizi. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_s._luca_evangelista,_1280-90_ca._02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-### Last Supper (fragment)
+Luke stands in a blue tunic with red stripes on the shoulder and a pink mantle. He blesses with his right hand and holds a closed book in his left. His name is written on two red labels: "SCS LUCAS". The panel has a gabled top and measures 132 × 50 cm.
+
+The head is not by the painter of the body. It was repainted early in the fourteenth century by a painter close to [Pacino di Bonaguida](/Content/Artists/XIV-c/Pacino-di-Bonaguida.html), according to Tartuferi. The rest of the picture was gone over in the eighteenth century, or at the beginning of the nineteenth according to the national catalogue. This later paint was removed after 1935, when the old picture was discovered under it. The repainted head was kept.
 
 <figure>
-  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-07.jpg" alt="fragment of a Last Supper">
-  <figcaption>Last Supper (fragment), 1250-75, tempera on panel, Musée du Petit Palais, Avignon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_(bottega),_ultima_cena,_1250-75_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-35.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-35-zoom.jpg" alt="The feet of the saint in thin black sandals. A tiny figure in a brown habit kneels on each side with joined or raised hands.">
+  <figcaption>The two donors at the feet of Saint Luke. Florence, Gallerie degli Uffizi. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_s._luca_evangelista,_1280-90_ca._04.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Among the lesser-known works in the Maestro's corpus, the fragment of a Last Supper formerly located in Chambéry and later in Avignon at the Musée du Petit Palais deserves particular mention as evidence of the Maestro's capacity to operate within the demanding conventions of monumental narrative painting, beyond the altarpiece format that constitutes the bulk of his surviving production.
+Two tiny figures kneel at the bottom in brown habits, a friar on the left and a nun on the right. The Uffizi identifies their dress as that of the Franciscans<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>4</sup></a>. The panel came from the Santissima Annunziata, a Servite convent, and passed to the state in 1881. For this reason the museum doubts that the Annunziata was its first home. It also suggests that the saint's glance to one side may be explained by a place on a side altar.
 
-The Treccani bibliography records this fragment, associated with a major narrative scene from the Passion cycle, as one of the works considered in connection with the hypothesis of the Maestro's participation in the Florentine Baptistery mosaic programme: if he was indeed capable of designing and executing large-scale narrative compositions of this kind for a panel context, it strengthens the plausibility of his contribution to monumental mosaic cartoons as well.
+[Ugo Procacci](/scholars.html#procacci-ugo) presented the cleaned panel in 1935–36 and gave it to the Magdalen Master. Most scholars followed him, among them [Roberto Longhi](/scholars.html#longhi-roberto) and Coor-Achenbach. [Luciano Bellosi](/scholars.html#bellosi-luciano) stressed how close it is to the Paris dossal, and Tartuferi agrees. [Mario Salmi](/scholars.html#salmi-mario), Garrison and [George Kaftal](/scholars.html#kaftal-george) rejected the attribution, and Weinberger gave it to a follower. The dates proposed are 1275–85 (Garrison, Marques), about 1275–90 (Uffizi) and 1275–80, or else 1280–90 (national catalogue).
 
-The fragment's journey from its original Florentine context to Chambéry and ultimately to Avignon traces the complex dispersal routes through which Italian medieval objects moved across Europe in the early modern and modern periods, often following the itineraries of religious communities, diplomatic collections, and later the commercial art market.
+## The San Salvi panels
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-09.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-09-zoom.jpg" alt="Two panels side by side. On the left one Saint John the Evangelist stands beside two small scenes. On the right one Saint James stands with a red book beside three small standing saints and a scene of a man in a cauldron.">
+  <figcaption>Attributed to the Magdalen Master; dates from about 1260 to 1290–95 (see text), Saint John the Evangelist and Saint James the Greater with saints and scenes from the life of John, two parts of a dossal, tempera and silver leaf on panel, 67 × 60 and 67 × 62 cm (Tartuferi). From San Michele a San Salvi. Florence, Galleria dell'Accademia, inv. Dep. 121–122. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+These two panels are the remains of one dossal. Between them stood an enthroned Virgin and Child, now lost. The edge of a patterned red cloth of honour survives beside Saint John. The panels belong to the Galleria dell'Accademia in Florence. Tartuferi gives their sizes as 67 × 60 and 67 × 62 cm, the national catalogue as 65 cm high, 64.2 and 59.5 cm wide.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-12.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-12-zoom.jpg" alt="Saint John the Evangelist, young and beardless, stands in a pink mantle on a dark worn ground. He holds a closed book and raises his other hand. Part of a red patterned cloth is seen at the right edge.">
+  <figcaption>Saint John the Evangelist. From the San Salvi panels, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._04.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-10.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-10-zoom.jpg" alt="Christ stands behind the Virgin, who wears a dark mantle, and leans towards Saint John. John kneels in a red mantle and takes her hand. A grey building stands on the right.">
+  <figcaption>Christ entrusts Mary to Saint John. From the San Salvi panels, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._02_maria_affidata_a_giovanni_da_ges%C3%B9.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-11.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-11-zoom.jpg" alt="Saint John, with a white beard, holds a pale tunic over a man lying on the ground. A young man in red holds another tunic over a second man, who sits up. A third young man watches.">
+  <figcaption>Saint John raises two poisoned men. From the San Salvi panels, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._03_resuscita_due_uomini_avvelenati.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Saint John the Evangelist stands on the left panel with two scenes from his life beside him. Above, Christ entrusts Mary to John, who kneels and takes her hand. Below, two men who had died of poison come back to life. John, here with a white beard, spreads a pale tunic over one of them. A young man in red holds another tunic over the second, who is already sitting up. The Latin title says that he drank the poison and that the dead rose through him.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-13.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-13-zoom.jpg" alt="Saint James the Greater, bearded, in a dark mantle scattered with white dots, holds a red book and lays his other hand on his breast. His name is written in red beside him.">
+  <figcaption>Saint James the Greater. From the San Salvi panels, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-14.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-14-zoom.jpg" alt="Three small saints stand side by side: a bearded man, a young woman, and Mary Magdalen covered by her long hair.">
+  <figcaption>Saints James the Less, Margaret of Antioch and Mary Magdalen. From the San Salvi panels, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._06_ss._giacomo_minore,_margherita_antiochia_e_m._maddalena.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-15.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-15-zoom.jpg" alt="An old man with a white beard sits with crossed hands in a large bowl over a furnace. An angel stands behind him. Two men tend the fire, one on each side.">
+  <figcaption>Saint John unharmed in the boiling oil. From the San Salvi panels, Florence, Galleria dell'Accademia. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_ss._giovanni_evangelista_e_jacopo,_tra_storie_di_giovanni,_da_s._michele_a_s._salvi,_1290-95_ca._07_fallito_martirio_nel_calderone.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Saint James the Greater stands on the right panel with a red book. Beside him, above, stand three smaller saints: James the Less, Margaret of Antioch and Mary Magdalen, who is dressed in her own hair. Below, John sits unharmed in a cauldron of boiling oil. The words "FERVENTIS OLEI", "of boiling oil", can still be read in the title. An angel stands behind him, and two men tend the fire.
+
+Two further titles remain at the bottom of the panels, without their scenes. One names Drusiana, whom John raised from the dead. The other names the death of John.
+
+### From the convent of Saint Humility
+
+Scholars think that the dossal came from San Giovanni Evangelista in Florence, the Vallombrosan<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>5</sup></a> convent called the Donne di Faenza. It was the house of [Saint Humility](/Content/Saints/Saint-Humility.html). The national catalogue gives 1282 for its foundation and calls the origin possible, not proved. In 1534 the nuns moved to San Michele a San Salvi and probably took their works of art with them, among them the altarpiece of Saint Humility.
+
+A description of San Salvi by Benoffi in 1746 seems to mention the dossal still whole. In 1758 Lami saw it already divided, with the two pieces on either side of the entrance. In 1910 Nello Tarchiani found them in the church, used as window shutters. They were moved to the Uffizi stores and have been in the Accademia since 1930.
+
+### Date
+
+Offner gave the panels to the Magdalen Master, and the national catalogue notes that no one has disagreed. The dates vary more: about 1260 (Richter), 1275–80 (Garrison), 1270–80 or 1270–90 (Marques, as reported by the national catalogue and by Tartuferi), 1282–97 ([Daniela Parenti](/scholars.html#parenti-daniela)) and 1290–95 (national catalogue). Parenti took as limits the foundation of the convent and the consecration of its church in 1297.
+
+## The Madonnas
+
+Several large panels of the enthroned Virgin have been given to the master. Tartuferi and Garrison agree on most of them, though not on the dates. The Acton, San Donato, Montughi and Albrighi panels are not reproduced here; no free reproduction is available.
+
+### Berlin, Gemäldegalerie
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-53.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-53-zoom.jpg" alt="A rectangular panel with a gold ground. The Virgin sits on a red-brown throne in a dark mantle covered with gold lines. The Child, in red and gold, sits on the right and raises one hand towards her neck. Two small standing angels in dark robes fill the upper corners.">
+  <figcaption>Magdalen Master, Virgin and Child enthroned with two angels, 1280–90 (museum), about 1280 (Garrison) or about 1270 (Marques), tempera and gold on poplar, 167.5 × 98.4 cm with the frame. Berlin, Gemäldegalerie, inv. 1663. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_der_heiligen_Magdalena_(13._Jahrhundert)_-_The_Virgin_and_Child_enthroned_with_two_angels_-_1663_-_Gem%C3%A4ldegalerie.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The Virgin sits on a wide throne in a dark mantle covered with gold lines. The Child, in red, sits on the right and lifts his hand towards her neck. A small angel stands in each upper corner. The halo of the Virgin is tooled with a ring of small wheels.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-54.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-54-zoom.jpg" alt="The Virgin's tilted head in a dark veil with gold lines and a star. Her large halo is tooled with a ring of small wheels. An angel with dark wings stands on each side, holding out both hands.">
+  <figcaption>The Virgin's head, the tooled halo and the angels. Berlin, Gemäldegalerie, inv. 1663. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Berl%C3%ADn_Maestro_della_Maddalena_02.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The museum gives the size as 167.5 × 98.4 cm with the frame, on poplar, and dates it to 1280–90. Tartuferi gives 157 × 89 cm. The panel was bought in Florence in 1902, according to Sirén, and has been cut slightly at the bottom.
+
+Wulff published it in 1916 as the work of a Tuscan painter, and Sirén gave it to the Magdalen Master in 1922. [Raimond van Marle](/scholars.html#van-marle-raimond) preferred [Coppo di Marcovaldo](/Content/Artists/XIII-c/Coppo-di-Marcovaldo.html). Coor-Achenbach placed it at the start of the painter's second period, Garrison about 1280, Marques about 1270 and Tartuferi in the mid-1270s. [Miklós Boskovits](/scholars.html#boskovits-miklos) saw reflections of Cimabue in it.
+
+### Madrid, Museo Nacional Thyssen-Bornemisza
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-36.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-36-zoom.jpg" alt="A gabled panel in its dark painted frame with gilded ornaments. The Virgin sits on a throne in a dark mantle over a pink dress. The Child sits on the right and touches the neck of her dress. Two angels lean over the throne and two small saints stand in the lower corners.">
+  <figcaption>Magdalen Master, Virgin and Child enthroned with Saints Dominic and Martin and two angels, about 1290 (museum, after Boskovits) or 1270–75 (Garrison), tempera and gold on panel, 177 × 86.5 cm. Madrid, Museo Nacional Thyssen-Bornemisza, inv. 256 (1961.1). Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maest%C3%A0_tra_i_ss,_domenico_e_martino_e_angeli,_1290_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This is the oldest painting in the museum, which gives its size as 177 × 86.5 cm. The Child sits on the right and touches the edge of his mother's dress at the neck. He holds a small scroll. Two angels lean over the back of the throne. Two small saints stand in the lower corners: Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>6</sup></a> with a book on the left, and Martin as a bishop on the right.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-38.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-38-zoom.jpg" alt="A small saint with a tonsure and a short beard, in a white habit and black cloak, holds a red book.">
+  <figcaption>Saint Dominic. Madrid, Museo Nacional Thyssen-Bornemisza. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maest%C3%A0_tra_i_ss,_domenico_e_martino_e_angeli,_1290_ca._04.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-39.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-39-zoom.jpg" alt="A small bishop with a white beard, in a red vestment, blesses and holds a thin crozier.">
+  <figcaption>Saint Martin. Madrid, Museo Nacional Thyssen-Bornemisza. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maest%C3%A0_tra_i_ss,_domenico_e_martino_e_angeli,_1290_ca._05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-37.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-37-zoom.jpg" alt="The Virgin's head, tilted to the right, with large eyes and a small mouth. Fine cracks run over the paint. The Child's hand touches the jewelled border of her dress.">
+  <figcaption>The head of the Virgin. Madrid, Museo Nacional Thyssen-Bornemisza. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_maest%C3%A0_tra_i_ss,_domenico_e_martino_e_angeli,_1290_ca._02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The original frame survives, painted and set with gilded ornaments. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) and Coor-Achenbach made the attribution, and the museum says that no one has questioned it. The date is less settled. Garrison proposed 1270–75, Marques 1265–70 and Boskovits about 1290. The museum now follows Boskovits.
+
+### Florence, Acton collection
+
+The collection at Villa La Pietra, now owned by New York University, has a large Madonna with two angels that once belonged to the Loeser collection. It measures 133 × 77 cm and has been cut at the bottom. Garrison and Marques date it to 1270–75. Van Marle rejected the attribution. For Coor-Achenbach the influence of Coppo is especially clear here.
+
+### San Michele a Rovezzano, near Florence
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-40.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-40-zoom.jpg" alt="A gabled panel. The Virgin sits on a red throne in a dark mantle covered with gold lines. The Child, in red, sits on the left and reaches towards her neck. Two half-length angels lean over the back of the throne.">
+  <figcaption>Attributed to the Magdalen Master or to his workshop, Virgin and Child enthroned with two angels, dates from about 1270 to 1285–90 (see text), tempera and gold on panel, 173 × 92 cm. Rovezzano, San Michele. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_madonna_col_bambino_in_trono_e_due_angeli,_1275-1300_ca._02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-41.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-41-zoom.jpg" alt="The Child, with short red hair and red stones in his halo, looks up and stretches one hand towards the Virgin's neck. Her long hands support him. An angel leans in at the upper left.">
+  <figcaption>The Child and an angel. Rovezzano, San Michele. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_madonna_col_bambino_in_trono_e_due_angeli,_1275-1300_ca._05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin wears a dark mantle covered with gold lines. The Child, in red, turns to her and raises his hand towards her neck. In his other hand is a small scroll. Red stones are set in his halo. Two half-length angels lean over the back of the throne, which is covered with a patterned cloth.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-42.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-42-zoom.jpg" alt="An angel with red and gold wings leans over the red throne and holds out one hand. The Virgin's dark mantle with gold lines fills the left side.">
+  <figcaption>The right angel and the Virgin's mantle. Rovezzano, San Michele. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_madonna_col_bambino_in_trono_e_due_angeli,_1275-1300_ca._06.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel measures 173 × 92 cm. It has been cut at the sides and below, and was restored in 1935. [Wilhelm Suida](/scholars.html#suida-wilhelm) published it in 1909 as Tuscan, about 1265. Sirén gave it to the Magdalen Master and thought it the best preserved of the group. Van Marle kept it apart, as a Florentine work close to the Poppi Madonna. Garrison and Coor-Achenbach gave it to the workshop, Garrison with the date 1275–80. Ragghianti placed it among the earliest works, Marques about 1270, and Tartuferi in 1285–90.
+
+### Poppi, San Fedele
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-20.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-20-zoom.jpg" alt="A tall narrow panel. The Virgin sits facing the viewer in a dark mantle over a pink dress, her head tilted. The Child, in a plain brown robe, sits on the left, reaches up towards her veil and holds a scroll. Two half-length angels appear at the top corners.">
+  <figcaption>Attributed to the Magdalen Master, Virgin and Child enthroned with two angels, dates from about 1275 to after 1280 (see text), tempera on panel, 201 × 74 cm (Tartuferi) or 190 × 73.5 cm (Fondazione Zeri). Poppi, San Fedele. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_madonna_col_bambino_di_poppi,_1290_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-43.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-43-zoom.jpg" alt="The Virgin's head, tilted down to the left, in a dark veil. The Child looks up at her. Two half-length angels hold out their hands on both sides, above red clouds.">
+  <figcaption>The heads of the Virgin and Child and the two angels. Poppi, San Fedele. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_madonna_col_bambino_di_poppi,_1290_ca._03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin holds the Child on the left. He raises one hand towards her veil and holds a scroll in the other. His robe has lost its original surface and looks plain brown today. A cloth with a net pattern hangs behind the throne, and two half-length angels rise from red clouds at the top.
+
+The panel is in the church of San Fedele, the former abbey of Poppi in the Casentino. Tartuferi gives its size as 201 × 74 cm, the Fondazione Zeri as 190 × 73.5 cm. The sides have been cut heavily. Sirén explained this by a Baroque frame into which the picture was fitted. In 1990 it was on deposit in the museum of Arezzo, after a restoration published by [Anna Maria Maetzke](/scholars.html#maetzke-anna-maria) in 1974.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-44.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-44-zoom.jpg" alt="The Virgin's knees under a pink dress with long, bright folds. Her hands hold the Child's legs. The points of her gold and black shoes show below.">
+  <figcaption>The Virgin's hands and dress. Poppi, San Fedele. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_madonna_col_bambino_di_poppi,_1290_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Giacomo De Nicola published it in 1914 as Tuscan. Sirén and Offner gave it to the Magdalen Master. Richter thought of a follower of Coppo, and Lavagnino also refused the attribution. Coor-Achenbach placed it in the second period, Garrison about 1275, Marques about 1280 and Ragghianti after 1280. Tartuferi also dates it to the 1280s and sees in it an interest in the young [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html).
+
+### New York, the Madonna from the Straus collection
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-19.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-19-zoom.jpg" alt="A fragment of a panel with a rounded top, on a black background. The Virgin, half-length in a dark blue mantle, tilts her head and raises her right hand before her breast. The small hand of the Child is seen at the right edge.">
+  <figcaption>Attributed to the Magdalen Master, Virgin and Child, fragment, about 1280 (museum) or 1270–80 (Garrison), tempera on panel, 74.9 × 46.4 cm. New York, Metropolitan Museum of Art, 64.189.1. Image: <a href="https://www.metmuseum.org/art/collection/search/437015">Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+This is a fragment of a larger panel, 74.9 × 46.4 cm, now in the Metropolitan Museum of Art. In 1927 it was sold from the Kann collection as a work of Cimabue. Irma Straus gave it to the museum in 1964.
+
+Coor-Achenbach placed it in the painter's maturity, and Ragghianti among the youthful works. Garrison dated it to 1270–80. The museum dates it to about 1280, and Tartuferi to the 1280s.
+
+### New York, the Madonna from the Blumenthal collection
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-45.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-45-zoom.jpg" alt="A gabled panel in a studded frame. The Virgin sits in a blue mantle over a pink dress. The bald Child sits on the right, reaches to her neck and holds a small red object. Two tiny angels stand at the top, before a dark cloth with red discs.">
+  <figcaption>Virgin and Child enthroned with two angels. Master of the Magdalen, undated (museum); workshop (Marques); Florentine painter, 1285–90 (Garrison). Tempera and gold on panel, 153.7 × 91.4 cm. New York, Metropolitan Museum of Art, 41.100.21. Image: <a href="https://www.metmuseum.org/art/collection/search/436732">Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+This gabled panel, 153.7 × 91.4 cm, shows the Virgin with the Child on the right and two small standing angels. A dark cloth with red discs hangs behind her. The surface is heavily repainted, according to Tartuferi.
+
+It was long called simply Florentine: by Garrison, with the date 1285–90, and by Zeri and Gardner in the museum's catalogue of 1971. Bellosi gave it to the Magdalen Master in a note on a photograph, and Marques to his workshop. The museum now lists it under the master's name, without a date.
+
+### San Donato a Torri, a stolen panel
+
+This Madonna with two angels came from the church of San Donato a Torri, at Compiobbi near Florence. It was stolen in 1983. Tartuferi gives the size as 110 × 60 cm.
+
+Two painters worked on it. Garrison noticed that the angels are by another hand. Ragghianti gave them to the [Maestro del Bigallo](/Content/Artists/XIII-c/Maestro-del-Bigallo.html), Tartuferi to the [Maestro di Santa Maria Primerana](/Content/Artists/XIII-c/Maestro-di-Santa-Maria-Primerana.html). In Tartuferi's view the Magdalen Master later repainted the central group. Offner thought that it repeats the centre of the Paris dossal.
+
+### Two damaged or lost panels
+
+The Madonna from San Martino a Montughi, in the Florentine state collections, measures 100 × 75 cm. It was covered with new paint in the eighteenth and nineteenth centuries, and only part of the old surface has been uncovered. Procacci gave it to the master in 1946; Garrison and Marcucci left open whether it is by him or by his workshop.
+
+A Madonna once in the Albrighi collection in Florence, 58.5 × 36.5 cm, has been cut on every side. Garrison dated it to about 1270 and Marques to about 1260. Tartuferi places it in the 1260s, if it is by the master. Its present home is not known.
+
+## The San Diego dossal
+
+The Timken Museum of Art in San Diego owns a dossal from the convent of Santa Maria a Candeli near Florence. The Virgin and Child sit in the middle with two angels, and scenes of the Passion stand on both sides. The Fondazione Zeri lists twelve scenes, from the Last Supper to the *Noli me tangere*. Tartuferi speaks of six stories. The size is given as 60.8 × 171.3 cm by Tartuferi and 66.5 × 179 cm by the Fondazione Zeri.
+
+Two painters shared the work. The middle is given to the Magdalen Master, whose last works Tartuferi places here, in 1285–90. The Passion scenes are by the painter once called the Maestro di San Gaggio and now identified by many scholars with [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html). Tartuferi thinks that this younger painter was trained in a circle close to the Magdalen Master's workshop. No document records their collaboration. The work is not reproduced here; no free reproduction is available.
+
+## The Last Supper in Avignon and the small works
+
+### The Last Supper
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-57.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-57-zoom.jpg" alt="A long low panel with a small gable in the middle. Christ sits at the centre with the young John leaning on his breast. The other apostles sit on both sides behind a white table with bread, glasses, bottles and knives.">
+  <figcaption>Workshop of the Magdalen Master (Coor-Achenbach), Last Supper, 1270–90 (Marques), dossal, painted panel, 62 × 167 cm. Avignon, Musée du Petit Palais, inv. 20148. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_(bottega),_ultima_cena,_1250-75_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-46.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-46-zoom.jpg" alt="Christ sits in the middle, with the young John asleep against him on the table. Two apostles sit on the right, one with a raised hand, and one on the left. A dish, a cup, knives, glasses and bread stand on the white cloth.">
+  <figcaption>Christ and John at the table. From the Last Supper in Avignon, Musée du Petit Palais. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_(bottega),_ultima_cena,_1250-75_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This is a whole dossal, long and low with a small gable in the middle. It is in the Musée du Petit Palais in Avignon and measures 62 × 167 cm. Christ and the apostles sit behind a long table laid with bread, knives and vessels.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-47.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-47-zoom.jpg" alt="A white tablecloth with a round loaf marked with curved cuts, a glass half full, a bottle with a narrow neck and sliced food. A hand points across the table.">
+  <figcaption>Bread, wine and glass on the table. From the Last Supper in Avignon, Musée du Petit Palais. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena_(bottega),_ultima_cena,_1250-75_ca._04_pietanze.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The dossal came from a private collection in Arezzo. In 1858 it was in the Campana collection in Rome, under the name of Margarito. It reached Paris in 1862, was in Chambéry from 1863 to 1960, and has been in Avignon since 1976. Repainting from about 1500 is visible in several places. Coor-Achenbach published it in 1951 as a work of the master's workshop. Marques spoke more loosely of his circle and dated it to 1270–90.
+
+### The cross in Worcester
+
+The Worcester Art Museum in Massachusetts has a painted cross, 130 × 110 cm, with Mary and John beside the crucified Christ and three kneeling donors at his feet. It was published in 1923 as a work of [Bonaventura Berlinghieri](/Content/Artists/XIII-c/Bonaventura-Berlinghieri.html). Sandberg-Vavalà thought of a Sienese painter. Garrison gave the cross to the Magdalen Master's workshop, 1275–85, and Marques to the master himself.
+
+### Small panels
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-48.jpg" alt="A small panel. The Virgin sits on a wooden throne with the Child, who touches her cheek. At the sides, from the top, are the angel and the Virgin of the Annunciation, two crowned women saints, the Baptism of Christ, and a kneeling friar in black and white with a halo.">
+  <figcaption>Virgin and Child enthroned with two angels, the Annunciation, two saints, the Baptism of Christ and a kneeling friar. School of the Magdalen Master, 1285–95 (Fondazione Zeri), or the Master himself (Marques, Tartuferi). Panel, 36.8 × 31.8 cm. Formerly Kansas City, William Rockhill Nelson Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Ma%C3%AEtre_de_la_Madeleine_-_Vierge_%C3%A0_l%E2%80%99Enfant_sur_un_tr%C3%B4ne_avec_deux_personnages_aur%C3%A9ol%C3%A9s.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+This small panel was once in Kansas City and measures 36.8 × 31.8 cm. The Virgin sits in the middle with the Child, who touches her cheek. The Annunciation is divided between the two upper corners, and two crowned saints stand below. The Baptism of Christ is at the lower left. At the lower right kneels a friar in the Dominican habit. Catalogues call him the donor, although he has a halo. Osvald Sirén once owned the panel, and it was sold at Christie's in New York in 1987. Garrison gave it to the painter's school, Marques and Tartuferi to the master.
+
+Other small pictures for private prayer also carry his name. Boggi connects them, and the donors in the larger works, with a clientele of town merchants.
+
+- The Crucifixion in Esztergom, in the Christian Museum, is one half of a diptych. Garrison gave it to the workshop. Tartuferi counts it among the early works.
+- The Acton collection has three more pictures: a Virgin with angels, a bishop and John the Baptist, a Crucifixion of 29.5 × 22.5 cm, and a damaged Madonna. Van Marle rejected the first, but later scholars have accepted it.
+- A Flagellation of Christ, 24.5 × 17 cm, once belonged to Alberto Bruschi at Grassina. Tartuferi believes that it comes from the wing of a small triptych.
+- A fragment of a small dossal shows the Virgin between a female saint and the Crucifixion. Tartuferi published it in 1990 without knowing where it was.
+- Two painted wooden caskets are known, one once in the Hirsch collection in Basel and one with the London dealer Durlacher in 1930. Garrison took both for Bolognese or Venetian. Bellosi gave the Durlacher casket to the master, and Tartuferi agreed.
+
+The Worcester cross and the works in this list are not reproduced here; no free reproduction is available.
+
+## Works now given to the Master of the Yale Dossal
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-18.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-18-zoom.jpg" alt="A small open triptych on a dark background. In the middle the Virgin sits on a throne with the Child, between small figures. The left wing shows Christ in an oval glory above two scenes; the right wing shows three scenes of the Passion with the Crucifixion at the top.">
+  <figcaption>Portable triptych with the Virgin and Child, saints and scenes of the Passion. Master of the Magdalen, undated (museum); about 1265 (Garrison); Master of the Yale Dossal, about 1265–70 (Palladino). Tempera and gold on panel, centre 40.6 × 28.3 cm, wings 38.1 × 14.3 and 38.1 × 14 cm. New York, Metropolitan Museum of Art, 41.100.8. Image: <a href="https://www.metmuseum.org/art/collection/search/437016">Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+</figure>
+
+A smaller group was long placed at the start of the painter's career:
+
+- the dossal of Saint Peter in the Yale University Art Gallery;
+- the small folding triptych in the Metropolitan Museum of Art, given by George Blumenthal in 1941;
+- a small Virgin and Child in the Fogg Museum, Harvard, 24.5 × 19.2 cm;
+- two wings with scenes from the life of Christ and the Stigmata of Saint Francis, now in the Museo Lia in La Spezia.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-49.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-49-zoom.jpg" alt="A tall narrow panel with three scenes: the Annunciation, the Nativity with the Virgin on a red mattress, and the Presentation in the Temple at a red altar.">
+  <figcaption>Wing of a tabernacle: the Annunciation, the Nativity and the Presentation in the Temple. Magdalen Master, 1268–70 (Garrison), or Master of the Yale Dossal, about 1265–70 (Palladino). Panel, 59.5 × 19 cm (Tartuferi). La Spezia, Museo Lia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_storie_dell%27infanzia_di_cristo,_1250-1300_ca.,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-50.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-50-zoom.jpg" alt="A tall narrow panel with three scenes: the three kings before the Virgin and Child, the Crucifixion with an angel, and Saint Francis kneeling before a winged seraph.">
+  <figcaption>Other wing of the same tabernacle: the Adoration of the Magi, the Crucifixion and the Stigmata of Saint Francis. Panel, 59.5 × 19 cm (Tartuferi). La Spezia, Museo Lia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_maddalena,_adorazione_dei_magi,_crocifissione_e_stigmate_di_s._francesco,_1250-1300_ca.,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Garrison saw that the wings belonged to the Fogg picture. Together they made one small tabernacle.
+
+[Pia Palladino](/scholars.html#palladino-pia), in the Yale catalogue, takes the whole group away from the Magdalen Master. She gives it to another painter, the [Master of the Yale Dossal](/Content/Artists/XIII-c/Maestro-del-Dossale-di-Yale.html), close to Meliore and working about 1265–70. In her view the likeness to the Magdalen panel is only superficial, and the punched haloes tie the group together.
+
+Tartuferi keeps these works for the Magdalen Master, as paintings of the 1260s. Offner and Coor-Achenbach had done the same. The Metropolitan Museum and the Fondazione Zeri still use the older name. For the New York triptych, Santoleri notes that most critics give the master only the central panel. The page on the Master of the Yale Dossal describes the group in full.
+
+## The mosaics of the Florence Baptistery
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-51.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-51-zoom.jpg" alt="A mosaic on a gold ground. Two kings stand and a third kneels with a cup before the Virgin and Child, who sit in front of a small building. A red star shines above.">
+  <figcaption>Adoration of the Magi, mosaic. Florence, Baptistery of San Giovanni, vault. Neo-Byzantine master, perhaps Venetian (Previtali); compared by Salmi with the Paris dossal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_di_maria_e_ges%C3%B9,_1250-1330_ca.,_04_adorazione_dei_magi,_maestro_della_maddalena.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The vault of the Baptistery in Florence was covered with mosaics over many decades. Some scholars have seen the Magdalen Master among the painters who prepared the designs. Boggi reports that Anna Maria Giusti, in 1994, gave him and his assistants part of the interior.
+
+Richter compared the master's paintings with the mosaics in 1930, as Santoleri records. In 1930–31 Salmi set the Nativity, the Adoration of the Magi and the Flight into Egypt beside the same scenes on the Paris dossal. He concluded that the mosaics had influenced the painter. [Giovanni Previtali](/scholars.html#previtali-giovanni) gave the childhood scenes, from the Magi to the Flight, to a Neo-Byzantine master, perhaps a Venetian. Tartuferi rejects most of the attributions to the Magdalen Master and accepts only that these scenes come closer to him.
+
+<figure>
+  <img src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-52.jpg" data-zoom-src="/Images/Maestro-della-Maddalena/maestro-della-maddalena-52-zoom.jpg" alt="A mosaic on a gold ground. The Virgin rides a donkey with the Child in her lap. Joseph walks behind with a staff. A young man leads the animal towards a rocky hill, among large trees.">
+  <figcaption>Flight into Egypt, mosaic. Florence, Baptistery of San Giovanni, vault. Neo-Byzantine master, perhaps Venetian (Previtali); compared by Salmi with the Paris dossal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mosaici_del_battistero_di_firenze,_storie_di_maria_e_ges%C3%B9,_1250-1330_ca.,_09_fuga_in_egitto,_maestro_della_maddalena.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Cristina Acidini Luchinat has also proposed him for stories of Joseph; the page on Cimabue shows two of them. The Museo Nacional Thyssen-Bornemisza considers the whole question undecided.
+
+## Style, workshop and followers
+
+Three moments are usually distinguished in the group. Offner and Coor-Achenbach described them in a similar way:
+
+- a first phase close to the older Florentine tradition and the Maestro del Bigallo;
+- a second under the influence of Coppo di Marcovaldo, with the enthroned Madonnas;
+- a last phase that looks to Cimabue.
+
+The order of single works changes from one scholar to another, as the dates above show. Tartuferi, for example, places the Magdalen, the San Salvi panels and San Donato a Torri in the full maturity, after the Paris dossal.
+
+Santoleri names the signs that return from work to work: the pointed top of the panels, round eyes in thin faces, letters of Gothic form, hard thick outlines and folds drawn as stripes. The same features can be checked in the figures on this page. In the Magdalen panel the hair is a pattern of parallel lines, and in the Rovezzano Madonna gold lines cover the mantle.
+
+Opinions on his quality differ widely. Sirén saw a typical average painter without great talent, trained under Coppo. Longhi compared him to Neri di Bicci, a busy Florentine workshop master of the fifteenth century. Ragghianti called him a great and original artist. For Tartuferi he was to the Duecento in Florence what [Bernardo Daddi](/Content/Artists/XIV-c/Bernardo-Daddi.html) was to the next century.
+
+Workshops could also be shared. In 1271 Grifo di Tancredi rented a workshop in Volterra together with another Florentine painter, Filippo di Jacopo. Nothing in that record connects Filippo with the Magdalen Master.
+
+His influence was wide, in Tartuferi's account. It reached the Maestro di San Gaggio, the Maestro di Varlungo and [Corso di Buono](/Content/Artists/XIII-c/Corso-di-Buono.html), to whom the Madonna of Remole is now given.
+
+Other works once linked to his name now stand apart. Tartuferi gives a Madonna in Birmingham, Alabama, to the painter called "Gaddo Gaddi", and finds two panels in the Fogg Museum far from the master's manner. He sees only his influence in the fragments of fresco in San Miniato al Monte in Florence.
+
+## Sources
+
+**Documents and early sources**
+
+- Follini and Rastrelli, *Firenze antica, e moderna illustrata*, vol. III, Florence, p. 363.
+- [Lanzi, Luigi](/scholars.html#lanzi-luigi), *Storia pittorica della Italia*, vol. I, 1809, p. 17.
+- Moreni, 1791, p. 61 (cited by Tartuferi).
+- Benoffi, 1746, and Lami, 1758, on San Salvi (cited by the national catalogue).
+
+**Modern studies**
+
+- Boggi, "Meister der Magdalena", in a dictionary of artists, pp. 442–443 (two pages read; the bibliography runs to 2014).
+- [Offner, Richard](/scholars.html#offner-richard), *Italian Primitives at Yale University*, New Haven, 1927, pp. 11–14.
+- [Palladino, Pia](/scholars.html#palladino-pia), entries on the Master of the Yale Dossal in the online catalogue of Italian paintings, Yale University Art Gallery, "The Florentine School", nos. 2 and 3 (consulted 27 December 2026).
+- Santoleri, "Maestro della Maddalena", in *Enciclopedia dell'Arte Medievale*, 1997, Treccani online (consulted 27 December 2026).
+- [Sirén, Osvald](/scholars.html#siren-osvald), *Toskanische Maler im XIII. Jahrhundert*, Berlin, 1922, pp. 264–275.
+- [Tartuferi, Angelo](/scholars.html#tartuferi-angelo), *La pittura a Firenze nel Duecento*, Florence, 1990, pp. 42–45 and 89–94.
+- Tartuferi, Angelo, "Grifo di Tancredi", in *Dizionario Biografico degli Italiani*, 2002, Treccani online (consulted 27 December 2026).
+- LaTulipe, Kristen Nicole, *A Sinner in the City: Contextualizing the Magdalen Master Vita Panel c. 1280*, master's thesis, University of Alabama at Birmingham, 2014 (only the abstract was read).
+- Bellosi, 1980; Boskovits, 1983; Coletti, 1941; Coor-Achenbach, 1947 and 1951; De Nicola, 1914; Garrison, 1949; Hautecoeur, 1925 and 1931; Kaftal, 1952; Lavagnino, 1936; Longhi, 1948; Maetzke, 1974; Marcucci, 1958; van Marle, 1923 and 1932; Marques, 1987; Previtali, 1974; Procacci, 1935–36 and 1946; Ragghianti, 1955; Richter, 1930; Salmi, 1930–31 and 1937; Sandberg-Vavalà, 1934; Suida, 1909; Toesca, 1925; Weinberger, 1939; Wulff, 1916; Zeri and Gardner, 1971 (all cited by Tartuferi).
+- Parenti (cited by the national catalogue); Keach (cited by Palladino); Giusti, 1994 (cited by Boggi).
+
+**Catalogue records**
+
+- Italian national catalogue of cultural heritage: records 0900281045 (Saint Mary Magdalen), 0900191324 (San Salvi panels) and 0900188551 (Saint Luke) (consulted 27 December 2026).
+- Fondazione Zeri, Bologna, photo archive catalogue, records 1587, 1668, 1672, 1674, 1675, 1676, 1683, 1691, 1695, 1697, 1702, 1703, 1713, 1714, 1716, 1717, 1719, 1721, 1722, 1723, 1752, 1912 and 1925 (consulted 27 December 2026).
+- Berlin, Gemäldegalerie, record of inv. 1663; Cambridge, Mass., Harvard Art Museums, object 232014; Florence, Galleria dell'Accademia and Gallerie degli Uffizi, pages on the Magdalen and on Saint Luke; Madrid, Museo Nacional Thyssen-Bornemisza, pages on inv. 256 and on the painter; New York, Metropolitan Museum of Art, objects 436732, 437015 and 437016 (consulted 27 December 2026).
