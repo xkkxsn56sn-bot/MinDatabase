@@ -8291,18 +8291,214 @@
       "sha256": "589e25465e8fd9ad6e08bd489d88900a28be7e854fcf59c2b60ba5f53fde0c85"
     },
     {
-      "path": "Images/Filippo-Rusuti/filippo-rusuti-16-zoom.jpg",
-      "width": 2576,
-      "height": 1722,
-      "bytes": 700190,
-      "sha256": "bdf633a094ed88efcd175399e95f87b537f9d54c4f5b98834cb63199f797de82"
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-20-zoom.jpg",
+      "width": 1338,
+      "height": 2169,
+      "bytes": 1072691,
+      "sha256": "0857d356e5a1c8874283628fd313d531063f713544ba62b5a12efb1115798b80"
     },
     {
-      "path": "Images/Filippo-Rusuti/filippo-rusuti-17-zoom.jpg",
-      "width": 2576,
-      "height": 1722,
-      "bytes": 943477,
-      "sha256": "5895a5f903e8c515b8230f0001368cb30d20b54ef73cd3494efee7ba82aa593f"
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-21-zoom.jpg",
+      "width": 1879,
+      "height": 2818,
+      "bytes": 1934197,
+      "sha256": "1947cd4dfbc8b80fbd2df1b6d5ef1103088b447f2438bde8454ffc06518e4162"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-23-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1475129,
+      "sha256": "033cc3783143a0838672866dc8c0f768a91ec55aac89e33e5801ed650756ec39"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-24-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1411216,
+      "sha256": "382a659a7252fc8d01b831fe67660ec3047b3c0f4f6e65295737e4c2dd654aac"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-25-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1826821,
+      "sha256": "9245675a130a4cea845aa6b7d2febd01040bcee920ae7eefaccbb0ab294af159"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-26-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2013907,
+      "sha256": "350a8eb930f9cfd5f4a3a953531fe6c9e4b227ffbd5c5871729432b66e59a478"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-27-zoom.jpg",
+      "width": 2650,
+      "height": 510,
+      "bytes": 518509,
+      "sha256": "c50a45603fa002922cce2079b2bb7c96c44175a1207c0155d10d3509876597ed"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-28-zoom.jpg",
+      "width": 1244,
+      "height": 1865,
+      "bytes": 695381,
+      "sha256": "19ae5e02691cd87415e30c9f686ea443b054bed813d21f6c1469ad120b7f7fce"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-29-zoom.jpg",
+      "width": 1244,
+      "height": 1865,
+      "bytes": 828924,
+      "sha256": "bd8100e35cbfe6ad7333ba5332d06550b1765472045d57a433a4efc1a46ba0b8"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-30-zoom.jpg",
+      "width": 1620,
+      "height": 2429,
+      "bytes": 1092499,
+      "sha256": "d922561e32c231af6d241d36e7ea61132702984aace15e7298095ee5f566d1e6"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-32-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 3023045,
+      "sha256": "79ad9bd0aa05cc31db7d8b258c8aa31d15318c22e93bea726705dd4ae070fe8e"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-33-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1899889,
+      "sha256": "5ff4b6dc09fab19785cbf5628085493e20e9cc48d0fe4fe885b26686b4539eb9"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-34-zoom.jpg",
+      "width": 1650,
+      "height": 1250,
+      "bytes": 494807,
+      "sha256": "dfea433c664a61129acbeac4ff9c76c6e3d43508d1b8a41aac0031644b573e3e"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-37-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1783343,
+      "sha256": "bdcb017ecfc156a62c8e6477e8fc1f987d35e3aa8bd822d714c2f2b91b6b396f"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-38-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 2414192,
+      "sha256": "c92791d5d7538679eea708c551ef90de8f13fc9a807c4ae783dac36d38c564aa"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-39-zoom.jpg",
+      "width": 2719,
+      "height": 2719,
+      "bytes": 1539435,
+      "sha256": "915667ac7434044fb46a522331e0e38fea00bf701059bf9d27f5773a5156b947"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-40-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 2122091,
+      "sha256": "23c4d16b0df3e38ec8456e00ee4eefe459bf164843608a245c3d092fa7d83ef1"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-41-zoom.jpg",
+      "width": 1999,
+      "height": 3000,
+      "bytes": 2074746,
+      "sha256": "dde883a88d567dad92d028ad09a85557457e1c893034edc9aadb280977d91107"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-42-zoom.jpg",
+      "width": 2976,
+      "height": 2976,
+      "bytes": 2961958,
+      "sha256": "94b7af99e19adeed2ce5367704cd3dacbd73e4a8243a7113c87df126c13fa337"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-43-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 3329001,
+      "sha256": "ed280161016a847ab0b669753854215a70ec19226172624392e788bb5b859ae9"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-44-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 3364401,
+      "sha256": "84701956cb046a412f674de68989c25d58304680db36d0a19dfd9401366401ad"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-45-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1699608,
+      "sha256": "7968a1621079fe7915718c2cbf58e6a22d775c9135f8a7637d55154ea81de2d8"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-46-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1909334,
+      "sha256": "6a131ce6909f07560ce133dbe0a4adabb963ecd92aa091c0a60d20d5862cab88"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-47-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2702550,
+      "sha256": "34c53e71f61a32248efb02ff22502a23a1a9be61409440abddb3be88223b4667"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-48-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 3389235,
+      "sha256": "f10bb63681907b9091572fe0c5df2b397b6f1e84427b419e643069d46986b14a"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-49-zoom.jpg",
+      "width": 1920,
+      "height": 2560,
+      "bytes": 1655353,
+      "sha256": "793e6ed8ac69dbada92ce5b68bf2bfb7b78d9a534898487c2a9ddda930436b7f"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-50-zoom.jpg",
+      "width": 1999,
+      "height": 3000,
+      "bytes": 2838160,
+      "sha256": "064df03a9d056927517aa48b2cd1562505ccdc33ea3ba3930ec11079468511be"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-51-zoom.jpg",
+      "width": 1944,
+      "height": 2592,
+      "bytes": 1005795,
+      "sha256": "a7932ee6f2753c3f8b5075c973fa1db7f490e293cc85924473b07fa5d995e576"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-53-zoom.jpg",
+      "width": 1979,
+      "height": 3000,
+      "bytes": 1264029,
+      "sha256": "bebb3915b35a89a32c9b76d2297096b3ea2c370bd4f6009b1b0cefc4c712d670"
+    },
+    {
+      "path": "Images/Filippo-Rusuti/filippo-rusuti-54-zoom.jpg",
+      "width": 3000,
+      "height": 1993,
+      "bytes": 1264694,
+      "sha256": "c2f5a217e3092eb24b2e70c3a2b3a53223f2f6ac89a7af438028805a2847b75c"
     },
     {
       "path": "Images/Francesco-Traini/francesco-traini-01-zoom.jpg",
