@@ -1,7 +1,7 @@
 ---
 layout: entry
 title: "Camaino di Crescentino"
-subtitle: "Sienese master stonemason documented from 1298 to 1335, expert of the Comune and senior master of the Opera di Santa Maria, father of Tino di Camaino; no work is securely attributed to him"
+subtitle: "Sienese master stonemason documented from 1298 to January 1336, expert of the Comune and senior master of the Opera di Santa Maria, father of Tino di Camaino; no work is securely attributed to him"
 dates: "Documented 1298–1335; alive in January 1336, dead by 1338"
 
 meta:

@@ -246,7 +246,7 @@ Maginnis saw a strong continuity in these late works. The Uffizi Madonna reinter
 
 ## Death and Reputation
 
-The last records of Pietro date from the 1340s. In 1342 and 1344 he bought and sold land near Bibbiano on behalf of Cola and Martino, the brother and son of the sculptor Tino di Camaino. The documents show that Pietro had been a close friend of the sculptor, who died in 1337. In 1345 he painted frescoes with six saints and an Annunciation at Castiglione del Bosco. Cesare Brandi read the date and fragments of an inscription in 1931.
+The last records of Pietro date from the 1340s. In 1342 and 1344 he bought and sold land near Bibbiano on behalf of Cola and Martino, two sons of the sculptor Tino di Camaino. The documents show that Pietro had been a close friend of the sculptor, who was dead by 11 July 1336. In 1345 he painted frescoes with six saints and an Annunciation at Castiglione del Bosco. Cesare Brandi read the date and fragments of an inscription in 1931.
 
 After 1345 nothing more is known. Ambrogio died in the plague of 1348, and it is generally assumed that Pietro died at the same time. No document confirms this. Maginnis found no autograph work later than the Nativity of 1342. The frescoes of Castiglione del Bosco are badly damaged.
 
@@ -808,7 +808,7 @@ Maginnis analysed the style of the central panel. The high, widely splayed sides
 
 The execution also changed. Punched decoration replaces the freehand tooling of Arezzo. Draperies are heavier and softer, and patterns smaller. The features have lost their sharp linear definition and merge with the surrounding areas. The handling of hair and beards becomes more impressionistic.
 
-Some scholars have compared the Madonna with Tino di Camaino's tomb of Bishop Antonio Orso in Florence. Maginnis accepted the similarities but found Tino's work more linear. The DBI points to Giotto's Bardi Chapel and to Maso di Banco. Pietro and Tino knew each other well. Pietro became guardian of Tino's children after the sculptor's death in 1337.
+Some scholars have compared the Madonna with Tino di Camaino's tomb of Bishop Antonio Orso in Florence. Maginnis accepted the similarities but found Tino's work more linear. The DBI points to Giotto's Bardi Chapel and to Maso di Banco. Pietro and Tino knew each other well. Pietro became guardian of Tino's children after the sculptor's death in 1336.
 
 The photograph was taken in the Pinacoteca by Fabrizio Garrisi. It shows the central panel with its arcade of trefoil arches. The zoom shows the faces, the throne and the scroll. The blue of the Virgin's mantle is intense. The image is shared under a CC BY-SA licence.
 

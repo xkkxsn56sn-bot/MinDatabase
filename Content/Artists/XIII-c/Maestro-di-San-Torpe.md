@@ -44,7 +44,7 @@ meta:
       - label: "1312"
         value: "Piastra is lent money for painting the baptismal wall in the cathedral; the account book was written in 1313"
       - label: "19 October 1313"
-        value: "Nese, wife of Vanni called Piastra, leases land and a house; Tino is her guarantor"
+        value: "Nese, wife of Vanni called Piastra, leases land and a house; Tino is her guarantor (1312 according to Bardelloni and Novello)"
       - label: "July and August 1315"
         value: "Vannes pictor works above the tomb of Henry VII; Ciampi printed July 1314, Pisan style"
       - label: "1318"
@@ -179,7 +179,7 @@ The documents below speak of Vanni or of Piastra. None of them names a surviving
 - On 2 January 1305 "Piastra condam Bindi de Senis", who lives in the chapel of San Giorgio, agrees with Friar Enrico, master of the New Hospital<a href="/endnotes.html#fn-ospedale-santa-chiara-pisa" class="footnote"><sup>2</sup></a>, to paint a panel for the altar of Saint Peter.
 - On 11 October 1309 the painter Cagnasso, son of the late Canto of Florence, rents a workshop together with Vanni called Piastra, painter of the chapel of San Gregorio.
 - In 1312 the painter Piastra owes money that Nello lent him for painting the wall of the cathedral where baptisms were held. Pisani notes that Nello di Bernardo Falconi wrote the account book in 1313.
-- On 19 October 1313 Nese, wife of the painter Vanni called Piastra, leases a piece of land and a house of the archbishop in the chapel of San Gregorio. Her guarantor is Tino, master of stones. Pisani takes him to be the sculptor [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html).
+- On 19 October 1313 Nese, wife of the painter Vanni called Piastra, leases a piece of land and a house of the archbishop in the chapel of San Gregorio. Her guarantor is Tino, master of stones. Pisani takes him to be the sculptor [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html). Bardelloni and Novello date the same act 19 October 1312.
 - On 26 July and 2 August 1315 "Vannes pictor" and other masters paint above the tomb of the emperor Henry VII<a href="/endnotes.html#fn-henry-vii" class="footnote"><sup>3</sup></a> in the cathedral. Pisani connects the payment with feigned curtains bearing the imperial arms, which were found behind the sixteenth-century paintings of the apse.
 - In 1318 Vanni paints two large chairs in the cathedral.
 
