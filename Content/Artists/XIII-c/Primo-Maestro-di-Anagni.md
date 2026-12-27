@@ -99,6 +99,7 @@ bibliography:
     - "Fondazione Federico Zeri, Catalogo, schede opera 1428–1584 (crypt of San Magno, Anagni)."
     - "Città del Vaticano, Biblioteca Apostolica Vaticana, Archivio del Capitolo di San Pietro F 13 (Sacramentary for Anagni)."
   studies:
+    - "Barbier de Montault, Xavier, 'La cathédrale d'Anagni', *Annales archéologiques*, 17, 1857, pp. 32–33."
     - "Toesca, Pietro, 'Gli affreschi della cattedrale di Anagni', *Le Gallerie Nazionali Italiane*, 5, 1902, pp. 116–187."
     - "Garrison, Edward B., 'Two Illustrations by the Anagni Translations Master', in *Studies in the History of Mediaeval Italian Painting*, II, 1, Florence, 1955."
     - "Smith, Michael Q., 'Anagni: An Example of Medieval Typological Decoration', *Papers of the British School at Rome*, 33, 1965, pp. 1–47."
@@ -131,7 +132,7 @@ The cathedral of Santa Maria at Anagni was rebuilt at the end of the eleventh ce
 
 Beneath the presbytery Pietro built a crypt. It has three apses and three transverse aisles, covered by twenty-one small vaults on columns. The relics of Saint Magnus, patron of the city, lie under the main altar. The left altar received the relics of Saint Secondina and other virgin martyrs. Chiara Mengarelli has studied Pietro's role in the cult of Magnus and in the building of the new cathedral.
 
-An inscription in the crypt records works carried out in 1231. In that year Master Cosmas, a citizen of Rome, moved the altar of Saint Magnus; the floor of the crypt, dated to the same year, is the work of Cosma di Jacopo and his sons Luca and Jacopo. The inscription names Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>1</sup></a> and Bishop Alberto of Anagni. It records that a sarcophagus with the body of the martyr Hippolytus was found during the work. The relics were shown to the people and buried again in the same sarcophagus, under an altar dedicated to Hippolytus.
+An inscription in the crypt records works carried out in 1231. In that year Master Cosmas, a citizen of Rome, moved the altar of Saint Magnus; the floor of the crypt, dated to the same year, is the work of Cosma di Jacopo and his sons Luca and Jacopo. The inscription names Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>1</sup></a> and Bishop Alberto of Anagni. It records that a sarcophagus with the body of Saint Magnus was found beneath the altar. The relics were shown to the people and buried again in the same sarcophagus, under the altar of the crypt, which had been founded in his honour. Smith read an abbreviation on the stone as the name of Hippolytus. Xavier Barbier de Montault, in 1857, had read it as *ipsius*, "of the same", that is, of Magnus.
 
 The crypt was consecrated in 1255 by Pope Alexander IV<a href="/endnotes.html#fn-alexander-iv" class="footnote"><sup>2</sup></a>, himself a native of Anagni. Between these two dates most scholars place the frescoes. The *Enciclopedia dell'Arte Medievale* calls them one of the greatest witnesses of medieval painting before Assisi. They cover more than five hundred square metres. They have survived almost complete.
 

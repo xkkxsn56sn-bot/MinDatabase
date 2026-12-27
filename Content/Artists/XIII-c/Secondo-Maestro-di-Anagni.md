@@ -167,7 +167,7 @@ The Fondazione Zeri gives the bibliography of each of its entries. For this mast
 
 ## The Question of Date
 
-The frescoes carry no date, so their date must be deduced from other evidence. An inscription on the wall of bay IV records that on 20 April 1231, in the fifth year of Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>2</sup></a>, the altar of San Magno was moved. The work was done by Master Cosmas, under Bishop Alberto, and the body of Saint Hippolytus was found. The inscription stands below the Christ among saints painted by this master. Another inscription names Cosmas and his sons Luke and James as the makers of the floor.
+The frescoes carry no date, so their date must be deduced from other evidence. An inscription on the wall of bay IV records that on 20 April 1231, in the fifth year of Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>2</sup></a>, the altar of San Magno was moved. The work was done by Master Cosmas, under Bishop Alberto, and the body of the saint was found beneath it. The inscription stands below the Christ among saints painted by this master. Another inscription names Cosmas and his sons Luke and James as the makers of the floor.
 
 The second fixed point is 1255. In that year Pope Alexander IV consecrated the two side altars of the crypt. Toesca thought that the decoration was probably already finished by then. Smith agreed that the frescoes had been completed before the dedication. Most scholars therefore place the paintings between 1231 and 1255.
 
