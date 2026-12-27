@@ -17727,6 +17727,153 @@
       "sha256": "20e756a86e896b2c7d35613d22926551ea285be9386f216a21e050745976ffef"
     },
     {
+      "path": "Images/MaestroTorpe/maestrotorpe-08-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1309917,
+      "sha256": "3491a5425c03e668612d1245327e411235226d0a98fcef4ed071cb1e324457e6"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-10-zoom.jpg",
+      "width": 2048,
+      "height": 1536,
+      "bytes": 556101,
+      "sha256": "76286e863cc75d68126977d717230f134ddf6e932e65efb8c06994d1c0ed3b3f"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-11-zoom.jpg",
+      "width": 2344,
+      "height": 3000,
+      "bytes": 1258135,
+      "sha256": "99e1c2a14a09c3267e4bb680ae9c5e99da281b2bc81ba7dcbce5b576a9a5b2d9"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-12-zoom.jpg",
+      "width": 1703,
+      "height": 3000,
+      "bytes": 1204074,
+      "sha256": "03b33c68f7122d6a3ad159464326ec2e67652ff63ae4f10e523db234dc905734"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-13-zoom.jpg",
+      "width": 2131,
+      "height": 3000,
+      "bytes": 1029974,
+      "sha256": "267397962bc985de93713adffaded62623078ad3788fdc852fb13ceba6c3763d"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-14-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1467751,
+      "sha256": "4894ff046c7a80740935b0e3cc425209f022790aac3d2b90b779fa522a3ca518"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-15-zoom.jpg",
+      "width": 1351,
+      "height": 3000,
+      "bytes": 1017618,
+      "sha256": "18b1d02e6bf3a37b85456843ef414b18a3294e87ea22cb5ac0cd96ab431dde5f"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-16-zoom.jpg",
+      "width": 1324,
+      "height": 2443,
+      "bytes": 830162,
+      "sha256": "27e4d835f0c0c768214156f863eea9cce964ff0fd6205f95319f41c60145ef62"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-17-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1534827,
+      "sha256": "31d6ee5a853f4ac849a10743fee53e56c6579449e912c38bb517cc258fe255b2"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-18-zoom.jpg",
+      "width": 1700,
+      "height": 2552,
+      "bytes": 1552855,
+      "sha256": "e84857d4880317761f4df68136bbbfdc706a261532d9e3487531b75b3dc3e80e"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-19-zoom.jpg",
+      "width": 1982,
+      "height": 3000,
+      "bytes": 1000634,
+      "sha256": "f0569930f4023a6eec6256ebc60bc256ea70342048c6c50088c416b1769794ff"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-20-zoom.jpg",
+      "width": 3000,
+      "height": 2326,
+      "bytes": 1327241,
+      "sha256": "7efdcd03d66b0cc77b8fc93b7d649f6f1cecbebdf2f229fe6ecb0dfbbddf0a0c"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-21-zoom.jpg",
+      "width": 2220,
+      "height": 2284,
+      "bytes": 991972,
+      "sha256": "12eea25dc87fa4aed9419dd3fda1935a3c7ccc1483cf478c12e425fb29ba600c"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-22-zoom.jpg",
+      "width": 2204,
+      "height": 2416,
+      "bytes": 1097163,
+      "sha256": "aef57758f62672fabbcbc3ee754927290ad03244fa86b50904e62393ff166852"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-23-zoom.jpg",
+      "width": 2112,
+      "height": 2376,
+      "bytes": 1113984,
+      "sha256": "a21dcc712d23b879ee4f84dfc38b7ae14575a6948696583c8091dcfc638841f0"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-24-zoom.jpg",
+      "width": 2112,
+      "height": 2382,
+      "bytes": 1151075,
+      "sha256": "e1b97e7774fbdf367457b54d5fe52a9c6b9ea46db24ceb11cdd62e7dd72a12be"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-25-zoom.jpg",
+      "width": 1864,
+      "height": 1980,
+      "bytes": 818959,
+      "sha256": "47ae2f87ef892c2bedf2685de2d026699a2da0bf0268bde5bf0a940a6645c712"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-26-zoom.jpg",
+      "width": 2080,
+      "height": 2136,
+      "bytes": 1008865,
+      "sha256": "b6b76e83d170b07d1d9bed5c2eb5df9432587fd93c00f64cc7b7f454361b5857"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-27-zoom.jpg",
+      "width": 1960,
+      "height": 2232,
+      "bytes": 878734,
+      "sha256": "62cfd8d95c919e78c9f997cb77267be286d4e1561bb1a0398a637ea48ab591ca"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-28-zoom.jpg",
+      "width": 1924,
+      "height": 2248,
+      "bytes": 778290,
+      "sha256": "0918d4f796fcb8f8eeb4258801a1b0cc8cb35d15faf3813564c1cd0fb64bead5"
+    },
+    {
+      "path": "Images/MaestroTorpe/maestrotorpe-29-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1112139,
+      "sha256": "02dc7afbc2dedab559b201d9aa783f859b965830c5c7e4db1c56418bf8348c9b"
+    },
+    {
       "path": "Images/Maius/maius-05-zoom.jpg",
       "width": 1576,
       "height": 2112,

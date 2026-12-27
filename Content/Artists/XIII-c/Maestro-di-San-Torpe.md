@@ -1,322 +1,676 @@
 ---
 layout: entry
 title: "Maestro di San Torpè"
-subtitle: "Leading anonymous Pisan painter at the transition from Duecento to Trecento; possibly identified with Vanni di Bindo"
-dates: "active c. 1290 – c. 1325"
+subtitle: "Anonymous painter of Duccio's following, active in Pisa and its diocese; possibly Vanni di Bindo of Siena"
+dates: "active c. 1290 – c. 1330"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Master of San Torpè (Maestro di San Torpè), a conventional name from the Church of San Torpè in Pisa, where one of his Madonna and Child paintings was preserved and is still venerated"
-      - label: "Name established by"
-        value: "Evelyn Sandberg Vavalà, 1937, who first grouped a coherent body of works under one artistic personality"
+        value: "Maestro di San Torpè (Master of San Torpè), from the church of San Torpè in Pisa"
+      - label: "Name given by"
+        value: "Evelyn Sandberg Vavalà, 1937"
+      - label: "Activity"
+        value: "About 1290 to about 1320 (Courtauld Gallery, Fondazione Zeri); about 1290 to about 1330 (Bay)"
+      - label: "Place"
+        value: "Pisa and its diocese"
+      - label: "Technique"
+        value: "Tempera on panel, fresco"
+      - label: "Number of works"
+        value: "At least twenty-five attributed works (Pisani)"
       - label: "Proposed identity"
-        value: "Possibly Vanni di Bindo, a Sienese painter and sculptor documented in Pisa between 1305 and 1318; proposed by Enzo Carli (1974), Mariagiulia Burresi and Antonino Caleca, among others; still a matter of scholarly debate"
-      - label: "Active"
-        value: "Approximately between 1290 and 1325"
-      - label: "Primary centre"
-        value: "Pisa and the territory of the ancient Diocese of Pisa; an early period in Siena and work at Assisi are hypotheses"
-      - label: "Media"
-        value: "Tempera on wooden panel, often with gold grounds; fresco (Angel, San Michele in Borgo, Pisa)"
-      - label: "Corpus"
-        value: "At least twenty-five attributed works"
+        value: "Vanni di Bindo, called Piastra, a painter from Siena: a hypothesis of Enzo Carli (1974)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "An anonymous painter: his identity was lost, and he is known by a modern conventional name taken from one of his works"
-      - "The identification with Vanni di Bindo is a hypothesis, not an established fact; the documents are suggestive but not conclusive"
-      - "Date and place of birth unknown; a Sienese origin follows only if the identification with Vanni di Bindo is correct"
-      - "Date and cause of death undocumented; if the identification is accepted, probably after 1318 and before 1325"
-      - "Vanni also appears in the documents as 'Vanni da Siena', 'Piastra', 'Vanni called Piastra' and 'Vannes pictor'"
-      - "Nothing is known of siblings, children or place of burial"
-      - "No document shows that he travelled beyond Tuscany or worked in Florence, Rome or Naples"
+      - "The painter is anonymous; no signature is recorded in the sources read"
+      - "The identification with Vanni di Bindo is probable for Pisani and possible for Bay; no document names a surviving panel"
+      - "The name forms in the documents are so different that they may refer to more than one man (Pisani); Lupi kept Vanni and Piastra apart"
+      - "The dates of the works rest on style; the only fixed point is 1317, for the small panel of Saint Louis of Toulouse"
+      - "Which Madonna in San Torpè gave him his name is not clear"
+      - "Caleca (1986) divided the group between two artists"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "c. 1290 – c. 1325"
-        value: "Conventional span of activity; the end date rests on stylistic analysis of the late works"
-      - label: "1290s"
-        value: "Possible participation in the Assisi fresco campaign alongside Cimabue (hypothesis)"
-      - label: "1302"
-        value: "'Vannes de Senis' paid for gilding and executing a Madonna and Child above the main door of Pisa Cathedral; whether he is the later Vanni called Piastra is uncertain"
-      - label: "1305"
-        value: "Contract of 2 January between 'Piastra condam Bindi de Senis' and Friar Enrico, master of the New Hospital of Pisa, for an altarpiece for the altar of San Pietro; Piastra then lived in the Chapel of San Giorgio in Pisa"
-      - label: "1309"
-        value: "The painter Cagnasso rents a workshop together with Vanni called Piastra (Marcheselli 2024, p. 103)"
+      - label: "1302–1318"
+        value: "Documents on Vanni da Siena, Piastra and Vanni called Piastra; they concern the Master only if the hypothesis is right"
+      - label: "24 March 1302"
+        value: "Vanni da Siena is paid for a Madonna above the main door of Pisa Cathedral"
+      - label: "2 January 1305"
+        value: "Piastra, son of the late Bindo of Siena, signs the contract for a panel for the New Hospital"
+      - label: "11 October 1309"
+        value: "Vanni called Piastra shares a rented workshop with the painter Cagnasso"
       - label: "1312"
-        value: "'Piastra dipintore' paid for painting at the wall where baptisms were performed in Pisa Cathedral"
-      - label: "1313"
-        value: "His wife Nese leases land and a house of archiepiscopal property in the Chapel of San Gregorio, Pisa; Tino di Camaino acts as her guarantor"
-      - label: "1315"
-        value: "'Vannes pictor' among the masters painting above the tomb of Emperor Henry VII in Pisa Cathedral, and the most highly paid of them"
+        value: "Piastra is lent money for painting the baptismal wall in the cathedral; the account book was written in 1313"
+      - label: "19 October 1313"
+        value: "Nese, wife of Vanni called Piastra, leases land and a house; Tino is her guarantor"
+      - label: "July and August 1315"
+        value: "Vannes pictor works above the tomb of Henry VII; Ciampi printed July 1314, Pisan style"
       - label: "1318"
-        value: "Last documented reference: Vanni paints two large chairs in Pisa Cathedral"
-      - label: "1937"
-        value: "Evelyn Sandberg Vavalà establishes the conventional name"
-      - label: "1962"
-        value: "Roberto Longhi's reassessment of the Master"
-      - label: "1974"
-        value: "Enzo Carli among the scholars who propose the identification with Vanni di Bindo"
+        value: "Vanni paints two chairs in the cathedral"
+      - label: "After 1317"
+        value: "Small panel of Saint Louis of Toulouse, attributed to the Master by Previtali"
 
   - title: "KEY WORKS"
     list:
-      - "Saint John the Evangelist, 1310–20, tempera on gold ground on wood panel, 53.3 × 38.4 cm, Lindenau-Museum, Altenburg"
-      - "The Blessing Christ, cropped panel, c. 1310, tempera on wood panel, Musée du Petit Palais, Avignon"
-      - "Madonna and Child Enthroned with Saint John the Baptist and Saint Bartholomew the Apostle, 1310–20, tempera and gold on wood panel transferred to canvas, 50 × 39.4 cm, North Carolina Museum of Art, Raleigh"
-      - "The Witness of John the Baptist, 1310–20, tempera on gold ground on panel, 61 × 66.4 cm, Saint Louis Art Museum"
-      - "Madonna and Child, c. 1320, tempera on wood, 60 × 38.3 cm, Uffizi Gallery, Florence"
-      - "Virgin and Child, c. 1325, tempera and gold on wood, 53.7 × 35.9 cm, Seattle Art Museum"
-      - "Polyptych with the Cinquini arms, from San Francesco, Pisa, now divided between the National Museum of San Matteo, Pisa, and the Uffizi Gallery, Florence"
-      - "Polyptych for the high altar of the Camaldolese Abbey at Morrona"
-      - "Angel, fresco, San Michele in Borgo, Pisa"
-      - "Saint Julia altarpiece, Terreni Museum, Livorno; Crucifix from Crespina; Campiglia Madonna; Man of Sorrows in Providence"
+      - "Virgin and Child, fresco, triumphal arch, Pisa Cathedral; last decade of the thirteenth century (Pisani)"
+      - "Angel, fresco, San Michele in Borgo, Pisa; last decade of the thirteenth century (Pisani)"
+      - "Madonna and Child, fragment, 93 × 70 cm, Campiglia Marittima"
+      - "Blessing Christ, disc of a lost cross, 28 × 35 cm, Avignon, Musée du Petit Palais; about 1300 (Bay)"
+      - "Painted cross from Crespina, 188 × 127 cm, Pisa, Museo Nazionale di San Matteo; 1320–1325 (Bay)"
+      - "Madonna and Child, Man of Sorrows, Saints Francis and Dominic, 79.4 × 41 cm, Providence, RISD Museum, 57.300"
+      - "Polyptych with the Cinquini arms: Madonna and Child, Florence, Uffizi, 1890 no. 9920; Saints Paul and John, Pisa, Museo Nazionale di San Matteo"
+      - "Saint Julian, 55.9 × 32.5 cm, London, Courtauld Gallery, P.1966.GP.407; about 1320"
+      - "Madonna and Child, 53.7 × 35.9 cm, Seattle Art Museum, 61.152"
+      - "Madonna and Child with Saints Bartholomew and John the Baptist, 50 × 39.4 cm, Raleigh, North Carolina Museum of Art, GL.60.17.3"
+      - "Madonna and Child with angels, 40 × 27 cm, Berlin, Gemäldegalerie, inv. 1306"
+      - "Saint John the Baptist presents Christ, 58.5 × 63.4 cm, Saint Louis Art Museum, 46:1941"
+      - "Saint Julia and eight scenes from her story, 165 × 105 cm, Livorno, Archconfraternity of Santa Giulia"
+      - "Madonna from a large polyptych, Badia di Morrona; dossal with Saints Lawrence and Bartholomew, oratory of Ripaia"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Identification with Vanni di Bindo: proposed by Enzo Carli (1974), Mariagiulia Burresi, Antonino Caleca and others; it remains debated"
-      - "Work at Assisi beside Cimabue: suggested by some scholars, including Luciano Bellosi; an angel in the left transept of the Upper Basilica tentatively attributed to him"
-      - "Standing: a minor follower of Duccio before Roberto Longhi (1962) made him a protagonist of medieval Pisan painting"
-      - "Seattle Virgin and Child: if its dating to around 1325 is accepted, it is later than the Uffizi Madonna yet more Byzantine; the entry reads this as a response to the commission, not a regression"
+      - "Saint John the Evangelist, Altenburg, Lindenau-Museum, inv. 12, and Madonna from San Francesco, Pisa: Memmo di Filippuccio (Previtali), Maestro di San Torpè with caution (Protesti Faggi, Martelli), Pisan painter (Weppelmann); excluded by Pisani"
+      - "Dossal, Oristano, archbishop's palace: generally Memmo di Filippuccio; Maestro di San Torpè in a note by Zeri"
+      - "Saint Louis of Toulouse, private collection: Sienese school (Bellosi), Maestro di San Torpè (Previtali)"
+      - "Choir book, Pisa, University Library, ms 528: near his early works (Labriola); excluded by Pisani"
+      - "Saint James, fresco, San Pietro a Ischia: indebted to the Master but not by his hand (Pisani)"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Two principal references, Cimabue and Duccio di Buoninsegna; a start in Siena, where he could have known both, appears plausible"
-      - "Early works (the Christ Blessing in Avignon, the Angel in San Michele in Borgo) close to Cimabue's dramatic expressionism, yet with chiaroscuro from a directed light source learned from Giotto"
-      - "From Duccio: the white veil in place of the red Byzantine maphorion, refined colour harmonies and elegant linear rhythms"
-      - "Madonnas of the Byzantine Hodegetria type; the Child grasps the veil, crosses his legs and shows the heel of his bare foot"
-      - "The Virgin's averted gaze, read as foreknowledge of the Passion, set against the Child's animated appeal (Uffizi and Raleigh panels)"
-      - "Flesh modelled over verdaccio, with pale greenish-ivory complexions; fine parallel hatching on the face of the Seattle Virgin, recalling chrysography"
-      - "Halos and borders first decorated by hand, later with punches; the Saint Louis panel uses a punch very similar to those of the young Duccio"
-      - "Later works (the Saint Julia panel, the Crespina Crucifix) of a pronounced Gothic character and structural solidity, aware of Simone Martini and Giotto"
-      - "Sculptural sources: Giovanni Pisano, Tino di Camaino, Lupo di Francesco and the Roman sarcophagi of the Camposanto"
-      - "A progressive humanisation of sacred figures within the gold-ground iconic tradition"
+      - "Duccio and Cimabue are the main points of reference (Pisani)"
+      - "A beginning in Siena is plausible (Longhi, Pisani); Bellosi proposed work with Cimabue at Assisi"
+      - "The light in the angel of San Michele in Borgo already shows knowledge of Giotto (Bellosi)"
+      - "Haloes drawn by hand in the Providence panel, mechanical punches in later works (Pisani)"
+      - "The later works know Simone Martini and Giotto (Pisani, De Marchi)"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Pisa Cathedral: Madonna and Child above the main door (1302), painting at the baptismal wall near Tino di Camaino's font (1312), the tomb of Henry VII with faux draperies bearing imperial insignia, recently rediscovered (1315), two large chairs (1318)"
-      - "New Hospital of Pisa: altarpiece for the altar of San Pietro with Saints Peter, Ambrose, Matthew, Luke and Lawrence (contract of 2 January 1305), to follow the model of an altarpiece above the altar of Santa Chiara of the hospital; Silvia Marcheselli reads this either as a separate altar or as the high altar, whose altarpiece had been commissioned from Cimabue and Giovanni d'Apparecchiato in 1301"
-      - "The Cinquini family, Pisan bankers of the Chinzica quarter: a polyptych for one of their chapels in San Francesco, Pisa, possibly dedicated to the Apostles"
-      - "The Della Gherardesca family: polyptych for the high altar of the Camaldolese Abbey at Morrona"
-      - "The Archconfraternity of Santa Giulia in Livorno, documented from 1339: possibly the patron of the Saint Julia altarpiece"
-      - "Works for sites in the ancient Diocese of Pisa: Campiglia Marittima, Morrona, Latignano, Treggiaia and Casciana Terme"
-      - "A professional bottega in Pisa, shared in 1309 with the painter Cagnasso; Tino di Camaino among his connections"
+      - "The Cinquini, bankers in Pisa: polyptych for a chapel in San Francesco"
+      - "The abbey of Morrona, Camaldolese: polyptych of twenty-eight panels on the high altar, described by Mariti"
+      - "The confraternity of Santa Giulia in Livorno (Pisani) or the monks of Gorgona (Corsi Masi): the panel of Saint Julia"
+      - "The church of San Torpè: altarpiece with Saint Julian"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The most eminent painter in Pisa between the death of Cimabue in 1302 and the arrival of Simone Martini around 1320"
-      - "Duccio's style seems to have reached Pisa mainly through his activity"
-      - "His reputation did not endure like that of Giotto or Duccio, and his identity was lost"
-      - "Raised by Roberto Longhi (1962) to the best representative of Ducciesque culture outside Siena"
-      - "His corpus enlarged by several generations of scholars, from Enzo Carli to Mariagiulia Burresi and Antonino Caleca"
-      - "He influenced later Pisan painters and helped establish a distinctively Pisan style"
-      - "Works now dispersed among the Uffizi, the National Museum of San Matteo, Altenburg, Seattle, Providence, London, Avignon, Raleigh and Saint Louis"
+      - "First seen as a minor follower of Duccio; judged anew by Roberto Longhi in 1962"
+      - "For De Marchi (1998), the best representative of the culture of Duccio outside Siena"
+      - "The cross from Crespina was restored again, and the results were published in 2025"
 
 scholars:
   - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
-  - title: "Burresi, Mariagiulia"
-    url: "/scholars.html#burresi-mariagiulia"
+  - title: "Berenson, Bernard"
+    url: "/scholars.html#berenson-bernard"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
   - title: "Caleca, Antonino"
     url: "/scholars.html#caleca-antonino"
+  - title: "Carletti, Lorenzo"
+    url: "/scholars.html#carletti-lorenzo"
   - title: "Carli, Enzo"
     url: "/scholars.html#carli-enzo"
+  - title: "De Marchi, Andrea"
+    url: "/scholars.html#de-marchi-andrea"
+  - title: "Donati, Pier Paolo"
+    url: "/scholars.html#donati-pier-paolo"
+  - title: "Frinta, Mojmír Svatopluk"
+    url: "/scholars.html#frinta-mojmir-svatopluk"
+  - title: "Gardner, Julian"
+    url: "/scholars.html#gardner-julian"
+  - title: "Garrison, Edward"
+    url: "/scholars.html#garrison-edward"
+  - title: "Labriola, Ada"
+    url: "/scholars.html#labriola-ada"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
   - title: "Marcheselli, Silvia"
     url: "/scholars.html#marcheselli-silvia"
+  - title: "Parenti, Daniela"
+    url: "/scholars.html#parenti-daniela"
+  - title: "Previtali, Giovanni"
+    url: "/scholars.html#previtali-giovanni"
   - title: "Sandberg-Vavalà, Evelyn"
     url: "/scholars.html#sandberg-vavala-evelyn"
+  - title: "Strehlke, Carl Brandon"
+    url: "/scholars.html#strehlke-carl-brandon"
+  - title: "Tartuferi, Angelo"
+    url: "/scholars.html#tartuferi-angelo"
+  - title: "Van Marle, Raimond"
+    url: "/scholars.html#van-marle-raimond"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
 ---
 
-The *Master of San Torpè* represents one of the most significant anonymous painters active in late medieval Tuscany, particularly in Pisa and its surrounding territories during the critical transitional period between the thirteenth and fourteenth centuries. This artist emerged at a crucial moment in Italian art history, when the peninsula was witnessing profound transformations in pictorial language, moving from Byzantine traditions toward the revolutionary innovations introduced by masters such as [Cimabue](/Content/Artists/XIII-c/Cimabue.html), [Duccio di Buoninsegna](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html), and [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). The conventional name by which this painter is known derives from a church in Pisa, the Church of San Torpè, where one of his Madonna and Child paintings was preserved and continues to be venerated today. This nomenclature was established in 1937 by the art historian [Evelyn Sandberg Vavalà](/scholars.html#sandberg-vavala-evelyn), who first identified a coherent group of works that could be attributed to a single artistic personality. The Master's chronological framework places him as active approximately between 1290 and 1325, positioning him as the most eminent painter working in Pisa between the death of Cimabue in 1302 and the arrival of [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html) around 1320. His importance in the Pisan artistic panorama was substantially reconsidered by [Roberto Longhi](/scholars.html#longhi-roberto) in 1962, who elevated the Master's status from that of a minor follower of Duccio to a protagonist of medieval Pisan painting. Many scholars, including [Enzo Carli](/scholars.html#carli-enzo) in 1974 and subsequently [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) and [Antonino Caleca](/scholars.html#caleca-antonino), have proposed identifying this anonymous master with Vanni di Bindo, a Sienese painter and sculptor documented in Pisa between 1302 and 1318. This hypothesis has gained considerable traction in art historical scholarship, though it remains a matter of scholarly debate rather than definitive attribution.
+## Introduction
 
-## Family Background and Origins
+*Maestro di San Torpè* is the name given to an anonymous painter who worked in Pisa and its territory between the end of the thirteenth century and the first decades of the fourteenth. The name was created by [Evelyn Sandberg Vavalà](/scholars.html#sandberg-vavala-evelyn) in 1937, after the church in Pisa where one of his Madonnas can still be seen (Linda Pisani).
 
-The precise date and place of birth of the Master of San Torpè remain unknown, as is typical for many medieval artists whose identities have been lost to history. If the widely accepted identification with *Vanni di Bindo* is correct, then the artist would have originated from Siena, one of the most vibrant artistic centers of late medieval Italy. Documentary evidence places *Vanni di Bindo* in Pisa from 1305. A payment of 1302 to a "Vannes de Senis" for a Madonna and Child at the Cathedral may concern the same painter, but [Silvia Marcheselli](/scholars.html#marcheselli-silvia) notes that this is not certain. The patronymic "di Bindo" indicates that his father's name was Bindo, following the typical Tuscan naming convention of the period. Documentary records also reveal that Vanni was sometimes referred to by the alternative names "Piastra" or variations thereof, possibly indicating a nickname or family designation. In 1305, he is recorded as *Piastra condam Bindi de Senis,* explicitly identifying him as the son of the late Bindo from Siena. By 1313, archival documents mention his wife, Nese, who conducted a lease of land and a house of archiepiscopal property located in the Chapel of San Gregorio in Pisa. The fact that his wife is documented engaging in property transactions suggests that the family had achieved a certain level of financial stability and social standing in Pisan society. The presence of *[Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html)*, the celebrated sculptor, as Nese's guarantor in this transaction indicates that the Master moved within elite artistic circles and had established important professional connections. No specific information exists regarding the Master's siblings, children, or extended family members, though the presence of a wife suggests he maintained a household typical of successful artisans of the period.
+No signature of his is known in the sources read for this page. The dates of his activity rest on style, and scholars give them differently. The Courtauld Gallery and the Fondazione Zeri write about 1290 to about 1320, and Caterina Bay about 1290 to about 1330. Pisani knows only one fixed point: a small panel of Saint Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>1</sup></a>, which must be later than his canonisation in 1317.
 
-## Patrons and Ecclesiastical Commissions
+Pisani counts at least twenty-five works that scholars give to him. About ten are still in the territory of the old diocese of Pisa. The others are in museums and private collections in Europe and the United States. On this page "left" and "right" are those of the viewer.
 
-The Master of San Torpè received commissions from some of the most prestigious ecclesiastical and civic institutions in Pisa, demonstrating his high reputation among the city's elite. In 1302, a painter recorded as "Vannes de Senis" was paid for gilding and executing a Madonna and Child above the main door of Pisa Cathedral, one of the most prominent architectural monuments in medieval Italy. If he is the later Vanni called Piastra, and so the Master, this commission would show that even early in his documented career he was entrusted with works for the city's most important religious building; Marcheselli, however, notes that the identification is not certain. On 2 January 1305, a contract was stipulated between "Piastra condam Bindi de Senis" and Friar Enrico, master of the New Hospital of Pisa, for an altarpiece to be placed at the altar of San Pietro in the Hospital church. The contract specified that this work should include images of Saints Peter, Ambrose, Matthew, Luke, and Lawrence, and should follow the model (*ad modum tabule*) of the altarpiece "above the altar of Santa Chiara of the said hospital". Marcheselli (2024), who edits the contract, reads this phrase in two ways. In the first, the model stood on an altar dedicated to Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>1</sup></a> inside the hospital, which the fourteenth-century inventory does not mention but which could have stood in the church or elsewhere in the building. In the second, the word *ecclesia* is omitted and the phrase means the high altar of the church of Santa Chiara, whose altarpiece had been commissioned in 1301 from Cimabue and [Giovanni d'Apparecchiato](/Content/Artists/XIII-c/Giovanni-di-Apparecchiato.html); whether that panel was ever finished is not known. In either case, at least two altarpieces stood in the church in 1305.
-
-The Cinquini family, prominent Pisan bankers residing in the Chinzica quarter, emerged as among the Master's most important patrons. The family held patronage rights over chapels in the Franciscan church of San Francesco in Pisa, and commissioned from the Master a polyptych that once adorned one of these chapels, possibly originally dedicated to the Apostles. This polyptych, bearing the Cinquini coat of arms with its distinctive vair pattern, is now divided between the National Museum of San Matteo in Pisa and the Uffizi Gallery in Florence. The Cinquini family's patronage placed the Master in direct competition with, and comparison to, Giotto himself, whose signed *Stigmatization of Saint Francis*, now in the Louvre, was made for the same church; the family that commissioned it is not securely identified. Documents from 1312 record payment to "Piastra dipintore" for painting at the wall where baptisms were performed in the Cathedral, referring to the baptismal font sculpted by Tino di Camaino. In 1315, "Vannes pictor" was recorded among several masters painting above the tomb of Emperor Henry VII in the Cathedral, and notably, he was the most highly paid of these artists. This prestigious commission involved painting the tomb with faux draperies decorated with imperial insignia, recently rediscovered beneath sixteenth-century paintings. The Master also received commissions from religious communities beyond Pisa's urban center, including the Della Gherardesca family's Camaldolese<a href="/endnotes.html#fn-camaldolese-order" class="footnote"><sup>2</sup></a> Abbey at Morrona, for which he created an imposing polyptych for the high altar.
-
-## Painting Style and Technical Characteristics
-
-The Master of San Torpè developed a distinctive pictorial language that synthesized multiple artistic traditions while maintaining a coherent personal style. His works are characterized by a tempera technique on wooden panels, often with gold backgrounds typical of late medieval Italian painting. The artist employed both traditional and innovative technical approaches, as evidenced by his evolution from hand-painted decorative elements in earlier works to the use of mechanical punches in later pieces. In his early career, the Master decorated halos and borders entirely by hand, with only occasional use of a stylus for incised designs.
-
-This labor-intensive approach gradually gave way to the adoption of punched decoration, a more efficient method that produced more regular patterns. The Master's painting in the Saint Louis Art Museum demonstrates his later use of punched decoration, employing a punch very similar to those found in works by the young Duccio. His color palette demonstrates sophisticated chromatic choices, with particular attention to the relationship between form and light. The angel in the Church of San Michele in Borgo in Pisa, though influenced by Cimabue, already displays a structured chiaroscuro generated by a light source from the left, indicating the artist's assimilation of Giotto's innovations. The Master's treatment of drapery reveals his debt to both Cimabue and Duccio, with fabric rendered in flowing, volumetric folds that suggest the body beneath.
-
-In the Campiglia Madonna, the unusual description of the fabric behind the Virgin and the gesture of the Christ Child lifting a corner of his Mother's mantle signal the influence of Ducciesque models. The Master's approach to facial types evolved throughout his career, with early works showing the sharp, expressive features typical of Cimabue's art, while later paintings demonstrate the softer, more rounded faces characteristic of Duccio and early Trecento Sienese painting. His Madonna figures consistently follow the Byzantine Hodegetria type, depicting the Virgin as she who indicates the way to salvation. The Christ Child in these compositions often displays symbolic gestures and poses: grasping his mother's veil to foreshadow his burial shroud, crossing his legs to denote his role as judge, and showing the heel of his bare foot as an allusion to crushing the devil.
-
-## Artistic Influences and Cultural Formation
-
-The Master of San Torpè's artistic formation reflects the rich and complex cultural environment of late thirteenth-century Tuscany, where multiple artistic currents intersected. His two principal stylistic references were unquestionably *Cimabue* and *Duccio di Buoninsegna*, the two greatest painters of the preceding generation. The hypothesis that the Master began his career in Siena, where he could have familiarized himself with the art of both these masters, appears plausible given the stylistic evidence. During the 1270s, knowledge of Cimabue's art was already well established in Siena, as revealed by the works of [Guido di Graziano](/Content/Artists/XIII-c/Guido-di-Graziano.html), while the reflection of Duccio's style seems to have been introduced to Pisa primarily through the Master of San Torpè's own activity.
-
-Some scholars, including [Luciano Bellosi](/scholars.html#bellosi-luciano), have suggested that the Master may have participated in the Assisi workshop alongside Cimabue, possibly collaborating on the decoration of the Upper Basilica of San Francesco. An angel painted on the wall at the back of the left transept of the Upper Basilica has been tentatively attributed to the Master, suggesting direct exposure to one of the most important fresco cycles of the period. The Master's early works, such as the Christ Blessing in Avignon, demonstrate a powerful expressionism closely related to Cimabue's dramatic style. The Angel fresco in San Michele in Borgo in Pisa similarly reveals strong ties to Cimabue's facial types and compositional approaches.
-
-However, even in these early works, the Master displays an understanding of Giotto's innovations in creating volumetric forms through directed light sources, suggesting exposure to Giotto's revolutionary approach. The Master's assimilation of Duccio's art is evident in his adoption of certain iconographic innovations, particularly Duccio's substitution of the red Byzantine maphorion with a white veil symbolizing Mary's purity. The refined color harmonies and elegant linear rhythms characteristic of Duccio's Sienese manner permeate the Master's work, particularly in his Madonna panels. As his career progressed, the Master also absorbed influences from the most advanced artistic developments of the early Trecento, including the Gothic style of Simone Martini. His later works, such as the Saint Julia panel in Livorno and the Crucifix from Crespina, demonstrate a pronounced Gothic character and structural solidity that reflects awareness of Simone Martini's language and Giotto's compositional principles. The Master also drew inspiration from sculptural sources, particularly the work of [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html) and Tino di Camaino. His Man of Sorrows in the Providence panel shares anatomical type and dramatic accentuation with Giovanni Pisano's relief now in the Camposanto. The figures standing beneath arches in some of his works may reflect the influence of Roman sarcophagi preserved in the Camposanto and contemporary funerary monuments by Tino di Camaino and Lupo di Francesco.
-
-## Travels and Geographical Activity
-
-The Master of San Torpè's documented movements suggest that while he was primarily based in Pisa, he likely traveled between Tuscany's major artistic centers during his formative years. If the identification with Vanni di Bindo is correct, the artist's origins in Siena would imply an initial period of training and activity in that city before his documented presence in Pisa. The hypothesis of participation in the Assisi fresco campaign would place the Master in Umbria, working alongside Cimabue and other leading masters on one of the period's most ambitious decorative projects. Cimabue's work there is dated to 1277–1280 by Miklós Boskovits and John White, and to 1288–1292 by Bellosi and Marco Ciatti. If the painter paid in 1302 for the Cathedral's main entrance is the same Vanni, the Master was established in Pisa by that date. Documentary records from 1305 specify that "Piastra" lived in Pisa in the Chapel of San Giorgio, indicating he had established a permanent residence and likely a workshop in that quarter of the city. According to Marcheselli (2024, p. 103), in 1309 Vanni called Piastra rented a workshop together with the painter Cagnasso. If Vanni is the Master, this suggests that he kept a professional bottega, though the document does not say who worked there.
-
-The lease of property in the Chapel of San Gregorio by the Master's wife in 1313 suggests the family may have moved to a different quarter of Pisa, or maintained properties in multiple locations. Throughout his career, the Master executed works for sites throughout the territory of the ancient Diocese of Pisa, including Campiglia Marittima, Morrona, Latignano, Treggiaia, and Casciana Terme. These locations, while within Pisa's broader sphere of influence, required travel through the Pisan countryside and engagement with rural ecclesiastical and aristocratic patrons. A Saint Julia altarpiece now in Livorno's Terreni Museum may have been painted for the Archconfraternity of Santa Giulia in that city, documented from 1339, suggesting the Master's activity extended to Pisa's port city. Works now in international collections, including panels in Seattle, Providence, and London, originated in Pisan churches and convents, though they were removed from Italy in subsequent centuries.
-
-There is no documentary evidence that the Master traveled beyond Tuscany or worked in other major Italian centers such as Florence, Rome, or Naples. His entire documented career appears to have unfolded within the Pisan cultural orbit, though this allowed him to engage with the most advanced artistic developments of his time, as Pisa attracted or received works by the peninsula's greatest artists. The concentration of his activity in Pisa and its territory suggests that the Master found sufficient patronage and professional opportunities within this single, albeit highly significant, artistic center.
-
-## Death and Legacy
-
-The exact date and cause of the Master of San Torpè's death remain undocumented, contributing to the continued anonymity that characterizes this artistic personality. If the identification with Vanni di Bindo is accepted, the last documented reference to the artist dates to 1318, when Vanni painted two large chairs in Pisa Cathedral. This document provides a terminus ante quem for the artist's death, suggesting he likely died sometime after 1318 but before 1325, the conventional end date of his activity based on stylistic analysis of his late works. No records survive describing the circumstances of his death, whether from illness, accident, or natural causes related to age.
-
-Similarly, no information exists regarding where the Master was buried or whether any commemorative monuments were erected in his memory. The absence of such documentation is not unusual for artists of this period, whose social status, while elevated above common craftsmen, did not typically warrant the detailed biographical records reserved for nobility or high ecclesiastical figures. The fact that the Master's identity was eventually lost, leading to his designation by the modern conventional name derived from one of his works, indicates that his reputation did not endure in the same manner as contemporaries like Giotto or Duccio. Nevertheless, his artistic legacy proved substantial, influencing subsequent generations of Pisan painters and contributing to the development of early Trecento painting in Tuscany. His synthesis of Cimabue's dramatic expressionism with Duccio's refined elegance helped establish a distinctively Pisan painting style that bridged the thirteenth and fourteenth centuries.
-
-Modern art historical scholarship, beginning with Roberto Longhi's fundamental reassessment in 1962, has elevated the Master's reputation to that of **the best representative of Ducciesque culture outside Siena**. Today, at least twenty-five works are attributed to the Master of San Torpè, forming a coherent corpus that allows scholars to trace his stylistic evolution and artistic significance. His paintings continue to be studied, exhibited, and conserved in major museums including the Uffizi Gallery, the National Museum of San Matteo in Pisa, and institutions in the United States and United Kingdom. Recent scholarly attention has focused on refining the Master's catalog, distinguishing his authentic works from those of followers and establishing a more precise chronology of his development. The question of his identification with Vanni di Bindo remains a subject of ongoing research and debate, with documentary discoveries continuing to shed light on this historical figure.
-
-## Works
-
-### Saint John the Evangelist
+## The name and the Madonna of San Torpè
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-01.jpg" alt="Saint John the Evangelist">
-  <figcaption>Saint John the Evangelist, 1310-20, tempera on gold ground on wood panel, 53,3 x 38,4 cm, Lindenau Museum, Altenburg. Image: <a href="https://commons.wikimedia.org/wiki/File:2_Memmo_di_Filippuccio_or_Master_San_Torpe._San_Giovanni_Evangelista_1310-20s_Lindenau_Museum,_Altenburg.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-08.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-08-zoom.jpg" alt="The nave of a church seen from the entrance: a barrel vault with painted coffers, stone side altars, rows of wooden benches and a high altar with a crucifix at the far end.">
+  <figcaption>The interior of San Torpè, Pisa. The church gave the painter his modern name. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Torp%C3%A9_(Pisa)_05.jpg">Superchilum</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The painting depicts Saint John the Evangelist, identifiable through the customary iconographic attributes that medieval tradition assigns to him: the eagle, his tetramorph symbol, rendered in dark, almost raven-black tones and positioned at the left margin of the composition, and the bound codex that the saint holds in his hands, alluding to his role as author of the Gospel and the Book of Revelation. The representation of the figure as a young and beardless man equally responds to a well-established iconographic convention, by which John is understood to be the youngest of the apostles.
-
-The panel is executed in tempera on a gold leaf ground, a technique that dominated painting on wooden supports in Italy during the thirteenth and fourteenth centuries. The gold ground does not serve a merely ornamental function: it constitutes a theological category before it is an aesthetic one, figuring the uncreated light and divine eternity removed from the coordinates of physical space and time.
-
-From a compositional standpoint, the figure is set in a three-quarter position, with the head slightly turned to the left relative to the viewer. This choice, apparently understated, bears witness to the progressive departure from the hieratic frontality of Byzantine derivation that characterises Italian pictorial production in the preceding decades. The gentle torsion of the neck and the chiaroscuro treatment of the face reveal a sensibility already oriented toward proto-naturalistic concerns, without these having yet achieved their full expression.
-
-The face is young, with soft and regular features: a fair complexion enlivened by rosy flush on the cheeks, a slender nose, and lips pressed together in a composed expression. The golden-chestnut, wavy hair falls neatly on either side of the head, framing a slightly absorbed, distant gaze characteristic of contemplative sanctity in the medieval visual code. The golden nimbus, flat and devoid of pastiglia decoration, is delimited by a fine incised border in the ground.
-
-The figure's costume consists of a dark blue-black tunic, visible at the chest and wrist, surmounted by a vermilion red mantle wrapped in soft folds around the shoulders and torso. Of particular interest is the golden decorative band with a pseudo-Kufic motif adorning the neckline of the tunic: a recurring element in Italian medieval painting of the Tuscan and Pisan areas, it derives from direct contact with Oriental textiles and from the influence of Islamic illumination filtered through Norman Sicily and Mediterranean mercantile trade, and is likewise found in the work of Cimabue and his followers. The folds of the red mantle display a volumetric rendering achieved through chromatic modulation, from the bright red of the illuminated zones to the darker tones of the shadows, in a treatment that remains partially linear yet already attentive to the plasticity of the underlying forms.
-
-In the two upper corners of the panel are quatrefoil medallions containing decorative motifs — most likely figures of prophets or angels, today in a state of partial deterioration — which contribute to the ornamental articulation of the gold ground and recall the compositional structure typical of Pisan polyptychs of the same period.
-
-The Master of San Torpè is an anonymous painter active in Pisa during the early decades of the fourteenth century, conventionally named after a Madonna and Child in the church of San Torpè in the same city, where the Fondazione Zeri catalogue records it. His artistic personality is defined at the intersection of multiple influences: the lesson of Cimabue, transmitted through the Florentine workshop and its resonances in the Pisan milieu; the local tradition of thirteenth-century painting, elaborated within the orbit of Giovanni Pisano; and the suggestions of Gothic illumination from northern Italy and of French derivation. Compared to the more uncompromising Byzantinism of the preceding generation, the Master reveals a heightened attention to the naturalistic rendering of physiognomy and to the softness of drapery, while retaining the compositional framework and gold ground proper to the iconic tradition. The path toward the full affirmation of Giottesque naturalism is not yet complete, but the direction is unequivocally traced: that of the progressive humanisation of the sacred figure, which constitutes the most enduring contribution of Tuscan Trecento painting to the history of Western art.
-
-The Lindenau-Museum in Altenburg, Thuringia, holds one of the most significant collections of Italian painting from the thirteenth and fourteenth centuries to be found outside the Italian peninsula, assembled in the first half of the nineteenth century by Bernhard August von Lindenau (1779–1854). The panels of Pisan and Sienese provenance preserved there constitute a primary reference point for the systematic study of Italian pre-Renaissance painting.
-
-### Madonna and Child
+Which panel gave the painter his name is less clear than it seems. Pisani writes that one of his Madonnas is still in San Torpè. [Raimond van Marle](/scholars.html#van-marle-raimond) reproduced a Madonna in the church in 1925 and called it Ducciesque and better preserved than the one in San Francesco. The photo archive of [Federico Zeri](/scholars.html#zeri-federico) has a card for a Madonna in San Torpè, 77 × 52 cm, under the name of the Master. On the back of the photograph, taken by Brogi, Zeri wrote that this is not the picture that Sandberg Vavalà gave to the painter. The work is not reproduced here; no free reproduction is available.
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-07.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-07-zoom.jpg" alt="Madonna and Child">
-  <figcaption>Madonna and Child, c. 1320, tempera on wood, gold background, 60 x 38.3 cm, Uffizi Gallery, Florence. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_madonna_col_bambino,_1320_ca._(uffizi)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-09.jpg" alt="A young beardless saint with a halo, half length on a gold ground, looking to the left. He wears a red cloak with gold borders and a brooch with a black eagle, and holds a small jewelled cross and a sword with a golden bird on the pommel.">
+  <figcaption><em>Saint Julian</em>, attributed to the Maestro di San Torpè, about 1320. Tempera on panel, 55.9 × 32.5 cm. London, The Courtauld, P.1966.GP.407. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_San_Torp%C3%A8_(active_c.1290-c.1320)_-_Saint_Julian_-_P.1966.GP.407_-_Courtauld_Gallery.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The panel, shaped in a pointed Gothic arch with a cusped summit — a formal solution that had by this date largely supplanted the rectangular format in Tuscan devotional painting — presents the half-length figures of the Virgin and the Christ Child against a burnished gold ground, whose surface, though worn in places, continues to radiate the theological luminosity inherent to the convention. The ogival profile of the support is not a merely decorative choice: it participates actively in the compositional and symbolic structure of the image, directing the eye upward and framing the sacred figures within an architecturally suggestive space that anticipates the Gothic tabernacle form.
+Another painting from the church is now in London. *Saint Julian*, dated about 1320 by the Courtauld Gallery, is a fragment of an altarpiece from San Torpè. According to the museum, it stood to the right of a central Virgin. It came to the gallery in 1966 with the Gambier-Parry bequest.
 
-The Virgin occupies the left and central portion of the composition, her figure enveloping and almost enclosing the Child in a protective embrace that is at once physical and symbolic. She is clothed in the traditional maphorion — a deep blue-black mantle of remarkable chromatic intensity, its border enriched by a decorative band of pseudo-Kufic motifs rendered in gold, a detail that, as noted in relation to the Altenburg Saint John, belongs to the shared visual vocabulary of the Pisan and Tuscan schools of the period, reflecting the influence of Oriental textiles mediated through Mediterranean mercantile contact. Beneath the mantle, a bright rose-pink dress is visible at the chest and along the forearms, its vivid chromatic contrast with the dominant dark blue of the mantle creating a subtle but effective pictorial tension. A pale bluish-white veil, barely discernible beneath the maphorion at the crown of the head, completes the articulation of the Virgin's costume.
+The saint is young and beardless. He looks to the left and wears a red cloak with a gold border over the dress of a nobleman. He holds a small cross with knobs at the ends in one hand and a sword in the other. The brooch carries a black eagle, and the pommel of the sword a golden bird on a dark ground. The sword, the brooch and the cross were covered with silver leaf, which has darkened (Courtauld Gallery).
 
-Her face is one of the most arresting elements of the composition. The physiognomy is elongated and refined, with high cheekbones, a straight and delicate nose, and lips closed in a composed, inward expression. The complexion is pale with faint greenish undertones — a chromatic choice deeply rooted in the Byzantine tradition of modelling flesh through successive layers of verdaccio and lighter pigments — yet the overall effect is one of extraordinary gentleness rather than rigidity. The Virgin's gaze is cast obliquely downward, directed neither toward the Child nor toward the viewer, but turned inward in an attitude of absorbed, melancholic contemplation. This averted gaze, charged with prefigurative sorrow, may be read as an allusion to the future Passion of Christ: the Virgin holds her Son with tenderness, yet her expression already harbours the awareness of his sacrificial destiny. This psychologically complex combination of maternal tenderness and contemplative grief represents one of the most significant advances of early Trecento painting over the more formally detached representations of the preceding Byzantine tradition.
+## Vanni di Bindo: a hypothesis
 
-The Child is seated on the Virgin's left forearm, his upper body bare and his lower limbs draped in an orange-saffron cloth of warm chromatic brilliance. His proportions, while retaining certain conventions of the medieval puer senilis — the child rendered with something of the gravity of an adult — display a nascent attention to genuine childhood physicality: the rounded forms of the torso, the small bare feet, and the curly hair suggest an increasingly naturalistic approach to the representation of the infant figure. His nimbus, rather than the standard flat gold disc, is rendered through a pattern of incised and punched dots against the gold ground, a technical choice that confers a delicate luminous texture to the halo. Most significantly, the Child's gaze is directed upward toward the Virgin's face with an expression of animated, almost supplicating intensity, his body turning slightly toward her in a gesture of emotional appeal. This upward gaze, in direct counterpoint to the Virgin's averted one, establishes between the two figures a powerful diagonal axis of emotional and spiritual dialogue: the Child looks to his mother; the mother, foreknowing, looks away. The tenderness of the contact — the Virgin's hand gently steadying the Child's body — is thus suffused with a quiet pathos that elevates the image beyond purely devotional formality.
+In 1974 [Enzo Carli](/scholars.html#carli-enzo) proposed that the Master was a painter called Vanni di Bindo, who appears in Pisan documents of the early fourteenth century. [Antonino Caleca](/scholars.html#caleca-antonino) returned to the subject in 2009 (cited by Pisani). Pisani finds the identification probable, and Bay writes "perhaps". The Uffizi reports it as the opinion of some scholars.
 
-The handling of drapery merits specific attention. The maphorion of the Virgin, rendered in broad, sweeping masses of deep blue, is modelled through subtle gradations of light and shadow that confer a genuine sense of volume and weight to the fabric without departing entirely from the inherited linear schematism. The folds are few and monumental, falling with a solemn simplicity that speaks to the influence of Giovanni Pisano's sculptural language on the pictorial culture of contemporary Pisa. The orange cloth of the Child, by contrast, is treated with greater freedom and chromatic warmth, its looser, more animated folds contributing to the sense of the infant's physical vitality.
+The documents below speak of Vanni or of Piastra. None of them names a surviving panel. They are given here as Pisani collected them, with the years as she writes them.
 
-In its overall character, the Uffizi Madonna and Child reveals the Master of San Torpè at a mature and particularly refined moment of his career. The work synthesises the formal inheritance of the Byzantine iconic tradition — the gold ground, the typological features of the Virgin, the frontal disposition of the figures — with the more recent contributions of both the Florentine school, in the monumental weight and psychological depth of the forms, and the Sienese school, visible in the chromatic refinement, the emotional delicacy of the relationship between the figures, and a linearity that is more lyrical than hieratic. The influence of Duccio di Buoninsegna's Maestà, completed in Siena in 1311, is perceptible in the general tonal harmony and in the quality of the Virgin's expression, even as the Pisan formal tradition maintains its structural role. The result is a work of considerable compositional balance and emotional depth, in which the tension between devotional convention and incipient naturalism is resolved with a subtlety and restraint that places the Master among the most accomplished anonymous painters of the Italian early Trecento.
+- On 24 March 1302 Vanni da Siena is paid for the gilding and for his work on a Madonna and Child above the main door of the cathedral.
+- On 2 January 1305 "Piastra condam Bindi de Senis", who lives in the chapel of San Giorgio, agrees with Friar Enrico, master of the New Hospital<a href="/endnotes.html#fn-ospedale-santa-chiara-pisa" class="footnote"><sup>2</sup></a>, to paint a panel for the altar of Saint Peter.
+- On 11 October 1309 the painter Cagnasso, son of the late Canto of Florence, rents a workshop together with Vanni called Piastra, painter of the chapel of San Gregorio.
+- In 1312 the painter Piastra owes money that Nello lent him for painting the wall of the cathedral where baptisms were held. Pisani notes that Nello di Bernardo Falconi wrote the account book in 1313.
+- On 19 October 1313 Nese, wife of the painter Vanni called Piastra, leases a piece of land and a house of the archbishop in the chapel of San Gregorio. Her guarantor is Tino, master of stones. Pisani takes him to be the sculptor [Tino di Camaino](/Content/Artists/XIV-c/Tino-di-Camaino.html).
+- On 26 July and 2 August 1315 "Vannes pictor" and other masters paint above the tomb of the emperor Henry VII<a href="/endnotes.html#fn-henry-vii" class="footnote"><sup>3</sup></a> in the cathedral. Pisani connects the payment with feigned curtains bearing the imperial arms, which were found behind the sixteenth-century paintings of the apse.
+- In 1318 Vanni paints two large chairs in the cathedral.
 
-### Virgin and Child
+Two of the years are printed differently in older books. Sebastiano Ciampi published the expenses for the imperial tomb in 1810. He gave the date as July 1314 and marked it as Pisan style. In 1904 Clemente Lupi marked the year 1313 of the account book of the baptismal wall in the same way.
+
+Pisani says that Vanni was the best paid of the masters at the tomb. Ciampi's list for July gives him 3 lire, 19 soldi and 2 denari for eight and a half days. Another painter, Lando, received six denari more, but for eleven days.
+
+### The contract of 1305
+
+The contract asked for figures of Peter, Ambrose, Matthew, Luke and Lawrence. The model was an altarpiece already in the church of the hospital, on the altar of Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>4</sup></a>. Pisani thinks that this was probably the polyptych commissioned from [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and [Nuccolo](/Content/Artists/XIII-c/Giovanni-di-Apparecchiato.html) in 1301.
+
+[Silvia Marcheselli](/scholars.html#marcheselli-silvia) studied the document again in 2024. The panel was to have small columns, a predella and five compartments, with Peter probably in the centre. In her view, the altar of Saint Clare may be a separate altar or the high altar itself. Both altarpieces are lost.
+
+### One man or more?
+
+Pisani admits that the names in the documents are so different that one may doubt whether they belong to one person. In favour of a single painter she points to the years, the trade and the forms that link the names: "Piastra, son of the late Bindo of Siena" and "Vanni called Piastra".
+
+Lupi treated Vanni and Piastra di Bindo as two different painters from Siena. He also warned that there were other painters called Vanni in Pisa. Marcheselli finds it uncertain that Vanni called Piastra is the "Vannes de Senis" of 1302.
+
+The last document in Pisani's list is that of 1318. Bay adds that Vanni was perhaps still alive in 1339. No source read for this page gives a date for his death.
+
+## How the group was formed
+
+Van Marle knew the Pisan Madonnas in 1925, but he did not give them to one hand. Sandberg Vavalà joined the first works under one name in 1937. The painter was then seen as a minor follower of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html).
+
+[Roberto Longhi](/scholars.html#longhi-roberto) changed this judgement in 1962. He thought that the Master was a painter from Siena who had settled in Pisa. He also thought that some of his works could belong to the last years of the thirteenth century. In the same year Mario Bucci published the cross from Crespina. In 1964 [Giovanni Previtali](/scholars.html#previtali-giovanni) published the panel in Providence.
+
+[Andrea De Marchi](/scholars.html#de-marchi-andrea) wrote in 1998 that the painter was the best representative of the culture of Duccio outside Siena (cited by Pisani). In Pisani's view, it was through him that the style of Duccio reached Pisa.
+
+Not everybody sees a single hand. In 1958 Gertrud Coor remarked that Sandberg Vavalà had put together works of two very different styles. In 1986 Caleca divided the group between two artists (cited by Bay).
+
+The painter's training is also discussed. Pisani finds a beginning in Siena plausible, because he could have known the art of both Cimabue and Duccio there. She finds no support for a training in Pisa. [Luciano Bellosi](/scholars.html#bellosi-luciano) proposed in 1998 that he worked with Cimabue in the Upper Church at Assisi. His argument was the likeness between the angel in San Michele in Borgo and an angel in the left transept of that church (cited by Pisani).
+
+## Early works in Pisa and its diocese
+
+Pisani places three works in the last decade of the thirteenth century: the Madonna of the cathedral, the angel of San Michele in Borgo and the Madonna of Campiglia. She sees in them clear links with Cimabue and with the young Duccio.
+
+### The Virgin on the triumphal arch of the cathedral
+
+The fresco of the Virgin and Child is at the top of the triumphal arch in Pisa Cathedral. It was found in 1957 behind a coat of arms of the Medici. Longhi began with this work when he argued for a date in the late thirteenth century.
+
+The payment of 1302 concerns another place, the main door. Marcheselli thinks that a possible link between that commission and the fresco of the arch deserves further study. The work is not reproduced here; no free reproduction is available.
+
+### The angel in San Michele in Borgo
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-03.jpg" alt="Virgin and Child">
-  <figcaption>Virgin and Child, c. 1325, tempera and gold on wood, 53.7 x 35.9 cm, Seattle Art Museum, Seattle. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro-San-Torp%C3%A8_Madonna_Seattle.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-10.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-10-zoom.jpg" alt="A lunette above a door in a rough stone wall. A half-length angel with a gold halo, curled hair and spread wings of white, red and black feathers holds a disc marked with a cross.">
+  <figcaption><em>Angel</em>, attributed to the Maestro di San Torpè, last decade of the thirteenth century (Pisani). Fresco. Pisa, San Michele in Borgo, inner side of the façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Michele_in_Borgo,_interno,_lunetta.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Seattle Virgin and Child represents, within the known corpus of the Master of San Torpè, one of the works in which the Byzantine substratum of the painter's formation asserts itself with particular clarity, even as it is mediated through the more recent formal developments of the Tuscan school. Executed approximately five years after the Uffizi Madonna, the panel reveals a personality that does not evolve in a linear direction toward greater naturalism, but rather negotiates, with considerable sophistication, between inherited iconic convention and the new pictorial sensibility of the early Trecento.
+The angel is painted in a lunette on the inner side of the façade. Its head is turned a little to the left, with a gold halo and curled hair. It wears a red cloak over a white dress with wide bands of gold and pearls, and it holds a disc or globe marked with a cross. The feathers of the wings pass from white to red and black.
 
-The support is rectangular, its upper edge defined by a broad semicircular arch incised and differentiated within the gold ground, which functions as a kind of abbreviated architectural niche or internal mandorla, enveloping the sacred figures in a space that is simultaneously spatial and theological. Unlike the pointed Gothic cusped arch of the Uffizi panel, this rounded arch belongs to a more archaic formal vocabulary, one that maintains closer ties to the Romanesque and Byzantine architectural tradition, and whose choice may reflect either a specific devotional commission or a deliberate reference to an earlier iconic type. The gold ground — applied in leaf and carefully burnished — fills both the interior of the arch and the surrounding field, creating a uniform luminous surface from which the figures emerge with a solemnity characteristic of the devotional panel tradition.
+Mario Bucci gave the fresco to the Master in a lecture (Bellosi, cited by Pisani). The face reminds Pisani of the faces of Cimabue. Bellosi noticed that the light already comes from one side, as in the art of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html).
 
-The Virgin is represented in half-length, her figure set slightly left of centre and occupying the dominant portion of the composition. She is dressed in the traditional maphorion of deep blue-black, its border ornamented with a narrow decorative band of geometric and pseudo-Kufic motifs in gold, consistent with the same decorative convention observed in the Altenburg Saint John and the Uffizi Madonna. On the left shoulder of the mantle, a small gold star is clearly visible — one of the traditional Marian attributes of Byzantine iconography, alluding to the perpetual virginity of Mary. Its presence here is significant: it signals the Master's conscious engagement with the formal and theological vocabulary of the Eastern iconic tradition, retained as a marker of doctrinal identity within an otherwise evolving pictorial language.
+### The Madonna of Campiglia Marittima
 
-The modelling of the Virgin's face is perhaps the most distinctive and technically remarkable element of the entire panel. The complexion is rendered in a pronounced greenish-ivory tone, the result of the Byzantine technique of building flesh through successive applications of verdaccio — a dark grey-green underpainting — subsequently overlaid with lighter flesh tints. More unusually, the surface of the face is animated by fine parallel hatching strokes, visible particularly across the forehead and along the cheekbones, a technique that recalls the chrysography of manuscript illumination and the linear conventions of Byzantine icon painting. The effect is simultaneously abstract and intensely present: the face does not achieve the soft, painterly naturalism of the Uffizi Madonna, but instead asserts a formal rigour and meditative gravity that belong to a different and older register of sacred representation. The features are elongated and sharply defined: a high, smooth forehead, heavy-lidded eyes cast in a melancholic downward gaze, a long straight nose, and lips pressed together in an expression of quiet, inward sorrow. The overall physiognomy is more emphatically Byzantine than that of the Uffizi panel, suggesting either a conscious return to an earlier formal model or, more plausibly, a response to a specific devotional requirement on the part of the patron.
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-11.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-11-zoom.jpg" alt="A damaged panel with large areas of bare wood held by metal clips. The Virgin turns her head towards the Child in red, who touches her cheek and holds a dark bird on a string. Behind them a red cloth with white lozenges.">
+  <figcaption><em>Madonna and Child</em>, fragment, attributed to the Maestro di San Torpè, last decade of the thirteenth century (Pisani). Panel, 93 × 70 cm. Campiglia Marittima, San Lorenzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_maest%C3%A0_frammentaria,_1300-10_ca._02_(2).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Virgin's right hand is raised to the level of her chest and chin, with the index finger extended upward in a restrained but legible gesture of intercession or presentation — directing the devotee's attention toward the Christ Child while simultaneously alluding to her mediating role between the human and the divine. Her left arm and hand support the Child from below, their contact both physically stabilising and tenderly protective.
+This panel is a fragment and has lost much of its paint. The Virgin turns her head to the right, and the Child, in red, stretches a hand to her cheek. In the other hand he holds a dark bird on a white string. A red cloth with a pattern of white lozenges hangs behind her, and the gable of a light-coloured throne can be seen at both sides. The Zeri card gives the size as 93 × 70 cm.
 
-The Christ Child is seated on the Virgin's left forearm, turned slightly toward the observer, his body clothed in an orange-gold tunic and a rose-pink mantle that together create a warm chromatic counterpoint to the dominant cool darkness of the Virgin's maphorion. His costume, more fully clothed than in the Uffizi panel where the torso was left bare, reflects a slightly different iconographic approach, one that grants the Child greater formal dignity while maintaining the legibility of his divine nature through the luminosity of his garments. His face is rounder and more genuinely child-like in its proportions than in the Uffizi version, with softly modelled cheeks and a gaze directed slightly outward and upward, suggesting a nascent awareness of the world beyond the intimate sacred space of the composition. His right hand is drawn toward his chest in a gesture that hovers between a blessing and a moment of self-containment, while his left arm rests along the Virgin's forearm, his small bare feet visible at the lower edge of the composition in a detail of gentle naturalistic specificity.
+Pisani sees a memory of Duccio in the unusual way in which the cloth is painted. The panel has been greatly venerated since 1483, and the reports of pastoral visits mention it from 1576 (Lazzarini, cited by Pisani). It belongs to the parish church of San Lorenzo and is now in the museum of sacred art of the town.
 
-The emotional relationship between the two figures is constructed with greater formal restraint than in the Uffizi panel. There, the diagonal axis of gazes — the Child looking up, the Virgin looking away — generated a charged and psychologically complex pathos. Here, the relationship is more hieratic: the Virgin's melancholic inwardness and the Child's outward orientation create a composition in which the sacred dialogue is less explicitly dramatised, and the devotional address to the viewer is correspondingly more direct. The panel functions, in this sense, closer to the iconic mode in its pure form: it presents rather than narrates, inviting veneration rather than emotional participation.
+## The Blessing Christ in Avignon and the cross from Crespina
 
-In the context of the Master's development, the Seattle panel occupies an interesting position. If its dating to around 1325 is accepted, it postdates the Uffizi Madonna and yet displays, in its facial modelling and overall compositional severity, a more pronounced Byzantine character. This apparent regression may be explained not as a stylistic retreat but as evidence of the heterogeneous nature of early Trecento workshop practice, in which formal solutions were adapted to the specific requirements of individual commissions and patron expectations, rather than following a uniform trajectory of development. The Seattle panel is thus a valuable document of the range of pictorial responses available to a Pisan painter of this generation — capable of the emotional refinement visible in Florence and of the iconic solemnity on display in Seattle — and of the complex, non-linear relationship between tradition and innovation that defines this crucial transitional moment in Italian painting.
+These two works are best looked at together, because the second explains the first.
 
 ### The Blessing Christ
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-04.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-04-zoom.jpg" alt="The Blessing Christ">
-  <figcaption>The Blessing Christ (cropped panel), c. 1310, tempera on wood panel, Musée du Petit Palais, Avignon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_cristo_benedicente,_pisa_1310_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-04.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-04-zoom.jpg" alt="The head and shoulders of Christ in a round field. The head is turned to the left, the eyes are open and the right hand is raised. The corners are flat blue, with dark lozenges in the halo.">
+  <figcaption><em>Blessing Christ</em>, disc of a lost painted cross, attributed to the Maestro di San Torpè, about 1300 (Bay). Panel, 28 × 35 cm. Avignon, Musée du Petit Palais, CAL 22813. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_cristo_benedicente,_pisa_1310_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel preserved in Avignon presents a number of material and art historical complexities that must be addressed from the outset, as they are integral to any serious formal reading of the image. The work is universally described as a cropped panel — that is, a fragment sawn from a larger compositional ensemble, almost certainly a polyptych or multi-register altarpiece of which it constituted either the central field or, more plausibly given its dimensions and the semicircular arch that frames the figure, an upper pinnacle or apex compartment. The evidence for this is unambiguous: the area surrounding the painted arch is occupied by a flat blue-grey field of markedly different character from the gold ground within, almost certainly a later addition applied after the panel was separated from its original structure, intended to regularise the silhouette of the fragment for autonomous presentation. Several zones of loss in the gold ground — visible as dark rectangular lacunae — further attest to the complex material history of the support and to the vicissitudes it has undergone across seven centuries. These conditions of preservation must be held in mind throughout the analysis, as they inevitably affect the legibility of certain passages and the overall visual impact of the composition.
+This panel is not part of an altarpiece. It is the projecting disc of a painted cross that is lost. On the crosses of the thirteenth century a disc of this kind carried the halo of the crucified Christ. Here it carries a second figure of Christ, half length and alive (Bay).
 
-Within the semicircular arch — itself rendered in a deep teal-green that functions as a transitional chromatic zone between the gold ground and the figure — the bust of Christ emerges from a field of burnished gold leaf, worn and abraded in places but still capable of generating the luminous theological effect for which this ground was chosen. The arch, slightly darker in tone than the blue garment of the figure, creates a subtle but effective sense of spatial recession, as though the sacred figure were enthroned within a niche or apse, a formal solution that recalls the architectural framing conventions of mosaic decoration and connects the panel to the monumental tradition of Byzantine apse imagery. Within the halo and across the gold ground, faint incised lines and decorative patterns are visible — the residual geometry of a more elaborate ornamental programme partially obscured by wear and subsequent interventions.
+The head is turned to the left. The eyes are open and look the same way, and the right hand is raised in blessing. On the cross from Crespina the same figure looks towards the mourning Virgin at the end of the arm. The flat blue corners outside the round field look later than the figure.
 
-The figure of Christ is represented in half-length, the head and upper torso filling the available pictorial field with a monumentality that suggests the image was always intended to function at close devotional range. He is clothed in a blue-green tunic of the traditional chiton type, visible at the left shoulder and arm, over which a rose-salmon mantle of considerable chromatic warmth is draped across the right shoulder and falls in animated folds over the left side of the figure. The handling of this mantle is among the most technically distinctive aspects of the panel: the brushwork is comparatively loose and gestural, the folds rendered with broad, confident strokes that describe volume and movement rather than the careful, controlled modulation characteristic of the Uffizi and Seattle panels. This relative freedom in the treatment of drapery may be attributed in part to the condition of the paint layer and to the losses that have altered the original surface, but it also reflects a genuine stylistic tendency — an interest in the expressive potential of rapid, summary brushwork that aligns this work more closely with certain Florentine currents of the period than with the refinement of the Pisan-Sienese tradition.
+Bay describes the Avignon panel as the only surviving disc of its cross and dates it about 1300. She refers to the catalogue by Laclotte and Mognetti.
 
-The face of Christ is the compositional and emotional centre of the entire panel, and it is here that the Master reveals, with particular intensity, his capacity for psychologically charged representation. The physiognomy is that of a mature adult male: short brown-auburn hair falling in wavy strands to the shoulders, a neat beard and moustache carefully delineated, and a broad, high forehead. The flesh tones are warm and golden-olive in character, modelled with a sculptural attention to volume that distinguishes this face from the more linearly constructed visages of the Altenburg Saint John and the Seattle Virgin. The eyes are heavy-lidded and cast downward in a gaze of profound, inward gravity; the brow is slightly furrowed, the overall expression one of sorrow, compassion, or absorbed contemplation rather than the transcendent impassivity of Byzantine iconic Christology. This is a Christ who suffers — or, at the very least, a Christ who feels — and the emotional register of the face places the panel firmly within the stream of humanising devotional imagery that characterises the most progressive Italian painting of the early fourteenth century.
+The Zeri card gives the size as 28 × 35 cm and the inventory number as CAL 22813. It also gives the earlier owners: Carlo Lasinio in Pisa, Moratilla in Paris about 1950–1955 and Salavin in Paris in 1969.
 
-The gesture of the raised right hand — from which the conventional designation of the work as a *Blessing Christ* derives — is rendered with a certain ambiguity that enriches rather than diminishes the image. The hand is lifted to approximately chin level, the fingers neither fully extended in the formal two-finger blessing gesture of Byzantine tradition nor entirely relaxed: they occupy an intermediate position that could equally be read as a gesture of blessing, of speech, or of emotional self-containment. This ambiguity is consistent with the emotional complexity of the face, and it suggests that the Master may have been engaged in a deliberate renegotiation of conventional gesture, inflecting an inherited formal type with a new psychological interiority. The wrist and lower forearm are visible, the hand emerging from beneath the pink mantle with a naturalistic specificity of foreshortening that, modest as it may appear in absolute terms, represents a meaningful departure from the flat, diagrammatic hand gestures of earlier Italian panel painting.
-
-Dated to approximately 1310, the Avignon panel is broadly contemporaneous with the Altenburg Saint John and belongs therefore to the Master's earlier documented production. Yet in its expressive intensity, its volumetric modelling of the face, and its relatively free handling of drapery, it displays characteristics that in certain respects anticipate rather than reflect the more controlled refinement of the later Uffizi and Seattle Madonnas. This apparent inconsistency should not surprise: it is entirely consistent with the heterogeneous, commission-responsive practice of a Pisan bottega of this period, in which the formal register of a given work was calibrated to the nature of the subject, the expectations of the patron, and the intended devotional function of the object. A blessing Christ, addressed frontally to the devotee and charged with the full weight of the Passion's foreknowledge, required a different pictorial language than the tender intimacy of a Madonna and Child — and the Master of San Torpè demonstrates, in this panel, that he possessed the expressive range to meet both demands.
-
-The Musée du Petit Palais in Avignon, whose collections were formed largely through the exceptional concentration of artistic patrimony that accumulated in the city during the Avignon papacy and its aftermath, holds a group of Italian panels of the Dugento and Trecento that constitutes one of the most important resources for the study of pre-Renaissance Italian painting outside of Italy. The presence of this fragment within that collection is a reminder of the complex channels — diplomatic, commercial, religious — through which Pisan and Tuscan works of devotion circulated through medieval Europe, reaching patrons and institutions far beyond the cities in which they were produced.
-
-### Madonna and Child Enthroned with Saint John the Baptist and Saint Bartholomew the Apostle
+### The cross from Crespina
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-05.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-05-zoom.jpg" alt="Madonna and Child Enthroned with Saint John the Baptist and Saint Bartholomew the Apostle">
-  <figcaption>Madonna and Child Enthroned with Saint John the Baptist and Saint Bartholomew the Apostle, 1310-20, tempera and gold foil on wood panel transferred on canvas, 50 × 39,4 cm, North Carolina Museum of Art, Raleigh, NC. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_with_Saint_Bartholomew_and_Saint_John_the_Baptist_by_the_master_of_San_Torp%C3%A9.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-13.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-13-zoom.jpg" alt="A tall painted cross with red borders against a grey wall. A round field with an archangel at the top, a second round field with Christ above the crossing, the Crucified, mourners at the ends of the arms and small scenes beside the body.">
+  <figcaption><em>Painted cross from Crespina</em>, attributed to the Maestro di San Torpè, 1320–1325 (Bay). Egg tempera on poplar, 188 × 127 × 3 cm. Pisa, Museo Nazionale di San Matteo. Photograph uploaded in 2024, before the results of the last restoration were published. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_croce_da_chiesa_di_belvedere_a_crespina,_xiii-xiv_sec._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel in Raleigh constitutes, within the known production of the Master of San Torpè, the most compositionally ambitious work yet considered: it is the only surviving example in his corpus, as presently reconstructed, that integrates the central devotional group of the Madonna and Child within a fully articulated sacred assembly, incorporating flanking saints and attending angels within a unified pictorial field. As such, it offers an exceptionally rich document of the Master's capacity to manage a complex multi-figure composition while maintaining the formal and chromatic coherence that distinguishes his best work, and it invites comparison not only with his own more intimate panels but with the broader tradition of the Pisan and Tuscan sacra conversazione as it was developing in the decades immediately following Cimabue and Duccio.
+The cross was in the oratory of Villa Belvedere at Crespina. It is painted in egg tempera on poplar and measures 188 × 127 × 3 cm. Its background was not gold but silver leaf with a coloured varnish (Bay).
 
-A preliminary observation of material significance must be recorded at the outset. The panel has undergone the complex and technically demanding conservation procedure of transfer from its original wood support onto canvas — an intervention typically necessitated by severe structural instability or irreversible deterioration of the wooden substrate. This operation, whilst preserving the pictorial surface from the consequences of further material failure, inevitably introduces a degree of uncertainty regarding the precise condition of the paint layer, the legibility of certain passages, and the chromatic fidelity of the surviving surface relative to the original appearance of the work. These considerations should inform any detailed technical reading of the image, without, however, detracting from the substantial formal and iconographic evidence that the panel continues to offer.
-
-The composition is organised around a central vertical axis occupied by the enthroned Virgin and the Christ Child, who together dominate the pictorial field through both scale and chromatic weight. Behind them, functioning as a cloth of honour of extraordinary decorative richness, hangs a textile of deep orange-gold ground patterned with a dense and intricate network of Gothic quatrefoils and geometric interlacing in dark blue-black and complementary hues — a magnificently rendered evocation of the precious Eastern fabrics that constituted among the most valued luxury goods circulating through the Mediterranean world of the early Trecento. The cloth fills the upper and lateral portions of the background with an almost architectural solidity, its elaborate pattern rendered with a precision and chromatic intensity that testifies to the Master's familiarity with the decorative vocabulary of contemporary manuscript illumination and with the tradition of representing textile luxury in the devotional panel painting of the Pisan and Sienese schools. Two angels, their bodies partially cropped by the upper margin of the panel, emerge from behind the cloth in the upper corners, their rose-pink wings spread above the sacred scene; their truncated presence suggests that the compositional field has been trimmed at some point in the work's history, or that they were deliberately conceived as partially occluded figures whose incompleteness reinforces the sense of a celestial space extending beyond the boundaries of the visible image.
-
-The Virgin is depicted seated on a throne, of which only the lower portions are implied by the compositional structure, her figure presented in a three-quarter view that allows the full amplitude of her dark blue maphorion to be appreciated. The mantle, of a deep blue of remarkable chromatic depth and evenness, envelops her figure in sweeping, monumental folds whose modelling through subtle tonal gradations demonstrates the same volumetric sensibility observed in the Uffizi panel, here applied to a larger and more spatially complex form. The border of the maphorion is enriched by a jewelled or beaded ornamental band, and a gold star — the traditional attribute of perpetual virginity, already noted in the Seattle panel — is visible on the mantle at chest level, marking the theological significance of the figure within the conventions of Marian iconography. Beneath the mantle, a rose-pink dress of warm, luminous tone is visible at the neckline, its soft chromatic warmth providing a gentle contrast to the dominant cool blue of the outer garment. The Virgin's halo is flat and golden, its surface incised with decorative patterns in a manner consistent with the technical conventions of Pisan gold-ground painting of the period.
-
-The Virgin's face presents, in this panel, what may be the most fully achieved version of the physiognomic type that the Master employs consistently across his works. The features are elongated and refined — high cheekbones, a straight and delicate nose, lips gently closed — and the complexion is rendered in the pale greenish-ivory tones characteristic of the Byzantine-derived modelling technique, here applied with particular sensitivity. The gaze is cast slightly downward and to one side, in the now-familiar attitude of melancholic contemplation that the Master consistently associates with the Virgin's awareness of the Passion. Yet in this panel the emotional register is subtly modified by the dynamic of the Child's gesture: the Virgin's averted, inward gaze is here not simply a meditation on future sorrow but a response — or rather, a deliberate non-response — to the Child's animated appeal, and the tension between his outward movement and her inward stillness generates a psychological complexity that is among the most sophisticated achievements of the entire corpus.
-
-The Christ Child, seated on the Virgin's left arm with his weight resting against her body, is the most animated and dynamically conceived figure in the panel. His upper body is clothed in a white garment of diaphanous quality, and his lower limbs are wrapped in a mauve-lavender cloth that falls in soft, simple folds across his lap and legs. His small bare feet are visible below the hem. Most strikingly, his right arm is raised upward in a vigorous gesture directed toward the Virgin's face — the hand extended and the arm fully articulated in a reaching movement that breaks decisively with the conventional restraint of earlier iconic representations of the Christ Child. His head is thrown back slightly, his gaze directed upward toward the Virgin's face with an expression of intense, almost imploring animation. The halo surrounding his head is rendered, as in the Uffizi panel, through a pattern of punched or incised dots in the gold ground rather than as a solid flat disc, conferring a delicate luminous texture that distinguishes the Child's nimbus from the Virgin's more conventionally rendered one. The contrast between the Child's outward, physical exuberance and the Virgin's composed, inward stillness is here developed to its fullest expressive potential, the diagonal axis of their interaction — his reaching arm, her averted gaze — constituting the emotional spine of the entire composition.
-
-To the left of the central group stands Saint Bartholomew the Apostle, identified by the inscription at the lower left of the panel. He is depicted as a mature, bearded figure, clothed in a teal-green garment of the himation type, his body presented in a slight three-quarter turn toward the central figures in the conventional attitude of devotional attendance. He holds the attribute proper to his iconographic tradition and bears a gilded halo. To the right, Saint John the Baptist is identified by the inscription at the lower right — partially legible as a reference to the Baptist — and is depicted holding a scroll, the surface of which appears to bear written text, a detail consistent with the traditional representation of John as the prophetic voice announcing the Incarnation. Both saints are rendered at a scale subordinate to the central group, their figures flanking the throne in a compositional arrangement that anticipates the fully developed sacra conversazione format of the later Trecento, while remaining faithful to the more archaic convention of the lateral attendant figures inherited from Byzantine deesis imagery.
-
-In the lower corners of the panel, small white ceramic or marble vessels on decorative pedestals are visible — objects that may represent liturgical containers, reliquaries, or elements of the throne's predella structure. Their presence contributes to the overall sense of a carefully constructed sacred space, in which every formal element participates in the definition of an environment at once celestial and, through the specificity of its material references, deeply embedded in the devotional culture of the Italian Trecento.
-
-Considered as a whole, the Raleigh panel represents a significant expansion of the Master's compositional ambition beyond the intimate devotional format of the single-figure panels and the simple Madonna and Child compositions. The integration of multiple figures, the elaborate decorative backdrop, the dynamic gesture of the Child, and the spatial complexity of the overall arrangement all suggest a commission of considerable prestige and an artist fully in command of the formal resources available to Pisan painting in the decade between 1310 and 1320. At the same time, the work remains unmistakably the product of the same artistic personality visible in the Altenburg, Uffizi, Seattle, and Avignon panels: the same physiognomic type for the Virgin, the same melancholic inwardness of expression, the same sensitivity to chromatic modulation, and the same capacity to inflect inherited formal conventions with a psychological depth and emotional specificity that places the Master of San Torpè among the most compelling anonymous painters of the Italian early Trecento.
-
-### The Witness of John the Baptist
+The archangel Michael is at the top. The blessing Christ is in the disc where the beams cross. The Virgin and Saint John mourn at the ends of the arms. Saint John the Baptist stands at the foot with a scroll that begins "Ecce agnus Dei". Bay notes that his presence in this place is rare.
 
 <figure>
-  <img src="/Images/MaestroTorpe/maestrotorpe-06.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-06-zoom.jpg" alt="The Witness of John the Baptist">
-  <figcaption>The Witness of John the Baptist, 1310-20, tempera on gold ground on panel, 61 x 66.4 cm, Saint Louis Art Museum, Saint Louis, MO. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_San_Torp%C3%A8_-_The_Witness_of_John_the_Baptist_-_46-1941_-_Saint_Louis_Art_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/MaestroTorpe/maestrotorpe-14.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-14-zoom.jpg" alt="The crucified Christ with lowered head and transparent loincloth. On the left a dark scene with a seated figure, on the right two scenes in red frames, one above the other.">
+  <figcaption><em>Painted cross from Crespina</em>, detail: the Crucified and the side scenes. The scene on the left was painted in oil in the seventeenth century (Bay). Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_croce_da_chiesa_di_belvedere_a_crespina,_xiii-xiv_sec._02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel in Saint Louis marks a decisive departure from the devotional and iconic mode that characterises the previously considered works of the Master of San Torpè, and confronts the observer with an entirely different order of pictorial challenge: that of narrative painting, with its demands of compositional structure, spatial organisation, figural interaction, and psychological differentiation across a group of multiple protagonists. That the Master proves fully equal to this challenge is among the most significant revelations afforded by the Saint Louis panel, which must be regarded as one of the most compositionally sophisticated and dramatically compelling works attributable to his hand.
+The body of Christ hangs in a long curve, and the head falls on the shoulder at the left. The eyes are almost closed. The loincloth is transparent.
 
-The subject is drawn from the Gospel of John (1:19–34), the episode in which the Baptist, questioned by priests and Levites sent from Jerusalem to establish his identity, denies being the Messiah, Elijah, or the expected prophet, and instead identifies himself as the voice crying in the wilderness — bearing testimony to the one who comes after him. The specific moment visualised appears to be the climactic act of witness, in which John directs the attention of those gathered toward the figure of Christ, the Lamb of God whose presence in the world his entire prophetic mission has prepared. The choice of this episode, rather than the more frequently depicted Baptism or the Preaching in the Wilderness, reflects a theologically precise iconographic programme oriented toward the Johannine Gospel's distinctive emphasis on testimony and revelation as the foundational acts of Christian faith.
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-15.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-15-zoom.jpg" alt="Two scenes framed in red. Above, Christ is tied to a column between two men with raised whips. Below, a group of mourners bends over the body of Christ laid on a pale stone tomb.">
+  <figcaption><em>Painted cross from Crespina</em>, detail: the Flagellation and the Entombment. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_croce_da_chiesa_di_belvedere_a_crespina,_xiii-xiv_sec._03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The gold ground, substantially worn across its surface and marked by the material evidence of age and handling, extends uniformly across the entire background of the composition, its function here adapted from the static theological space of devotional icon painting to the more paradoxical demands of narrative representation: a divine light that illuminates not the timeless eternity of sacred presence but a specific historical event unfolding within it. This tension between the gold ground's iconic character and its narrative function is one of the defining formal features of Italian Trecento panel painting, and the Master of San Torpè navigates it with considerable skill, allowing the burnished surface to register the drama of the scene without either neutralising its theological significance or undermining the spatial coherence of the figures placed before it.
+The two scenes on the right are original. They show the Flagellation and the Entombment. The scene on the left, the Mocking of Christ, was painted in oil in the seventeenth century on a new piece of wood. A few remains of the older paint suggest to Bay that the Arrest was above and the Mocking below. An inscription recorded a restoration of 1662 or 1663.
 
-The compositional structure is organised along a powerful diagonal axis that runs from the lower left — where the group of witnesses and questioners is massed — to the upper right, where the figure of Christ stands elevated on a rocky promontory. This diagonal, one of the most dynamic compositional devices available to a painter working within the conventions of the period, generates a centrifugal energy that draws the eye across the pictorial field in a single, sweeping movement, linking the terrestrial drama of human response on the left with the divine presence disclosed on the right. The rocky terrain in the lower right corner — rendered in warm ochre and grey tones with an angular, schematic solidity that recalls the landscape conventions of contemporary Sienese painting — provides the compositional base for Christ's elevated position, anchoring the scene geographically in the Jordanian wilderness while simultaneously creating a vertical platform that distinguishes the divine figure from the human group through spatial elevation as well as chromatic contrast.
+The oratory was begun in 1774 and consecrated in 1781, so the cross was made for another church. Cecilia Martelli suggested San Michele at Crespina, because of the archangel. Letizia Badalassi suggested the old parish church of San Martino and San Giovanni Battista at Tripalle. Bay finds the second proposal supported by the figure of the Baptist.
 
-The figure of Christ, positioned at the upper right of the composition and presented at a scale slightly smaller than that of the foreground group — a device that implies spatial recession without fully committing to a unified perspectival system — is clothed in a blue-green tunic and a generous red mantle of warm chromatic brilliance, the same combination of garment colours that recurs consistently in representations of Christ across Italian panel painting of the period. His right hand is raised in a gesture that hovers between blessing and address, the fingers slightly extended in an attitude of divine communication; his left hand holds a partially visible object, possibly a scroll or a piece of drapery. His face, bearded and composed, bears the characteristic expression of calm authority that distinguishes the divine Christ from the emotionally agitated human figures in the foreground. Despite his reduced scale and peripheral positioning, the figure commands the composition through the weight of his theological role: all narrative movement, all gestural energy, all emotional tension in the panel ultimately derives from and refers back to his presence.
+The dates proposed for the cross are far apart. They are given here as Bay reports them.
 
-The central and dominant figure of the foreground group is John the Baptist, whose visual characterisation is among the most vivid and iconographically specific in the entire panel. He is depicted with the wild, abundantly flowing dark hair and beard that are his conventional attributes, the uncontrolled profusion of his locks evoking the ascetic existence in the wilderness that tradition assigned to him. His garment — a rose-pink cloth of relatively simple cut — is rendered with a freedom and animation of drapery fold consistent with the energetic physicality of the figure. His right arm is extended in a dramatic, fully articulated gesture of pointing toward the elevated Christ, the extended arm constituting the compositional pivot of the entire scene: it is simultaneously a physical action, a theological declaration, and a narrative instruction, directing both the internal witnesses and the external observer toward the locus of divine revelation. The urgency and conviction of this gesture are reinforced by the entire orientation of John's body, which turns toward the right in a dynamic torsion that contrasts emphatically with the more contained postures of the figures beside him. In his left hand or at his feet, a partially legible scroll is visible in the lower portion of the composition, its surface bearing inscribed text — almost certainly a quotation from the prophetic or testimonial tradition that grounds John's mission in scriptural authority.
+- Longhi (1962): between the end of the thirteenth century and the beginning of the fourteenth.
+- [Pier Paolo Donati](/scholars.html#donati-pier-paolo) (1968) and Caleca (1986): the first decade of the fourteenth century.
+- Bucci (1962) and Carli (1994): the second decade.
+- Martelli (1996): about 1320 or later.
+- De Marchi (1998): after 1320, because of the half-closed eyes with long lashes and the haloes made with a leaf punch.
+- Pisani (2010): towards the end of the first quarter of the century.
+- Bay (2025): between 1320 and 1325, after the polyptych that [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html) painted for Santa Caterina in Pisa in 1320.
 
-The group of figures to John's left is rendered with a psychological differentiation and emotional specificity that reveals the Master at his most observant and expressive. Three figures are clearly distinguishable: at the far left, a younger bearded man in a red garment, his face turned inward toward the group in an attitude of attentive listening; beside him, an older bearded figure in a teal-green garment, his expression one of thoughtful consideration; and most strikingly, at the centre-left of the group, an elderly man whose head is covered with a white cloth or turban — possibly signifying his priestly or scribal status — whose upward gaze and slightly parted lips communicate a response poised between astonishment and sceptical inquiry. The physical contact between this elderly figure and the Baptist — their bodies in close proximity, the old man leaning forward as though pressing his question — creates a moment of dramatic intimacy within the larger narrative, suggesting the specific interrogative exchange described in the Gospel text. The greenish flesh tones characteristic of the Master's modelling technique are particularly visible on these faces, the verdaccio underpainting creating a pallor well suited to the gravity of the theological confrontation being depicted.
+De Marchi gave the scenes and the mourners to the workshop.
 
-The handling of the foreground figures demonstrates a command of overlapping and spatial grouping that goes significantly beyond what the single-figure devotional panels require, and that places the Master in productive dialogue with the narrative ambitions of contemporary Florentine and Sienese painting. The figures are convincingly placed in relation to one another, their bodies occupying space through overlapping and foreshortening rather than through the additive, non-relational arrangement of earlier Byzantine narrative conventions. The emotional dynamic of the group — curiosity, wonder, scepticism, conviction — is communicated not only through facial expression but through posture, gesture, and the spatial relationships between bodies, in a manner that anticipates the more fully developed narrative psychology of the mature Trecento.
+### Other crosses
 
-The Saint Louis panel is almost certainly a fragment of a larger narrative ensemble — either a predella sequence, a multi-register altarpiece, or a polyptych whose other compartments depicted further episodes from the life of John the Baptist or from the Gospels more broadly. Its relatively large dimensions for a panel of this type, combined with the compositional completeness of the depicted scene, suggest that it may have functioned as a self-contained narrative field rather than a small predella compartment, and that the original ensemble to which it belonged was a work of considerable ambition and scale. Whatever its original context, the panel stands today as an indispensable document of the Master of San Torpè's range: a painter who, as the devotional panels already demonstrated, possessed exceptional gifts of formal refinement and emotional sensitivity, and who reveals in the Saint Louis narrative panel an additional capacity for dramatic invention and compositional complexity that firmly establishes his place among the most accomplished anonymous artists of Italian early Trecento painting.
+A cross in the Acton collection in Florence was given to the Master by Zeri in 1962. His note calls it a replica of the one at Crespina. Bay mentions a cross in a private collection that is known only from photographs, and another in the storerooms of the Museo di San Matteo, inv. 5067. The second was repainted in the late fifteenth century, but an older blessing Christ was found in its disc ([Miklós Boskovits](/scholars.html#boskovits-miklos), cited by Bay). These crosses are not reproduced here; no free reproduction is available.
 
-## Conclusion
+## The Providence panel
 
-The six works examined in the foregoing pages, ranging from the intimate devotional panels in Altenburg, Florence, and Seattle to the narrative complexity of Saint Louis, the fragmentary intensity of Avignon, and the multi-figure ambition of Raleigh, together constitute a corpus of remarkable coherence and expressive range. Considered individually, each work reveals a painter of exceptional technical accomplishment and psychological sensitivity; considered as a group, they disclose an artistic personality of genuine distinctiveness, one capable of sustaining a consistent formal vision — the elongated physiognomy of the Virgin, the melancholic inwardness of gaze, the sophisticated chromatic modulation of drapery, the theological weight of the gold ground — across a variety of subjects, formats, and devotional registers. The Master of San Torpè is not a painter who repeats a single formula: he adapts, calibrates, and reinvents his pictorial language in response to the demands of each commission, moving with equal authority between the iconic stillness of the devotional panel and the narrative urgency of the Baptist's witness, between the tender intimacy of the Madonna and Child and the dramatic gravity of the Blessing Christ. This range, rarely acknowledged in earlier scholarship, is among the most compelling arguments for a reassessment of his significance within the history of Italian Trecento painting.
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-16.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-16-zoom.jpg" alt="A gabled panel divided by red borders. At the top the dead Christ stands in the tomb with crossed arms. In the middle the Virgin in dark blue holds the Child in red. Below, Francis and Dominic stand under two arches.">
+  <figcaption><em>Madonna and Child with Christ as Man of Sorrows, and with Saint Francis and Saint Dominic</em>, Maestro di San Torpè, 1310–1315 (Pisani). Egg tempera and gold on panel, 79.4 × 41 × 5.7 cm. Providence, RISD Museum, 57.300. Image: <a href="https://risdmuseum.org/art-design/collection/madonna-and-child-christ-man-sorrows-and-saint-francis-and-saint-dominic">RISD Museum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
 
-His historical position is one of productive and irreducible complexity. Active in Pisa during the critical decades between the death of Cimabue in 1302 and the arrival of Simone Martini around 1320, the Master occupied a moment of exceptional artistic ferment, when the inherited conventions of Byzantine iconic painting were being simultaneously contested and transformed by the revolutionary contributions of Duccio, Giotto, and Giovanni Pisano. His response to this moment was neither simple adherence to tradition nor wholesale embrace of innovation, but rather a nuanced negotiation between the two — retaining the gold ground, the Hodegetria type, and the verdaccio modelling of Byzantine derivation, while infusing them with a new psychological depth, a new attention to the plasticity of forms, and a new emotional specificity that belong unmistakably to the nascent sensibility of the Trecento. It is precisely this capacity to hold tradition and innovation in productive tension, rather than resolving that tension prematurely in either direction, that gives the Master's work its particular character and its particular historical value: he documents, with exceptional lucidity, the process by which Italian painting remade itself at the turn of the fourteenth century.
+This small gabled panel has three levels. Christ is shown at the top as the Man of Sorrows, standing in the tomb with his arms crossed. The Virgin and Child are in the middle. Saint Francis and Saint Dominic stand under two arches at the bottom. A red border divides the parts.
 
-The question of the Master's identity — his possible identification with Vanni di Bindo, a Sienese painter and sculptor documented in Pisa between 1305 and 1318 — remains, as the foregoing biographical discussion has made clear, a matter of scholarly hypothesis rather than established fact. The documentary evidence is suggestive but not conclusive, and the attribution continues to be debated in current art historical literature. What is certain is that the conventional name by which this painter is known, established by Evelyn Sandberg Vavalà in 1937 and substantially amplified by Roberto Longhi's fundamental reassessment of 1962, has provided a stable critical framework within which a growing body of scholarly attention has been productively organised. The progressive expansion of the attributed corpus — now comprising at least twenty-five works — and the increasingly refined understanding of the Master's chronological development and workshop practice represent the cumulative achievement of several generations of scholars, from Enzo Carli to Mariagiulia Burresi and Antonino Caleca, whose contributions have elevated this anonymous painter from the margins of Italian art history to the centre of any serious account of early Trecento painting in Tuscany.
+The faces and hands look green because harsh cleaning has left the green underpaint visible (Pisani). The panel was also given a new frame and a support on the back.
 
-That the works of the Master of San Torpè are today preserved in institutions as geographically dispersed as the Uffizi Gallery and the Lindenau-Museum in Altenburg, the Seattle Art Museum and the Musée du Petit Palais in Avignon, the North Carolina Museum of Art and the Saint Louis Art Museum, is itself a testimony to the esteem in which they have been held across five centuries of collecting and conservation. Separated from the churches and institutions for which they were made, these panels now speak to audiences far removed from the devotional culture of medieval Pisa — yet they continue to communicate, with undiminished force, the formal intelligence and emotional depth that the Master brought to each commission. The study of his work is not complete: new attributions will be proposed, existing ones reconsidered, and the documentary record may yet yield evidence that resolves the question of his identity. What the surviving panels already demonstrate, with compelling eloquence, is that behind the conventional name and the historical anonymity there stands a painter of the first order — one whose place in the narrative of Italian art deserves, and increasingly commands, serious and sustained critical attention.
+Pisani dates the panel between 1310 and 1315 in her summary, and towards 1310 in her text. When it belonged to Philip Lehman, in 1928, it was called the work of a Pisan follower of Duccio, about 1320. Most of the ornament in the haloes and borders is still drawn by hand. The Virgin wears a white veil instead of the red hood of the Byzantine tradition, a change that Bellosi traced to Duccio (cited by Pisani).
+
+Pisani compares the panel with a *Madonna and Child with Saints* by the Master in a private collection, which looks more modern and more Gothic. There too the saints stand on a band of three colours instead of a floor. In 1998 De Marchi connected a composition by the Master in a private collection with a small triptych by [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) (cited by Pisani).
+
+It was unusual at that time to put the founders of the two rival orders in one picture. For the figures under arches Pisani looks to sculpture that could be seen in Pisa: Roman sarcophagi in the Camposanto, the tomb of Henry VII and the Della Gherardesca tomb by Lupo di Francesco. She compares the suffering Christ with a relief by [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html) from the cathedral pulpit. The gable with a lower row of figures reminds her of the *Stigmatisation* by Giotto, then in San Francesco in Pisa.
+
+The panel belonged to the French painter Jean Charles Cazin and was sold by his widow. Philip Lehman bought it shortly before 1928. About thirty years later it was given to the museum in Providence. Coor recognised the hand of the Master in a letter of 12 February 1958. She thought that it might have been the centre of a triptych.
+
+## The Cinquini polyptych
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-07.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-07-zoom.jpg" alt="The Virgin in a dark mantle, half length on a gold ground in a pointed panel, holds the Child on her arm. The Child wears a transparent shirt, grasps her veil and crosses his legs.">
+  <figcaption><em>Madonna and Child</em>, attributed to the Maestro di San Torpè, about 1320 (Uffizi). Panel, 60 × 38.3 cm. Florence, Gallerie degli Uffizi, 1890 no. 9920. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_madonna_col_bambino,_1320_ca._(uffizi)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin holds the Child on her left arm and points to him with her right hand. The Child wears a transparent shirt with long sleeves and a mantle. He grasps the end of his mother's veil, and his legs are crossed so that the sole of one foot is seen. The haloes and the border are worked with punches, and small dark and red pieces and empty holes can be seen in them.
+
+[Daniela Parenti](/scholars.html#parenti-daniela) explains the gestures for the Uffizi. The Virgin follows the Byzantine type of the Hodegetria, who shows the way. The veil points to the shroud. The crossed legs belong to a judge, and the bare heel recalls the words of Genesis about the serpent.
+
+An inscription on the back says that the panel was blessed on 26 May 1843 and shown in the Conservatorio di San Pietro at Volterra. It was later in the collection of P. J. Gentner in Florence (Zeri). The painting came to the Uffizi in 1989 with works recovered after 1945 by Rodolfo Siviero (Parenti).
+
+Two panels in the Museo di San Matteo in Pisa, inv. 1670 and 1672, may come from the same altarpiece. They show Saint Paul, 71 × 32 cm, and Saint John the Evangelist, 70 × 35 cm. The Zeri card names Moses and Isaiah as the figures above them. Longhi joined them with the Uffizi Madonna in 1962. Zeri noted instead that the centre was perhaps a Madonna in San Torpè. The two panels are not reproduced here; no free reproduction is available.
+
+The altarpiece carries the arms of the Cinquini, the same arms as on Giotto's *Stigmatisation*. [Julian Gardner](/scholars.html#gardner-julian) read these arms in 1982 as those of the Ughi of Florence. [Carl Strehlke](/scholars.html#strehlke-carl-brandon) recognised them in 1999 as those of the Cinquini, bankers in Pisa. The same shield is carved on two chapels to the left of the high altar in San Francesco. Donal Cooper suggested that one of these was first dedicated to the Apostles (cited by Pisani).
+
+The friar Zaccaria Boverio wrote in the seventeenth century that images of Francis and other friars in Pisa, some of them with the Cinquini, bore the dates 1298, 1320, 1324 and 1400. Pisani warns that he is often inaccurate, but she finds 1320 or 1324 suitable for this altarpiece. Paolo Di Simone dated the two saints to 1310 (cited by Pisani). The Uffizi dates its panel about 1320.
+
+## Other Madonnas
+
+### The Madonna in Seattle
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-17.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-17-zoom.jpg" alt="The Virgin in a dark blue mantle with gold stars holds the Child, who wears orange and violet and lifts the edge of her veil at the neck. Gold ground with an arch, in a gilded frame with small columns.">
+  <figcaption><em>Madonna and Child</em>, attributed to the Maestro di San Torpè, about 1325 (Fondazione Zeri). Panel, 53.7 × 35.9 cm. Seattle Art Museum, 61.152, in its frame. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_de_San_Torp%C3%A8_Seattle.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin wears a dark blue mantle with a gold star on the head and another on the shoulder at the left. Both her hands are low: one is near the knee of the Child and the other supports him from below. The small hand near her neck belongs to the Child, who lifts the edge of her veil. Pisani describes the gesture as the lifting of a corner of the mantle and connects it with models by Duccio.
+
+The Zeri card dates the panel about 1325 and gives the size as 53.7 × 35.9 cm and the inventory number as 61.152. The panel belonged to Grassi in Rome, then to Contini Bonacossi, and from 1935 to 1961 to the Kress collection.
+
+### The Madonna in Raleigh
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-05.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-05-zoom.jpg" alt="The Virgin sits on a throne with the Child, who reaches for her cheek. At the left a bearded saint with a book, at the right John the Baptist with a scroll. Two angels hold up a cloth from the upper corners.">
+  <figcaption><em>Madonna and Child Enthroned with Saint Bartholomew and Saint John the Baptist</em>, attributed to the Maestro di San Torpè, about 1320 (Fondazione Zeri). Transferred from panel to canvas, 50 × 39.4 cm. Raleigh, North Carolina Museum of Art, GL.60.17.3. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_with_Saint_Bartholomew_and_Saint_John_the_Baptist_by_the_master_of_San_Torp%C3%A9.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The Virgin sits on a throne between two saints. Bartholomew, on the left, holds a book. John the Baptist, on the right, wears a hair shirt under a red mantle and holds a scroll. Two angels at the top hold up the cloth behind the throne. Only the upper part of the angels can be seen. The Child wears a transparent shirt and a violet cloth, and he stretches a hand towards his mother's cheek.
+
+The painting has been transferred from wood to canvas. The Zeri card dates it about 1320 and records its history: the Melzi d'Eril collection in Milan, Contini Bonacossi, the Kress collection from 1934 and the National Gallery in Washington from 1939 to 1957.
+
+### The Madonna in Berlin
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-18.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-18-zoom.jpg" alt="The Virgin in a dark mantle with two gold stars bends over the Child in red, who lowers his face against hers. Two angels hold a red cloth with interlaced pattern. Small pieces of pale tissue are stuck to the surface.">
+  <figcaption><em>Madonna and Child with Two Angels</em>, Maestro di San Torpè. Poplar, 40 × 27 cm. Berlin, Gemäldegalerie, inv. 1306. Image: <a href="https://commons.wikimedia.org/wiki/File:Meister_von_San_Torp%C3%A8_-_The_Virgin_and_Child_-_1306_-_Gem%C3%A4ldegalerie.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The Virgin bends her head over the Child, who turns his face down against hers. She wears a dark blue mantle with two gold stars, a round brooch and a red edge around the face. Two angels at the top hold a red cloth with a black interlaced pattern. In the photograph several small pieces of pale tissue are stuck to the surface.
+
+The Gemäldegalerie lists the panel as Maestro di San Torpè, school of Cimabue. The number 1306 is the inventory number and not a date; the museum gives no date in its online record. The panel was bought in 1821 with the collection of Edward Solly.
+
+[Edward Garrison](/scholars.html#garrison-edward) placed a Madonna formerly in the Berlin museum near the [Maestro di Varlungo](/Content/Artists/XIII-c/Maestro-di-Varlungo.html). [Angelo Tartuferi](/scholars.html#tartuferi-angelo) gave that picture to the Maestro di San Torpè in 1990. The sources read here do not say whether it is this panel.
+
+### The Maestà in the Museo di San Matteo
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-12.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-12-zoom.jpg" alt="A tall gabled panel. The Virgin in a dark blue mantle sits on an inlaid throne with the Child in pink, who reaches to her breast. A red patterned cloth, two angels above and two small standing saints at the sides.">
+  <figcaption><em>Virgin and Child Enthroned with Angels and Two Saints</em>, attributed to the Maestro di San Torpè. Panel. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8,_maest%C3%A0,_1300-10_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin sits on a throne decorated with coloured inlay. She wears a dark blue mantle and a white veil. The Child, dressed in pink, reaches towards her breast. Behind them hangs a red cloth with a pattern, and two angels appear at the foot of the gable. Two small saints stand on the sides of the throne. An inscription names the bearded one on the left as Nicholas. The young one on the right is a Saint John, probably the Evangelist.
+
+De Marchi compared the leaf punch on the cross from Crespina with that on a Madonna enthroned in the same museum, inv. 1671 (cited by Bay). It is not certain that this is the panel in the photograph.
+
+The museum also has a Madonna that came from the parish church of Latignano. The monks of the Certosa di Calci had given it to the church in 1633. The Certosa was built from 1366, about forty years after the painting, so the panel must have had an earlier owner (Pisani, after Ferretti).
+
+### The Madonna in Dijon
+
+The Musée Magnin in Dijon has a Madonna and Child, 70 × 45 cm, inv. 1938 480. Longhi gave it to the Master in 1962; before that it was attributed to [Segna di Bonaventura](/Content/Artists/XIV-c/Segna-di-Bonaventura.html) (Zeri). The work is not reproduced here; no free reproduction is available.
+
+## The Baptist in Saint Louis
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-06.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-06-zoom.jpg" alt="John the Baptist, at the right, points over the heads of three listening men to Christ, who stands on a rock, blesses and holds a small rolled scroll. The open scroll of the Baptist begins with ECCE.">
+  <figcaption><em>Saint John the Baptist Presents Christ</em>, attributed to the Maestro di San Torpè. Panel, cut at the bottom, 58.5 × 63.4 cm. Saint Louis Art Museum, 46:1941. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_San_Torp%C3%A8_-_The_Witness_of_John_the_Baptist_-_46-1941_-_Saint_Louis_Art_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+John the Baptist stands on the right and points to Christ. A scroll in his left hand begins with the word ECCE. Three men listen to him: a young one without a beard, an old one with a white beard and one with a white cloth on his head. Christ stands on a rock behind them, blesses with one hand and holds a small rolled scroll in the other.
+
+The panel is not complete. About 30 cm are missing at the bottom, as much as is needed to finish the text on the scroll. Everett Fahy thought that it came from a dossal with the Baptist standing in the centre and at least two scenes on each side (cited by Pisani).
+
+Pisani counts it among the later works, because the ornament is made with punches. One of them is of the same type as a punch in the *Rucellai Madonna* by Duccio, listed by [Mojmír Frinta](/scholars.html#frinta-mojmir-svatopluk). She could not compare the sizes and treats the likeness only as a sign of taste.
+
+## Saint Julia in Livorno
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-19.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-19-zoom.jpg" alt="A gabled panel in a modern wooden frame. A tall crowned saint in a blue-green dress and pink mantle holds a palm. Four small scenes in red frames stand on each side, and two angels fly beside her head.">
+  <figcaption><em>Saint Julia and Eight Scenes from Her Story</em>, attributed to the Maestro di San Torpè. Panel, 165 × 105 cm. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The panel shows Saint Julia with eight scenes from her story. It belongs to the Archconfraternity of Santa Giulia in Livorno and is kept in its museum. The Zeri card gives the size as 165 × 105 cm.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-20.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-20-zoom.jpg" alt="The upper half of the panel. The saint, with a jewelled crown and reddish hair falling to the neck, holds a palm. Two small angels with joined hands fly towards her above the letters of her name.">
+  <figcaption><em>Saint Julia</em>, detail: the saint between two angels. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._02,_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The saint stands and looks straight ahead. She wears a crown set with stones, a blue-green dress and a pink mantle with a yellow lining, and she holds a palm. Two small angels fly towards her with joined hands. The inscription reads "S(AN)C(T)A GIULIA".
+
+### The scenes
+
+The story begins at the top left, goes down the left side and continues at the top right. The left edge of the panel is damaged, and parts of the lower scenes are lost.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-21.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-21-zoom.jpg" alt="A dark ship with a large white sail. A man in pink sits at the stern and speaks to a young woman in red. Fish in green water below.">
+  <figcaption><em>Saint Julia</em>, first scene: Julia on the ship. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._04_imbarco_col_padrone_eusebio_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the first scene Julia, dressed in red, is in a ship under sail. A man in pink sits at the stern and speaks to her. Fish swim in the green water.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-22.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-22-zoom.jpg" alt="A dark ship with a white sail. A man in pink points from the stern. Below him sit a figure in a black habit, a woman in red, a figure in blue and a sailor with a red cap.">
+  <figcaption><em>Saint Julia</em>, second scene: Julia and a monk on the ship. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._05_giulia_vessata_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the second scene there are more people on the ship. A figure in the black habit of a monk is close to Julia. A sailor with a red cap sits at the bow.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-23.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-23-zoom.jpg" alt="Most of the scene is lost and shows dark wood. At the right the stern of a ship remains, with a man in pink standing above two seated figures in blue and red.">
+  <figcaption><em>Saint Julia</em>, third scene, partly lost. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._06_giulia_ceduta_ai_pagani.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Only the stern of the ship remains in the third scene. The man in pink stands above two seated figures, and a piece of red cloth is seen at the edge of the loss.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-24.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-24-zoom.jpg" alt="Julia in a long red dress stands with crossed hands in front of a pink building with a shell-shaped niche. Two men press close to her at the right. A man in pink at the left has lost his head.">
+  <figcaption><em>Saint Julia</em>, fourth scene, partly lost: Julia before a building with a niche. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._07_percosse_per_far_ripudiare_cristianesimo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the fourth scene Julia stands with crossed hands in front of a building with a niche. Two men are close behind her, and one of them raises his arm. The head of a third man, on the left, is lost.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-25.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-25-zoom.jpg" alt="Julia in red lies face down while two men pull her long hair. Two other men stand by, and a man seated on a high chair at the right points at her. Grey buildings behind.">
+  <figcaption><em>Saint Julia</em>, fifth scene: Julia is pulled by the hair. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._08_capelli_strappati_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The fifth scene is at the top right. Julia lies on the ground, and two men pull her by the hair. A man seated on a high chair gives the order.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-26.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-26-zoom.jpg" alt="Julia in a long red dress is tied with ropes to a dark cross. A white dove flies towards two angels in the upper left corner. Groups of men stand at both sides, one of them pointing up.">
+  <figcaption><em>Saint Julia</em>, sixth scene: the crucifixion of Julia. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._09_crocifissione.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the sixth scene Julia is tied to a cross in her red dress. A white dove flies up from her towards two angels, who stretch out their hands. Men stand on both sides.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-27.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-27-zoom.jpg" alt="A ship with a white sail carries four figures in black. At the left a tall red rock rises from the sea with a small church on its top.">
+  <figcaption><em>Saint Julia</em>, seventh scene: a ship with four figures in black habits. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._10_reliquie_trasportate_in_corsica_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the seventh scene four figures in black habits sail past a tall red rock with a church on it.
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-28.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-28-zoom.jpg" alt="Six monks in black lay the body of the saint, dressed in red, in a pale green tomb. The tomb stands on a grey rock in the sea beside a church with a pink roof.">
+  <figcaption><em>Saint Julia</em>, eighth scene: the burial. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._11_corpo_portato_sulla_terraferma_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The last scene is the burial. Monks lay the body, dressed in red, in a pale green tomb on a rock in the sea, next to a church.
+
+According to the legend, Benedictine monks took care of the body and buried it on the island of Gorgona. Corsi Masi observed that on this panel the monks are present from the beginning of the story, which is unusual (cited by Pisani).
+
+### Date and patron
+
+Pisani writes in one place that the panel belongs to the end of the first quarter of the fourteenth century, and in another that a date in the 1330s has been argued. The Zeri archive lists it as the work of an anonymous Pisan painter, 1295–1305, with the Master as another attribution and 1320–1330 as another date.
+
+The patron is not known. The confraternity is recorded in documents of 1339 and may be older. Pisani thinks that the panel may have been painted for it. The first record of the painting there is of 1603, when it was already considered miraculous.
+
+Corsi Masi proposed instead that the monks of Gorgona, who had moved to San Vito in Pisa, had a part in the commission. The panel would then have come to Livorno later. Pisani finds the argument logical, but she thinks that the monks could be honoured without having ordered the painting.
+
+## Other works in the diocese
+
+### The altarpiece of Morrona
+
+The abbey of Morrona, near Terricciola, was founded by the Della Gherardesca family and belonged to the Camaldolese order<a href="/endnotes.html#fn-camaldolese-order" class="footnote"><sup>5</sup></a>. The *Odeporico* of Mariti describes a polyptych of twenty-eight panels on its high altar. Martelli found this description and suggested that the altarpiece may have looked like the one that [Ugolino di Nerio](/Content/Artists/XIV-c/Ugolino-di-Nerio.html) painted for Santa Croce in Florence (cited by Pisani).
+
+Pisani mentions only the Madonna as still being in the abbey, and she dates it to the end of the first quarter of the fourteenth century. The card in the Zeri archive also names angels.
+
+### The dossal of Ripaia
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-29.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-29-zoom.jpg" alt="A stone altar with columns between yellow walls. In the centre, on red cloth, hangs a wide painting with a saint at each side of the Virgin, much of her hidden by a hanging lamp and the reflections of windows. A crucifix, candles and flowers below.">
+  <figcaption>The altar of the oratory of Ripaia, with the <em>Virgin and Child between Saint Lawrence and Saint Bartholomew</em>, attributed to the Maestro di San Torpè. Photo: <a href="https://commons.wikimedia.org/wiki/File:Interno_dell'Oratorio_della_Madonna_di_Ripaia,_Treggiaia.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The dossal shows the Virgin and Child between Saint Lawrence and Saint Bartholomew. It has been on the altar of the oratory of Ripaia since 1634. [Lorenzo Carletti](/scholars.html#carletti-lorenzo) suggested that it came from the nearby parish church of Treggiaia, which is dedicated to the same two saints (cited by Pisani). In the photograph a lamp and the reflections of the windows hide much of the Virgin and Child. The corners above the gable, with two angels and a crown, look like a later addition.
+
+### Casciana Terme, Pisa and Volterra
+
+The Zeri archive has three more works in the area under the name of the Master, all dated between 1300 and 1335.
+
+- Madonna and Child with angels, in Santa Maria Assunta at Casciana Terme, shown in the restoration exhibition of 1972.
+- Madonna and Child, in the archiepiscopal seminary in Pisa. Van Marle mentions a Madonna in the seminary that he also connects with Duccio.
+- A holy bishop, Saint Hugh and prophets, two panels, in the Pinacoteca of Volterra.
+
+The Madonna of Morrona and these three works are not reproduced here; no free reproduction is available.
+
+At San Pietro a Ischia, near Pisa, there is a fresco of Saint James. Pisani writes that it owes much to the Master but is not by his hand.
+
+## Works known from the art market
+
+The works in this list are known here only from the cards of the Zeri archive. Most of the attributions are Zeri's own or those of sale catalogues, and the present owners are not known.
+
+- Saint John the Evangelist, 54.6 × 36.8 cm, 1320–1325, once at Locko Park; sold in London in 1995 and in a private collection in Milan in 1997.
+- Crucifixion, 44.5 × 19 cm, once in the Harris collection in London, later with Salamon in Milan; given to the Master by Bellosi in 1974 and earlier by [Bernard Berenson](/scholars.html#berenson-bernard) to a follower of Simone Martini.
+- Adoration of the Magi, 43 × 46 cm, in the Stoclet collection in Brussels in 1946; other attributions are recorded.
+- Holy bishop and apostle, 49.5 × 34.5 cm each, sold in New York in 1990 and 1996.
+- John the Baptist and Saint Onuphrius, 65 × 30 cm each, with Sestieri in Rome in 1963.
+- Madonna and Child with saints, 83 × 68 cm, sold in New York in 1990 and on the market in Florence in 1993.
+- Madonna and Child with saints and Crucifixion, 28 × 38.7 cm, on the London market in 1982.
+- Madonna and Child, 32 × 23 cm, sold in New York in 1981 as a Sienese work.
+- Holy pope and Isaiah, in a private collection in Florence in 1984.
+- A deacon, in Florence in 1947; also attributed to Segna di Bonaventura.
+
+These works are not reproduced here; no free reproduction is available.
+
+## Disputed works
+
+### The polyptych from San Francesco
+
+<figure>
+  <img src="/Images/MaestroTorpe/maestrotorpe-01.jpg" alt="A young beardless saint, half length on a gold ground, holds a book. A dark eagle is at the left. Two oval frames with scrolled borders at the top.">
+  <figcaption><em>Saint John the Evangelist</em>, disputed: Memmo di Filippuccio, Maestro di San Torpè or a Pisan painter. Panel. Altenburg, Lindenau-Museum, inv. 12. Image: <a href="https://commons.wikimedia.org/wiki/File:2_Memmo_di_Filippuccio_or_Master_San_Torpe._San_Giovanni_Evangelista_1310-20s_Lindenau_Museum,_Altenburg.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+This panel in Altenburg shows a young saint with a book and an eagle at the left. Two oval frames with scrolled borders at the top look later than the painting. No figure can be recognised in them.
+
+It belonged to a polyptych in San Francesco in Pisa together with a Madonna, 71 × 54.5 cm, that Pisani and the Zeri archive place in the Museo di San Matteo. Becchis writes that the Madonna is still in the church. Opinions about the two panels differ.
+
+- Previtali gave them in 1962 to [Memmo di Filippuccio](/Content/Artists/XIV-c/Memmo-di-Filippuccio.html).
+- Protesti Faggi in 1988 and Martelli in 1996 would move them, with caution, to the Maestro di San Torpè (cited by Becchis).
+- Zeri noted the works that Sandberg Vavalà had joined in 1937: on one side the Madonna of San Torpè with the Saint Paul and Saint John in Pisa, on the other the Madonna of San Francesco with the Saint John in Altenburg. He added that the two groups do not seem to be by the same hand. The Zeri archive lists the Madonna under the Maestro di San Torpè.
+- Weppelmann in 2008 called the author of the Altenburg panel a Pisan painter, about 1320.
+- Pisani excludes both from the Master's work. She dates them to the 1320s at the earliest.
+
+The Madonna is not reproduced here; no free reproduction is available.
+
+### The dossal in Oristano
+
+The dossal in the archbishop's palace at Oristano, 65 × 236 cm, is generally attributed to Memmo di Filippuccio (Pisani). The Zeri card also records [Deodato Orlandi](/Content/Artists/XIII-c/Deodato-Orlandi.html), and Zeri himself noted the name of the Maestro di San Torpè.
+
+### Saint Louis of Toulouse
+
+This is the small panel that gives the date of 1317. Pisani describes it as part of the pilaster of a polyptych, 45 × 15 cm, in a private collection in Florence. Bellosi showed it at Cortona in 1970 as a Sienese work after 1317, and Previtali gave it to the Master in the same year.
+
+The Zeri archive has a card for a Louis of Toulouse with a different size, 55.5 × 23 cm. It lists the painting as Tuscan, 1317–1349, records it in the Mancini collection in Florence in 1970, and says that it was sold in Milan in 1985 under the name of the Master. The card cites the same entry by Bellosi as Pisani does, so it is probably the same panel, although the measurements differ.
+
+### A choir book in Pisa
+
+[Ada Labriola](/scholars.html#labriola-ada) connected a Franciscan choir book in the University Library of Pisa, ms 528, with the early works of the Master and dated it about 1300. Pisani thinks that it is at least twenty years later and leaves it out.
+
+## Sources
+
+**Documents and early sources**
+
+Pisa, documents on Vanni da Siena, Piastra and Vanni called Piastra, 1302–1318: collected by Pisani 2010, after Tanfani Centofanti 1897, Lupi 1904, Ciampi 1810 and Fanucci Lovitch 1991.
+
+Pisa, Archivio di Stato, Ospedali Riuniti, 13, c. 136v, contract of 2 January 1305 (quoted by Marcheselli 2024).
+
+Ciampi, Sebastiano, *Notizie inedite della sagrestia pistoiese de' belli arredi, del Campo Santo pisano, e di altre opere di disegno dal secolo XII al XV*, Florence, 1810, pp. 126–127, https://archive.org/details/notizieinedited00viangoog (consulted 27 December 2026).
+
+Lupi, Clemente, "L'arte senese a Pisa", in *Arte antica senese*, I, Siena, 1904, pp. 378–380 and 402, https://archive.org/details/arteanticasenese00comm (consulted 27 December 2026).
+
+Mariti, *Odeporico o sia itinerario per le colline pisane*, Florence, Biblioteca Riccardiana, ms 3508–3518, III, c. 125 (cited by Pisani 2010).
+
+**Modern studies**
+
+Badalassi, Letizia, 1999, pp. 37–46 (cited by Bay 2025).
+
+Bay, Caterina, "14. Maestro di San Torpè, Croce dipinta", in the catalogue *Restituzioni 2025*, Turin, 2025, pp. 160–169, https://restituzioni.com/wp-content/uploads/14_Croce-dipinta.pdf (consulted 27 December 2026).
+
+Becchis, "Memmo di Filippuccio", in *Dizionario Biografico degli Italiani*, 73, Rome, 2009.
+
+Bellosi, Luciano, "Scuola senese dopo il 1317", in *Arte in Valdichiana dal XIII al XVIII secolo*, Cortona, 1970, p. 8 (cited by Pisani 2010).
+
+Bellosi, Luciano, *Cimabue*, Milan, 1998, pp. 229, 231 and 245 (cited by Pisani 2010).
+
+Boskovits, Miklós, 2021, pp. 359–362 (cited by Bay 2025).
+
+Bucci, Mario, 1962, pp. 3–8 (cited by Bay 2025).
+
+Burresi, Mariagiulia, and Caleca, Antonino, 1999, pp. 27–28 (cited by Bay 2025).
+
+Caleca, Antonino, "Artisti a Pisa: un duomo, una piazza, una città", in *Pisa crocevia di uomini, lingue e cultura*, Rome, 2009, p. 319 (cited by Pisani 2010).
+
+Carletti, Lorenzo, "Testimonianze d'arte medievale tra la Valdera e il Valdarno inferiore", in *Pontedera. Dalle prime testimonianze al Quattrocento*, Pontedera, 2004, p. 162 (cited by Pisani 2010).
+
+Carli, Enzo, *Il Museo di Pisa*, Pisa, 1974, p. 46 (cited by Pisani 2010).
+
+Corsi Masi, "Storia, leggenda e tradizione popolare: una tavola del Trecento con Santa Giulia e storie", *Comune Notizie*, 43, 2003, pp. 33–44 (cited by Pisani 2010).
+
+De Marchi, Andrea, "The Master of San Torpè", in *Trente-trois Primitifs Italiens de 1310 à 1500: du Sacré au Profane*, edited by Sarti, Paris, 1998, pp. 20–29 (cited by Pisani 2010 and Bay 2025).
+
+Di Simone, Paolo, entry 46, in *Giotto e il Trecento*, edited by Tomei, Milan, 2009, pp. 202–203 (cited by Pisani 2010).
+
+Donati, Pier Paolo, 1968 (cited by Bay 2025).
+
+Ferretti, "Mostra del restauro. Pisa 1972", *Annali della Scuola Normale Superiore di Pisa. Classe di Lettere e Filosofia*, series III, 2, 1972, p. 1055 (cited by Pisani 2010).
+
+Frinta, Mojmír, *Punched Decoration on Late Medieval Panel and Miniature Painting*, Prague, 1998, p. 447 (cited by Pisani 2010).
+
+Gardner, Julian, "The Louvre Stigmatization and the Problem of the Narrative Altarpiece", *Zeitschrift für Kunstgeschichte*, 45, 1982, pp. 217–247 (cited by Pisani 2010).
+
+Garrison, Edward, *Italian Romanesque Panel Painting. An Illustrated Index*, Florence, 1949, nos. 406 and 630A (cited by the Fondazione Zeri and by Tartuferi 1990).
+
+Labriola, Ada, "Officina pisana. Secolo XIII", *Arte Cristiana*, 94, 834, 2006, pp. 181–182 (cited by Pisani 2010).
+
+Laclotte and Mognetti, 1976, edition of 1977, no. 159 (cited by Bay 2025).
+
+Lazzarini, *Il Museo d'Arte Sacra di San Lorenzo a Campiglia*, Pisa, 2008, pp. 22–23 (cited by Pisani 2010).
+
+Longhi, Roberto, "Qualità del Maestro di San Torpè", *Paragone*, 13, 153, 1962, pp. 10–15 (cited by Pisani 2010).
+
+Marcheselli, Silvia, article in *Predella*, 56, 2024, pp. 97–112, http://server.predella.it/Archivio-numeri/56/Mono/5_Marcheselli.pdf (consulted 27 December 2026).
+
+Martelli, Cecilia, "Per il Maestro di San Torpè e la pittura a Pisa nel primo Trecento", *Paragone*, 47, 5/7, 1996, pp. 19–47 (cited by Pisani 2010 and Bay 2025).
+
+Pisani, Linda, "Una scheda per il Maestro di San Torpè a Providence", *Predella*, 27, 2010, https://old.predella.it/archivio/index803d.html?option=com_content&view=article&id=96&catid=54&Itemid=82 (consulted 27 December 2026).
+
+Previtali, Giovanni, "Miniature di Memmo di Filippuccio", *Paragone*, 15, 169, 1964, pp. 3–4 (cited by Pisani 2010).
+
+Previtali, Giovanni, "Arte in Valdichiana", *Paragone*, 21, 249, 1970, p. 106 (cited by Pisani 2010).
+
+Sandberg Vavalà, Evelyn, "Some Partial Reconstructions – II", *The Burlington Magazine*, 71, 1937, p. 234 (cited by Pisani 2010).
+
+Strehlke, Carl, "Francis of Assisi: His Culture, His Cult, and His Basilica", in *The Treasury of Saint Francis of Assisi*, edited by Morello and Kanter, Milan, 1999, p. 42 (cited by Pisani 2010).
+
+Tartuferi, Angelo, *La pittura a Firenze nel Duecento*, Florence, 1990, p. 67.
+
+Terreni, *S. Giulia e la più antica confraternita livornese*, Livorno, 2003, pp. 28–30 (cited by Pisani 2010).
+
+Van Marle, Raimond, *The Development of the Italian Schools of Painting*, V, The Hague, 1925, pp. 200–201 and fig. 126.
+
+Weppelmann, "Pittore pisano. San Giovanni Evangelista", in *Maestri senesi e toscani nel Lindenau-Museum di Altenburg*, edited by Boskovits, 2008, pp. 214–217 (cited by Pisani 2010).
+
+**Museum and photo archive records**
+
+Berlin, Gemäldegalerie, inv. 1306, https://id.smb.museum/object/866772 (consulted 27 December 2026).
+
+Bologna, Fondazione Federico Zeri, Fototeca, records of the Maestro di San Torpè and related works, https://catalogo.fondazionezeri.unibo.it/ (consulted 27 December 2026), nos. 620, 1156, 8375, 8387, 8399, 8402, 8408, 8413, 8416, 8417, 8420, 8421, 8423, 8425, 8426, 8427, 8430, 8431, 8441, 8446, 8449, 8450, 8453, 8465, 8467, 8469, 8473, 8523, 8530 and 9213.
+
+Florence, Gallerie degli Uffizi, Parenti, Daniela, *Virgin and Child*, https://www.uffizi.it/en/artworks/vergin_child_master_saint_torpe (consulted 27 December 2026).
+
+London, The Courtauld, *Saint Julian*, https://gallerycollections.courtauld.ac.uk/object-p-1966-gp-407 (consulted 27 December 2026).
+
+Providence, RISD Museum, 57.300, https://risdmuseum.org/art-design/collection/madonna-and-child-christ-man-sorrows-and-saint-francis-and-saint-dominic (consulted 27 December 2026).
