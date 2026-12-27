@@ -285,6 +285,16 @@ check("k. pagina: verde", nm(LO, LO, "codex-aureus-of-lorsch-p026.jpg", "Pal. la
 check("k. numero romano: verde", nm(LO, LO, "codex-aureus-of-lorsch-f-i-v.jpg", "fol. Iv.") is None)
 check("k. dettaglio: verde", nm(A, A, "book-of-armagh-f032v-d01.jpg", "fol. 32v") is None)
 check("k. seconda fonte: verde", nm(A, A, "book-of-armagh-f032v-alt.jpg", "fol. 32v") is None)
+check("k. riproduzione antica, editore e anno: verde",
+      nm(A, A, "book-of-armagh-f032v-mai1835.jpg", "fol. 32v") is None)
+check("k. riproduzione antica, solo anno: verde",
+      nm(A, A, "book-of-armagh-f032v-1895.jpg", "fol. 32v") is None)
+check("k. riproduzione antica, foglio diverso dalla didascalia: rosso",
+      "f032v" in (nm(A, A, "book-of-armagh-f033v-mai1835.jpg", "fol. 32v") or ""))
+check("k. editore senza anno: rosso",
+      nm(A, A, "book-of-armagh-f032v-mai.jpg", "fol. 32v") is not None)
+check("k. anno fuori misura: rosso",
+      nm(A, A, "book-of-armagh-f032v-mai2835.jpg", "fol. 32v") is not None)
 M = "Book-of-Mulling"
 check("k. etichetta senza foglio: verde", nm(M, M, "book-of-mulling-shrine.jpg", "Shrine (cumdach)") is None)
 check("k. etichetta con un foglio in didascalia: rosso",

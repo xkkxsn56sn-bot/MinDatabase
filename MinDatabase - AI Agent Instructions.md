@@ -171,14 +171,14 @@ This repository already contains embedded images in content files.
 
 Images of the schede in `Content/Codex/` are named after what they show, not by a running number. The name is derived from the figcaption, which stays the source of truth: if the caption changes, the file is renamed.
 
-Form: `Images/<Scheda-Name>/<slug>-<locator>[-d01|-alt].<ext>`, all lowercase, no spaces.
+Form: `Images/<Scheda-Name>/<slug>-<locator>[-d01|-alt][-<publisher><year>|-<year>].<ext>`, all lowercase, no spaces.
 
 - **Folder and slug.** The folder carries the exact name of the scheda file (`Images/Book-of-Armagh/`); the slug is that name in lowercase (`book-of-armagh`). No short prefixes.
 - **Leaves.** `f`, the number padded with zeros, `r` or `v`: `f032v`, `f123r`. The width is fixed per codex, as wide as its highest folio needs: three digits everywhere, four for the Codex Amiatinus (`f0796v`). The zeros keep the alphabetical order equal to the order of the book; they are never omitted, and one codex never mixes widths.
 - **Pages.** For books numbered by page, `p` and the number: `p026`.
 - **Openings.** Two facing leaves in one image: `f033v-034r`. A range without sides, such as a video: `f099-103`.
 - **Roman numerals.** Flyleaves numbered in Roman: `f-i-v`, with hyphens, because `fiv` would read as a single numeral.
-- **Several images of one leaf.** The whole leaf takes no suffix; details are `-d01`, `-d02`; a second reproduction of the same leaf from another source is `-alt`. Two captions that claim the same leaf without being a detail or a second source are a conflict to be settled in the scheda, not a naming problem.
+- **Several images of one leaf.** The whole leaf takes no suffix; details are `-d01`, `-d02`; a second reproduction of the same leaf from another source is `-alt`; an old print or photograph may carry its publisher and year instead, `-mai1835` or `-1895`. Two captions that claim the same leaf without being a detail or a second source are a conflict to be settled in the scheda, not a naming problem.
 - **One foliation per codex.** The one of the holding library, named in the scheda. The numbers of older binders or earlier catalogues are not used in names (the Mulling portrait of John is `f081v`, not 53).
 - **Dispersed codices.** Leaves kept outside the library named in the scheda's shelfmark keep the foliation of their own library, with a collection prefix before the locator: `codex-petropolitanus-purpureus-vienna-f025r`. The prefixes are a closed list per codex in `codex_image_names.py`, and the caption must name the collection.
 - **No number.** A closed list of labels: `cover-front`, `cover-back`, `spine`, `binding`, `shrine`, `satchel`, and `context-<subject>` for objects that are not part of the codex (`codex-amiatinus-context-jarrow-dedication.jpg`). Anything else is added to this list here before it is used. A leaf of another manuscript shown for comparison is also `context-<subject>`, keeping its own folio in the subject (`codex-usserianus-primus-context-durrow-f086r.jpg`): the check does not compare a `context-` name with the folio in the caption, because that folio is not of this codex.

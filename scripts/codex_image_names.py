@@ -8,6 +8,10 @@ Modulo condiviso, senza dipendenze, da due consumatori:
     esistenti rispettino la regola e coincidano con il foglio della didascalia.
 
 La didascalia e' la fonte: il nome ne deriva, mai il contrario.
+
+Dopo il foglio il nome puo' portare il suffisso «-<incisore o editore><anno>» o
+«-<anno>» della riproduzione antica da cui viene l'immagine: f001r-mai1835,
+f044v-1895.
 """
 import re
 
@@ -71,7 +75,7 @@ def name_re(basename):
     slug = re.escape(slug_of(basename))
     return re.compile(
         rf"^{slug}-(?:(?:(?P<coll>[a-z]+)-)?(?P<loc>f\d+[rv](?:-\d+[rv])?|f-[ivxlc]+-[rv]|f\d+-\d+|p\d+)"
-        rf"(?P<suf>(?:-d\d{{2}}|-alt)*)"
+        rf"(?P<suf>(?:-d\d{{2}}|-alt)*(?:-(?:[a-z]+)?1[5-9]\d{{2}})?)"
         rf"|(?P<label>{'|'.join(LABELS)}|{CONTEXT_RE})|(?P<num>\d{{2}}))"
         rf"\.(?:jpe?g|png|webp|mp4)$"
     )
