@@ -26932,20 +26932,6 @@
       "sha256": "468f125bc06f1e51947aa4353feb3b58656bb1e8df908ee6bc260ae5a04080c2"
     },
     {
-      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-11-zoom.jpg",
-      "width": 2320,
-      "height": 1440,
-      "bytes": 606876,
-      "sha256": "4f16dab6b1a934cacd472c7cdf44c364444f8301eef03bec9b721077db274884"
-    },
-    {
-      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-12-zoom.jpg",
-      "width": 3000,
-      "height": 1680,
-      "bytes": 902852,
-      "sha256": "f0fdffd2e17e238e0f89188f06208f99aabfa244911d0a0118bf2b7a933833af"
-    },
-    {
       "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-13-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -26958,6 +26944,111 @@
       "height": 3000,
       "bytes": 1161537,
       "sha256": "650174aae5693954870a9a3fd787136b3cdf381f7bb61b4eb11e8687537b7729"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-19-zoom.jpg",
+      "width": 3000,
+      "height": 1758,
+      "bytes": 1379587,
+      "sha256": "0aec798a2d6577170112208c1842a81b980bc82f384a92b1792a1ff8f8c565f5"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-20-zoom.jpg",
+      "width": 2327,
+      "height": 3000,
+      "bytes": 3355563,
+      "sha256": "c6496f7227af02de949823bcc0f49d1b7d6976bc1a5adf9fa56f5512ce53fa11"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-21-zoom.jpg",
+      "width": 3000,
+      "height": 1994,
+      "bytes": 2852214,
+      "sha256": "e1285b1ac933c96cb954f05c05f9160eb17ab68a5e8b3fb07a2ff78b69a9bbb8"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-22-zoom.jpg",
+      "width": 2173,
+      "height": 3000,
+      "bytes": 2977721,
+      "sha256": "7d9d36dd360dbbe8861fba21762abf778a47e59d182f60af2e7906816436091c"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-23-zoom.jpg",
+      "width": 3000,
+      "height": 692,
+      "bytes": 1186160,
+      "sha256": "029c84037f741de2fc0fb223584693518319141b621920c7d4dcdecaf5521dbe"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-25-zoom.jpg",
+      "width": 2581,
+      "height": 386,
+      "bytes": 566205,
+      "sha256": "5ac1ad3f8a589c346d4b9d7fe3cc97b0b5b7879928058d89dc26887db6b13b4b"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-26-zoom.jpg",
+      "width": 3000,
+      "height": 1994,
+      "bytes": 2592482,
+      "sha256": "97010edd38a6ad27874510724fed5fdb97a18c4831d7a276c7ad5878c803db2c"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-28-zoom.jpg",
+      "width": 1721,
+      "height": 1030,
+      "bytes": 789423,
+      "sha256": "5d38f044c399aab83f12c656293c9588f942837ce3382d8965a7787d3f6e42c1"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-31-zoom.jpg",
+      "width": 3000,
+      "height": 1994,
+      "bytes": 2626234,
+      "sha256": "46e5067bfbfee11243289ad680a1e917dbf2ced233225b38a11878535c4c254e"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-33-zoom.jpg",
+      "width": 1721,
+      "height": 1344,
+      "bytes": 1014773,
+      "sha256": "9163ab5e7602b6f3dcccae5b93d1be008f153a4405f3127acd83e6da67dfe3e7"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-34-zoom.jpg",
+      "width": 1807,
+      "height": 1287,
+      "bytes": 1025574,
+      "sha256": "435e6c33f5af7495034c0e9cc65eed4f4bf195ea7140211041785a7182b44f13"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-36-zoom.jpg",
+      "width": 3000,
+      "height": 1485,
+      "bytes": 2457424,
+      "sha256": "1600afdbe36801f5b651f519532da3594768fa8e26beaa6f6f561858e5deaab0"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-37-zoom.jpg",
+      "width": 3000,
+      "height": 1683,
+      "bytes": 2704715,
+      "sha256": "cec5e6572e65cde23c4361bc05f3cb36b3a193c494d37fcc8ec086565f9419f9"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-38-zoom.jpg",
+      "width": 3000,
+      "height": 2249,
+      "bytes": 3351728,
+      "sha256": "061d5066dd910854cc0c70e7c2199a1e69feb46256f3fe39f962cbb4de2a0b9a"
+    },
+    {
+      "path": "Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-40-zoom.jpg",
+      "width": 1346,
+      "height": 1991,
+      "bytes": 1327422,
+      "sha256": "1ba60cb4576da249bb5e777e6193894175b7dc6ef9b70a2572bcb55f20e1344f"
     },
     {
       "path": "Images/The-Bandini-Crucifix/the-bandini-crucifix-01-zoom.jpg",
