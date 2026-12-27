@@ -314,7 +314,7 @@ The catalogue record dates the panel between 1200 and 1249. It follows Boskovits
 
 Emanuele Zappasodi sees the panel differently. He regards it, with the Virgin enthroned, as the earliest known work of the painter. Its harder, sterner manner, also present at Grottaferrata, would soften in the later cycle of San Pietro in Vineis. In this view the panel dates from around the middle of the century. It would show the young painter working beside his master in the crypt.
 
-The panel is thus a key work for understanding the painter. It is the only work in the crypt that can be connected with him. It shows a painter formed in the Roman tradition of solemn rows of saints. It also shows his debt to the Third Master. Its place in his career depends on the date accepted for the crypt and the choir.
+The panel is thus a key work for understanding the painter. It is one of the two works in Anagni Cathedral that Bertelli gave to him. It shows a painter formed in the Roman tradition of solemn rows of saints. It also shows his debt to the Third Master. Its place in his career depends on the date accepted for the crypt and the choir.
 
 ### Christ Enthroned among Saints: Detail
 
