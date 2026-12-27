@@ -339,6 +339,23 @@ The figures stand side by side without overlapping. They do not interact with ea
 
 The detail also shows the state of the panel. The plaster is cracked and worn, and parts of the paint are lost. The upper border, with its inscriptions, is damaged. Yet the faces and the main forms are well preserved. The panel remains one of the clearest images of the painter's art.
 
+### The Virgin with Saint Secondina
+
+<figure>
+  <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-26.jpg" data-zoom-src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-26-zoom.jpg" alt="Damaged fresco on a stone wall: in a red frame, a female saint with a jewelled collar, the Virgin in a dark mantle with the Child against her cheek, and a grey-bearded bishop with mitre, crozier and book; at the left, in a narrow field, another bishop whose face is worn away; the lower part is lost.">
+  <figcaption>Maestro di San Pietro in Vineis (attributed), Virgin and Child with Saint Secondina and a bishop, probably the Virgin enthroned among saints given to him by Bertelli, mid-thirteenth century, fresco. Anagni, Cathedral of Santa Maria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_004.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This damaged fresco* is on the wall beside the Christ enthroned. The same Virgin, the same bishop and the same strip of painted leaves can be seen at the left edge of the photograph of that panel. It is therefore probably the Virgin enthroned among saints that Bertelli gave to the painter. This identification rests on a comparison of the photographs.
+
+The Virgin is in the centre, in a dark mantle that covers her head. The Child is at the left, with his face close to her cheek. The lower part of the painting is lost, and with it any trace of a throne.
+
+A female saint stands at the left of the Virgin. The inscription on the red border above her reads SCA SECVNDINA, Saint Secondina. She wears a dark red mantle with a jewelled collar and raises one hand. The next letters, MAT, probably begin the word *Mater*, for the Virgin.
+
+A bishop with a short grey beard stands at the right. He wears a white mitre and has a crozier and a book. The letters above him are too damaged to be read in the photograph, so his name remains uncertain here.
+
+A narrow field at the left, inside the same red frame, holds another bishop. He wears a mitre and a pallium with a black cross and carries a book. His face is almost completely worn away.
+
 ### The Crypt of San Magno: The Apse
 
 <figure>
