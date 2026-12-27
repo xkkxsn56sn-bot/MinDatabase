@@ -58,7 +58,7 @@ meta:
   - title: "STYLE AND FORMATION"
     list:
       - "Typological affinities with Monreale: the Virgin, the throne, the drapery and the border \"a racemo\""
-      - "Roman features: the setting on the façade, the Christ on the model of the Lateran acheiropoieta and the rigidity of the faces"
+      - "Roman features: the setting on the façade, the Christ on the model of the Lateran Acheropita and the rigidity of the faces"
       - "A learned, hieratic idiom described as \"accademica\""
       - "Among the earliest dated witnesses, with the Pentecost of Grottaferrata, of Sicilian-trained mosaic on the Italian mainland"
 
@@ -218,7 +218,7 @@ The composition is a Deesis, the Byzantine image of Christ flanked by intercesso
 
 The identification still divides the sources. Jacob Burckhardt's *Cicerone* and the *Encyclopaedia Britannica* of 1911 speak simply of Mary and John. Some modern local accounts call the figure John the Baptist. The guide to the exhibition of 2023 names him John the Evangelist, which is the reading of the diocese today. None of these sources argues the point from the state of the head.
 
-The Christ is not a Pantocrator in the Middle Byzantine sense of a half-length image in a dome, but a Christ enthroned and blessing, the type Western sources often call Maiestas. Monciatti observes that he adopts the model of the Lateran acheiropoieta, the venerated image of the Saviour kept at the Lateran, which links the central figure to the most authoritative Roman image of Christ and to the ideological world of the papacy of Innocent III.
+The Christ is not a Pantocrator in the Middle Byzantine sense of a half-length image in a dome, but a Christ enthroned and blessing, the type Western sources often call Maiestas. Monciatti observes that he adopts the model of the Lateran Acheropita, the venerated image of the Saviour kept at the Lateran, which links the central figure to the most authoritative Roman image of Christ and to the ideological world of the papacy of Innocent III.
 
 The Roman enterprises of the same decades show how such a Christ could carry a papal message. In the apse of Saint Peter's, remade under Innocent III, the *Maiestas Domini* updated the early Christian composition of the *Traditio legis* and included the figures of the *Ecclesia romana* and of the pope. Around 1230 Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>7</sup></a> replaced the lamb at the top of the façade of Saint Peter's with an enthroned Christ, the kneeling pope at his feet. At Spoleto no patron appears in the image. The officials of the works are named only in the inscription, and no pope or bishop is named at all.
 
@@ -348,7 +348,7 @@ At the centre Christ sits frontally on a broad throne decorated with jewels and 
 
 At Christ's right stands the Virgin, labelled "SCA MARIA", in a dark purple mantle drawn over her head and a green dress. She turns towards her son and raises her hands, one to her breast and one extended, in the gesture of intercession. At his left stands a young, beardless saint labelled "SCS IOHS", in pale grey and white garments, holding a closed book adorned with jewels and extending his right hand towards Christ. The closed book and the youthful face suggest John the Evangelist rather than the Baptist usually found in the Deesis, although the head was remade in 1927.
 
-The composition is the Byzantine Deesis, the image of Christ flanked by intercessors who pray on behalf of humanity, set on the façade of a cathedral dedicated to the Virgin. Placed above the main door and above the piazza, it shows the patroness of the church in her role as intercessor before her son. The central Christ follows the model of the acheiropoieta of the Lateran, the venerated image of the Saviour in Rome, and the setting of a figurative mosaic on an external façade belongs to Roman practice.
+The composition is the Byzantine Deesis, the image of Christ flanked by intercessors who pray on behalf of humanity, set on the façade of a cathedral dedicated to the Virgin. Placed above the main door and above the piazza, it shows the patroness of the church in her role as intercessor before her son. The central Christ follows the model of the Lateran Acheropita, the venerated image of the Saviour in Rome, and the setting of a figurative mosaic on an external façade belongs to Roman practice.
 
 Beneath the figures two lines of inscription name the master and praise his art, give the date and record the operarii of the cathedral works. The master's name is written with a ligature of T and E, which explains the variant Solsernus recorded by Bernard de Montfaucon around 1700.
 
