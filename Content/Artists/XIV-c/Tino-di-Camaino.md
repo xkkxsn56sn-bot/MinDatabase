@@ -1,956 +1,1440 @@
 ---
 layout: entry
 title: "Tino di Camaino"
-subtitle: "Sienese sculptor and architect, born about 1280 and dead by 1337 or 1338; capomaestro of the cathedral works at Pisa and Siena, then master of the Angevin tombs at Naples"
-dates: "Born about 1280, probably in Siena; documented 1312–1336; dead by 2 January 1338"
+subtitle: "Sienese sculptor and architect, documented from 1312 to 1336 in Pisa, Siena, Florence and Naples"
+dates: "Born about 1280 (Novello, Aceto); documented from 1312; dead by 11 July 1336"
+century: "XIV"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Tino di Camaino; in Neapolitan documents also Dyno, Dino, Cino or Gino"
+        value: "Tino di Camaino; in Naples also Dino, Dyno, Cino or Gino"
       - label: "Primary role"
-        value: "Sculptor of funerary monuments and architect, twice capomaestro of a cathedral and later director of royal building sites"
-      - label: "Birth"
-        value: "About 1280, probably in Siena"
+        value: "Sculptor and architect; head master of the cathedral works in Pisa and Siena"
+      - label: "Origin"
+        value: "Siena"
       - label: "Family"
-        value: "Son of the Sienese master builder Camaino di Crescentino, with whom he owned land and a house in Vallepiatta (declaration of 1318); his widow Landa is named in 1339"
+        value: "Son of the master mason Camaino di Crescentino; husband of Landa; father of Cola, Martino and Margherita"
       - label: "Cities"
         value: "Pisa, Siena, Florence, Naples"
       - label: "Death"
-        value: "At Naples, 1336 or 1337: documents of 11 July 1336 call him quondam, one document appears to record him alive on 2 June 1337, and the first secure notice of his death is of 2 January 1338"
+        value: "Called dead in documents of 11 July 1336; one document may record him alive on 2 June 1337 (Novello)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Signed works name his father and Siena; at Florence he declined the title of magister while Camaino lived"
-      - "Often called a pupil of Giovanni Pisano, but his name does not appear in the records of Giovanni's works and the claim is not documented"
-      - "The phrase arte coloris on the Pisan font has led some to suppose that he also painted; no other evidence supports it"
-      - "Many works are fragments, reconstructions or workshop pieces; the late Neapolitan tombs show extensive participation of assistants"
+      - "Three works carried his name: the font in Pisa, the Madonna in Turin and the tomb of Antonio d'Orso in Florence"
+      - "Payments prove his part in the tomb of Henry VII and in several tombs in Naples"
+      - "No document gives his birth, his training or a link with Giovanni Pisano"
+      - "Many monuments were taken apart, and most reconstructions are proposals"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "19 October 1312"
-        value: "First archival mention: a Pisan notarial deed in which he stands surety"
-      - label: "By 1312"
-        value: "Arca-altare of Saint Rainerius complete; baptismal font signed for the Pisan cathedral"
-      - label: "12 February 1315"
-        value: "Agreement with the Opera del Duomo of Pisa for the tomb of Henry VII; already capomaestro by this month"
-      - label: "29 August 1315"
-        value: "Fights with the Guelf army at Montecatini against Pisa"
-      - label: "About 1315–1316"
-        value: "Tomb of Cardinal Riccardo Petroni, Siena Cathedral"
-      - label: "1318–1320"
-        value: "Documented beside his father in the Siena cathedral workshop; called chapomastro in January 1320"
-      - label: "July 1322"
-        value: "Pisa deprives him of the office of capomaestro because he was a Guelf"
+        value: "First document, in Pisa (dated 1313 by Pisani)"
+      - label: "1312"
+        value: "Signed font of Pisa Cathedral"
+      - label: "25 January – 26 July 1315"
+        value: "Payments in Pisa; tomb of Emperor Henry VII"
+      - label: "8 June 1318"
+        value: "Five acknowledgements of debt at Siena Cathedral"
+      - label: "January 1320"
+        value: "Capomaestro in Siena"
+      - label: "July 1321"
+        value: "Bishop d'Orso is laid in his tomb in Florence"
+      - label: "7 July 1322"
+        value: "Pisa removes him from the post of capomaestro"
       - label: "29 November 1322"
-        value: "First secure Florentine document, for work on the exterior of the Baptistery"
-      - label: "End of 1323 or early 1324"
-        value: "Moves to Naples"
-      - label: "1325–1326"
-        value: "Tomb of Mary of Hungary at Donnaregina, paid in May 1326"
-      - label: "8 and 11 July 1336"
-        value: "Payment for San Martino; two acts of 11 July transfer his sites and call him quondam"
-      - label: "June 1339"
-        value: "Balance for the tomb of Marie of Valois paid to his widow Landa"
+        value: "Engaged for the Baptistery of Florence"
+      - label: "May 1325"
+        value: "In charge of the charterhouse of San Martino in Naples"
+      - label: "31 May 1326"
+        value: "Account for the tomb of Mary of Hungary"
+      - label: "1 September 1332 – 31 August 1333"
+        value: "Payment for the tomb of Charles of Calabria"
+      - label: "11 July 1336"
+        value: "Atanasio Primario replaces him after his death"
+      - label: "7 June 1339"
+        value: "Balance for the tomb of Marie of Valois paid to Landa"
 
   - title: "KEY WORKS"
     list:
-      - "Arca-altare of Saint Rainerius, Pisa, Museo dell'Opera del Duomo, c. 1306–1312"
-      - "Tomb of Emperor Henry VII, Pisa Cathedral, 1313–1315, as recomposed in 1921"
-      - "Tomb of Cardinal Riccardo Petroni, Siena Cathedral, c. 1315–1316"
-      - "Tomb of Bishop Antonio d'Orso, Florence Cathedral, completed before 18 July 1321 (the cathedral dates it c. 1322), in a hypothetical assembly of surviving parts"
-      - "Fragments of the Theological Virtues and of the Baptism of Christ from the Florence Baptistery, c. 1320–1324"
-      - "Tomb of Gastone della Torre, Florence, Museo dell'Opera di Santa Croce, c. 1318–1320"
-      - "Tomb of Catherine of Austria, San Lorenzo Maggiore, Naples, c. 1324–1325"
-      - "Tomb of Mary of Hungary, Santa Maria Donnaregina Vecchia, Naples, 1325–1326, with Gagliardo Primario"
-      - "Tombs of Charles of Calabria and Marie of Valois, Santa Chiara, Naples, with extensive workshop participation"
-      - "Direction of the early works at San Martino and Sant'Elmo, Naples, from 1325"
+      - "Tomb-altar of Saint Rainerius, Pisa, Museo dell'Opera del Duomo"
+      - "Tomb of Emperor Henry VII, Pisa, Cathedral and Museo dell'Opera del Duomo"
+      - "Tomb of Cardinal Riccardo Petroni, Siena, Cathedral"
+      - "Tomb of Bishop Antonio d'Orso, Florence, Cathedral"
+      - "Fragments from the doors of the Baptistery, Florence, Museo dell'Opera del Duomo"
+      - "Tomb of Catherine of Austria, Naples, San Lorenzo Maggiore"
+      - "Tomb of Mary of Hungary, Naples, Santa Maria Donnaregina Vecchia, with Gagliardo Primario"
+      - "Tombs of Charles of Calabria and Marie of Valois, Naples, Santa Chiara"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Man of Sorrows, Pisa, Palazzo dell'Opera della Primaziale: attributed, possibly by a Pisan workshop"
-      - "Charity in the Museo Bardini: original destination debated; it cannot belong to the Baptistery group, whose own Charity survives"
-      - "Hope, Faith and the Theological Virtues: the names rest on the museum and on tradition, not on surviving attributes"
-      - "Reconstructions of the Henry VII tomb and of the d'Orso tomb: none has won general assent"
-      - "Dispersed fragments associated with the della Torre tomb: each association requires separate evaluation"
-      - "Glens Falls relief of the Virgin and Child: Tino or workshop, a replica of the London prototype"
-      - "Justice, Detroit: workshop of Tino with substantial modern restoration; Madonna and Child with Saints, Detroit: follower of Tino"
-      - "Gert Kreytenberg's suggestion of his hand in the Adoration of the Magi on the Pistoia pulpit: a hypothesis from style"
-      - "Sculptures of Siena Cathedral: attempts to assign any to the young Tino remain unconfirmed"
+      - "Madonna, Lucca, Villa Guinigi: not in the catalogue of Bardelloni"
+      - "Dead Christ, Pisa, Palazzo dell'Opera: not mentioned in the studies read"
+      - "Madonna, Galatina: for Chelazzi Dini, doubted by Aceto, rejected by Cobuzzi"
+      - "Bust of Christ sold in Stuttgart in 2015: Tino for Kreytenberg, Agnolo di Ventura for Bartalini"
+      - "Reliefs of Saint Catherine, Naples, Santa Chiara: now given to Pacio and Giovanni Bertini"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Formed in the Sienese cathedral workshop beside his father rather than documented under Giovanni Pisano; the Giovannesque features derive from the culture left in Siena"
-      - "Compact, closed volumes, broad drapery and restrained gesture, softer and less agitated than Giovanni's"
-      - "Tomb type: suspended or wall monument with supporting figures, curtain-bearing angels, narrative chest and Virgin above"
-      - "Late small marble reliefs imitate the format of painted panels"
-      - "Polychromy and gilding once completed the marbles; the lace-like drilled borders of the Madonnas are characteristic"
+      - "Probably trained beside his father in Siena, under the influence of Giovanni Pisano (Aceto, Novello)"
+      - "Fuller, quieter forms than those of Giovanni Pisano in the Madonna of Turin (Novello)"
+      - "Drilled borders on many mantles, visible in the photographs"
+      - "Small polished marbles that compete with painting in the late years (Aceto, Novello)"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Burgundio di Tado, operaio of the Opera del Duomo of Pisa, for the altar and the font"
-      - "The Opera del Duomo of Pisa and the Ghibelline commune, for the tomb of Henry VII"
-      - "The Opera di Santa Maria of Siena, and the cardinal Riccardo Petroni"
-      - "The Arte di Calimala for the Baptistery of Florence; the Florentine bishop Antonio d'Orso; the patriarch Gastone della Torre"
-      - "The Angevin court at Naples: Robert of Anjou, Charles of Calabria, Sancia of Majorca, with Franciscan houses as settings"
+      - "Burgundio di Tado, overseer of the works of Pisa Cathedral"
+      - "Bindo Petroni, probably, for the tomb of his uncle in Siena"
+      - "Francesco da Barberino, for the tomb of Bishop d'Orso"
+      - "The guild of the Calimala, for the Baptistery of Florence"
+      - "King Robert, Charles of Calabria and Queen Sancia in Naples"
+      - "Filippo de Haya, abbot of Cava dei Tirreni"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Vasari knew him under the garbled name Lino and credited him with the Pisan font and chapel of San Ranieri"
-      - "The Neapolitan years were long judged a repetitive appendix and have only recently been reassessed"
-      - "Authorship of the tomb of Catherine of Austria was fully accepted only from the mid-twentieth century"
-      - "W. R. Valentiner did much to rediscover him in the twentieth century"
-      - "His tomb types were adopted by later Neapolitan workshops; the tomb of Robert of Anjou is by other sculptors"
+      - "Vasari knew the font of Pisa"
+      - "The consuls of the Calimala found the groups of the Baptistery clumsy and replaced two of them in the sixteenth century"
+      - "The studies of Aceto have given the Neapolitan years more weight (Novello)"
+      - "Pacio and Giovanni Bertini continued the royal tombs in Naples"
 
 scholars:
+  - title: "Bacci, Peleo"
+    url: "/scholars.html#bacci-peleo"
+  - title: "Baracchini, Clara"
+    url: "/scholars.html#baracchini-clara"
+  - title: "Bartalini, Roberto"
+    url: "/scholars.html#bartalini-roberto"
+  - title: "Becherucci, Luisa"
+    url: "/scholars.html#becherucci-luisa"
+  - title: "Calderoni Masetti, Anna Rosa"
+    url: "/scholars.html#masetti-anna-rosa-calderoni"
+  - title: "Carli, Enzo"
+    url: "/scholars.html#carli-enzo"
+  - title: "Chelazzi Dini, Giulietta"
+    url: "/scholars.html#chelazzi-dini-giulietta"
+  - title: "Colucci, Silvia"
+    url: "/scholars.html#colucci-silvia"
   - title: "Kreytenberg, Gert"
     url: "/scholars.html#kreytenberg-gert"
-  - title: "Lucherini, Vinni"
-    url: "/scholars.html#lucherini-vinni"
+  - title: "Moskowitz, Anita Fiderer"
+    url: "/scholars.html#moskowitz-anita-fiderer"
+  - title: "Novello, Roberto Paolo"
+    url: "/scholars.html#novello-roberto-paolo"
+  - title: "Previtali, Giovanni"
+    url: "/scholars.html#previtali-giovanni"
   - title: "Rafanelli, Lisa M."
     url: "/scholars.html#rafanelli-lisa-m"
+  - title: "Ragghianti, Carlo Ludovico"
+    url: "/scholars.html#ragghianti-carlo-ludovico"
+  - title: "Seidel, Max"
+    url: "/scholars.html#max-seidel"
+  - title: "Supino, Igino Benvenuto"
+    url: "/scholars.html#supino-igino-benvenuto"
+  - title: "Tigler, Guido"
+    url: "/scholars.html#tigler-guido"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
   - title: "Valentiner, Wilhelm R."
     url: "/scholars.html#valentiner-wilhelm-r"
+  - title: "Venturi, Adolfo"
+    url: "/scholars.html#venturi-adolfo"
 ---
 
-## The Presence of the Absent
+## Introduction
 
-*Tino di Camaino* occupies a distinctive position in the history of Italian sculpture. Working during the opening decades of the fourteenth century, he developed an artistic language capable of joining the physical gravity of the human body to the elaborate religious and political meanings of monumental commemoration. His figures possess density. Even when their gestures are restrained, their bodies seem to command the surrounding space through the breadth of their shoulders, the concentration of their movements, and the substantial folds of their garments. Yet this solidity rarely becomes mere heaviness. Tino’s sculpture repeatedly makes weight expressive, transforming the material resistance of marble into an image of authority, vulnerability, affection, or spiritual expectation.
+Tino di Camaino was a sculptor and architect from Siena, the son of the master mason [Camaino di Crescentino](/Content/Artists/XIV-c/Camaino-di-Crescentino.html). The documents show him in Pisa from 1312, in Siena from 1318 to 1320, in Florence in 1322 and in Naples from 1325. In Pisa and in Siena he was capomaestro, head master of the cathedral works. In Naples he worked for the royal house of Anjou until his death in 1336.
 
-His career unfolded across several of the most important artistic environments of medieval Italy: Pisa, Siena, Florence, and Naples. These cities provided different institutional settings and different expectations of sculpture. Cathedral workshops, ecclesiastical patrons, urban guilds, and the Angevin court all required images through which identity could be preserved and publicly understood. In two of these cities Tino also held the office of *capomaestro*, the master responsible for a cathedral’s fabric, and in Naples he directed royal building sites. He was therefore never only a carver of figures. His achievement lay partly in his ability to respond to such varied circumstances without losing the coherence of his sculptural language. The emperor, bishop, cardinal, queen, and Virgin inhabit different orders of existence, but his treatment of their bodies gives each a persuasive presence.
+Three works carried his name. The first is the baptismal font of Pisa Cathedral, of which only fragments remain. The second is the small Madonna in Turin. The third is the tomb of Bishop Antonio d'Orso in Florence. Payments prove his part in the tomb of Emperor Henry VII in Pisa and in several tombs in Naples. Everything else on this page is an attribution, made from style, from provenance or from both.
 
-The funerary monument became his most consequential field of invention. A tomb had to accommodate demands that were related but not identical. It preserved the memory of an individual, marked the location of mortal remains, supported prayers for the deceased, and communicated claims about office, family, virtue, and salvation. Tino organized these demands through architecture and sculpture. The recumbent or seated effigy, the narrative relief, the supporting figure, the opened curtain, and the heavenly intercessor became parts of a coordinated argument about death.
+The page separates four groups. The first is signed or documented work. The second is work that the studies read for this page accept as his. The third is work of the shop. The fourth, in the last section before the sources, is work that is disputed, taken from him, or known only from a museum label. The catalogue published in 2011 by Claudia Bardelloni for Tuscany and by Francesco Aceto for Naples is the main guide. The entries by [Roberto Paolo Novello](/scholars.html#novello-roberto-paolo) (2019) and by Aceto (2000) are compared with it.
 
-An assessment of his work must also acknowledge how much has changed since its creation. Several major monuments were dismantled, relocated, reduced, or reconstructed. Detached fragments now stand in museums, where their formal qualities are readily appreciated but their original relationships are more difficult to recover. The surviving sculpture therefore offers both substantial evidence and unavoidable uncertainty. The central argument of this entry is that Tino’s importance emerges most clearly when sculptural form, devotional purpose, and the public construction of memory are considered together.
+Many of the monuments were taken apart. Their pieces are now in different museums, and most reconstructions are proposals. The page says who made each of them.
 
-## Artistic Identity and the Conditions of a Mobile Career
+## Life and documents
 
-Tino was a Sienese sculptor and architect active in the first third of the fourteenth century. His birth is generally placed around 1280, probably in Siena; his mother’s name is unknown. The end of his life is equally unsettled, and the reasons deserve stating rather than being replaced by a false precision. On 11 July 1336 two Neapolitan documents name his successor on the royal building sites and refer to Tino as *quondam*, “the late,” which suggests a sudden death. Against this, one document has been read as mentioning him alive on 2 June 1337, while the first secure notice of his death dates from 2 January 1338. Catalogues therefore oscillate between 1336 and 1337, and both dates have documentary support. The outline of his professional movement is considerably firmer than these endpoints: he worked in Pisa, returned to Siena, undertook important commissions in Florence, and spent his final years in Naples.
+**Birth and family.** No document gives the date or the place of birth. Novello and Aceto both suggest about 1280; for Novello the place was probably Siena. The name of the mother is not known. Camaino di Crescentino was still alive in January 1336 and is recorded as dead in 1338 (Novello). Acts written after Tino's death name three children, Cola, Martino and Margherita, and a widow, Landa.
 
-His name identifies him through his father, [Camaino di Crescentino](/Content/Artists/XIV-c/Camaino-di-Crescentino.html), a Sienese master builder who spent decades among the senior masters of the cathedral workshop of Siena. This familial identity deserves attention. Medieval artistic production depended on the transmission of practical knowledge through workshops and personal relationships. Cutting stone, calculating the dimensions of architectural members, organizing assistants, and coordinating installation were skills learned through sustained participation in collective work. Tino’s mature monuments reveal a command of precisely these interconnected activities. Their success depends on the fit between carved bodies and architectural structures, on the relationship between physical support and visual emphasis, and on the ability to produce a coherent whole from numerous separately worked elements.
+**Training.** No record speaks of it. Aceto thinks that Tino probably learned from his father in Siena, under the influence of [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html). Novello notes that the many documents on Giovanni's works never name Tino. He therefore thinks of an education beside the father, in the works of Siena Cathedral. Bardelloni considers an early collaboration with Giovanni probable, but leaves the question open. The early works proposed by other scholars are listed in the last section.
 
-A frequently repeated claim makes Tino a pupil of [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html) who helped his master on the façade of Siena Cathedral and then followed him to Pisa. None of this is documented. Tino’s name does not appear in the abundant records concerning Giovanni’s works, and in Pisa he occupied a role closer to that of an alternative to Giovanni than of an assistant. The earliest archival mention of him is a Pisan notarial deed of 19 October 1312, in which he stands surety for the wife of a painter called Piastra. Proposals that he contributed to Giovanni’s pulpits, including <a href="/scholars.html#kreytenberg-gert">Gert Kreytenberg</a>’s suggestion of his hand in the *Adoration of the Magi* at Pistoia, remain hypotheses grounded in style.
+**Pisa, 1312.** The first document is a lease. In it Tino, «magister lapidum» living in Pisa, stands surety for Nese, the wife of the painter Piastra. Bardelloni and Novello give the date as 19 October 1312. Linda Pisani prints 19 October 1313 for an act on the same leaf of the archbishop's archive. This painter is the Vanni di Bindo in whom [Enzo Carli](/scholars.html#carli-enzo) saw the [Maestro di San Torpè](/Content/Artists/XIII-c/Maestro-di-San-Torpe.html). In 1312 Tino also signed the font of the cathedral.
 
-Tino’s own words point elsewhere. In two signed works he names his father with conspicuous respect, and in the inscription of the d’Orso tomb in Florence he declares that he declines the title of *magister* while his father lives. Such statements suggest an education alongside Camaino in the Sienese cathedral workshop. The undeniable Giovannesque features in Tino’s early sculpture can be explained by the culture Giovanni and his father [Nicola](/Content/Artists/XIII-c/Nicola-Pisano.html) had left in Siena after long periods of work there. The relationship with Giovanni remains important, but it is best treated as a matter of artistic choices rather than as a documented story of master and pupil.
+**Pisa, 1315.** The account book of the cathedral works follows him almost week by week. On 25 January 1315 he was paid for six days of stone cutting. On 12 February the works paid Leopardo da Morrona, chancellor of the commune, ten soldi for a copy of the «patti», the terms agreed with Tino. That day is the date of the copy, not of the agreement. The same pages already call Tino capomaestro. On 10 April the works promised him 400 lire for building the emperor's monument. He then drew the money in weekly instalments of about 25 lire until 5 July. The last instalment seems not to have been collected.
 
-Where Giovanni’s figures can appear intensely activated by twisting movement and abrupt changes of direction, Tino often concentrates expression within a more compact bodily structure. This difference is visible from his first accepted work, and it persists. Geographical mobility then gave it new tasks. Moving between cities brought a sculptor into contact with different buildings, patrons, materials, and visual expectations. A cathedral commission could require sensitivity to an existing liturgical arrangement; a royal tomb could demand a more explicit statement of hereditary authority. Tino’s repeated use of curtains, supporting figures, and superimposed registers demonstrates how an established repertoire could remain flexible in new institutional settings.
+Novello writes that the terms were drawn up on 12 February. Aceto and Bardelloni follow Silvio Masignani, who argued in 1997 that the work must have been ordered earlier. An old edition of the accounts, by Sebastiano Ciampi (1810), prints July 1314 in Pisan style for the painting of the tomb; Bardelloni and Pisani write 1315.
 
-Mobility should not be romanticized as unrestricted freedom. Large commissions depended on patrons who controlled money, access, and space, and in Tino’s case they also depended on politics. As will be seen, his departure from Pisa followed a war in which he fought on the opposing side. Nevertheless, the recurrence of his distinctive treatment of volume across very different commissions indicates that patronal requirements did not erase artistic agency. His career reveals a productive tension between a recognizable sculptural intelligence and the institutions that employed it.
+**The war of 1315.** Pisa was Ghibelline<a href="/endnotes.html#fn-ghibellines" class="footnote"><sup>1</sup></a> and Siena belonged to the opposite, Guelph league. Tino left Pisa in July 1315. On 29 August the two sides met at Montecatini, and Pisa won. On 7 July 1322 the council of the Anziani of Pisa removed him from the post of capomaestro. The reason given was that he was a Guelph and had fought against the Pisans in that battle.
 
-## The Sculptural Language of Weight, Restraint, and Relation
+**Siena, 1318–1320.** On 8 June 1318 the overseer of Siena Cathedral signed five acknowledgements of debt that concern Tino. One was for red marble from Gerfalco, which he had bought with his father and with Giovannino di Neri. In the same year father and son declared their property: nine plots of land and a house in the lower Vallepiatta, below the cathedral. In January 1320 Tino is called capomaestro. The works paid for that half-year concern foundations, which Bardelloni identifies with those of the new baptistery. In June he was fined for eighteen days of absence.
 
-The most immediately recognizable quality of Tino’s sculpture is its concentration of mass. His figures often appear gathered around a stable bodily centre. Drapery may spread broadly across the knees, shoulders may establish a firm horizontal extension, and the head may emerge from the garment with a compact, almost architectural clarity. This does not mean that the human body has disappeared beneath clothing. The cloth becomes a means of making bodily presence legible: its folds translate the figure’s occupation of space into patterns that can be perceived from a distance.
+**Florence, 1321–1323.** The tomb of Bishop d'Orso, signed by Tino, was ready or nearly ready in July 1321. On 29 November 1322 the officials of the Calimala<a href="/endnotes.html#fn-calimala" class="footnote"><sup>2</sup></a>, the guild in charge of the Baptistery, ordered that Tino be engaged for the works of San Giovanni. Bardelloni and Novello give this date; Aceto wrote 19 November in 2000.
 
-Weight is particularly important because so many of his works belonged to elevated settings. A figure placed above the viewer must communicate through its principal divisions before smaller details become visible. Broad modelling and clearly organized silhouettes can therefore serve practical as well as expressive purposes. Tino’s concentration on substantial forms makes the figure readable as part of a monument. At the same time, those forms suggest endurance. The carved body seems capable of resisting the instability of the world around it, even when it represents someone whose physical life has ended.
+**Naples, 1324–1336.** Novello and Aceto place the move at the end of 1323 or the beginning of 1324. The registers of the Angevin chancery then name him often. They call him Tino of Siena, and also Dino, Dyno, Cino or Gino.
 
-His treatment of gesture is equally consequential. A hand extended toward a petitioner, an arm supporting a child, or a head inclined in death does not need to be expansive to become expressive. Meaning arises from the relation between the gesture and the figure’s otherwise stable structure. Small movements acquire force because they interrupt a condition of composure. The viewer notices the precise direction of a hand or the slight deviation of a head because the surrounding body provides a controlled frame.
+- In May 1325 Charles, Duke of Calabria<a href="/endnotes.html#fn-charles-calabria" class="footnote"><sup>3</sup></a>, put him in charge of the new charterhouse of San Martino with Francesco de Vito, or de Vico.
+- On 31 May 1326 he and Gagliardo Primario appear in the accounts for the tomb of Queen Mary of Hungary.
+- On 7 March 1329 King Robert<a href="/endnotes.html#fn-robert-anjou" class="footnote"><sup>4</sup></a> appointed him and Francesco to direct the castle of Belforte, later Castel Sant'Elmo.
+- On 17 July 1331 the two were paid for San Martino and for a journey to inspect the charterhouse of Trisulti.
+- On 14 July 1332 he was paid for the marble tomb of Matilda of Hainaut.
+- Between September 1332 and August 1333 he was paid for the tomb of Charles of Calabria.
+- In September 1334 he directed the fresco painting of the chapel of San Martino in Castel Nuovo and the covered bridge to the garden. In November and December of that year he directed the arsenal, and in July 1335 the dock.
 
-Faces likewise depend on the organization of a few decisive features. The set of the eyes, the projection of the nose, the compression of the mouth, and the breadth of the cheeks can establish a strong impression of character. Such effects should not automatically be equated with portrait likeness. A face may seem individual because its forms are unusually specific, yet the historical person’s actual appearance may remain unknown. Tino’s sculpture encourages an experience of personal presence without always allowing the historian to determine how closely that presence corresponds to observed physiognomy.
+**Death.** On 8 July 1336 Tino was credited with more than 23 ounces of gold for two years, seven months and twenty-eight days of work at San Martino. Three days later, on 11 July, he was dead. Novello speaks of two acts of that day, in which Atanasio Primario takes his place at San Martino and at Belforte. Aceto's register of the documents names only San Martino. The royal official Giovanni de Haya wrote the letter about Belforte. [Roberto Bartalini](/scholars.html#bartalini-roberto) quotes it from the edition of Heinrich Wilhelm Schulz (1860). Aceto gives 1336 in all his studies. Novello mentions a document that seems to record Tino alive on 2 June 1337. If it is right, the first certain notice of his death would be that of 2 January 1338. On 7 June 1339 the treasurers of Marie of Valois entered 130 ounces for her tomb, paid to «quondam magistro Tino marmorario» while he lived and afterwards to Landa.
 
-Restraint also shapes the emotional atmosphere of his work. Grief, affection, and reverence are frequently conveyed through bodily proximity and controlled inclination rather than dramatic expression. Figures turn, bend, support, receive, or remain still. Their meanings emerge through contemplation, as the viewer traces relationships within the group.
+## Pisa
 
-This style suits funerary sculpture particularly well. A tomb must sustain attention across repeated encounters, not merely illustrate a single action. Tino’s figures can remain solemn without becoming inert because their stability contains the possibility of relation. The dead are surrounded by beings who attend them; petitioners approach sacred figures; supporting bodies carry the structure above. The monument becomes an arrangement of obligations and responses, and its emotional force resides in these connections as much as in any isolated face.
+### The tomb-altar of Saint Rainerius
 
-## Pisa Before the Emperor: The San Ranieri Altar, the Font, and the Office of Capomaestro
-
-Tino’s career begins in Pisa, and it begins with a saint rather than a ruler. The first work generally accepted as his is the *arca-altare* of San Ranieri, the city’s patron, made for the cathedral and certainly complete by 1312. It was commissioned by Burgundio di Tado, the *operaio* who administered the cathedral works from 1298 to 1319. A charter of 1306, in which he reserved the right to appoint the chaplain of an altar of Ranieri, has traditionally been read as the date by which the work was finished, but that reading is disputed. Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>1</sup></a> already knew it inside the cathedral. Over the following centuries it moved between the cathedral and the Camposanto, and it now stands in the Museo dell’Opera del Duomo. In the early 1450s Andrea Guardi enclosed it in a new marble frontispiece; in 1539 the altar was reduced in depth, and in 1591 a new altar by Giovan Battista Lorenzi replaced it. The painted polychromy has gone, although red marble inlays survive in the frames and grounds.
-
-The work is nonetheless substantially intact, and it supplies an unusual piece of evidence about itself: its own reliefs represent the *arca*, showing how the ensemble was meant to look. A chest with three figured reliefs is suspended on four corbels above the altar. Above it rises a large cusped dossal with the Virgin and Child enthroned. Ranieri, in his penitential hair garment, and a second saint present two kneeling donors, one of whom is very probably Burgundio. The whole functions as a carved equivalent of a great painted altarpiece. Several details depend on Giovanni Pisano’s models, but the reliefs already prefer a softer, less dramatic plasticity. Here the compact Tino who would later carve emperors and queens is first visible. Its original position in the cathedral is also debated: older studies placed it in the right transept, later ones at the end of the north aisle, and the most recent argues for the north arm of the transept. Even this early monument has a history of displacement.
-
-In 1312 Tino signed a second commission from Burgundio di Tado: a baptismal font for the right transept of the cathedral. Vasari, who knew the sculptor under the garbled name of “Lino,” credited him with both the font and the marble chapel of San Ranieri. The font was gravely damaged in the fire of 1595, and only a handful of small figured fragments and pieces of framing have resurfaced. A sixteenth-century manuscript preserves its inscriptions. In the longest, Tino praised his patron and described himself as *Tini sculptoris de Senis arte coloris*, a phrase that has led some to suppose that he also worked as a painter. No other evidence supports that supposition, and the phrase may describe the coloured finish of the carving rather than a second profession. The fragments are being gradually reassembled into a reconstruction, and further pieces may still emerge from museum storage.
-
-Other works belong to the same Pisan years. A refined, signed *Virgin and Child* now in the Museo Civico of Turin bears an inscription naming Siena and Camaino as the city and the father that begot the sculptor. An unfinished *Virgin and Child* and an unfinished relief with the *Annunciation*, *Nativity*, and *Annunciation to the Shepherds* survive in the Museo Nazionale di San Matteo; the relief may be a panel from a pulpit never completed. Tino may also have continued the figured plinth that ran around the cathedral’s base, begun by Giovanni Pisano. Together these works show a young master trusted with the cathedral’s most prominent liturgical furnishings.
-
-By February 1315 Tino held the office of *capomaestro* of the Opera del Duomo. When he received it is unknown. Many handbooks state that he succeeded Giovanni Pisano in 1311, but no published document establishes that year, and the most careful recent account declines to give a starting date. The office matters more than its date. A *capomaestro* was responsible for the fabric and its workforce, not merely for his own carving. The appointment explains why the Opera turned to him for the most politically charged commission of its age: the tomb of an emperor who had died while the city’s hopes rested upon him.
-
-### The Tomb-Altar of Saint Rainerius: Tino di Camaino’s First Monument in Pisa Cathedral
+Saint Rainerius is a patron of Pisa. The marble front of his tomb is now in the Museo dell'Opera del Duomo. It is 283 cm high and 194 cm wide. The tomb hung on the wall above an altar, resting on four leafy brackets. Bardelloni calls it one of the oldest hanging tombs known.
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-01.jpg" alt="A white marble altar-tomb with a tall triangular gable against a black background. In the gable, the Virgin sits enthroned with the Christ Child on her knee, flanked by two angels. Above her a dove descends and the hand of God emerges from a cloud near the apex. The gable is framed by rosettes and blocks. On the left, a bearded saint in a shaggy hair garment presents a kneeling man in a cap to the Virgin. On the right, a standing bearded saint presents a second, smaller kneeling figure. Gothic niches at either side hold winged cherub heads. Below, a chest divided by small pinnacled columns, with streaks of red marble, contains three reliefs. On the left, the hair-clad saint stands beside a figure and a miniature model of the tomb itself. In the centre, the saint is enthroned frontally between two kneeling devotees. On the right, a group of figures lays relics into the tomb.">
-  <figcaption>Arca-altare of Saint Rainerius (San Ranieri), c. 1306–1312. Marble with red marble inlays. Commissioned by Burgundio di Tado, operaio of the cathedral works. Pisa, Museo dell’Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_dossale_della_tomba-altare_di_san_ranieri,_1305-1306,_dal_duomo_di_pisa,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-01.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-01-zoom.jpg"
+     alt="White marble front of a hanging tomb with a steep triangular gable, against a black background. In the gable the Virgin sits with the Child between angels, two standing saints and two kneeling men. Below are three narrative reliefs, and four leafy brackets carry the whole.">
+<figcaption>Tino di Camaino, tomb-altar of Saint Rainerius, before 1306, marble with traces of colour and gold, 283 × 194 cm. Pisa, Museo dell'Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_dossale_della_tomba-altare_di_san_ranieri,_1305-1306,_dal_duomo_di_pisa,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This is the first work that the critical tradition unanimously gives to Tino di Camaino. It is a funerary *arca* conceived as an altar, with the tomb chest raised above the altar table. It was made for the relics of Ranieri, the twelfth-century hermit who died in 1161 and became Pisa’s patron saint. The patron was Burgundio di Tado, *operaio* of the Opera del Duomo from 1298 to 1319, and two inscriptions on the cathedral’s exterior walls record his commission. Vasari already knew the monument inside the cathedral. Its importance is twofold: it opens Tino’s catalogue, and it shows a young Sienese master entrusted with the shrine of the city’s own saint.
+The overseer of the cathedral works, Burgundio di Tado, had the altar made. He says so in an inscription on the outer south wall of the cathedral. The judge and notary Marco Sicchi had left land for it on 6 September 1291. On 12 July 1306 Burgundio paid for a priest to say Mass at the altar, so the work stood by then. Novello is more careful and says only that the document of 1306 could give the latest date. The attribution to Tino goes back to [Igino Benvenuto Supino](/scholars.html#supino-igino-benvenuto) in 1904, and all the studies read for this page accept it.
 
-The upper zone reads as a sculpted altarpiece. The Virgin sits on a throne beneath a pointed gable, holding the Child on her knee, while two angels lean in at the shoulders of the throne. The axis rises from the Virgin to the dove of the Holy Spirit and the hand of God emerging at the apex. The Trinity is thus set in direct relation to the Virgin and Child, an uncommon pairing. One reading takes the conjunction as deliberate, but later comparable examples are few and differently arranged, so a precise iconographic interpretation remains open.
-
-The scene is a *commendatio animae*, a presentation of souls to the Virgin, and it is atypical in form. Ranieri stands on the left, unmistakable in the rough penitential garment that his legend made his emblem. He presents a kneeling figure in a cap, toward whom the Virgin reaches. On the right, a bearded saint, not yet securely identified, lays his hand on a second, smaller kneeling figure. One of the two donors is very probably Burgundio. The other has been tentatively identified as the archpriest Iacopo Maccaione Gualandi, but neither attribution is certain. All the figures stand on the same ground plane as the throne, so the heavenly court and the Pisan patrons share one space.
-
-The lower register works like a predella in three compartments, framed by small columns crowned with Gothic finials. On the left is the offering of the monument itself. Ranieri appears beside the miniature arca, a tiny gabled chest raised above an altar. In the centre, the saint is enthroned frontally in his hair garment between two kneeling devotees, a cult image within the monument. On the right is the translation of his remains, with figures depositing relics into the same gabled arca. The monument thus represents its own commissioning and its own liturgical purpose. For the historian the self-representation is invaluable, because it records how the ensemble was meant to look.
-
-Stylistically, the work depends on Giovanni Pisano in its figure types and in some of its drapery. Its plasticity is already Tino’s own: softer, more compact, and less dramatic than Giovanni’s. The Virgin’s mass is gathered into a single seated block, and the folds over her knees spread horizontally rather than twisting. The donors’ kneeling bodies are short and dense, their heads set firmly on the shoulders. The cherubs in the lateral niches, with full cheeks and overlapping feathers, have the rounded solidity that will mark the angels of the later tombs. The concentration of volume familiar from the Henry VII<a href="/endnotes.html#fn-henry-vii" class="footnote"><sup>2</sup></a> “councillors” is visible here in embryo.
-
-The surface preserves one element of the original colour scheme: the red-veined marble set into the pilasters, the frames, and the backgrounds of the lower compartments. The painted polychromy has been lost, together with the original altar beneath. The dark recesses and pale figures we see today were once part of a coloured ensemble. The red stone gives some idea of how chromatic contrast articulated the architecture. It also anticipates Tino’s Pisan self-description as a sculptor *arte coloris* on the font of 1312.
-
-The dating rests on two kinds of evidence. A charter of 1306 shows the *operaio* reserving the right to appoint the chaplain of an altar dedicated to Ranieri, and it has traditionally served as a date by which the arca was finished. That reading is disputed. Two further archival extracts confirm the intention to raise the monument and show that it was complete by 1312. A bracket of c. 1306–1312 states what the documents support. The earlier date of c. 1300 has no documentary basis.
-
-The monument’s later history is one of repeated reframing. Between 1451 and 1454 Andrea Guardi carved a new frontispiece to enclose it, and in 1539 the altar was reduced in depth. In 1591 Giovan Battista Lorenzi’s new altar at the end of the north aisle replaced it, and the relics stayed there until 1688. That year they were moved to the end wall of the south transept, where they remain. The arca then moved between the cathedral and the Camposanto before entering the Museo dell’Opera. Its original position is debated: older scholarship placed it in the right transept, later work at the end of the north aisle. The most recent study argues for the north arm of the transept, perhaps near its east wall, close to the sanctuary.
-
-### A Signed Virgin and Child: Tino di Camaino’s Madonna in Turin
+The original place is disputed. For Aceto (2000) it was the south transept. For Bardelloni it was probably the last bay of the north aisle, where Battista Lorenzi made a new altar of the saint in 1592. The tomb was taken apart in 1591 and used as an altarpiece in the Ammannati chapel until 1986. The pinnacles, the leaves of the gable and the side panels are lost.
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-31.jpg" data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-31-zoom.jpg" alt="A white marble statuette of the standing Virgin holding the Christ Child, set on an octagonal base inscribed in Gothic capitals. The Virgin wears an open crown over a veil and turns her head toward the Child. With her right hand she lifts the hem of her mantle, which falls in deep folds edged with a pierced, lace-like border. The curly-haired Child sits high on her left arm, nude to the waist, a cloth wrapped around his legs. He rests his right arm on his mother’s shoulder, his hand at the brooch of her mantle, holds a small rolled object in his left hand, and looks at her smiling. Faint traces of colour and gilding remain on the surface.">
-  <figcaption>Virgin and Child, 1312–1315, signed on the base. Marble with traces of polychromy and gilding, 65 × 25 × 30 cm. Turin, Museo Civico d’Arte Antica, Palazzo Madama, inv. 0291/PM. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1305_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-38.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-38-zoom.jpg"
+     alt="The Virgin sits on a high-backed throne and turns her head to the right. Her right arm is stretched out with an open palm. The Child sits on her left arm. Small angels lean in from both sides of the throne.">
+<figcaption>Tino di Camaino, the Virgin and Child, detail of the gable of the tomb-altar of Saint Rainerius, before 1306, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_dossale_della_tomba-altare_di_san_ranieri,_1305-1306,_dal_duomo_di_pisa,_03_madonna_col_bambino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This statuette is one of the few works signed by Tino di Camaino, and the signature makes it a key document of his early career. It belongs to the Pisan years. The museum dates it to 1312–1315, the period of the baptismal font and the tomb of Henry VII. It came to the Museo Civico of Turin from the D’Azeglio collection; its earlier history is unknown. A closely similar but unfinished *Virgin and Child* in the Museo Nazionale di San Matteo in Pisa, also attributed to Tino, shows that the type was developed in that city.
-
-The inscription runs around the octagonal base in Gothic capitals. It has been transcribed as
-
-> VIRGINIS AT TINO FUIT OH Q[U]A(M) CERNIS IMAGHO QUAM GENUERE SEIE CAMAINUS PATER Q[U]AM MAGIS[T]RO.
-
-The Latin is irregular, but its sense is clear: the image of the Virgin that the viewer sees is by Tino, whom Siena and his father Camaino, a master, begot. As in the later d’Orso tomb, Tino names both his native city and his father in his signature, a declaration of origin and of filial respect rare among sculptors of his time.
-
-The Virgin stands upright, her body turned slightly in a gentle Gothic sway as she supports the Child on her left arm. She wears an open crown over a veil that frames her face, and she turns her head toward her son with a grave, tender expression. With her right hand she lifts the hem of her mantle, drawing it across her body in deep diagonal folds. The edges of the mantle are carved with a pierced, lace-like border that catches the light and enlivens the large simple surfaces of the drapery.
-
-The Child is the most lively element of the group. He sits high on his mother’s arm, nude to the waist, a cloth wrapped around his legs. He rests his right arm on her shoulder, his hand touching the brooch that fastens her mantle, and holds a small rolled object in his left hand. Turning his head, he looks up at her and smiles. The exchange of glances creates an intimate relation between mother and child that is the real subject of the statue.
-
-The work depends closely on the standing Madonnas of Giovanni Pisano, which Tino would have known in Pisa: the pose, the lifted mantle, and the intense exchange of glances all derive from them. Tino’s version, however, is calmer and more courtly. The forms are fuller and softer, the drapery less agitated, and the expressions more serene. The statue already shows the qualities that would characterize his later work: a compact volume, a smooth and refined surface, and an emotional register of gentle, inward tenderness.
-
-Traces of polychromy and gilding survive on the surface. They indicate that the statuette was originally coloured, with gilded borders and perhaps a painted mantle, as were most marble sculptures of the period. Its small size, fine finish, and the detail of its carving suggest a devotional image for close viewing, perhaps for a private patron or a chapel. The signature, unusual on a work of this scale, shows how much the young sculptor valued it.
-
-### The Man of Sorrows from the Opera del Duomo of Pisa
+In the gable the Virgin sits between angels. A bearded man in a shaggy hair shirt stands on the left, with his hands on the shoulders of a kneeling man in a close cap. On the right a bearded saint in a mantle presents a kneeling man whose crown is shaved.
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-03.jpg" alt="A white marble relief in a rectangular frame. Under a pointed arch carried on two slender colonnettes, the half-length figure of the dead Christ stands out from a dark ground. His head falls toward his right shoulder, his eyes are almost closed and his mouth slightly open. Long, wavy hair and a curling beard are deeply drilled. His torso is bare and lean, the ribs and breastbone marked in shallow ridges, with a small wound in his side. His forearms are crossed at the wrists in front of his body, and the back of the upper hand shows two round nail holes. A band of cloth wraps his hips at the lower edge of the relief.">
-  <figcaption>Attributed to Tino di Camaino, Christ as Man of Sorrows, c. 1300–1325. Marble. Pisa, Palazzo dell’Opera della Primaziale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino_(attr.),_cristo_in_piet%C3%A0,_dal_palazzo_dell%27opera_di_pisa,_1300-25_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The relief shows Christ as the Man of Sorrows, the *Imago Pietatis*: the dead Christ rising at half length, his body still bearing the wounds of the Passion. The type, which came to Italy from Byzantine devotional icons, spread rapidly in the late thirteenth and early fourteenth centuries. It appeared on altarpieces, on the fronts of tombs, and in images for private prayer. It shows neither a narrative moment nor the risen Christ in glory, but the suffering body offered to the contemplation of the faithful.
-
-Christ appears under a pointed arch carried on two slender colonnettes with small foliate capitals, set within a rectangular frame. His head falls heavily toward his right shoulder, the eyes almost closed, the mouth slightly open. The hair and beard are carved in long, wavy locks, drilled deeply so that the strands stand out in light and shadow. The torso is lean and bare, the ribs and breastbone modelled in shallow ridges, and a small cut in the side marks the lance wound. The forearms are crossed at the wrists in front of the body, and the back of the upper hand shows two round nail holes. A band of cloth wraps the hips along the lower edge.
-
-The crossed arms are the most expressive feature of the composition. They close the figure on itself and give it a stillness that is both bodily and spiritual. They also bring both wounded hands to the centre of the image, where the viewer’s gaze falls first. The inclined head and the crossed arms create a strong diagonal and a counter-movement, so that the composition, though symmetrical in its frame, is never rigid. The polished surface of the flesh, against the dark ground and the deep shadows of the hair, intensifies the impression of a pale, lifeless body.
-
-The relief’s original function is uncertain. Reliefs of the Man of Sorrows under an arch occupied the centre of many tomb fronts in Tuscany and Naples. One of Tino’s Neapolitan tombs, that of Bartolomeo di Capua, may have had such an image in its central medallion, and the type also crowned altarpieces and tabernacles. A provenance from a dismantled tomb or altar in Pisa Cathedral is plausible but not documented.
-
-The attribution and the date both require caution. The dating to the first quarter of the fourteenth century places the relief in Tino’s Pisan years, and its compact volume, smooth flesh, and calm gravity are compatible with his style. The deeply drilled hair and beard recall the head of the Baptist in Florence. The relief could, however, also belong to the large Pisan workshop that continued Giovanni Pisano’s tradition in the same years. The attribution should therefore be read as proposed rather than certain.
-
-## Henry VII at Pisa: The Emperor’s Body and the Persistence of Office
-
-### The Tomb of Emperor Henry VII in Pisa Cathedral: Effigy, Apostles, and the Epitaph of 1494
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-04.jpg" alt="A white marble tomb set against a cathedral wall. At the top, on the cornice against a pale wall and beneath a framed painted panel, the effigy of the emperor lies on his back, his head on a large cushion and his body covered to the feet by a long mantle. Below, the front of the sarcophagus shows twelve standing apostles side by side under a row of round arches, with small carved heads between the arches. Panels of red marble close the chest at both ends, and a thin red marble band runs beneath it. Under a heavy moulded cornice, a deep base carries a five-line Latin inscription in Roman capitals.">
-  <figcaption>Tomb of Emperor Henry VII, 1313–1315: effigy and sarcophagus with the Twelve Apostles (one a modern replacement). Marble with red marble inlays. Reassembled in 1494 with the inscribed base and recomposed in 1921. Pisa, Cathedral, east wall of the right transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrique_VII._Catedral_de_Pisa._01.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The photograph shows the part of Henry VII’s tomb that remains in Pisa Cathedral, in the arrangement it has had since 1921. Three horizontal zones are stacked one above the other. The effigy lies at the top, on the cornice and beneath a framed painted panel. Below it is the chest carved with the Twelve Apostles under a continuous arcade, framed by red marble panels. At the bottom, a broad moulded base carries an inscribed epitaph. Only the effigy and the chest are Tino’s. The base and cornices belong to the Renaissance reinstallation, and the whole should be read as a fifteenth-century reassembly of fourteenth-century parts rather than as the medieval monument.
-
-The tomb established one of the central problems of Tino’s career: how could sculpture acknowledge the death of a ruler while preserving the authority attached to his position? Henry died near Buonconvento on 24 August 1313, the feast of Saint Bartholomew. The agreement between Tino and the Opera del Duomo was drawn up on 12 February 1315. The work was probably already under way before that date and may have been planned soon after the emperor’s death. Tino collected the weekly pay due to him, with which he presumably paid his collaborators. The monument stood in the main apse by July 1315, together with painted decoration on the surrounding wall, now lost.
-
-Tino never collected the final payment. In the summer of 1315 Pisa’s war with the Guelf<a href="/endnotes.html#fn-guelphs" class="footnote"><sup>3</sup></a> league, of which Siena was a member, came to a head at the battle of Montecatini on 29 August. Tino left the cathedral works and fought with the Guelf army against the Pisans. The consequence arrived seven years later. In July 1322 the Council of Elders formally deprived him of the office of *capomaestro*, *cum sit guelfus*: because he was a Guelf and had fought against the Pisans in the army and battle of Montecatini. The council also ruled that no Guelf should hold the post in future. The sculptor of the Ghibelline<a href="/endnotes.html#fn-ghibellines" class="footnote"><sup>4</sup></a> emperor’s tomb had fought on the other side. Few episodes reveal so clearly how an artist’s career could be bound to the politics of the cities that employed him.
-
-The monument itself did not survive intact. In 1494 it was dismantled, and part of it was reassembled on the east wall of the right transept within a new decorative setting. The surviving pieces then moved repeatedly between cathedral and Camposanto until the 1921 recomposition returned them to the fifteenth-century position, where they remain. The chest certainly belonged to the tomb; eleven of its apostles are original and one is a modern replacement. So did the effigy, two *Annunciation* statuettes, two acolytes, and two angels holding scrolls inscribed in Henry’s praise, recognized only recently while still serving as finials on the cathedral façade. Fragments of carved twisted columns in the Museo dell’Opera and the Victoria and Albert Museum in London complete the core group. Gert Kreytenberg’s study of the monument made reconstruction and the relationship between these components central questions, and no proposed reconstruction has yet won general assent.
-
-The base now carries a Latin epitaph whose regular Roman capitals belong not to the fourteenth century but to the humanist culture of the 1494 recomposition:
-
-> HOC · IN SARCOPHAGO · NON QVIDEM · SPERNENDO · HENRICI · OLIM · LVCENBVRGENSIS · COMITIS · ET · POSTHEC · SEPTIMI · EIVS · NOMINIS · ROMANORVM · IMPERATORIS · OSSA · CONTINENTVR · QVE SECVNDO · POST · EIVS · FATVM · ANNO · VIDELICET · M · CCC · XV · DIE · VERO · XXV · SEXTILIS · PISAS · TRANSLATA · SVMMO · CVM · HONORE · ET · FVNERE · HOC · IN PHANO · ADHVC · VSQ(VE) · DIEM · COLLOCATA · PERMANSERE
-
-“In this sarcophagus, by no means to be despised, are contained the bones of Henry, formerly Count of Luxembourg and afterwards Emperor of the Romans, seventh of that name; in the second year after his death, namely in 1315, on the twenty-fifth day of August, they were brought to Pisa with the highest honour and funeral rites, and they have remained laid in this temple to the present day.”
-
-The phrase *non quidem spernendo* defends the old monument at the very moment it was being reduced. The epitaph’s chronology needs care. Henry’s body was brought to Pisa and buried in the cathedral soon after his death in 1313. The date of 25 August 1315, almost exactly two years later, is best understood as the solemn deposition of the remains in Tino’s finished tomb. It falls four days before the battle of Montecatini, in which the tomb’s sculptor fought against Pisa.
-
-The apostles gave the imperial tomb an ecclesiastical frame. They stand as a single college, differentiated by turns of the head, the fall of their heavy mantles, and a few attributes; Peter’s keys are visible near the centre. Henry’s body rests above them, as the bodies of bishops and saints rested above apostolic chests. In the photograph the effigy can be read only in profile: the head raised on a thick cushion, the long body wrapped in a mantle whose patterned surface includes small imperial eagles.
-
-The recumbent image establishes the emperor’s mortality. Whatever powers Henry exercised during life, his sculpted body lies horizontally, subject to the condition shared by all human beings. Yet the effigy does more than record physical cessation. The richly patterned mantle preserves social identity, while the deliberate ordering of the body gives death a public and ceremonial form. The figure remains recognizably the body of an emperor.
-
-Most scholars now accept that the statue of the enthroned emperor, now in the Museo dell’Opera, also belonged to the monument, together with the figures conventionally called his “councillors.” Four of these survive complete in the same museum; of two others only the heads remain, one in the museum and one at the Villa Reale of Marlia. Their exact identity is unresolved. The usual hypothesis places the monument on the wall above an altar dedicated to Saint Bartholomew, with the chest and effigy on one level and the enthroned emperor among his companions on a higher one. Their precise arrangement remains debated, but the relationship between the two images is intellectually significant. One refers to a mortal individual; the other makes visible the dignity of office. Their coexistence allows the monument to hold together two conditions that ordinary experience separates: the ruler has died, but imperial authority can still be represented as present.
-
-The “councillors” reinforce the social character of that authority. Their association with the enthroned ruler presents power as something embodied in a surrounding human order. Their massive, simplified forms, among Tino’s most admired sculptures in modern times, show his style moving toward a definition of the figure by large plastic blocks. That simplification may owe something to the speed at which the commission was executed, a practical factor too easily forgotten when stylistic development is narrated.
-
-The tomb’s placement within a cathedral also matters. Imperial commemoration took place inside a building organized around Christian worship, above an altar and upon a chest of apostles. This did not simply diminish political authority. It provided a framework in which that authority could claim legitimacy while acknowledging dependence upon divine judgment. The surviving work therefore resists a purely triumphal interpretation. A ruler’s memorial can proclaim dignity precisely because death has made dignity vulnerable. In Pisa that vulnerability was political as well as human, because the emperor’s death had ended the hopes the city had placed in him.
-
-### The Emperor and His Court: Henry VII Enthroned among His Councillors
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-05.jpg" alt="A museum display of white marble statues against a dark wall. At the centre, on a raised plinth, a crowned man sits on a throne. He wears a tall pointed crown, and his mantle falls in deep folds over his knees; his right hand is raised and his left rests near a round object on his lap. Two standing men flank him on each side. The figure at far left wears a hooded mantle and looks upward; the next has long hair and holds a small object; the two on the right wear plain ankle-length tunics, one hand laid on the chest. At both ends stand broken column shafts carved with spiralling foliage and small figures. Above, on dark angled brackets, are four smaller statues: two young figures gathering their robes, a curly-haired youth holding a book, and, at the far right, a veiled woman with a hand on her breast. On a separate bracket at right is a single male head.">
-  <figcaption>Emperor Henry VII Enthroned with Four Councillors, with associated statues, a councillor’s head, and fragments of twisted columns from the tomb of Henry VII, 1313–1315. Marble. Pisa, Museo dell’Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arrigo-VII-monument-parts-museo-opera-pisa.jpg">Federigo Federighi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The display gathers in one space the components of Henry VII’s tomb that no longer stand in the cathedral. At the centre is the enthroned emperor, flanked by the four complete standing figures conventionally called his “councillors.” A fifth head stands on a bracket at the right. Fragments of carved twisted columns frame the group at both ends, and four smaller statues associated with the monument stand on brackets above. The arrangement is a museum presentation, not a reconstruction: no description or image survives of the tomb before it was dismantled in 1494, and its original form remains a matter of debate.
-
-The enthroned figure presents Henry not as a corpse but as a ruler in majesty. He sits frontally, crowned with a tall pointed diadem rimmed with fleurons, his mantle drawn diagonally across the body and falling in broad, deep folds between the knees. The right hand is raised, and the left rests beside a round object on the lap, presumably the imperial orb. The face is broad and individualized, without idealization. Most scholars accept that the statue belonged to the tomb, although it has also been read as an independent image of the ruler, and its exact position within the monument is unknown. The usual hypothesis places it on an upper level, above the chest and effigy that remain in the cathedral.
-
-The four standing men are among Tino’s most admired sculptures. Their bodies are reduced to large closed volumes. The long garments fall almost straight to the feet, broken only by a few heavy folds, and the gestures are minimal: a hand laid on the chest, a hand holding a small object, an arm hanging at the side. The heads, with short or shoulder-length hair and plain, fleshy faces, are set squarely on the shoulders and turned slightly toward the emperor or upward. The figure at the far left, in a hooded mantle, differs in dress from the others, which suggests differences of rank or office within the group.
-
-The identity of these figures is unresolved. They have been read as counsellors or electors of the empire, as members of the imperial household, or as representatives of the Pisan commune. Six figures originally belonged to the group. Two survive only as heads: one is the head displayed here on its bracket, the other is at the Villa Reale of Marlia, near Lucca. Whatever their precise identity, their association with the enthroned ruler presents imperial authority as something embodied in a surrounding human order rather than in the ruler alone.
-
-The radical simplification of these bodies is one of the most discussed features of Tino’s Pisan style. Compared with the San Ranieri arca, made only a few years earlier, the forms are larger, more compact, and almost architectural. The change may owe something to the speed with which the commission was executed between 1313 and 1315. It may also reflect the intended viewing height, since figures seen from far below must communicate through their principal masses. To the modern eye the result has an extraordinary gravity, and these figures have long counted among the defining images of fourteenth-century Italian sculpture.
-
-The smaller statues on the upper brackets belong to the same monument. The pieces associated with the tomb include two *Annunciation* statuettes, two acolytes, and two angels holding scrolls praising Henry, the latter recognized only recently while still serving as finials on the cathedral façade. The veiled woman at the far right, her hand pressed to her breast in a gesture of humble acceptance, is presumably the Virgin of the Annunciation, and the curly-haired figure at the far left her angel. The two taller statues in between would then be the acolytes. The column fragments at the ends, carved with spiralling bands of foliage inhabited by small figures, have a counterpart in the Victoria and Albert Museum in London.
-
-The juxtaposition with the effigy in the cathedral is essential to the meaning of the ensemble. The effigy shows Henry as a mortal body lying in death. The statue shows him seated in the enduring form of imperial office, surrounded by the men through whom that office was exercised. In the original monument the two images coexisted, holding together two conditions that ordinary experience separates: the ruler has died, but his authority can still be represented as present. The Annunciation and the acolytes placed both images within a sacred frame, so that the tomb of the Ghibelline emperor was also a devotional monument within the cathedral.
-
-The museum history of the figures is itself part of their meaning. After 1494 they were separated from the chest and effigy and moved between cathedral and Camposanto, where the councillors stood until the late twentieth century before entering the Museo dell’Opera. The present display makes the scale of Tino’s imperial ensemble visible, as the cathedral installation cannot. Read together with the chest, effigy, and epitaph, the pieces confirm that the tomb was a large, multi-level wall monument, perhaps rising above an altar of Saint Bartholomew. How exactly they fitted together remains one of the open problems of Tino’s work.
-
-## Siena, 1315–1320: Capomaestro in His Father’s Cathedral
-
-After leaving Pisa, Tino returned to Siena, where both documents and works attest his presence. The years between 1315 and 1320 are easily passed over as an interlude between Pisa and Florence. They were in fact the period in which he reached the highest office of his native city’s principal building site, and in which the funerary type he would export to Florence and Naples took its definitive form.
-
-The documentary record places him firmly in the cathedral workshop. Several acts of 1318 attest the work of Tino and his father during the first six months of that year. In one, the Opera acknowledged a debt of 300 lire<a href="/endnotes.html#fn-lira-senese" class="footnote"><sup>5</sup></a> to Camaino, Tino, and twenty-three other masters for work done that year. In another, father and son were credited with 25 gold florins<a href="/endnotes.html#fn-gold-florin" class="footnote"><sup>6</sup></a> they had advanced to pay for red marble brought from Gerfalco. Payments in the early months of 1320 confirm that both were still active. In one of these, from January 1320, Tino is called *chapomastro*. The older literature held that Camaino occupied the same post for most of the period from 1310 until his death, leaving it to his son only in 1319 and 1320. Recent archival research has corrected this: Camaino heads the lists of masters and was consistently among the best paid, but no document calls him *capomaestro*. The title, as far as the sources show, was held in these years by Tino alone, and the Opera’s regard for the family was expressed by rank and pay in the father’s case and by office in the son’s.
-
-What they actually carved or built in these years cannot be separated from the immense collective enterprise of the cathedral. This limitation should be stated plainly. The documents prove responsibility, payment, and presence; they do not identify the hand behind particular blocks. Attempts to assign surviving architectural sculpture at Siena to the young Tino remain unconfirmed.
-
-The same documents show the social standing Tino had reached. In the tax declaration of 1318, Camaino and his son appear as owners of several plots of cultivated land and of a house in Vallepiatta, the quarter below the cathedral. The artisan family had become comfortably propertied. This matters for the interpretation of the later inscription in which Tino defers to his father. Its humility was offered by a man already recognized as a master, and it honoured a father who shared his property and his workshop and who stood first among the masters of the Opera.
-
-Siena also served as a base for commissions in neighbouring towns. The remains of the *arca* of Saint Octavian in the diocesan museum of Volterra are generally attributed to him and dated to about 1319–1320; a *Virgin and Child* in the North Carolina Museum of Art at Raleigh has been connected with it. Reliefs with saints at San Gimignano may be the remains of a presumed *arca* of the Blessed Bartolo in the church of Sant’Agostino, although the reconstruction of that monument is hypothetical. A polychrome wooden *Virgin and Child* in the Badia of Anghiari is also usually assigned to this period. It is the only wooden statue whose attribution to Tino commands general agreement, and it shows that his idiom of compact volume was not confined to marble.
-
-These works, modest beside the great tombs, show how a cathedral master’s reputation radiated into the surrounding territory. Smaller communities and religious houses could obtain the services of the leading workshop of the region. They also show the funerary *arca* becoming a familiar task: Volterra, San Gimignano, and the cardinal’s tomb in the cathedral itself belong to the same years.
-
-### A Fragment from Volterra: The Virgin and Child from the Tomb of Saint Octavian
-
-The work is not reproduced here; no free reproduction is available.
-
-Virgin and Child, relief from the tomb (arca) of Saint Octavian in Volterra Cathedral, 1318–1320. Marble, 45.7 × 49.5 × 10.2 cm. Raleigh, North Carolina Museum of Art, Gift of the Samuel H. Kress Foundation, GL.60.17.4.
-
-This relief belonged to the tomb of Saint Octavian, the hermit venerated as one of the patrons of Volterra, in the city’s cathedral. The remains of the arca now in the diocesan museum of Volterra are generally attributed to Tino and dated to about 1319–1320, during the years he served the Opera del Duomo of Siena. The Raleigh relief was first connected with them in 1969. Gert Kreytenberg later studied the Volterra tombs as a group and assigned the Octavian arca to Tino. When and how the monument was dismantled is not documented, and the relief’s original position within it is unknown.
-
-The composition is built on the contrast between a square block and a circular field. A deep tondo is cut into the slab, its rim lined with a ring of small square blocks that produce a crenellated border and a strong shadow around the figures. Within this frame the Virgin appears at half length, as if seen through a round window. The format suggests that the relief was one of a series of roundels on the front or ends of the arca. That remains a hypothesis: the measurements and carving of the Volterra fragments and the Raleigh slab have not been compared.
-
-The Virgin wears an open crown of fleurons over a veil that falls to her shoulders. Her head inclines toward the Child, and her face, with its long nose, small mouth, and lowered eyes, has the full, softened forms of Tino’s Sienese years. The mantle descends from the shoulders in broad, simple folds and gathers across the lap in a heavy horizontal sweep. The figure is compact and calm, its expression carried by the angle of the head rather than by gesture.
-
-The Child is livelier. He sits upright on his mother’s left arm, with a round head, tight curls, and a broad, smiling face. He raises his right hand in blessing and holds a scroll in his left, and one bare foot slips out below the drapery at the bottom of the tondo. The contrast between the Virgin’s grave inclination and the Child’s smile is characteristic of Tino’s Madonnas. Theology is expressed through an intimate, almost domestic relationship. Here the Child is awake, alert, and turned toward the viewer, in contrast to the sleeping Child of the Bargello.
-
-The relief belongs to the same moment as the Petroni tomb in Siena and the della Torre tomb in Florence, all made within a few years of 1315–1320. It shows the qualities of that phase: broad masses, a smooth, slightly softened surface, and figures whose volume seems to press against the frame. The circular field concentrates these qualities. The bodies fill the recess almost to its edge, so that the relief reads from a distance as a single compact form and up close as a tender exchange between mother and child.
-
-The later history of the slab is that of many dispersed fragments of Italian Gothic sculpture. It was in the Niccolini collection in Florence, passed through the Florentine dealer Alessandro Contini Bonacossi, and was bought by Samuel H. Kress in 1936. In 1939 it went to the National Gallery of Art in Washington. Deaccessioned in 1957, it was given to the North Carolina Museum of Art in 1961. Its journey from a saint’s tomb in a Tuscan cathedral to an American museum reflects the dispersal of Tino’s monuments described throughout this entry.
-
-### The Lucca Madonna: A Standing Virgin and Child in the Museo Nazionale di Villa Guinigi
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-07.jpg" alt="A white marble statue of the standing Virgin holding the Christ Child, against a dark background. The Virgin wears a crown with a pierced band over a veil that falls to her shoulders, and she inclines her head toward the Child with a gentle expression. With her right hand she lifts the hem of her mantle, which falls in broad, deep folds edged with a pierced, lace-like border. The curly-haired Child sits on her left arm, nude to the waist, a cloth over his legs, both bare feet showing. He looks up at her and clasps something at his chest with both hands. A broken stump projects from his side where a part of the group has been lost.">
-  <figcaption>Virgin and Child, c. 1315–1320. Marble. Lucca, Museo Nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1300-30_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-This statue is the most important medieval sculpture in the Museo Nazionale di Villa Guinigi in Lucca, where it is attributed to Tino di Camaino and dated by the museum to 1315–1320. It belongs to the same type as the signed *Virgin and Child* in Turin, from Tino’s Pisan years. The museum’s dating places it a little later, at the end of the Pisan period or the beginning of the Sienese one. Its earlier history and original location are not known.
-
-The Virgin stands upright, her body turned slightly in a gentle sway, supporting the Child on her left arm. She wears a crown with a pierced band over a veil that frames her face and falls to her shoulders. Her head is inclined toward the Child, and her expression is gentle and inward. With her right hand she lifts the hem of her mantle, which falls across her body in broad, deep folds. The edges of the mantle are carved with a pierced, lace-like border, drilled through in many places, which catches the light and contrasts with the large smooth surfaces of the drapery.
-
-The Child sits on his mother’s arm, nude to the waist, a cloth wrapped around his legs, both bare feet visible. He turns his head upward to look at her, his mouth slightly open, and clasps something at his chest with both hands. A broken stump projects from his side, a sign that part of the group has been lost; it may have been the Virgin’s hand, an attribute held by the Child, or a section of drapery. The upward glance of the Child and the inclined head of the Virgin create the intimate exchange that is the real subject of the image.
-
-The statue is very close to the Turin Madonna. The pose, the lifted mantle, the lace-like border, and the exchange of glances between mother and son are common to both, as is their debt to the standing Madonnas of Giovanni Pisano. The Lucca statue, however, is broader and more monumental, its drapery heavier and less animated, its forms fuller. These qualities point toward the compact, massive style of the figures for Henry VII’s tomb and of the Petroni tomb. They support the museum’s dating to the years immediately after 1315.
-
-The pierced border of the mantle is particularly characteristic. Tino used the drill to create lace-like edges that animate the drapery without breaking its large forms. The same technique appears on the Turin Madonna and on later works. Originally, these borders were probably gilded, and the mantle may have been painted, as traces on comparable works suggest. The statue would then have been a richly coloured devotional image, its whiteness today the result of loss.
-
-### Tino in Wood: The Polychrome Virgin and Child of the Badia of Anghiari
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-35.jpg" data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-35-zoom.jpg" alt="A painted wooden statue of the seated Virgin holding the Christ Child, placed in a niche beneath a carved shell. The Virgin wears a white veil and a dark blue mantle over a red gown gathered under the breast. Her hair is golden brown, and she looks out to her left with a calm, slightly serious expression. In her right hand she holds a small red book. The Child stands on her left knee, curly-haired, wearing a red tunic and a green mantle, and he raises his right hand in blessing while turning his face toward her. Her left hand supports him at his side. The blue mantle falls in broad folds over her knees to her feet; along its edges, paint losses reveal the pale wood beneath.">
-  <figcaption>Virgin and Child, c. 1315–1320. Polychrome wood. Anghiari, church of the Badia di San Bartolomeo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1316_circa_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-This statue is the only wooden sculpture whose attribution to Tino di Camaino commands general agreement. It is usually assigned to his Sienese years, about 1315–1320, when he worked with his father in the cathedral workshop and took commissions in the surrounding territory. The statue belongs to the Badia di San Bartolomeo at Anghiari, in the upper Tiber valley, where it is still venerated. Some general lists place it, wrongly, in the Badia Fiorentina in Florence. It shows that Tino’s idiom of compact volume was not confined to marble, and it gives a rare idea of the colour that his marble works have largely lost.
-
-The Virgin sits frontally, her body built as a single broad block in which the knees, the lap, and the fall of the mantle form a stable base. She wears a white veil and a dark blue mantle over a red gown gathered under the breast. The mantle falls from her shoulders and spreads over her knees in large, simple folds that descend to her feet. In her right hand she holds a small red book, an attribute of the Virgin as Seat of Wisdom. Her face, framed by golden-brown hair, is broad and calm; she looks out to her left, beyond the viewer, with a grave expression.
-
-The Child stands on his mother’s left knee, supported by her hand at his side. He wears a red tunic and a green mantle draped across his body and arm. He raises his right hand in blessing and turns his curly head toward his mother. The relation between the two figures is quieter than in Tino’s marble Madonnas. The Virgin does not look at the Child, and the Child blesses rather than plays. The image presents the Virgin as the throne of the incarnate Wisdom, offering the blessing Christ to the faithful.
-
-The polychromy is an essential part of the work. The red, blue, and green, the gilded hair, and the flesh tones of the faces and hands give the statue an immediate, lifelike presence quite different from the white surfaces of Tino’s surviving marbles. Not all of the present colour is necessarily original. Paint losses along the edges of the mantle reveal the pale wood beneath, and the deep blue may include later layers. Even so, the statue shows how the sculptor’s volumes were meant to be completed by colour. It invites the viewer to imagine the marble tombs and statues, once painted and gilded, in a similar way.
-
-The wooden figure confirms the qualities of Tino’s style in a different material. The broad, closed volume, the heavy folds over the knees, the calm faces, and the restrained gestures are the same as in the Petroni tomb and the Bargello Madonna of the same years. Wood allowed a lighter, more hollowed structure and a softer finish than marble, yet Tino kept the gravity and stability of his marble figures. The statue is thus both an exception within his corpus and a confirmation of its coherence.
-
-## The Petroni Tomb: Resurrection and the Meaning of Witness
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-09.jpg" alt="A tall marble wall tomb against the black-and-white striped wall of Siena Cathedral. Four leafy corbels at the bottom carry a low chest decorated with red marble panels and coats of arms. On it stand four draped figures who support a second chest, carved with three relief scenes: on the left a woman kneeling before Christ in a garden of trees, in the centre Christ rising from the tomb with a banner above sleeping soldiers, and on the right Christ showing his wound to a disciple. Standing statuettes separate the scenes. Above, two angels at the corners draw back a heavy curtain like a tent, revealing the cardinal lying on a bier. At the top, a Gothic tabernacle with three pointed gables holds three statues, the Virgin and Child at the centre between two saints. It is crowned by a small pinnacled gable.">
-  <figcaption>Tomb of Cardinal Riccardo Petroni, c. 1315–1316. Marble with red marble inlays. Siena, Cathedral, chapel of Sant’Ansano, in the 1951 recomposition. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_monumento_al_cardinale_riccardo_petroni,_1314.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The tomb of Cardinal Riccardo Petroni in Siena Cathedral is the principal monument of the Sienese years and the only Tuscan work by Tino that survives almost complete. Petroni, a Sienese canon lawyer who had served Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>7</sup></a>, died at Genoa in 1314. The tomb used to be dated to 1317, and some guides still give 1318; recent work favours an earlier date of about 1315–1316, immediately after Tino’s return from Pisa. The monument originally rose above the altar of Saint Catherine of Alexandria, and a large Gothic canopy standing on the floor covered both tomb and altar. In 1484 the wall that held it was demolished to build the chapel of Saint John the Baptist. The tomb was moved to the adjacent wall and the canopy discarded, and the altar followed in 1591. After further moves the monument was placed in the chapel of Sant’Ansano, in the left transept, in 1951. It is now seen in that twentieth-century recomposition, which must be kept in mind when reading its arrangement.
-
-The structure is the clearest statement of the funerary type Tino developed, and the photograph shows it zone by zone. At the bottom, four leafy corbels carry a first chest decorated with panels of red marble alternating with coats of arms. This chest serves as a base for four caryatids, standing draped figures who support the burial chest proper. That chest is carved with three scenes of Christ’s Resurrection and appearances: the Noli me tangere on the left, the Resurrection in the centre, and the *Incredulity of Thomas* on the right. They are separated by standing statuettes, probably the Evangelists. Above lies the funerary chamber, where two angels at the corners draw back a heavy curtain, gathered like the cloth of a tent, to reveal the recumbent cardinal; acolytes stand behind the bier. A tabernacle in the form of a Gothic triptych, with three pointed gables, crowns the whole and holds statues of the Virgin and Child between two saints. Only the small topmost gable is of doubtful pertinence, though it already appears in a drawing of 1664.
-
-The scheme recombines elements from several sources into an original design. Among them is the type of wall tomb created by [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html) in the late thirteenth century, with clerics holding the curtains beside the effigy, figures that Tino turned into angels. It became the reference for Tino’s subsequent tombs, from the della Torre monument in Florence to the royal tombs of Naples, and the reliefs of its chest represent perhaps the highest point of his spatial and volumetric research. The red marble panels in the chests, and the red accents still visible in the gables, recall that the whole monument was once coloured.
-
-The recumbent cardinal provides the monument’s human centre. Around him, the tomb constructs a wider account of what death means. The deceased’s body is placed above images in which Christ’s death has been overcome and his continuing presence is disclosed to others. The juxtaposition encourages the viewer to understand Petroni’s condition through a promise that exceeds the immediate evidence of the corpse.
-
-<a href="/scholars.html#rafanelli-lisa-m">Lisa Rafanelli</a>’s study draws attention to the particular importance of the *Noli me tangere* and the *Incredulity of Thomas* within this cycle. Her interpretation connects the reliefs with testimony, bodily resurrection, and the relationship between devotional life and personal commemoration. Her approach treats the narrative scenes as an intellectually coordinated part of the tomb rather than as interchangeable religious decoration.
-
-The two encounters invite reflection on different forms of recognition. Mary Magdalene meets the risen Christ in a scene organized around recognition and the regulation of bodily contact. Thomas confronts the problem of belief through Christ’s wounded body. Read together, these episodes make the body a site at which knowledge is both offered and tested, which gives them a profound relevance to a funerary monument. The tomb contains a body whose future cannot be verified by ordinary sight, and the narratives place that uncertainty within the history of Christian revelation.
-
-Sculpture intensifies the relationship because it gives visible bodies material extension. A carved hand directed toward another figure occupies a spatial relation the viewer can follow. The marble makes contact, separation, and approach intelligible through physical form. Here the medium participates in the subject: bodily presence becomes the means through which a claim about bodily resurrection is considered.
-
-The monument’s vertical organization supports the same argument. The cardinal’s effigy belongs to the sphere of death and commemoration, while the Virgin and saints above establish a heavenly horizon. The narrative reliefs mediate between these conditions by presenting the events through which resurrection becomes imaginable. A funerary monument participates in hope, prayer, and commemoration; it does not certify that the deceased has already attained salvation. Tino makes that framework persuasive without dissolving the reality of the dead body at its centre.
-
-## Antonio d’Orso: The Seated Dead and the Vulnerability of Authority
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-10.jpg" alt="A marble wall tomb set against the bare stone of a cathedral wall. At the bottom, a broad console rests on two round arches. Between them a frontal figure with outstretched arms stands on a dragon-like creature, and groups of small figures crowd the spandrels at either side. Above the console, two lion heads and a central human mask support a sarcophagus flanked by two painted coats of arms, one with wavy bands and one with stripes. The front of the sarcophagus has two relief panels crowded with standing figures, with traces of gilding in the background. On top sits a statue of a bishop in mitre and vestments, his hands folded in his lap and his head bowed.">
-  <figcaption>Tomb of Bishop Antonio d’Orso, completed before 18 July 1321 (the cathedral dates it c. 1322). Marble, partly gilded, with traces of polychromy. Florence, Cathedral of Santa Maria del Fiore, inner façade, in a modern reassembly of the surviving parts. Image: <a href="https://commons.wikimedia.org/wiki/File:Firenze.Duomo.monument.JPG">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
-
-The monument to Bishop Antonio d’Orso in Florence Cathedral contains one of Tino’s most arresting inventions: a deceased prelate represented seated rather than stretched out upon a bier. The tomb stood on the inner façade, between the central and north doors. It was removed as early as the fourteenth century, moved repeatedly, and partly returned to its original site in the early twentieth century. The cathedral dates it to about 1322 and describes its present form as a hypothetical assembly of surviving parts. The chronology is not settled: the cathedral gives 18 July 1321 as the date of the bishop’s death, while the most recent biographical account reads the same date as that of a solemn translation of his body, a year after death, by which time the tomb would already have been ready. On that reading, which the Dizionario Biografico adopts, the monument was completed before 18 July 1321.
-
-The original site is secured by Tino’s signature, incised directly into the wall:
-
-> +OPERU(M) DE SENIS NATUS EX MAG(IST)RO CAMAINO IN HOC SITU FLORENTINO TINUS SCULPSIT O(MN)E LAT(US) / HU(N)C P(RO) PATRE GENETIVO DECET INCLINARI UT MAGISTER ILLO VIVO NOLIT APPELLARI
-
-“Tinus, born of Siena from master Camaino, carved every side of these works in this Florentine place; it befits him to bow before the father who begot him, so that while his father lives he does not wish to be called master.” The inscription is a rare personal statement by a medieval sculptor. It claims the whole work, names a birthplace other than the city where the work stands, and turns a signature into an act of filial deference.
-
-The photograph shows the monument in its present state, read from the bottom up. A broad console rests on two round arches. In the space between them, the *Allegory of Death* appears as a frontal figure with outstretched arms standing on a dragon-like creature, and groups of small figures crowd the spandrels on either side. Above the console, two lion heads at the corners and a human mask at the centre support the sarcophagus. Painted coats of arms flank it at both ends, the heraldry of the deceased that framed the monument as a family as well as an episcopal memorial. The front of the sarcophagus carries two relief panels crowded with standing figures, their backgrounds still showing traces of gilding. On top sits the statue of the bishop.
-
-These are the parts that certainly belong to the monument and have been reassembled *in situ*: the console with the allegory, the sarcophagus resting on it, and the statue of the bishop. The allegory was apparently inspired by Francesco da Barberino, the poet and notary who acted as executor of the bishop’s will. Two curtain-bearing angels, fragments of a scene of the soul’s elevation, once in the Torrigiani collection, have recently entered the Museo dell’Opera del Duomo. The cathedral’s catalogue explains the sarcophagus relief through the *commendatio animae*, the commendation of the soul, with the Virgin acting as intercessor.
-
-The seated posture makes death more unsettling because it preserves an arrangement normally associated with alertness and authority. A bishop seated in his chair might ordinarily be expected to teach, judge, bless, or preside. Tino retains that expectation while making its fulfilment impossible. Mitred and vested, the bishop folds his hands in his lap, closes his eyes, and lets his head sink forward, withdrawn from active participation in the world. The viewer confronts the distance between the continued visibility of an office and the absence of the person who exercised it.
-
-The head is crucial to this effect. Its inclination interrupts the upright structure that the chair and vestments establish. A small deviation becomes a decisive sign of lost vitality, without any exaggerated bodily collapse. Death appears as a withdrawal from the very posture through which authority had been expressed.
-
-The relief imagery broadens this meditation. The deceased is represented in more than one condition: as an identifiable body, and as a soul commended to judgment. Earthly dignity remains visible in clothing and seat, but the commendation places the bishop’s life within an order that office cannot control. The *Allegory of Death* below gives the same idea a universal form, setting the bishop’s individual death within the death that strikes all people. The monument preserves distinction without suggesting that distinction abolishes accountability.
-
-The seated effigy also changes the viewer’s encounter with the deceased. A recumbent body establishes a clear separation between the vertical living spectator and the horizontal dead. Here that distinction is less secure: the bishop remains upright enough to occupy the space of social encounter. Claims that the face reproduces a death mask, or that the pose records a specific circumstance of the bishop’s death, require more caution than the visual effect itself. Tino’s invention can be understood through the form that survives: a body held within the architecture of dignity, with the smallest signs revealing that its sustaining life has departed.
-
-## Florence: Monumental Sculpture in an Urban Religious Landscape
-
-Tino’s Florentine activity was considerable, but it survives almost entirely in fragments. He may have moved to the city as early as 1321. The first secure document dates from 29 November 1322, when the officials of the Arte di Calimala<a href="/endnotes.html#fn-calimala" class="footnote"><sup>8</sup></a>, the guild responsible for the baptistery, asked that *maestro Tino Camaini da Siena* be engaged to work for the Opera di San Giovanni on the building’s exterior. The same document mentions the intention to make the baptistery doors in metal, a project later realized by [Andrea Pisano](/Content/Artists/XIV-c/Andrea-Pisano.html). Florence’s religious buildings organized movement, ritual, memory, and public visibility, and sculpture at their entrances addressed a passing urban audience as well as the devout.
-
-The baptistery commission is the clearest case. Large marble groups stood above the building’s doors until the early sixteenth century, when they were replaced by new ensembles. Six fragments, almost unanimously attributed to Tino, survive in the Museo dell’Opera del Duomo. Two female busts and a female head belong to the *Theological Virtues*: the busts of *Faith* and *Charity*, the latter identified by her flaming vessel and horn of plenty, and the head of *Hope*. A bust of the *Blessing Christ* and a head of the Baptist are thought to come from a *Baptism of Christ*; a second, less securely attributed head of the Baptist may be all that remains of a group of the Baptist preaching. The museum’s own records disagree about which door some of these groups surmounted, so reconstructions should remain provisional. What is not in doubt is the setting. Baptism joined an individual to the community, and a sculptural group above a doorway was encountered at the point where bodily movement into the building intersected with the meaning of spiritual entry.
-
-The figure of *Charity* in the Museo Stefano Bardini has also been connected with the baptistery groups. Since the *Theological Virtues* of that ensemble already include a *Charity*, the Bardini statue must have belonged to another group or monument; one view places it in the Pisan years. Its subject is expressed through a woman nursing children, translating an abstract virtue into an act of bodily sustenance. The choice matters because it makes virtue intelligible through dependence. The children require nourishment; the adult figure provides it. Ethical action appears as a concrete exchange, and the substantial forms reinforce the impression that giving involves material support. The same logic governs Tino’s supporting figures beneath tombs, where an abstract relationship becomes visible through gravity, contact, and dependence.
-
-The funerary monuments of the Florentine years have all been dismembered. The earliest is the tomb of Gastone della Torre, patriarch of Aquileia, who died in 1318; it is usually dated to 1318–1320 (the Fondazione Zeri catalogue gives about 1318–1320; the Dizionario Biografico, 1318–1319), which suggests that Tino received the Florentine commission while still based in Siena. It stood in the right aisle of Santa Croce. Its central part survives in the Museo dell’Opera di Santa Croce: sarcophagus, effigy, and two curtain-bearing angels. The structure was a reduced version of the Petroni tomb, whose chest reliefs it repeats. Several dispersed pieces have been associated with it, including an *Annunciate Virgin* in the same museum, the *Virgin and Child* in the Bargello, an adoring angel in Palazzo Vecchio, caryatids in the Bargello and the Liebieghaus in Frankfurt, and a *commendatio animae* group also in Frankfurt. Each association requires separate evaluation.
-
-A third Florentine tomb is known only from an effigy in Santa Maria Maggiore, identified in 1972 as that of Bruno Beccuti, prior of the church from 1317 to 1323. Nothing else of the monument is known. Further fragments, among them a caryatid and an adoring angel in the museum of Santo Spirito and two curtain-bearing angels in the Victoria and Albert Museum, do not fit easily into either the della Torre or the d’Orso monuments. They may belong to the Beccuti tomb or to yet another lost commission.
-
-Taken together, these works reveal an artist operating across several levels of religious experience in a few intense years. His sculpture commemorated a patriarch, a bishop, and a prior, articulated ethical concepts, and contributed to the public face of the city’s most venerable sacred building. Florence provided a setting in which those functions overlapped, and Tino gave them forms clear enough for public visibility and concentrated enough for prolonged attention.
-
-### The Baptism of Christ from the Florence Baptistery: The Blessing Christ and the Head of the Baptist
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-11.jpg" alt="Two marble fragments side by side on wooden stands. On the left, the upper half of a nude male figure, cut off at the waist: Christ, with long hair falling to the shoulders, a forked beard and moustache, and a long, calm face with heavy-lidded eyes. His right hand is raised before his chest in blessing, two fingers extended; his left arm hangs at his side, the hand resting on the stand. His chest and ribs are carved in a series of shallow parallel ridges. On the right, a separate head of an older man turned in three-quarter view to the left, with deep-set eyes and a furrowed brow. A long, flowing beard and thick waves of hair are carved in deep, curling strands, drilled through in many places so that dark holes show between the locks.">
-  <figcaption>Blessing Christ and Head of Saint John the Baptist, fragments of the group of the Baptism of Christ from above a door of the Florence Baptistery (the museum’s records name both the east and the south door), c. 1320–1324. Marble. Florence, Museo dell’Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_battesimo_di_cristo_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-These two fragments come from the large marble group of the *Baptism of Christ* that Tino carved for one of the doors of the Florence Baptistery. Above each of the three doors stood a sculptural group, and in the early sixteenth century these were removed and replaced with new ensembles by Renaissance sculptors. Six fragments almost unanimously attributed to Tino survive in the Museo dell’Opera del Duomo. Two female busts and a female head belong to the *Theological Virtues*: *Faith*, *Charity*, and the head of *Hope*. The bust of the *Blessing Christ* and a head of the Baptist are thought to come from the *Baptism*. A second head of the Baptist, less securely attributed, may be all that remains of a group of the Baptist preaching.
-
-The commission belongs to Tino’s Florentine years. On 29 November 1322 the officials of the Arte di Calimala, the guild responsible for the Baptistery, asked that *maestro Tino Camaini da Siena* be engaged to work for the Opera di San Giovanni on the building’s exterior. The museum dates the *Blessing Christ* to 1320–1324. The groups were thus designed in the same years as the d’Orso tomb in the cathedral opposite. The door they originally crowned is uncertain, and the museum’s own records name both the east and the south door.
-
-The Christ is the surviving upper half of a standing figure, cut off at the waist. In the original group he would have stood in the waters of the Jordan, perhaps rendered as waves rising around his body. He is nude, his right hand raised before his chest in blessing, his left arm hanging at his side. The figure is long and slender, the shoulders sloping, the chest and abdomen modelled in a series of shallow, parallel ridges that mark ribs and muscles without breaking the smooth continuity of the surface. The head, framed by long hair falling to the shoulders, is calm and frontal, with heavy-lidded eyes and a forked beard. Some fingers of the blessing hand have been broken and repaired.
-
-The figure is unusual in Tino’s work. His statues are usually clothed, and their expressive force lies in the mass and fall of the drapery. Here he had to model a nude body at large scale, and he did so with restraint, reducing the anatomy to a few clear rhythms that read from a distance. The serene face and gentle gesture give the Christ a gravity that is devotional rather than narrative. He is less the protagonist of a story than an image of the divine Son revealed at his baptism, blessing the water and the faithful who passed beneath him into the building.
-
-The head of the Baptist is the most virtuoso piece of carving in the group. Turned in three-quarter view, it would originally have been directed toward Christ, as the Baptist leaned forward to pour water over his head. The face is lean and intense, with deep-set eyes, a furrowed brow, and a slightly open mouth. The hair and beard are carved in long, flowing locks that curl at their ends. Tino drilled deeply between the strands, so that the dark holes create a contrast of light and shadow visible from far below. The technique gives the ascetic of the desert a wild, almost windswept appearance, in sharp contrast with the smooth, contained surface of the Christ.
-
-The contrast between the two figures is part of the meaning of the group. Christ is still, smooth, and serene; John is animated, hirsute, and intense. The juxtaposition sets divine composure beside the energy of the prophet who recognized and announced him. It also shows Tino adjusting his technique to the character of each figure: broad, polished planes for the incarnate God, deep drilling and restless texture for the voice crying in the wilderness.
-
-The position of the groups determined much of their style. Placed high above the doors, they addressed a passing urban audience and had to be legible from the piazza. The large simplified planes of the Christ and the strong chiaroscuro of the Baptist’s hair both served that purpose. The setting also gave the subject its meaning. Baptism joined an individual to the Christian community, and the group above the door was encountered at the very point where bodily entry into the building coincided with spiritual entry into the Church. Detached from that threshold and seen at eye level in a museum, the fragments keep their sculptural force but lose much of the relation that once explained them.
-
-### Faith from the Florence Baptistery: A Theological Virtue by Tino di Camaino
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-12.jpg" alt="A white marble bust of a young woman, cut off below the chest and set on a wooden stand. She wears a crown of carved leaves over a veil that frames her face, falls to her shoulders, and wraps around her neck like a scarf. Her face is oval and calm, with smooth almond-shaped eyes without pupils, a small mouth, and a broken nose. Her hair is parted in the centre and waves down beside her cheeks. Her close-fitting gown is fastened down the front by two rows of round buttons. The arms are lost, and the edge of one shoulder is chipped.">
-  <figcaption>Faith (traditional title), fragment of a group of the Theological Virtues from above a door of the Florence Baptistery, c. 1320–1324. Marble. Florence, Museo dell’Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Fede_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-This bust belongs to the group of *Theological Virtues* that Tino carved for the Florence Baptistery in the early 1320s. Large marble groups stood above the building’s doors until the early sixteenth century, when they were removed and replaced by new ensembles. Of Tino’s groups, six fragments survive in the Museo dell’Opera del Duomo. Two female busts and a female head belong to the *Theological Virtues*, originally above one of the doors: this bust of *Faith*, a bust of *Charity*, and the head of *Hope*. The commission belongs to the years documented by the request of 29 November 1322, in which the Arte di Calimala asked for Tino to work on the Baptistery’s exterior.
-
-Only the upper part of the figure survives. The bust is cut off below the chest, and the arms, which would have held the virtue’s attribute, are lost. Without them, the identification as *Faith* rests on tradition and on the figure’s place in the group rather than on an attribute visible today. Faith was usually shown holding a cross, a chalice, or a candle. Any of these would have resolved the question. The title is therefore traditional.
-
-The figure is crowned, as befits a theological virtue, the highest order of the virtues. The crown is a band of carved leaves set over a veil that frames the face, falls to the shoulders, and wraps around the neck like a scarf. The face is oval, calm, and youthful, with smooth almond-shaped eyes without carved pupils, a small closed mouth, and a broad, rounded chin. The nose is broken. The hair, parted in the centre, falls in soft waves beside the cheeks. The expression is grave and withdrawn, without any individual emotion: the face of an idea rather than a person.
-
-The dress is close-fitting and fastened down the front by two rows of round buttons. This is a precise detail of contemporary women’s clothing, and it recalls the buttoned bodice of the *Charity* in the Museo Bardini. The shared detail places the two works in the same years and the same workshop culture, although the Bardini statue cannot belong to this group, whose own *Charity* survives in the Museo dell’Opera. In both figures Tino gives an abstract virtue the clothing of a real woman of his time, a choice that makes the allegory immediately legible and familiar.
-
-The forms are broad and simplified, the surfaces smooth and almost polished, and the features reduced to a few clear planes. This simplification was calculated for the bust’s original position high above a door, where it had to be read from the piazza below. Close up, in a museum, the face can seem schematic; seen from a distance, its clear outline and strong shadows would have given it a powerful presence. As with the other Baptistery fragments, the change of viewpoint alters our judgment of the style.
-
-The virtues completed the meaning of the Baptistery groups. Baptism was the sacrament that infused the theological virtues into the soul of the baptized. Faith, Hope, and Charity above the door therefore stated in visible form what the rite performed inside: the believer entered the building, and the Church, under the sign of the virtues that baptism conferred. The bust, now separated from that threshold, preserves a fragment of a programme in which sculpture, architecture, and sacrament were closely joined.
-
-### Hope from the Florence Baptistery: The Head of a Theological Virtue
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-13.jpg" alt="A white marble head with its neck, broken off at the base and set on a wooden stand. The face is full and youthful, with heavy-lidded almond eyes, a straight nose worn at the tip, and a small, full-lipped mouth. Thick, wavy hair is swept back from the forehead and gathered in heavy curls around the head and over the ears. The surface is weathered, with small pits on the forehead and cheek and damage around the chin.">
-  <figcaption>Hope (the museum’s identification), head from a group of the Theological Virtues above a door of the Florence Baptistery, c. 1320–1324. Marble. Florence, Museo dell’Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Opera_del_duomo_(FI),_Tino_di_Camaino,_personificazione_di_virt%C3%B9_(1320_circa)_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-This head of *Hope* belongs to the group of *Theological Virtues* that Tino carved for the Florence Baptistery in the early 1320s. It survives in the Museo dell’Opera del Duomo together with the busts of *Faith* and *Charity*. The groups stood above the Baptistery doors until the early sixteenth century, when they were replaced by new ensembles. Of this figure only the head and neck remain, broken off at the base.
-
-With no body, no attribute, and no inscription, the identification as *Hope* cannot be confirmed from the fragment itself. Hope was usually shown with her hands raised in prayer, her gaze lifted toward a crown held out to her from above, or holding an anchor. Whatever attribute or gesture once identified this figure has been lost with the body. The name therefore rests on the museum’s identification and on the head’s place within the group, and the title is cited as the museum’s.
-
-The face differs noticeably from that of the *Faith*. It is fuller and more rounded, with heavier eyelids, a broader nose, and a fleshy, slightly parted mouth. The hair is not covered by a veil but swept back from the forehead in thick waves and gathered in heavy curls around the head and over the ears. Whether a crown was once set on the hair, as on the *Faith*, can no longer be seen, because the top of the head is worn.
-
-The surface is weathered, with small pits on the forehead and cheeks and losses around the chin and nose. This damage is consistent with long exposure outdoors, above a door, for nearly two centuries. It reminds us that the Baptistery groups were architectural sculpture, made to withstand the elements and to be seen from far below. Their large, simplified forms and strong shadows served that purpose. Close up, in a museum, the head reads as a fragment; from the piazza, it would have formed part of a legible and imposing figure.
-
-Even in its damaged state, the head shows the qualities of Tino’s Florentine work. The volume is compact and closed, the features are organized into a few clear planes, and the expression is calm and impersonal, the face of an idea rather than a person. Set beside the *Faith*, the head shows how Tino could vary a single type, giving each virtue a distinct physiognomy within a common idiom of grave, monumental serenity.
-
-### Charity from the Florence Baptistery: Burning Love and Abundance
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-14.jpg" alt="A white marble bust of a young woman, cut off at the waist, against a black background. She wears a narrow diadem over thick, wavy hair that falls to her shoulders, and she turns her face upward to one side, her lips slightly parted; the nose is broken. In her right hand, raised to her shoulder, she holds a vessel with a pierced rim from which rises a mass of flames. With both arms she holds a long curved horn of plenty across her body, its surface carved with overlapping leaves. Her gown has a trefoil-shaped neckline and gathered folds below the breast. The surface is worn, with losses on the hands, the flames, and the horn.">
-  <figcaption>Charity, fragment of a group of the Theological Virtues from above a door of the Florence Baptistery, 1320–1324. Marble. Florence, Museo dell’Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_frammento_della_carit%C3%A0,_gi%C3%A0_su_una_porta_del_battistero,_1320-24_circa_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-This bust is the third surviving virtue from the group of *Theological Virtues* that Tino carved for the Florence Baptistery in the early 1320s. Together with the *Faith* and the head of *Hope*, it is preserved in the Museo dell’Opera del Duomo. The groups stood above the Baptistery doors until the early sixteenth century, when they were removed and replaced with new ensembles. Of this figure the upper half survives, cut off at the waist.
-
-Unlike the *Faith* and the *Hope*, this figure has kept her attributes, and they identify her beyond doubt. In her right hand, raised to the shoulder, she holds a vessel from which rises a mass of flames, the burning love that defines charity. With both arms she holds a long horn of plenty across her body, its surface carved with overlapping leaves, the image of the abundance that charity gives. The pairing of fire and abundance expresses the two sides of the virtue: love of God, burning upward, and love of neighbour, poured out in gifts. Giotto had painted a comparable Charity, offering a heart and holding a bowl of fruit, in the Scrovegni Chapel<a href="/endnotes.html#fn-arena-chapel" class="footnote"><sup>9</sup></a> a few years earlier.
-
-Her pose distinguishes her from the other two virtues. While the *Faith* looks straight ahead, calm and frontal, the *Charity* turns her head upward to one side, her lips slightly parted, as if her gaze followed the flames toward God. The movement gives the bust an animation the other fragments lack, and it suits the virtue that the theological tradition placed highest among the three. The hair, thick and wavy, falls freely to the shoulders under a narrow diadem, and the gown, with its trefoil-shaped neckline, is simpler than the buttoned bodice of the *Faith*.
-
-The surface is weathered and damaged, with losses on the nose, the hands, the flames, and the horn. This damage is consistent with long exposure outdoors above a door. As with the other Baptistery fragments, the forms are broad and simplified for viewing from far below: the flames and the horn are large and clearly outlined, and the upward turn of the head would have been legible from the piazza.
-
-With the attributes preserved, this fragment completes the identification of the group. Faith, Hope, and Charity stood together above a door of the Baptistery, the three virtues that, according to medieval doctrine, the sacrament of baptism infused into the soul. The *Charity* is the best preserved and most expressive of the three, and through her the original power of Tino’s Baptistery sculpture can still be felt.
-
-### Charity as a Nursing Mother: Tino di Camaino’s Carità in the Museo Bardini
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-15.jpg" alt="A white marble statue of a standing young woman, wearing a low crown over hair braided and coiled around her head. Her head is turned to one side and bowed toward one of the two naked infants she carries against her body. Her long gown is fastened at the neck with buttons, and two pointed openings are outlined over her breasts. On the left, one child, seen from behind, climbs up her body and reaches toward her neckline, supported by her hand beneath him. On the right, the other child nurses at her breast, curled against her and held in her other hand. Below, the gown falls in long, heavy folds to the base. The surface is worn, and the end of one sleeve is broken.">
-  <figcaption>Charity, c. 1320–1322. Marble. Florence, Museo Stefano Bardini. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_carit%C3%A0,_1320-24_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-This statue of *Charity* is one of the best-known works of Tino’s Florentine years and an invention among Italian allegorical sculptures of the early fourteenth century. It is usually dated to about 1320–1322. Its original destination is debated. It has sometimes been connected with the large marble groups that Tino carved for the doors of the Florence Baptistery. The Theological Virtues of that ensemble, however, already include a Charity, now in the Museo dell’Opera del Duomo, so the Bardini statue must have belonged to another group or another monument. Another view places it earlier, in the Pisan years. It should therefore not be assigned to a particular architectural ensemble without qualification.
-
-The virtue is shown not through an abstract attribute but through an act of bodily care. A young woman stands frontally, crowned, her head turned and bowed toward one of the two naked infants she holds against her body. On the left, a child seen from behind climbs up her front, one hand reaching for her neckline, while her right hand supports him from below. On the right, a second child nurses at her breast, curled against her and cradled in her left hand. The crown marks her as the queen of the virtues; the children make her charity a concrete exchange of nourishment and dependence.
-
-The dress is carved with striking precision. The gown is fastened at the neck by small buttons, and two pointed openings are outlined over the breasts. These are nursing slits, a practical feature of women’s clothing of the period. Tino did not invent a timeless allegorical costume but borrowed a detail from daily life, giving the abstract figure the plausibility of a real mother. The hair is equally carefully observed, braided and wound in a coil around the head beneath the low crown.
-
-The composition holds three bodies in a single compact form. The children are pressed against the mother’s body in shallow relief, their limbs following the curves of her figure. Her arms close around them in a single protective gesture, and her bowed head completes the circle. Below, the long gown falls straight to the base in heavy vertical folds, giving the group a firm architectural foundation. The figure was meant to be seen from the front, and the back is treated far more summarily, consistent with a position in a niche or against a wall.
-
-The type has a significant precedent in Tuscan sculpture. On Giovanni Pisano’s pulpit in Pisa Cathedral, a female figure nursing two infants stands among the supports, though it is identified variously as Charity or as Ecclesia. Tino would certainly have known it. His treatment, however, is gentler and less dramatic. Giovanni’s figures tend toward twisting movement and intense expression; Tino’s Charity is calm and inward, her expressive force concentrated in the inclination of the head and the enclosing arms.
-
-The statue makes visible a principle that runs through Tino’s art. Meaning arises from the relationship between bodies: the support of one body by another, the dependence of the weak on the strong, the physical weight of care. The same logic governs the caryatids beneath his tombs and the mothers and children of his Neapolitan reliefs. In the *Charity*, an ethical idea is translated into a concrete bodily exchange that anyone can recognize, and the virtue becomes intelligible through gravity, contact, and dependence.
-
-### A Guelf Prelate in Santa Croce: The Tomb of Gastone della Torre
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-16.jpg" alt="The central part of a marble wall tomb, lit from the side against a pale wall. At the top, two standing angels at the ends of a shallow chamber draw back carved curtains, revealing the effigy of a prelate lying on a bier in vestments. Below a cornice with a band of leaf ornament, the front of the sarcophagus is carved with three relief scenes separated by standing figures, two of them holding open books with inscriptions. On the left, Christ raises his arm as a disciple touches the wound in his side. In the centre, Christ sits on the edge of the tomb holding a staff, above sleeping soldiers. On the right, a woman kneels before Christ among two trees. Four carved corbels support the chest from below.">
-  <figcaption>Tomb of Gastone della Torre, Patriarch of Aquileia, c. 1318–1320. Marble. Florence, Museo dell’Opera di Santa Croce; originally in the right aisle of Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gastone_della_Torre.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-Gastone della Torre belonged to the Milanese family of the Della Torre, the great rivals of the Visconti. He had been archbishop of Milan before becoming patriarch of Aquileia. Driven from Milan by the Visconti, he lived in exile in Guelf circles and died in Florence in 1318, after a fall from his horse. His tomb was set up in the right aisle of the Franciscan church of Santa Croce. Its central part, seen here, survives in the Museo dell’Opera di Santa Croce. The monument is usually dated to 1318–1320, which suggests that Tino received the Florentine commission while still based in Siena.
-
-The choice of church and sculptor was not neutral. A recent study has read the tomb as a statement of Florentine Guelf solidarity, honouring a prelate who could be seen as a martyr of the Guelf cause in the city that most fully embodied it. In Santa Croce the monument soon found itself among the great painted chapels of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) and his followers. Tino, who had fought with the Guelf army at Montecatini three years before, was an apt choice to commemorate a Guelf exile.
-
-The structure is a reduced version of the Petroni tomb in Siena, whose design it follows closely. At the top, a shallow chamber holds the effigy of the patriarch in pontifical vestments, lying on a bier. Two angels at the ends of the chamber draw back heavy curtains, bending their heads toward the dead. The angel on the left gathers the cloth against his body; the one on the right lifts it high with an outstretched arm. Their gestures make the display of the corpse a ceremonial act, revealing the dead man to the viewer while acknowledging the boundary between the living and the dead.
-
-The chest repeats the narrative programme of the Petroni tomb with significant variations. In the centre, the *Resurrection* shows Christ seated on the edge of the open tomb, holding a staff, above the soldiers asleep at its base. On the left, the *Incredulity of Thomas* shows Christ raising his right arm to expose his side as Thomas reaches toward the wound. On the right, the *Noli me tangere* places the kneeling Magdalene before Christ in a garden marked by two trees. The order of the side scenes is reversed compared with Siena, where the *Noli me tangere* comes first. Four standing figures separate and frame the scenes; they are the Evangelists, two of whom hold open books with inscriptions.
-
-The programme turns the tomb into a meditation on the resurrection of the body. The two side scenes are encounters in which the risen Christ is recognized through his body: Thomas by touching the wound, the Magdalene by being forbidden to touch. Placed beneath the effigy of a dead prelate, they set his corpse within the promise of a bodily resurrection that ordinary sight cannot verify. The Evangelists, with their open books, are the witnesses who transmitted that promise in writing.
-
-The carving shows Tino’s narrative art at its most concentrated. The figures are few and large, the settings reduced to a few signs: a doorway behind Thomas, two trees in the garden, the tomb chest in the Resurrection. Each scene is built on a single clear gesture: the raised arm, the reaching hand, the kneeling body. The drapery falls in broad, heavy folds, and the ornament of the cornice above, a dense band of leaves, gives the chest a firm horizontal frame.
-
-What survives is only the central part of a larger monument. In its original form the tomb, like the Petroni monument, probably included caryatids beneath the chest and a tabernacle with the Virgin and Child above. Several dispersed works have been associated with it, among them the *Virgin and Child* in the Bargello, an *Annunciate Virgin* in the same museum of Santa Croce, an adoring angel in Palazzo Vecchio, and caryatids in the Bargello and the Liebieghaus in Frankfurt. Each association requires separate evaluation. The monument as it now stands should be read as a fragment: its core is secure, but its full design can only be reconstructed by hypothesis.
-
-### The Seat of Wisdom: Tino di Camaino’s Virgin and Child in the Bargello
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-17.jpg" alt="A white marble statue of the Virgin seated on a plain block throne. She wears a crown of fleurons over a veil that falls to her shoulders, and a gown with an embroidered band at the neckline and a belt at the waist. Her face, slightly damaged, looks out calmly. In her right hand she holds a closed book with clasps, resting it upright on the throne. On her left knee sits the curly-haired Christ Child, his head resting against her shoulder and his eyes closed as if asleep. One small hand lies on his chest under her spread fingers; the other grasps the edge of her mantle. The mantle, edged with a decorated border, falls over her knees in deep folds to her feet. The base is inscribed SEDES SAPIENTIAE in Roman capitals.">
-  <figcaption>Virgin and Child (known as the Sedes Sapientiae), c. 1318–1320, probably from the tomb of Gastone della Torre in Santa Croce. Marble; the inscription on the base is a later addition. Florence, Museo Nazionale del Bargello. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1300-1330_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-This statue is one of the finest surviving works of Tino di Camaino’s Florentine years. It is generally associated with the dismembered tomb of Gastone della Torre, patriarch of Aquileia, who died in Florence in 1318. His tomb stood in the right aisle of Santa Croce and is usually dated to 1318–1320. The central part of that monument survives in the Museo dell’Opera di Santa Croce: sarcophagus, effigy, and two curtain-bearing angels. The Virgin and Child would have crowned it, as the Virgin crowns the Petroni tomb in Siena, of which the della Torre monument was a reduced version. The association rests on style, scale, and type rather than on documented provenance, so it remains a hypothesis, though a widely shared one.
-
-The Virgin sits frontally on a block-like throne, a compact mass in which every part of the figure is drawn into a single closed volume. A crown of fleurons sits over her veil, which falls straight to the shoulders and frames the face. The gown is gathered at the waist by a thin belt, and a band of finely carved ornament, imitating embroidery, runs across the neckline. Her right hand holds a closed book with two clasps, standing it upright on the edge of the throne. The face is broad and calm, its features simplified into clear planes, and marked by some surface damage around the eyes and cheek.
-
-The Child is the group’s most distinctive element. He sits on his mother’s left knee but does not bless, hold an attribute, or look out at the viewer. He leans against her shoulder with his eyes closed and his mouth slightly open, apparently asleep. His right hand lies on his chest, beneath the Virgin’s spread fingers, and his left hand grasps the hem of her mantle. A bare foot hangs below the drapery. Few images of the Virgin and Child of this period show the Child so completely abandoned to sleep. The motif turns the theological image into an observation of a mother holding a sleeping infant. On a tomb it may also have recalled the sleep of death, though no text confirms such an intention.
-
-The mantle shows Tino’s handling of drapery at its most assured. It is drawn across the lap in a broad sweep, falls between the knees in deep V-shaped folds, and breaks over the feet in heavy, slightly crumpled ends. A border with a twisted or fringed ornament runs along its edges and sharpens the main lines of the fall. The forms are large and simple, but carefully calculated so that the folds read clearly from below. The figure was meant to be seen at a height, at the summit of a monument, and its principal masses communicate before the details do.
-
-The book in the Virgin’s hand and the inscription on the base point in the same direction, but they belong to different moments. The book identifies the Virgin with Wisdom, the throne on which the incarnate Word sits. The inscription SEDES SAPIENTIAE, “Seat of Wisdom,” cut in Roman capitals on the front of the base, is a later addition and has given the statue its traditional name. It names the theology the medieval sculpture already expressed. It should not be read as part of Tino’s original work.
-
-Compared with the Pisan figures of 1313–1315, the statue shows a shift toward greater refinement. The block-like mass of the Henry VII councillors remains, but the surface is more finely worked, the ornament richer, and the emotional register more intimate. The same direction leads to the small devotional Madonnas of the Neapolitan years, in which the relationship between mother and child becomes the main subject. The Bargello statue stands at the turning point. It is still a monumental figure made to crown a tomb, yet already a meditation on the bodily closeness of mother and child.
-
-## Marble, Colour, and the Construction of a Monument
-
-Modern encounters with medieval sculpture often begin with pale stone. The eye follows the contours of a cheek or the shadow within a fold, and the apparent unity of the material encourages an appreciation of form as something independent of colour. Tino’s monuments require a more historically complex understanding. The catalogue of the d’Orso tomb identifies marble, gold, and pigments as its materials. The documents for Henry VII’s monument record painted decoration on the wall around it, installed together with the tomb. The San Ranieri altar has lost its polychromy, while the Neapolitan tomb of Archbishop Orso Minutolo still preserves a rich painted surface, and the great arch of the Donnaregina monument retains polychrome inlays. The original visual experience included elements that most surviving surfaces preserve only incompletely.
-
-Colour could distinguish categories that unpainted marble now brings together. Flesh, cloth, heraldic devices, and architectural ornament might have been differentiated through surface treatment. Gilding could draw attention to selected details, creating points of brilliance whose visibility changed with illumination and the spectator’s position. These possibilities do not justify inventing a complete original palette. They do require recognition that carving and painting formed parts of a shared visual conception, and Tino’s Pisan self-description as a sculptor *arte coloris* may point in the same direction.
-
-The physical making of a monument was equally composite. A large tomb consisted of numerous elements that had to be produced, transported, fitted, and secured. The marble itself had to be procured, and the Neapolitan documents repeatedly record royal orders to acquire it in Rome or at Terracina, a reminder that Naples had to import its stone from afar. Architectural members and figures were related through practical decisions about dimensions and weight. The convincing appearance of the completed ensemble depended on its construction as an actual object occupying a specific site.
-
-This practical reality helps explain the importance of repetition. A workshop required procedures through which a complex commission could be completed. Familiar figure types and architectural solutions offered a common basis for coordinated work, while still allowing significant differences in gesture, scale, and symbolic emphasis. The recurrence of a curtain-bearing angel does not by itself indicate an absence of invention. Its meaning changes according to what it reveals and how it participates in the surrounding structure.
-
-Marble imposes its own conditions. A projecting arm, a narrow architectural member, or a deeply separated fold creates different technical risks from a compact block. Tino’s concentration of form can be understood partly as a productive engagement with these conditions. The figure’s visual solidity corresponds to a practical intelligence about stone, even when the resulting effect is primarily emotional or ceremonial.
-
-The surviving object should consequently be approached as a layered historical record. Tool marks, traces of pigment, joins, losses, and replacements can all affect interpretation. They reveal that the monument was made and remade through time, and Tino’s artistic conception survives within this material history rather than outside it.
-
-## Naples and the Demands of Angevin Commemoration
-
-Tino moved from Florence to Naples probably at the end of 1323 or the beginning of 1324, and he remained there until his death. In little more than a decade he became the principal interpreter of the Angevin dynasty’s need for self-representation. The southern commissions are fundamental to his career because they show how forms developed in Tuscany could be adapted to the representation of a ruling family. The tomb now had to do more than preserve the identity of an individual prelate or ruler. It could articulate relationships across generations, make dynastic continuity visible, and connect a particular family to sacred models of authority.
-
-The Neapolitan years were long judged less favourably than the Tuscan ones. They were often treated as a repetitive appendix, marked by the reuse of tested models and by the growing presence of a large workshop. Only recently has the period been reassessed, partly because the number of works known to belong to it has grown considerably. Beyond the royal tombs discussed below, the corpus now includes the tomb of Archbishop Orso Minutolo and the *Virgin and Child* in the lunette of the main portal of Naples Cathedral, the tomb of Giovanni di Capua in San Lorenzo Maggiore, and remains of the tombs of Philip of Taranto<a href="/endnotes.html#fn-philip-i-taranto" class="footnote"><sup>10</sup></a> and John of Durazzo. A payment of 14 July 1332 concerns a marble tomb for Matilda of Hainaut, princess of Achaea, whose location is unknown. Outside the capital, numerous fragments at the abbey of Cava de’ Tirreni, including a *Massacre of the Innocents*, belong to a marble altarpiece in several compartments and probably to a tomb. Further pieces survive at Amalfi, at Massa Lubrense, and in the tomb of Enrico Sanseverino at Teggiano.
-
-The Neapolitan setting encouraged sustained production. Several members of the royal family required monuments within a short period, which increased the importance of workshop organization and of designs that could be adjusted for related commissions. Repeating an architectural arrangement could establish a recognizable family resemblance between tombs, allowing each to participate in a broader commemorative environment.
-
-Religious institutions were central to that environment. Royal patronage of churches and convents connected material benefaction with prayer and remembrance. A tomb placed within such a setting referred to the deceased’s relationship with the institution while benefiting from its continued religious life. Public grandeur and devotional function were closely connected: visibility sustained memory, while the community supplied the practices through which that memory retained spiritual significance.
-
-This relationship should not be reduced to a simple opposition between sincere devotion and political display. A ruler could understand the support of a religious institution as a genuine pious obligation while recognizing its public importance. Monumental expenditure expressed status, but it could simultaneously serve intercession, thanksgiving, or the preservation of a family’s place within sacred history. Tino’s sculpture was effective because it accommodated these meanings within a single visible structure.
-
-The significance of Naples is therefore not adequately expressed by treating the later works as more elaborate versions of Tuscan prototypes. The patronal problem had changed. A series of related monuments could construct a collective identity over time, and what appears as repetition at the level of individual motifs could become purposeful continuity at the level of dynastic representation. Tino gave that continuity bodily form, through figures who sit, kneel, lie in death, support, or intercede.
-
-### The Tomb of a Chancellor: The Virgin and Child from the Monument of Bartolomeo di Capua
-
-The work is not reproduced here; no free reproduction is available.
-
-Virgin and Child, fragment of the front of the tomb of Bartolomeo di Capua, Naples Cathedral, 1328–1329. Marble with traces of red and blue paint, 44.5 × 39.4 × 6.4 cm. Raleigh, North Carolina Museum of Art, Gift of W. R. Valentiner, G.57.34.11.
-
-This fragment comes from the tomb of Bartolomeo di Capua, protonotary and logothete of the Kingdom of Naples, the highest officer of the royal chancery under Charles II<a href="/endnotes.html#fn-charles-ii-anjou" class="footnote"><sup>11</sup></a> and Robert of Anjou<a href="/endnotes.html#fn-robert-anjou" class="footnote"><sup>12</sup></a>. He died in 1328 and was buried in his family chapel of Saints Peter and Paul in Naples Cathedral, against the penultimate pillar of the south aisle. The monument belongs to Tino’s late Neapolitan years. It shows that, beyond the royal family, the great officers of the Angevin court also turned to his workshop for their commemoration.
-
-The tomb did not survive. In 1586 the descendants of Bartolomeo dismantled the decayed fourteenth-century chapel and rebuilt it in Renaissance style at the left end of the transept, and the original monument was lost. Some of its parts may have been reused in the new tomb, which was reduced in 1805 and taken down in 1842; its marbles then disappeared after being stored for a time in the archbishop’s garden. The fragment surfaced on the antiquarian market in the twentieth century. <a href="/scholars.html#valentiner-wilhelm-r">W. R. Valentiner</a> acquired it while he was director of the Detroit Institute of Arts, probably between 1938 and 1944, and gave it to the North Carolina Museum of Art in 1957.
-
-A recent reconstruction places the relief on the front of the sarcophagus. The front would have been divided into three medallions, each with a single half-figure, and framed on all sides by a long inscription beginning at the upper left. The Virgin and Child would have occupied the left medallion, a Man of Sorrows probably the centre, and a saint the right. The surviving curve of moulding across the lower part of the fragment belongs to the circular frame of that medallion. The proposal is consistent with what survives. The other two medallions are lost, so it cannot be verified in full.
-
-The figures are cut by the break in a way that sharpens their effect. Of the Virgin only the lower part of the face remains, with a straight nose and a small closed mouth, together with the veil and the mantle. A small star is carved on the mantle at the shoulder, recalling the Virgin’s traditional title of Star of the Sea. Her open right hand is raised beside the Child, and her other hand supports him from below. The Child, now the visual centre of the fragment, sits frontally and looks out at the viewer. He blesses with his right hand and holds a small bird with spread wings in his left. Such birds, often goldfinches, were commonly read as allusions to the Passion. On a tomb whose central medallion may have shown the Man of Sorrows, the allusion would have had particular point.
-
-The style is that of Tino’s Neapolitan maturity. The Child’s full, round face, tight curls, and small tied bow belong to the type found in the small devotional reliefs of the 1330s. The drapery is simpler and smoother than in the Tuscan works, falling in long, regular folds over the Virgin’s lap. The surface is finished with care, and the museum records traces of red and blue paint. These indicate that the relief, like Tino’s other monuments, was once coloured, perhaps with a blue ground and red accents on the garments or the inscription.
-
-The inscription ran around the edges of the slab in Gothic capitals. On this fragment, part of the lower border and a vertical strip along the right edge survive. The lower line can be partly read as …RIA · · CVNCTA · REGNOR…, and the vertical letters as PROT…. The latter may be the beginning of *prothonotarius*, Bartolomeo’s title, but the reading is uncertain and cannot be confirmed without the rest of the text. The epitaph was evidently long and formal, as befitted the head of the royal chancery. Even in fragmentary form, it confirms that the relief belonged to an inscribed public monument rather than an independent devotional image.
-
-Valentiner, who did more than anyone to rediscover Tino in the twentieth century, kept the relief near him and later wrote that he was glad to have even a fragment of Tino’s work around him. The remark captures the condition in which much of Tino’s art survives. Broken, dispersed, and detached from its setting, a fragment like this can still convey the sculptor’s handling of form, but the monument it once belonged to can only be reconstructed in the mind.
-
-### A Trecento Madonna in a Quattrocento Portal: Tino di Camaino and Antonio Baboccio at Naples Cathedral
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-19.jpg" alt="The pointed lunette of a Gothic portal, framed by deep mouldings. Its archivolt is carved with a row of small half-length figures and, at the apex, winged angels. At the centre of the lunette, on a pedestal inscribed in Gothic letters, sits the crowned Virgin, holding the Christ Child standing on her knee. To the left stands a bearded saint in a heavy mantle. To the right stands a saint in a bishop’s mitre and cope, and before him kneels a cardinal wearing his broad-brimmed hat, his hands joined. Below, a long marble band carries a four-line Latin inscription in two columns. The surfaces are weathered and the figures partly worn.">
-  <figcaption>Lunette of the central portal of Naples Cathedral. Centre: Tino di Camaino, Virgin and Child, c. 1325–1336. Sides: Antonio Baboccio da Piperno, Saints Peter and Januarius and the Kneeling Cardinal Enrico Minutolo, 1407. Marble. Naples, Cathedral of Santa Maria Assunta. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_lunetta_centrale_del_duomo_di_napoli,_con_santi_e_cardinale_di_antonio_baboccio,_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The central portal of Naples Cathedral brings together sculpture from two different centuries. The portal itself, with its pointed arch, carved archivolts, and inscription, was made by Antonio Baboccio da Piperno for Cardinal Enrico Minutolo, archbishop of Naples, and completed in 1407. At the centre of its lunette, however, Baboccio set a *Virgin and Child* carved by Tino di Camaino some seventy years earlier. Lions supporting the columns of the portal, worn by time, have also been attributed to Tino. The lunette is thus a composite work. Its central image belongs to the Angevin era, and its frame and flanking figures to the early fifteenth century.
-
-The Virgin sits crowned on a throne set on a pedestal whose front is inscribed in Gothic letters. She holds the Christ Child standing on her knee, turning slightly toward him. The forms are broad and compact, the drapery falls in heavy folds over the knees, and the group has the calm monumentality of Tino’s Neapolitan Madonnas. The surface is worn by exposure. Its original position is not documented. It may have come from an earlier portal of the cathedral, from an interior altar or tomb, or from another building.
-
-Around this central image, Baboccio created a sacred conversation in the taste of his own time. On the left stands Saint Peter, bearded and wrapped in a heavy mantle. On the right stands Saint Januarius, the patron of Naples, in bishop’s mitre and cope. Before him kneels Cardinal Minutolo, wearing his broad-brimmed cardinal’s hat, his hands joined in prayer. Presented by the city’s patron saint, the cardinal places himself and his work under the protection of the Virgin. Baboccio’s figures, with their more agitated drapery and slender proportions, contrast visibly with the compact forms of Tino’s Madonna.
-
-The inscription on the band below records the commission. Its four lines run in two columns, in Gothic capitals with many abbreviations. Several words can be read in the photograph. The third line of the left column calls the cardinal *presul*, prelate, and plays on his title with the words *cardo columne*, “the hinge of the column,” a pun on *cardinalis*. The right column names *Henricus*, the cardinal, and refers to the work done at his expense. The date is given in the last line, which begins
-
-> HOC OPUS EXACTUM MILLE CURRENTIB(US) ANNIS
-
-and continues with
-
-> QUATER CENTUM SEPTEM: the work was completed in 1407.
-
-The reuse of Tino’s Madonna is itself significant. Seventy years after his death, his work was still valued enough to occupy the most prominent place on the façade of the city’s cathedral. For Cardinal Minutolo, the Angevin Madonna may also have carried a historical meaning, linking his new portal to the cathedral completed under Robert of Anjou. Baboccio’s lunette shows how Tino’s Neapolitan production became part of the visual memory of the city, reused and reframed by later generations.
-
-## Catherine of Austria: The First Angevin Tomb
-
-Tino’s first royal commission in Naples was the tomb of Catherine of Austria in the Franciscan church of San Lorenzo Maggiore. Catherine, a Habsburg princess born in 1295, was the first wife of Charles, Duke of Calabria<a href="/endnotes.html#fn-charles-calabria" class="footnote"><sup>13</sup></a>, the heir to the throne. She died in January 1323. In May 1324 Charles himself urged the purchase in Rome of the marble needed for her monument, which places its execution in the first months of Tino’s Neapolitan activity. The tomb stands in its original position in the ambulatory of the choir.
-
-Its form is unusual within his work and within the Angevin series. It is not a wall tomb but a free-standing monument set between two piers of the ambulatory, open to view from both sides. A sarcophagus with the effigy of the duchess is carried by figures of virtues, among which *Charity* and *Hope* are recorded in the national catalogue, and curtain-bearing angels frame the dead. The national catalogue also lists reliefs of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>14</sup></a> and of the *Stigmatization*, and statues of Saint Paul and Saint Elizabeth, as elements of the ensemble. The tomb is richly inlaid with glass mosaic, on the spiral columns, around the arch, in the lunette, and on the front of the sarcophagus; how much of it is original remains to be established.
-
-The Franciscan imagery suits both the church and the family. San Lorenzo was the principal Franciscan house of the city, and the Angevins claimed a saint of their own in the order: Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>15</sup></a>, Charles’s uncle, canonized in 1317. If the Saint Elizabeth is, as seems likely, Elizabeth of Hungary, a princess venerated in Franciscan circles, she connected the dynasty’s Hungarian ancestry to the same devotional world. The tomb thus placed a foreign-born duchess within her husband’s family through the saints the family claimed as its own.
-
-The monument long puzzled scholars. Its open structure and its execution aroused doubts, and Tino’s authorship was fully accepted only from the mid-twentieth century. More recent work has reassessed the complexity of its structure rather than treating it as an awkward beginning. Its significance lies in its position as a prototype. In this first Neapolitan tomb Tino tested how virtues, effigy, angels, and dynastic saints could be combined for a royal patron. Within two years he would solve the same problem, against a wall and on a far greater scale, at Donnaregina.
-
-Catherine’s monument also reveals the commemorative logic of the court. She died young, without heirs, and her husband soon remarried. Her tomb could not proclaim a line of descent. It proclaimed instead her place within a royal and Franciscan order of virtue and sanctity. Where genealogy failed, devotion supplied the frame of meaning.
-
-### A Canopy Tomb Open to View: Catherine of Austria in San Lorenzo Maggiore
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-20.jpg" alt="A free-standing marble canopy tomb in the ambulatory of a Gothic church, seen from one side. Two spiral columns inlaid with bands of coloured mosaic rise from carved lions and support a pointed trefoil arch. The arch is framed by a band of blue mosaic with white flowers and crowned by a crocketed gable with pinnacles. In the gable, a roundel holds a small relief of the Virgin and Child. Under the arch, a mosaic lunette shows the enthroned Virgin and Child in an oval frame against a gold ground, flanked by two kneeling figures. Below, the effigy of the duchess lies on a sarcophagus whose front is carved with three lobed medallions containing half-length friars holding books, set against mosaic inlay. Standing figures on lions support the sarcophagus from below. Through the open space beneath the tomb, a dark wooden door is visible in the wall behind.">
-  <figcaption>Tomb of Catherine of Austria, Duchess of Calabria, c. 1324–1325. Marble with glass mosaic inlay. Naples, San Lorenzo Maggiore, choir ambulatory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naples_-_San_Lorenzo_Maggiore_-_tombeau_de_Catherine_d%27Autriche.jpg">Jean-Christophe BENOIST</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-This is the first royal tomb that Tino made in Naples. Catherine of Austria, a Habsburg princess born in 1295, was the first wife of Charles, Duke of Calabria, heir to the throne. She died in January 1323. In May 1324 Charles himself urged the purchase in Rome of the marble needed for her monument. Its execution therefore belongs to the first months of Tino’s Neapolitan activity. The tomb stands in its original position in the choir ambulatory of San Lorenzo Maggiore, the principal Franciscan church of the city.
-
-Its form is unusual within Tino’s work and within the Angevin series. It is not a wall tomb but a free-standing monument, set between two piers of the ambulatory and open to view from both sides. Two spiral columns rest on lions and carry a pointed trefoil arch, crowned by a crocketed gable with pinnacles. Beneath the arch, the effigy of the duchess lies on her sarcophagus, which is supported from below by standing figures, among them the virtues *Charity* and *Hope*. The structure combines the canopy of the great Roman and Tuscan baldachins with the funerary chest of the wall tombs. It produces a monument that the faithful could walk around and see from both sides of the ambulatory.
-
-The most striking feature is the extensive use of glass mosaic. The spiral columns are inlaid with bands of coloured tesserae. The arch is framed by a band of blue mosaic with white flowers. The lunette under the arch holds a mosaic of the enthroned Virgin and Child in an oval frame against a gold ground, flanked by two kneeling figures. The front of the sarcophagus is set with mosaic around its carved medallions. This polychrome decoration belongs to the Roman tradition of the Cosmati, with its inlaid columns and coloured marble. It may reflect the involvement of Roman craftsmen, which would fit the purchase of the marble in Rome. The tomb shows that Tino’s monuments were conceived as coloured ensembles, an aspect his other works have largely lost.
-
-The front of the sarcophagus carries three lobed medallions with half-length friars in Franciscan habits, holding books. The national catalogue also records reliefs of Saint Francis and of the *Stigmatization*, and statues of Saint Paul and Saint Elizabeth, as elements of the ensemble. The Franciscan imagery suits both the church and the family. San Lorenzo was the principal Franciscan house of the city, and the Angevins claimed a saint of their own in the order, Louis of Toulouse, Charles’s uncle, canonized in 1317. Through these saints, the tomb placed a foreign-born duchess, who had died young and without heirs, within her husband’s family and its devotion.
-
-The monument long puzzled scholars. Its open structure and the quality of its execution aroused doubts, and Tino’s authorship was fully accepted only from the mid-twentieth century. More recent work has reassessed the complexity of its structure rather than treating it as an awkward beginning. In this first Neapolitan tomb, Tino tested how virtues, effigy, saints, and architecture could be combined for a royal patron. Within two years, at Donnaregina, he would solve the same problem against a wall and on a far greater scale.
-
-## Mary of Hungary: Queenship, Motherhood, and Sacred Continuity
-
-The tomb of Mary of Hungary<a href="/endnotes.html#fn-mary-of-hungary" class="footnote"><sup>16</sup></a> in Santa Maria Donnaregina is considered the masterpiece of Tino’s Neapolitan period by Roberto Paolo Novello in the *Dizionario Biografico degli Italiani*. Mary, widow of Charles II and mother of King Robert, died in 1323. The documents give the monument an unusually firm chronology. It was under way in February 1325, when Robert ordered his officials in Rome to help master Gagliardo Primario acquire the necessary marble. In May 1326, in accordance with the queen’s testament, final payment was made to Gagliardo and to Tino, whose name the Neapolitan scribe wrote as *Dyno* and *Dino*. Other local documents call him *Cino* or *Gino*, a small reminder of how a Sienese name sounded at the Angevin court.
-
-The partnership with Gagliardo Primario, known chiefly as an architect, has been read in two ways. It may reflect genuine creative collaboration, which would help explain the architectural unity of the monument. It may instead record a technical role in procuring materials and solving practical problems. The documents name both men; they do not divide the design between them.
-
-The importance of the tomb lies in the coordination of several identities within one monument. Mary appears as a deceased woman, a queen, a mother within a ruling dynasty, and a Christian petitioner. These identities are distributed through the monument’s architecture, allowing the viewer to understand them in relation to one another. Unlike the suspended Tuscan tombs, the monument rises from the floor beneath a great Gothic arch enriched with polychrome elements.
-
-The basic arrangement establishes a movement from support to commemoration and from commemoration to intercession. Figures identified as virtues carry the funerary structure. The sarcophagus presents members of the dynasty. Above it, the queen’s body lies within an opened setting, while the upper part directs attention toward sacred figures and her devotional identity. The church’s own account identifies the virtues and the family members represented on the tomb.
-
-The supporting figures turn an ethical claim into an architectural fact. Virtue appears to sustain the monument physically, and the structure’s stability becomes inseparable from the qualities attributed to the queen and her dynasty. Whether every observer could name each virtue matters less than the relation of support the arrangement makes immediately legible.
-
-The family imagery on the sarcophagus gives motherhood a public dimension. Mary’s significance is expressed through the descendants associated with her, and maternity becomes part of the visible continuity of rule. The presence of a saintly son, Louis of Toulouse, within the dynastic sequence allows genealogy and sanctity to intersect. The family is presented through a carefully organized image of continuity rather than a neutral record of biological descent.
-
-The recumbent effigy introduces a quieter register. Whatever the scale of the surrounding claims, the queen’s body remains still. Curtains and attendants frame it as a focus of care and ceremonial attention. The monument does not erase death beneath political symbolism; it places the dead body within an ordered environment that interprets the loss.
-
-The upper devotional imagery develops another aspect of Mary’s identity. The royal person appears in relation to the Virgin and to acts of religious offering, placing benefaction and humility within the same monument that proclaims dynastic importance. The kneeling posture gives submission a visible form. A queen’s status is not denied; it is reoriented toward a higher authority.
-
-These different bodily conditions create a complex account of power. The virtues sustain, the descendants continue, the dead queen is attended, and the petitioner approaches the sacred. The architectural enclosure gives the whole a controlled rhythm: the upward movement is punctuated by horizontal zones, and the individual figures keep their weight within the elaborate Gothic frame. The tomb commemorates one woman while proposing how her life should be understood within the history of a dynasty and the expectations of salvation.
-
-### The Queen Mother: Mary of Hungary’s Tomb at Donnaregina
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-21.jpg" alt="A tall marble wall tomb beneath a Gothic canopy, lit from below in a large church interior. Two piers inlaid with red and blue mosaic carry a cusped arch and a crocketed gable, with a half-length blessing figure in the gable and a standing statue on its summit. At the bottom, four winged figures stand side by side on pedestals, supporting the sarcophagus. Its front is divided into seven arched niches, each holding a seated crowned or haloed figure. Above, two angels draw back curtains to reveal the effigy of the queen lying on her bier, with two standing figures behind her. On top of the chamber, under the cusped arch, sits the Virgin with the Child, with smaller figures at the corners.">
-  <figcaption>Tino di Camaino, with Gagliardo Primario, Tomb of Mary of Hungary, Queen of Naples, 1325–1326. Marble with glass mosaic inlay. Naples, Santa Maria Donnaregina Vecchia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tomba_di_Maria_di_Ungheria_WLM23_001.jpg">Mentnafunangann</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The photograph shows the monument as it stands today in the church of Santa Maria Donnaregina Vecchia, for which the queen had provided. Its chronology, the role of Gagliardo Primario, and the meaning of its programme are discussed in the section above; what follows describes the work level by level.
-
-Unlike the suspended Tuscan tombs, the monument rises from the floor beneath a great Gothic canopy. Its piers and arch are inlaid with red and blue glass mosaic, as at the tomb of Catherine of Austria. The structure reads as a sequence of levels. At the bottom, four winged figures, the virtues, carry the sarcophagus. Its front is divided into seven arched niches holding seated figures of the queen’s sons, among whom the saint of the family, Louis of Toulouse, held a place of honour. Above, two angels draw back curtains to reveal the effigy of the queen on her bier, with two standing figures behind. At the top, under the cusped arch, the Virgin sits enthroned with the Child, and smaller figures at the corners complete the devotional scene.
-
-The tomb became the model for the Angevin monuments that followed. The tombs of Charles of Calabria and Marie of Valois in Santa Chiara repeat its scheme of virtues, dynastic chest, effigy, and Virgin, though with increasing workshop participation. At Donnaregina the scheme appears in its most coherent and refined form. The canopy unifies the ensemble, the levels are clearly distinguished, and each figure keeps its weight within the elaborate Gothic frame. It is one of the most complete statements of how a medieval tomb could join personal remembrance, dynastic argument, and the hope of salvation.
-
-## Charles of Calabria and the Problem of an Interrupted Future
-
-The tomb of Charles of Calabria in Santa Chiara addresses a different dynastic situation. Charles was the son and intended successor of King Robert of Anjou, but he died in November 1328, before his father. His commemoration therefore involved an interrupted future. The person remembered had occupied a position defined partly by what he was expected to become. A monument could preserve his dignity, but it could not undo the disruption that his death introduced into the succession.
-
-The documents again begin with stone. On 12 April 1329 Robert ordered the purchase of the necessary marble in Rome and at Terracina. The actual execution is often placed later, between 1333 and 1335. The design follows the tomb of Mary of Hungary but with more emphatic solutions, and here, for the first time, the extensive participation of workshop assistants is clearly visible. In the same church Tino is also credited with what remains of the tomb of an infant daughter of Charles who died in 1328, probably made alongside her father’s monument.
-
-Santa Chiara’s institutional history identifies Tino as the author of the tombs of Charles of Calabria and Marie of Valois, while distinguishing them from the later monument to Robert made by the Bertini brothers. This distinction is essential. The presence of related forms within the church does not make all its royal tombs works by Tino, nor does it establish that their present arrangement reproduces a single original plan.
-
-Charles’s monument gives lasting form to a status whose political fulfilment had been prevented. The funerary image maintains rank through clothing, posture, heraldry, and architectural display. Yet the central fact remains death before succession. The tomb remembers the past while preserving traces of an anticipated future that did not occur.
-
-The broader political importance of Charles’s death is discussed by <a href="/scholars.html#lucherini-vinni">Vinni Lucherini</a> in her study of relations between the Neapolitan and Hungarian branches of the Angevin dynasty. She connects the succession problem with subsequent negotiations and with the commemorative politics of the court. Her analysis demonstrates why royal tombs need to be read alongside documentary evidence concerning family claims and political circumstances. It does not justify assigning every later dynastic decision to the sculptural programme of Charles’s tomb.
-
-The distinction matters because a monument does not explain historical events by itself. Its imagery selects and orders aspects of identity. A tomb may present coherence at precisely the moment when political reality has become uncertain, and that clarity is itself historically meaningful. It reveals an effort to preserve a stable image of the ruling family despite the vulnerability exposed by premature death.
-
-Tino’s established vocabulary suited such an effort. Supporting virtues, a prominent effigy, and a sacred upper register organized the deceased’s identity across earthly and spiritual dimensions, and their reuse connected Charles’s memory to other members of the family. Similarity between monuments made continuity visible where biological succession had been broken. A family had lost a son and husband, the court an heir, and a religious community received the responsibility of commemoration. Sculpture could not resolve those losses, but it gave them an enduring public form.
-
-## Marie of Valois and the Political Visibility of Women
-
-The tomb of Marie of Valois in Santa Chiara extends the question of dynastic continuity through a female figure. As the second wife of Charles of Calabria and the mother of his daughters, among them the future Queen Joanna I, her position connected marriage, descent, and succession. She died in 1331. Her monument belongs to the same commemorative world as the tomb of Mary of Hungary, but the relationships it articulated were different. Similar sculptural structures should not lead to the assumption that the two women’s identities were interchangeable.
-
-The monument is usually dated to 1335–1336, at the very end of Tino’s life. It repeats in simplified form the model of the Donnaregina tomb and shows extensive workshop participation. A document of June 1339 adds a revealing epilogue: the balance owed for the tomb was paid to Landa, Tino’s widow, described as the widow of a *marmorarius*. The monument’s financial history therefore outlasted its maker. Whether its final carving and installation were also completed after his death cannot be determined from the payment alone, but the case illustrates why the history of an artwork is not always reducible to one date.
-
-Female commemoration in these monuments deserves more than a passing reference to family relationship. Dynastic systems depended upon women as transmitters of claims, participants in marriage alliances, patrons, and mothers of potential successors. In Mary’s case the point was acute: with no surviving son, the succession passed through her daughter. Her tomb could therefore give visible form to political relationships that were not identical to the exercise of kingship, with the female body at the centre of a monument whose imagery reached outward toward the continuity of the ruling house.
-
-At the same time, the language of virtue and devotion presented these identities within an accepted religious framework. A royal woman could be honoured through her connection to a dynasty and through her relation to sacred models of humility, charity, and intercession. These dimensions were not mutually exclusive; their conjunction was part of the monument’s meaning.
-
-The comparison with Tino’s Marian sculpture is revealing. The Virgin and Child offer a sacred image in which maternity is joined to authority. Royal female commemoration could draw upon a visual world already accustomed to understanding a mother’s relation to her child as the bearer of larger significance. This does not make every royal mother an explicit imitation of the Virgin, but it establishes a field of associations within which maternal identity could possess considerable dignity.
-
-Tino’s restrained treatment of gesture keeps these meanings from becoming merely emblematic. A recumbent woman remains a body whose life has ended, even when the surrounding imagery asserts genealogical importance. The women of his Neapolitan tombs thus emerge as more than subsidiary figures in a narrative of male rule. Their monuments show how dynastic identity was constructed through marriage, motherhood, benefaction, and devotion, and they gave female commemoration a prominent place in the public religious landscape.
-
-### The Last Royal Tomb: Marie of Valois in Santa Chiara
-
-<figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-36.jpg" data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-36-zoom.jpg" alt="Gothic canopy tomb seen from the left, against the wall of a vaulted church: straight clustered piers with pinnacles carry a pointed gable with a trefoil medallion; under the canopy the chest, carved with figures in relief, rests on supports with standing statues set on lions. The marble is darkened.">
-  <figcaption>Tino di Camaino and workshop, Tomb of Marie of Valois, Duchess of Calabria, c. 1335–1336, completed after the sculptor's death, present state. Marble. Naples, Basilica of Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino_e_aiuti,_sepolcro_di_maria_di_valois,_m._1331,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-39.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-39-zoom.jpg"
+     alt="Left half of a marble gable. A bearded saint in a long hair shirt stands behind a kneeling man with a close cap and joined hands. An angel holds the throne above them. In a pointed niche at the edge is a seraph with folded wings.">
+<figcaption>Tino di Camaino, a saint in a hair shirt with a kneeling man, detail of the gable of the tomb-altar of Saint Rainerius, before 1306, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_dossale_della_tomba-altare_di_san_ranieri,_1305-1306,_dal_duomo_di_pisa,_02_cherubino,_san_ranieri_e_donatore.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-37.jpg" data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-37-zoom.jpg" alt="Wood engraving of a Gothic canopy tomb seen at an angle, against a wall: straight piers patterned with lozenges, with foliate capitals and pinnacles, carry a pointed gable with a medallion holding a figure; a standing figure stands on top of the tomb under the vault of the canopy. Below, a standing figure draws back a curtain over a recumbent effigy on a bier, with a row of standing figures behind. The front of the chest is divided by small columns into arched niches, each with a seated figure; the chest rests on standing statues set on lions.">
-  <figcaption>Tomb of Marie of Valois, Naples, Basilica of Santa Chiara, before the fire of 1943. Wood engraving from Gustavo Strafforello, <em>La patria, geografia dell'Italia</em>, 1894. Image: <a href="https://commons.wikimedia.org/wiki/File:Napoli_chiesa_di_S_Chiara_monumento_di_Maria_di_Valois.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-40.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-40-zoom.jpg"
+     alt="Right half of a marble gable. A bearded saint in a mantle bends over a kneeling man with a shaved crown who raises his hands towards the Child. A seraph fills the pointed niche at the edge.">
+<figcaption>Tino di Camaino, a saint with a kneeling man, detail of the gable of the tomb-altar of Saint Rainerius, before 1306, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_dossale_della_tomba-altare_di_san_ranieri,_1305-1306,_dal_duomo_di_pisa,_04_santo,_donatore_e_cherubino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Marie of Valois, sister of King Philip VI of France, was the second wife of Charles, Duke of Calabria, heir to the throne of Naples, and the mother of his daughters, among them the future Queen Joanna I. After Charles’s death in 1328, the succession passed through her daughter. Mary died in 1331. Her tomb in the Franciscan church of Santa Chiara stands near that of her husband. It was among the last works of Tino di Camaino, who designed it but did not live to see it completed.
+The first saint is Rainerius, who wears the same shirt in the reliefs below. For Aceto the other is Saint Mark, and the two kneeling men are Marco Sicchi and Burgundio di Tado. Bardelloni names only Rainerius and calls the donors a layman and a churchman.
 
-The documents give the tomb an unusual epilogue. The monument is usually dated to 1335–1336, at the very end of Tino’s life. In June 1339, two or three years after his death, the balance owed for the tomb was paid to Landa, his widow, described as the widow of a *marmorarius*. The monument’s financial history outlasted its maker, and its completion is generally attributed to the workshop. The extensive participation of assistants, already visible in the tomb of Charles of Calabria, is even more evident here.
-
-The structure repeats, in simplified form, the model created for Mary of Hungary at Donnaregina. Two standing statues, set on lions, support the front of the chest. The front of the chest is divided by small columns into arched niches, each with a seated figure. Higher up lies the effigy of the duchess. The whole is enclosed by a Gothic canopy with a pointed gable, carried on straight clustered piers with pinnacles. A trefoil medallion with a figure crowns the gable.
-
-The structure is that of Mary of Hungary’s tomb, but its meaning has been adjusted to a different woman: not a queen mother at the head of a dynasty, but a duchess whose importance lay in the daughter through whom the succession now passed.
-
-The tomb also shows how far the workshop could carry Tino’s formula. The figures are slenderer, the drapery more linear, and the faces more generalized than in the master’s own works, but the architectural scheme and the iconographic programme remain his. The monument is thus a document of continuity. A design conceived by the master was completed by his assistants after his death, and the Angevin funerary tradition he had created continued without him.
-
-The church of Santa Chiara was severely damaged by bombing and fire in 1943 and rebuilt afterwards. The royal tombs suffered with it. The present condition of the monument, including the dark colour of the effigy, may reflect that damage and the subsequent restoration. As with Tino’s other monuments, the surviving work should be read as the product both of its original design and of its later history.
-
-## The Sculptor as Architect: San Martino, Sant’Elmo, and the Royal Works
-
-In Naples Tino was employed as much as an architect and site director as a sculptor. This side of his career is easily overlooked because almost nothing of what he built survives in recognizable form. It is nonetheless documented more densely than many of his tombs, and it completes the picture of a master trained, like his father, in the management of great building sites.
-
-The principal enterprise was the Carthusian monastery of San Martino on the hill above the city, founded in 1325 by Charles of Calabria. Tino directed the works together with the Neapolitan Francesco de Vico, as documents of 1325–1326, 1331, and 1335 attest. In 1329 he was also entrusted with the works of the royal residence on the same summit, the fortress that became Castel Sant’Elmo. Documents of 1334–1335 connect him with the fabric of Castel Nuovo and with works in the arsenal and port of Naples, although they are unclear about the extent and nature of his role.
-
-The last documents of his life belong to these sites. On 8 July 1336 Tino received a substantial payment for his work at San Martino over the preceding two years, seven months, and twenty-eight days. Three days later, on 11 July, two acts transferred the direction of San Martino and Sant’Elmo to Attanasio Primario of Naples and referred to Tino as *quondam*. The precision of the payment, counted almost to the day, suggests the settlement of a completed service, and the sudden replacement suggests that death had intervened. It is the strongest evidence for the date of 1336.
-
-The surviving fabric tells little of Tino’s architecture. San Martino was completed only in 1368 and transformed between the late sixteenth and the eighteenth centuries into one of the great monuments of the Neapolitan Baroque. Of the Gothic monastery only the vaulted substructures and traces in the church remain. Castel Sant’Elmo was completed in 1343 under Queen Joanna I and rebuilt in the sixteenth century on its star-shaped plan. Two claims repeated in popular accounts should therefore be corrected. Tino did not direct work at Sant’Elmo “until his death in 1343”: 1343 is the date of completion, several years after his death. Nor can the Certosa as it stands be called his design; the documents establish his direction of the early works, not the authorship of the complex visitors see today.
-
-The significance of this activity lies elsewhere. It shows that the Angevin court valued Tino as a master of large organized enterprises, able to direct workforces, coordinate supplies, and supervise construction across several sites at once. The same capacities underlie his monumental tombs, whose architectural frames, assembled from many parts and installed within existing churches, were themselves small buildings. For Tino, as for his father, sculpture and architecture were not separate professions but two applications of the same expertise.
-
-## Small Devotional Sculpture and the Intimacy of Sacred Encounter
-
-Tino’s smaller devotional works reveal capacities that the great tombs can overshadow. Monumental scale is not essential to the gravity of his figures. A compact relief or statuette preserves the same concern with bodily weight, controlled gesture, and the relation between sacred presence and human approach. The reduction in size changes the conditions of viewing, encouraging closer attention to the contact between figures and to the organization of shallow space.
-
-During the Neapolitan years, and especially toward their end, Tino produced a substantial group of small marble reliefs of exceptional refinement, possibly intended for the royal family. They seem to compete deliberately with Sienese and Florentine panel painting, transposing the portable altarpiece into stone. The group includes a rare double-sided marble triptych, now divided: the face with the *Virgin and Child between Saint Catherine of Alexandria and Saint John the Baptist* belongs to the collection of the Monte dei Paschi di Siena, while the face with *Christ as Man of Sorrows between the Virgin and Saint John the Evangelist* is in the Salini collection at Asciano. Other reliefs of the *Virgin and Child* are at Galatina and in the Victoria and Albert Museum, the latter with replicas probably from the workshop. A small triptych has been reassembled from pieces now at Castrovillari, in a private American collection, and at Massa Lubrense.
-
-The marble relief of the *Virgin and Child with Queen Sancia, Saints, and Angels* in the National Gallery of Art in Washington is a particularly useful example. Dated by the museum to around 1335, it brings a royal petitioner into the presence of the Virgin and Child within a small, densely organized composition. Its height is only slightly more than half a metre, yet its arrangement retains an unmistakably ceremonial character.
-
-The composition establishes hierarchy through scale and position. The sacred figures occupy the centre, while the petitioner approaches from below. Yet the difference in status is crossed by gesture. The Virgin’s movement toward the queen and the Child’s blessing create a connection across the spatial hierarchy. Authority becomes accessible through a carefully controlled act of response. Angels and saints frame the exchange, giving the scene a communal rather than purely private character.
-
-The work’s small scale should not lead to certainty about its original use or ownership beyond what the evidence supports. A royal figure represented in a devotional image is not, by itself, proof that the object occupied a particular private chamber or served a particular ritual. The secure point is visual: the relief concentrates a royal devotional relationship into a form suited to close attention.
-
-Independent statuettes of the *Virgin and Child* complete the picture. Examples in the Ashmolean Museum at Oxford, at Fondi, and in the Detroit Institute of Arts probably date from the Neapolitan years; Detroit dates its marble to about 1330–1337 and records a height below fifty centimetres. In such works the relationship between mother and child is built on the practical realities of support. The adult body carries the smaller body; the child’s movement modifies the mother’s pose. Physical dependence gives theological meaning a human basis, and the Incarnation becomes visible through an intelligible relation between bodies.
-
-The smaller sculptures broaden our understanding of Tino’s emotional range. His art could address the public memory of rulers, but it could also organize an intimate sacred encounter. Scale changes, while the conviction that meaning emerges through embodied relation remains.
-
-### A Queen before the Virgin: Sancia of Majorca in Tino di Camaino’s Washington Relief
+Three reliefs decorate the chest. In the first a man in a cap embraces the saint and points to the altar with the tomb above it. In the second Rainerius sits frontally between two kneeling worshippers. In the third his body is laid in the tomb. The first and the third show the monument itself, with its brackets, its gable and the altar below. They are the evidence for its original form.
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-32.jpg" data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-32-zoom.jpg" alt="A small white marble relief with a pointed, house-shaped frame. At the centre the crowned Virgin sits on a throne, her veil falling over her shoulders. The curly-haired Christ Child stands on her left knee, holding the edge of her garment. Behind her, two angels with spread wings hold up a cloth of honour, and two more angels stand at the sides with their hands crossed on their chests. On the left, a kneeling woman in a veil raises her joined hands. The Virgin reaches down and touches her head, while a standing female saint behind her lays a hand on her shoulder. On the right stands Saint Francis in his habit, bearded and tonsured, holding a small cross and a book. The base of the throne is decorated with a row of small arches.">
-  <figcaption>Madonna and Child with Queen Sancia, Saints, and Angels, c. 1335. Marble, 51.4 × 37.8 × 5.7 cm. Washington, National Gallery of Art, Samuel H. Kress Collection, 1960.5.1. Image: <a href="https://purl.org/nga/collection/artobject/46009">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-41.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-41-zoom.jpg"
+     alt="Marble relief. A man with a cap and a long gown leans against a standing saint in a hair shirt. Beside them is an altar with a book, and above it a small tomb on brackets with a gable.">
+<figcaption>Tino di Camaino, a worshipper presents the monument to Saint Rainerius, relief of the chest, before 1306, marble with traces of colour. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_dossale_della_tomba-altare_di_san_ranieri,_1305-1306,_dal_duomo_di_pisa,_predella_01_donatore_con_san_ranieri.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-This small relief is one of the finest of the marble devotional images that Tino produced in his last Neapolitan years, probably for the royal family. Dated by the museum to about 1335, it represents Queen Sancia of Majorca, wife of King Robert of Anjou, in the presence of the Virgin and Child. It was first attributed to Tino in 1923 and is now among the best-known works of his late career. Its height of just over half a metre and its fine finish suggest an object meant for close viewing, set in a frame like a painted panel.
-
-The shape is that of a small altarpiece, a rectangle crowned by a triangular gable, framed by a plain moulding. At the centre the Virgin sits crowned on a throne whose base is decorated with a row of small arches. Behind her, two angels with spread wings hold up a cloth of honour that falls in folds behind her shoulders. Two more angels stand at the sides with their hands crossed on their chests in reverence. The Child stands on his mother’s left knee, his curly head turned toward her, holding the edge of her garment.
-
-The queen kneels at the lower left, veiled, her hands joined in prayer. Behind her stands a female saint, identified as Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>17</sup></a>, who lays a hand on the queen’s shoulder and presents her to the Virgin. On the right stands Saint Francis in the habit of his order, bearded and tonsured, holding a small cross and a book. The choice of saints reflects Sancia’s celebrated devotion to the Franciscans. With Robert, she founded the great Clarissan convent of Santa Chiara in Naples, the church in which Tino carved the tombs of Charles of Calabria and Marie of Valois.
-
-The decisive gesture belongs to the Virgin. She reaches down with her right hand and touches the head of the kneeling queen. This is not a conventional gesture of blessing but a direct physical contact, crossing the distance between the sacred figures and the human petitioner. The hierarchy of scale and position remains clear, with the Virgin enthroned and the queen small and kneeling, yet it is bridged by a touch of personal protection. The relief makes the queen’s devotion visible and represents its response.
-
-The kneeling figure wears a veil rather than a crown, and her dress resembles a religious habit. This may express Sancia’s well-known attachment to the Franciscan ideal of poverty, which led her, after Robert’s death, to enter a convent of Poor Clares. It should not be read as evidence that she had already taken vows by about 1335. The image presents the queen as a humble penitent rather than a sovereign, in keeping with the devotional purpose of the relief.
-
-The relief shows Tino’s late Neapolitan style at its most refined. The figures are slender and graceful, the drapery falls in long, fluid folds, and the faces of the angels and the Virgin have an elegant, softened beauty close to contemporary Sienese painting. The composition is densely organized but clear: the vertical axis of the Virgin and the cloth of honour, the symmetrical angels, and the two flanking groups form a stable frame for the central exchange of gestures. The relief transposes into marble the format and the intimacy of a small painted panel, a type Tino seems to have developed in deliberate competition with the painters of his time.
-
-The work also illustrates the role of such objects at the Angevin court. A royal figure represented in a devotional image is not, by itself, proof of its original use or setting. What the relief does show is how the queen wished her piety to be seen: kneeling, veiled, presented by the founder of the order she favoured, and personally touched by the Virgin. Like the royal tombs, it makes devotion and dynastic identity visible in the same image, but on an intimate scale suited to private contemplation.
-
-### A Marble Triptych for Private Devotion: The Virgin and Child between Saint Catherine and Saint John the Baptist
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-24.jpg" alt="A white marble slab carved as a small triptych, with three round-arched compartments beneath crocketed pointed gables. Each gable holds a carved foliate rosette, and the arches rest on small corbels carved with heads. In the centre, the crowned and veiled Virgin is shown at half length, holding on her left arm the curly-haired Christ Child, who raises his right hand in blessing and holds a book in his left. On the left, Saint Catherine of Alexandria, crowned, holds a palm and the spiked wheel of her martyrdom. On the right, Saint John the Baptist, bearded and long-haired, wears a camel-hair garment under his mantle and holds an unrolled scroll. Two small metal clamps at the sides hold the slab to its mount.">
-  <figcaption>Virgin and Child between Saint Catherine of Alexandria and Saint John the Baptist, front face of a double-sided marble triptych, 1329–1332. Marble. Siena, Collection of the Banca Monte dei Paschi di Siena; formerly Borletti collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino_tra_i_santi_caterina_d%27alessandria_e_giovanni_battista,_1329-32,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-42.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-42-zoom.jpg"
+     alt="Marble relief. A bearded saint in a shaggy hair shirt sits facing forward on a throne with joined hands. A small worshipper kneels at each side and touches him.">
+<figcaption>Tino di Camaino, Saint Rainerius enthroned between two worshippers, relief of the chest, before 1306, marble with traces of colour. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_dossale_della_tomba-altare_di_san_ranieri,_1305-1306,_dal_duomo_di_pisa,_predella_02_san_ranieri_in_trono.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-This relief is one face of a rare double-sided marble triptych from Tino’s late Neapolitan years. Its other face, showing *Christ as Man of Sorrows between the Virgin and Saint John the Evangelist*, is now in the Salini collection at Asciano. The two faces, today separated, once formed a single slab carved on both sides. Such an object could be placed on an altar and seen from front and back, or turned in the hand during devotion. Gert Kreytenberg has studied the reconstructed triptych and dated it to about 1334, at the very end of Tino’s career. The date given here, 1329–1332, is the one used by the collection. Either way, the work belongs to the small reliefs of exceptional refinement that Tino made in his last years, probably for the royal family or its circle.
-
-The format reproduces in marble the shape of a painted triptych. A single slab is divided into three compartments, each with a round arch beneath a pointed gable decorated with crockets and a foliate rosette. The central compartment is higher and wider, as in painted altarpieces, and the arches rest on small corbels carved with heads. The architecture is crisp and precise, and the figures fill the arched fields at half length, close to the viewer.
-
-The Virgin, crowned and veiled, holds the Child on her left arm and inclines her head gently toward him. The Child, with tight curls and a round, serious face, raises his right hand in blessing and holds a closed book in his left, the Word of God made flesh. His bare foot rests in his mother’s hand. The forms are full and softly modelled, and the drapery falls in long, fluid folds. The image is grave and calm, without the playful exchanges of the London and Glens Falls reliefs, as befits the central panel of an altarpiece.
-
-On the left, Saint Catherine of Alexandria wears a crown, as befits a royal virgin martyr, and holds the palm of martyrdom and the spiked wheel on which she was tortured. On the right, Saint John the Baptist, long-haired and bearded, wears his camel-hair garment beneath a mantle and holds an unrolled scroll, which would once have carried the words of his announcement of Christ. The two saints frame the Virgin and Child as the figures of a painted altarpiece frame its central image. Their choice may reflect the devotion of the owner, perhaps a member of the Angevin court.
-
-The double-sided format gives the object its meaning. On one face, the Virgin presents the Child, the Incarnation and promise of salvation. On the other, the Man of Sorrows shows the Passion through which that promise was fulfilled. The two faces together set the beginning and the end of Christ’s earthly life against each other, one visible while the other was hidden. Their separation, probably when the slab was sawn apart for the art market, broke this relation. Reunited in reconstruction, they show how carefully Tino, at the end of his career, translated the forms and the theology of panel painting into marble.
-
-### The Madonna of the Pomegranate: A Panel from a Dispersed Triptych at Castrovillari
-
-The work is not reproduced here; no free reproduction is available.
-
-Virgin and Child (Madonna della Melagrana), probably the central panel of a small portable triptych, c. 1330–1336. White marble, 50 × 32 cm. Castrovillari, Sanctuary of Santa Maria del Castello.
-
-This panel belongs to the group of small marble devotional images that Tino produced in his last Neapolitan years. It has been recognized as the central panel of a small portable triptych, now dispersed. The other surviving parts are a *Saint John the Baptist* in a private American collection and a *Saint Peter* in the church of the same name at Monticchio, near Massa Lubrense on the Sorrento peninsula. The reconstruction places the work in the region around Naples, where Tino’s late activity has gradually been recovered in recent decades. How the panel reached Castrovillari, in northern Calabria, is not documented.
-
-The format imitates a small painted altarpiece. A rectangular field is crowned by a triangular gable edged with carved rosettes, and inside, a round arch frames the main image. In the gable, a bearded saint appears at half length, holding keys in one hand, the attribute of Saint Peter. Below, under the arch, the crowned Virgin is seen to the knees, her veil falling over her shoulders and her mantle gathered across her lap in heavy, deeply cut folds.
-
-The Virgin holds a pomegranate, the attribute that gives the panel its local name. The Child sits on her left arm and reaches with his right hand to touch the fruit. The pomegranate, with its many seeds within a single fruit, was read in medieval devotion as an image of the Church gathering many members in one body, and also as a sign of the Resurrection. The Child’s gesture makes the symbol the subject of an exchange between mother and son rather than a fixed attribute, in keeping with Tino’s habit of expressing theology through bodily relation.
-
-The figures show the qualities of Tino’s late style. The Virgin’s face is broad, gentle, and slightly inclined; the Child is round-headed and curly-haired, like the children of the Washington relief and the Bartolomeo di Capua fragment. The relief is fairly deep, so that the figures stand out strongly from the background, and the drapery, though rich, is organized in a few large movements. The whole is calm and intimate, conceived for close viewing.
-
-The presence of Saint Peter in the gable raises a question about the triptych’s original programme. A separate *Saint Peter* has been proposed as one of its wings. If both identifications are right, the saint appeared twice, in the gable of the central panel and in a lateral panel, which is unusual. Either the gable figure belongs to a different programme, or the identification of the Monticchio panel needs to be reconsidered. The measurements, frames, and carving of the three surviving panels have not been compared.
-
-Cracks run across the arch and the gable. Even in this condition, the work preserves the refinement of the small reliefs with which Tino, at the end of his life, brought the intimacy of the painted devotional panel into marble.
-
-### The Virgin and Child in London: The Prototype of a Neapolitan Devotional Relief
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-26.jpg" alt="A small marble relief with a pointed, house-shaped frame of stepped mouldings, its lower corners cut off diagonally. The marble has a warm, honey-coloured tone, and joins are visible in the left side of the frame. Inside, the Virgin is shown at half length, wearing an open crown over a veil that falls to her shoulders, her head inclined toward the Christ Child. In her right hand she holds a small cluster, perhaps of flowers or fruit. The curly-haired Child sits on her left arm, wearing a tunic fastened at the neck with a small brooch. He looks back at his mother and holds a small bird whose beak touches his fingers. One of his bare feet appears below, against the heavy folds of the Virgin’s mantle.">
-  <figcaption>Virgin and Child, c. 1330, probably made in Naples. Marble. London, Victoria and Albert Museum, A.31-1964. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Virgin_and_Child_by_Tino_di_Camaino,_V%26A_London.jpg">14GTR</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-43.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-43-zoom.jpg"
+     alt="Marble relief. Several men lift the wrapped body of a saint over an altar, in front of a tomb with a gable. More men crowd together on the left.">
+<figcaption>Tino di Camaino, the burial of Saint Rainerius, relief of the chest, before 1306, marble with traces of colour. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_dossale_della_tomba-altare_di_san_ranieri,_1305-1306,_dal_duomo_di_pisa,_predella_03_traslazione_dei_resti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This relief is the prototype of a small group of nearly identical marble images of the Virgin and Child from Tino’s late years. The museum dates it to about 1330 and suggests that it was probably made in Naples. Replicas of the same composition survive in the Hyde Collection at Glens Falls, New York, and in two private collections. They are generally considered later versions, possibly by Tino’s workshop. Set beside the replicas, the London relief shows the quality of the original invention and the refinement of its execution.
+### The steps of the cathedral
 
-The format is that of a small gabled altarpiece. A rectangular field is crowned by a triangle and framed by a broad stepped moulding, with the lower corners cut off diagonally, as if the relief were made to fit a niche or a frame. The relief imitates the shape of a painted panel, a deliberate choice in a group of works that seem to compete with the painted devotional images of Siena and Florence. Joins in the left side of the frame indicate old breaks and repairs.
-
-The Virgin is shown at half length, crowned with an open crown over a veil that falls in soft folds to her shoulders. Her head is inclined toward the Child, and her face is long and gentle, with heavy-lidded eyes and a small, full mouth. In her right hand she holds a small cluster, perhaps flowers or fruit, an attribute the Child does not reach for. His attention is turned elsewhere.
-
-The Child sits on his mother’s left arm, wearing a tunic fastened at the neck with a small brooch. He turns his head to look at her while holding a small bird, whose beak touches his fingers as if it were pecking at them. One bare foot appears below, against the heavy folds of the mantle. The motif of the bird, frequent in Tino’s late reliefs, combines the playfulness of a child with an allusion to the Passion, since goldfinches and other small birds were commonly read as signs of Christ’s future suffering. Here the playful aspect prevails. The bird’s peck and the Child’s backward glance at his mother create a lively, almost anecdotal moment.
-
-The carving is of very high quality. The relief is fairly deep, the figures stand out strongly from the plain ground, and the surfaces are smooth and softly modelled. The drapery falls in broad, fluid folds; the Child’s tight curls and the details of the crown are cut with precision. The exchange of glances between mother and son, the inclination of the Virgin’s head, and the gestures of the Child with the bird give the image the warmth and intimacy that characterize Tino’s last works.
-
-Comparison with the Glens Falls replica shows what made the London relief a model worth repeating. The composition is simple and easily legible, the relationship between mother and child immediate, and the format suited to private devotion. Repeated by the workshop for other patrons, it became one of the standard images of Tino’s late production, a sign of the demand for such objects at the Angevin court and in its circle.
-
-### Queen of Heaven with the Christ Child: A Neapolitan Relief and Its Replicas
+Carved steps, called gradule, once ran around the base of Pisa Cathedral. Giovanni Pisano began them. Novello thinks that Tino may have continued them with a large group of assistants. The two pieces shown here carry this attribution in the photographer's caption; no catalogue number for them was found.
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-27.jpg" alt="A small marble relief with a pointed, house-shaped frame of stepped mouldings, seen against a black background. The marble has a warm, honey-coloured tone. Inside, the Virgin is shown at half length, wearing an open crown of fleurons over a veil that falls to her shoulders. She turns her head toward the Christ Child and holds a small object in her right hand. The curly-haired Child sits on her left arm, both bare feet showing below, and looks back at her. In his hands he holds a small bird, its head turned toward his fingers. The mantle falls in broad folds across the lower part of the relief.">
-  <figcaption>Tino di Camaino or workshop, Mary as Queen of Heaven with the Christ Child, c. 1330–1337. Marble. Glens Falls, New York, The Hyde Collection. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Mary_as_Queen_of_Heaven_with_the_Christ_Child,_by_Tino_di_Camaino,_c._1330,_marble_-_Hyde_Collection_-_Glens_Falls,_NY_-_20180224_120829.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-44.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-44-zoom.jpg"
+     alt="Two long blocks of worn white marble. Each has a framed head of a man in profile on the left and a square panel of deeply drilled leaves on the right.">
+<figcaption>Workshop of Tino di Camaino (attributed), fragments of the steps of Pisa Cathedral, beginning of the fourteenth century, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Taglia_di_tino_di_camaino,_frammenti_di_graduale_dal_duomo_di_pisa,_inizi_xiv_sec._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-This relief belongs to a small group of nearly identical marble images of the Virgin and Child associated with Tino’s late years in Naples. Its prototype is a relief in the Victoria and Albert Museum in London. The Hyde Collection relief and two others in private ownership repeat the same composition with small variations. They are generally considered replicas, possibly made by Tino’s workshop. The relation between original and replicas has been examined in detail, and the attribution is left open between Tino and his workshop.
-
-The existence of replicas is itself significant. It suggests that these small devotional reliefs were in demand at the Angevin court and among its circle, and that the workshop could repeat a successful composition for several patrons. Such repetition fits what is known of Tino’s Neapolitan workshop, which in these years also produced a series of related royal tombs. A replica is not necessarily a lesser work. Its quality depends on the hand that carved it, and only close comparison with the London relief can show how far this example departs from the prototype.
-
-The format is that of a small gabled altarpiece. A rectangular field is crowned by a triangle and framed by a broad stepped moulding, which gives the relief the appearance of a painted panel. Within this frame, the Virgin is shown at half length, crowned with an open crown of fleurons over a veil that falls in soft folds to her shoulders. Her head is turned toward the Child, and her face is long, calm, and gently modelled. In her right hand she holds a small object whose identity is unclear in the photograph.
-
-The Child sits on his mother’s left arm, his curly head turned toward her, both bare feet hanging below. He holds a small bird in his hands, its head turned toward his fingers. Birds held by the Christ Child, often goldfinches, were commonly read as allusions to the Passion, and the motif recurs in Tino’s late work, as in the fragment from the tomb of Bartolomeo di Capua in Raleigh. The exchange of glances between mother and son, and the playful gesture of the Child with the bird, give the image the intimacy typical of these late reliefs.
-
-The marble has a warm, honey-coloured tone, probably the result of patination or of later surface treatment. The surface is smooth and finely finished, and the relief is fairly deep, so that the figures stand out strongly against the plain ground. The crown, the veil, and the folds of the mantle are carved with care. The whole is conceived for close viewing, in keeping with the private devotional use for which such reliefs were probably made.
-
-### A Late Standing Madonna: Tino di Camaino’s Virgin and Child in Detroit
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-33.jpg" data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-33-zoom.jpg" alt="A white marble statuette of the standing Virgin holding the Christ Child, set on a turned wooden base. The Virgin wears a pointed crown over a veil and a mantle fastened at the neck with a brooch. With her right hand she lifts the hem of her mantle, which falls in deep folds edged with a carved border. The curly-haired Child sits on her left arm, nude to the waist, and holds a bird with spread wings against his chest. He turns his head to look up at her. The marble shows warm brownish stains on the surface.">
-  <figcaption>Madonna and Child, c. 1330–1337. Marble, 48.9 × 25.1 × 14.6 cm. Detroit Institute of Arts, City of Detroit Purchase, 25.147. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1330-37_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-45.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-45-zoom.jpg"
+     alt="Detail of a worn marble block. On the left a four-legged creature with a human head walks to the right. On the right is a square panel of leaves with many drill holes.">
+<figcaption>Workshop of Tino di Camaino (attributed), a creature with a human head and a panel of leaves, fragment of the steps of Pisa Cathedral, beginning of the fourteenth century, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Taglia_di_tino_di_camaino,_frammenti_di_graduale_dal_duomo_di_pisa,_inizi_xiv_sec._03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This statuette belongs to the small marble Madonnas of Tino’s last Neapolitan years. The museum dates it to about 1330–1337 and attributes it to Tino himself, in distinction from the two other works in this group, which it gives to the workshop and to a follower. At less than fifty centimetres high, it was conceived for close viewing, perhaps in a private chapel or on a domestic altar.
+### The baptismal font
 
-The type goes back to Tino’s early Madonnas in Turin and Lucca. The Virgin stands with the Child on her left arm and lifts the hem of her mantle with her right hand, and the two exchange glances. Here, however, the forms are more slender and elegant, the drapery lighter, and the Virgin’s crown taller and more pointed. The Child holds a bird with spread wings against his chest and looks up at his mother, a motif that recurs in the late reliefs in London and Glens Falls, where the bird has been identified as a goldfinch, a sign of the Passion.
+In 1312 Tino finished a round font for the south transept of the cathedral. Bardelloni explains the date: in Pisan style the year ran from 25 March 1311 to 24 March 1312. The fire of 1595 destroyed almost all of it. A manuscript, the Codice Orlandi, preserves the inscriptions. One gave the year, praised Burgundio di Tado and contained the words «Tini sculptoris de Senis arte coloris», of Tino, sculptor from Siena, with the art of colour. Novello reports that these words have made some critics think of a painter too, and answers that nothing else supports this. Aceto and Mario Cobuzzi connect the words with the painted finish of the marble.
 
-Set beside the Turin Madonna, carved some twenty years earlier, the statuette shows how Tino’s idiom developed without losing its coherence. The compact volume and the intimate exchange between mother and child remain. The figures, however, have become more graceful and the surfaces more refined, in keeping with the courtly taste of Angevin Naples. The brownish stains on the marble are probably surface deposits rather than remains of colour.
+The basin told the life of John the Baptist, with leaf ornament between the scenes. Bardelloni lists five carved fragments and some pieces of cornice in red marble. The largest shows three blind men who wait to be healed. Others show two trees with part of a figure, probably from the Baptism of Christ, and two women under an arch, probably Salome and Herodias. Novello counts four small figured fragments, one of them stolen. Aceto adds the pool of Bethesda among the subjects. Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>5</sup></a> still knew the font and gave Tino the marble decoration of the whole chapel. The work is not reproduced here; no free reproduction is available.
 
-## The Tomb as a Setting for Prayer and Repeated Looking
+### The Madonna in Turin
 
-A medieval tomb was encountered within an active environment. Its significance did not depend only on the moment of installation or on the intentions of its patron. People returned to the church, approached nearby altars, attended ceremonies, and passed through spaces in which the monument remained visible. Several of Tino’s tombs stood directly above altars, probably at Pisa and certainly at Siena, so that the liturgy was celebrated beneath the effigy. The work’s meaning developed through these repeated encounters, and its capacity to preserve memory depended on being seen again.
-
-Tino’s monuments are well suited to such repetition because they offer several levels of attention. From a distance, the architectural outline establishes a clear presence. At a nearer range, the effigy identifies the commemorative centre. Closer still, reliefs and smaller figures invite examination. The monument operates both as a public marker and as an object of sustained contemplation.
-
-This layered visibility also shapes the relation between image and prayer. The effigy gives the deceased a recognizable bodily form, while sacred figures place that person within a devotional framework. The viewer can move mentally between remembrance and intercession. A tomb does not need to narrate the entire life of its occupant to support this movement; a few decisive relationships suffice.
-
-Curtain-bearing angels are particularly effective in creating such an encounter. The opened curtain implies an act of revelation: something previously enclosed has become visible. In a funerary setting, this gives the display of the effigy a ceremonial quality. The deceased is presented for attention rather than merely exposed, and the gesture acknowledges a boundary even as it opens it.
-
-The angels also complicate the monument’s temporality. Their action is permanently suspended. They continue to reveal the deceased whenever a viewer approaches, making a single ceremonial gesture available across repeated occasions. Sculpture turns an event into an enduring condition. The same is true of kneeling petitioners and intercessory figures: their actions remain present even though the individuals and circumstances they concern belong to the past.
-
-Such effects explain why the tomb’s architectural setting is inseparable from its meaning. Height, distance, and proximity to worship influence what can be seen and how the work is approached. A detached angel in a museum still communicates graceful movement, but its action becomes less specific when the effigy it once revealed is absent. The fragment retains aesthetic force while losing part of its relational meaning. Tino’s funerary art should therefore be understood as an organization of attention, directing the viewer from material presence toward remembered identity and from remembered identity toward religious expectation.
-
-## Workshop Practice, Repetition, and the Question of Authorship
-
-The scale and number of Tino’s commissions make collaboration an essential part of his achievement. A monumental tomb required a range of operations that could not be performed by one person. The documents confirm this from the start: at Pisa Tino drew weekly pay with which he evidently paid his collaborators, and at Siena he appears in the accounts alongside his father and more than twenty other masters. The modern desire to identify the master’s hand in every surface can obscure the importance of design, supervision, and coordination. Authorship in such circumstances includes the conception of relationships between parts, not only the execution of individual details.
-
-This does not make distinctions of quality or handling irrelevant. Differences between figures may reveal varying degrees of participation, changes in production, or later intervention. They must, however, be interpreted within the conditions of workshop practice. A more summary passage is not automatically evidence of artistic decline, and a polished detail does not by itself establish personal execution by the named master.
-
-The Neapolitan monuments make these questions especially pressing. The tomb of Charles of Calabria is the first in which the extensive participation of assistants is clearly visible, and the tomb of Marie of Valois, which repeats the Donnaregina model in simplified form, shows it even more. Shared architectural patterns and figure types allowed the workshop to answer repeated commissions while maintaining a recognizable identity. Such continuity was valuable to patrons who wished their monuments to share a common dynastic language. The workshop’s ability to repeat was part of its usefulness, and the same organization that served the tombs also served the royal building sites Tino directed.
-
-Repetition could also make differences more meaningful. When the basic structure remains familiar, changes in the central effigy, family imagery, or devotional scene become easier to perceive. A series of tombs can communicate collective belonging while preserving the distinct identity of each deceased person.
-
-Museum classifications illustrate the need for precision. The Detroit Institute of Arts distinguishes a *Virgin and Child* attributed to Tino from a separate *Virgin and Child with Saints* assigned to a follower. Such terminology expresses different levels or kinds of relationship. “By,” “workshop of,” and “follower of” should not be silently treated as equivalent.
-
-The workshop’s significance extended beyond the master’s lifetime. When Tino died, Attanasio Primario took over his building sites, and the Neapolitan tombs of the following decades continued to adapt his types. Designs and procedures could pass through assistants or reach artists who knew the completed works, so influence need not depend on a documented apprenticeship. A sculptural solution installed in a prominent church became a public model. Tino’s distinctive contribution lies in the coherence of his solutions to recurring problems: how to give a figure weight, how to make a gesture legible, how to organize a tomb vertically, and how to relate the deceased to a sacred order. The workshop made those solutions materially possible on an ambitious scale, and recognizing it enlarges rather than diminishes his achievement.
-
-### Justice: A Workshop Statue and Its Modern Restorations
+The marble statuette in the Museo Civico d'Arte Antica in Turin is 60 cm high for Bardelloni, without the octagonal base of 5 cm. The Virgin stands, wears a crown and lifts her mantle with her right hand. The large Child sits on her left arm.
 
 <figure>
-  <img src="/Images/Tino-di-Camaino/tino-di-camaino-34.jpg" data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-34-zoom.jpg" alt="A white marble statue of a standing young woman on a plain pedestal, wearing an open crown over short, wavy hair. She holds a sword diagonally across her chest in her right hand and, in her left, a pair of scales with two round pans. Her long gown and mantle fall in straight, heavy folds to her feet.">
-  <figcaption>Workshop of Tino di Camaino, Justice, c. 1340–1370, with parts of the late 19th or early 20th century. Marble. Detroit Institute of Arts, Gift of Virginia Booth Vogel, 43.53. Photo: <a href="https://commons.wikimedia.org/wiki/File:Seguace_di_tino_di_camaino,_giustizia,_torso_del_1340-80_con_testa_di_restauro_del_1890-1820_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-31.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-31-zoom.jpg"
+     alt="White marble statuette of the standing Virgin with the Child, on an octagonal base with Gothic letters. She wears a crown over a veil and turns to the Child on her left arm. Her right hand lifts the mantle, which has a border of small drilled holes.">
+<figcaption>Tino di Camaino, Virgin and Child, 1313–1315, signed, marble with traces of colour and gilding, 60 × 25 cm without the base (Bardelloni). Turin, Museo Civico d'Arte Antica, Palazzo Madama. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1305_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The statue represents Justice, the cardinal virtue, with her traditional attributes, the sword and the scales. A crowned young woman stands frontally, holding the sword diagonally across her body and the scales in front of her with the other hand. The gown and mantle fall in long, straight folds; the face is calm and impersonal.
+The inscription on the base names Tino and his father Camaino. Its Latin is faulty and hard to understand. Even the reading differs: Bardelloni prints «Sene», Novello «Seie». The statuette came to the museum in 1890 as a gift of the marquis Emanuele d'Azeglio. Nothing is known of it before. Bardelloni dates it 1313–1315. Novello sees models by Giovanni Pisano in it, with fuller forms and a courtly tone.
 
-The museum’s record is unusually precise about the object’s condition. It assigns the statue to Tino’s workshop and dates it to about 1340–1370, after the master’s death, and also to the late nineteenth or early twentieth century. The double date means that substantial parts are modern restorations or additions. Until a technical study identifies which parts are medieval, the statue cannot be used as evidence for the style of Tino or his workshop.
+### The tomb of Emperor Henry VII
 
-The type is nonetheless consistent with the workshop’s production. Virtues were a regular element of the Neapolitan royal tombs, where they appear as caryatids or as figures beneath the sarcophagus. A statue of Justice of this kind may once have belonged to such a monument. It stands as an example of the workshop’s long activity after Tino’s death, and of the problems that modern restoration creates for the study of dispersed sculpture.
+Henry VII<a href="/endnotes.html#fn-henry-vii" class="footnote"><sup>6</sup></a> of Luxembourg died at Buonconvento on 24 August 1313. His body reached Pisa on 12 September and was put in a temporary grave. Tino's monument stood in the main apse of the cathedral. Below it was an altar of Saint Bartholomew, on whose feast the emperor had died. Between the altar and the tomb was a window with an iron grille.
 
-### A Mendicant Tomb Front: The Virgin and Child between Two Friar Saints
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-04.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-04-zoom.jpg"
+     alt="Marble tomb on a cathedral wall. The effigy of the emperor lies at the top below a painted panel. The front of the sarcophagus has a row of twelve standing apostles under small round arches. Below is a long inscribed panel on brackets.">
+<figcaption>Tino di Camaino, effigy and sarcophagus from the tomb of Emperor Henry VII, 1315, marble; base and niche of 1494, assembled in 1921. Pisa, Cathedral, south transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrique_VII._Catedral_de_Pisa._01.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The work is not reproduced here; no free reproduction is available.
+A long list of expenses of 26 July 1315 shows the end of the work. It names Tino for five days, and the painters Vanne, Sardo, Feuccio, Siena, Piero and Matteo. It also pays for blue, gold leaf, glue, varnish and candles. For Aceto (2000) the tomb was then finished. Bardelloni sees in Tino's five days after 5 July a sign that it was perhaps still incomplete. The emperor's bones were placed in it on 25 August 1315, according to the inscription of 1494.
 
-Follower of Tino di Camaino, Madonna and Child with Saints, mid-14th century. Marble, 62.1 × 125.3 × 8.7 cm. Detroit Institute of Arts, City of Detroit Purchase, 23.20.
+The tomb was taken down in 1494, moved again in 1727 and 1829, and put together in its present form by [Peleo Bacci](/scholars.html#bacci-peleo) in 1921. Only the effigy and the sarcophagus are left there. One apostle, the fifth from the right, was added in 1921. The cushion is not original either.
 
-The relief is divided into three arched compartments, a format typical of the fronts of Neapolitan sarcophagi in the decades after Tino’s death. In the centre, the crowned Virgin holds the Child. On either side stands a saint in the habit of a mendicant order, tonsured and hooded. The saint on the left lays a hand on the shoulder of a small kneeling donor, also tonsured, presenting him to the Virgin. The saint on the right holds a lily and a book, attributes shared by Saint Anthony of Padua and Saint Dominic<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>18</sup></a>.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-46.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-46-zoom.jpg"
+     alt="Left part of a marble sarcophagus front. Six bearded apostles in long mantles stand under small round arches. They hold books and turn towards each other.">
+<figcaption>Tino di Camaino, apostles on the left side of the sarcophagus of Emperor Henry VII, 1315, marble. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tomba_di_arrigo_VIII,_cassa_di_tino_di_camaino,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The donor’s tonsure and habit suggest that the relief commemorated a member of a religious order, and that the slab was the front of his tomb. Which order cannot be said. The museum assigns the work to a follower of Tino and dates it to the mid-fourteenth century. The scheme of three half-length figures in arched compartments, with a donor presented by a patron saint, derives from Tino’s Neapolitan tombs, as a related relief in the Victoria and Albert Museum also shows.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-47.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-47-zoom.jpg"
+     alt="Right part of a marble sarcophagus front. Six apostles in long mantles stand under small round arches, some with books or scrolls.">
+<figcaption>Tino di Camaino, apostles on the right side of the sarcophagus of Emperor Henry VII, 1315, marble; the fifth from the right is modern. Pisa, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tomba_di_arrigo_VIII,_cassa_di_tino_di_camaino,_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The carving is competent but simpler than Tino’s own work. The faces are generalized, the drapery flatter, and the relation between the figures less animated. The relief documents how Tino’s funerary types spread through Naples after his death, adopted by sculptors who repeated his formulas for patrons of more modest rank.
+**The emperor and his councillors.** The seated emperor is 175 cm high. Four standing men, between 140 and 146 cm, go with him. They are usually called the councillors. Bardelloni sees one churchman and three laymen. Two hold rolled gloves in the left hand. Two more figures are known only from their heads. One head was found in the stores of the cathedral in 1934. The other was at the Villa Reale of Marlia near Lucca and has been stolen.
 
-## Fragmentation, Reconstruction, and the Limits of Knowledge
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-05.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-05-zoom.jpg"
+     alt="Museum room with marble statues against a dark wall. In the centre a crowned man sits on a throne between four standing men in long gowns. Statues of angels stand on brackets, and pieces of twisted columns stand at the sides.">
+<figcaption>Tino di Camaino, sculptures from the tomb of Emperor Henry VII, 1315, marble, in the arrangement of the museum. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arrigo-VII-monument-parts-museo-opera-pisa.jpg">Federigo Federighi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The history of Tino’s sculpture did not end when his monuments were completed. Later generations moved tombs, altered churches, collected fragments, and reconstructed ensembles according to changing expectations. The surviving corpus is therefore not a transparent record of the fourteenth century. It is the result of a long process in which preservation and loss have remained closely connected.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-48.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-48-zoom.jpg"
+     alt="Marble statue of a seated emperor with a tall pointed crown. He looks straight ahead. Both hands are broken off. His mantle falls in deep folds over the knees.">
+<figcaption>Tino di Camaino, Emperor Henry VII, from his tomb, 1315, marble, 175 × 60 cm. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_09_l%27imperatore_in_trono_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The pattern runs through every phase of his career. The Pisan font was wrecked in the cathedral fire of 1595. Henry VII’s tomb was dismantled in 1494 and recomposed in 1921. The Petroni monument lost its canopy and altar between 1484 and 1591 and reached its present chapel only in 1951. The d’Orso tomb was taken down within the fourteenth century itself, and the baptistery groups were removed in the early sixteenth. In Florence not a single tomb by Tino survives complete.
+Bardelloni, like [Gert Kreytenberg](/scholars.html#kreytenberg-gert) and Johannes Tripps, places the group on the tomb, above the burial chamber. Volker Herzner doubted in 1990 that the seated man is Henry VII. Bardelloni finds the traditional name the most likely. The head is of a different marble from the body. Kreytenberg proposed in 2002 that Nino Pisano recut it. The names and offices of the councillors are not known.
 
-The tomb of Henry VII offers the clearest example of what follows from such a history. Once dismantled, its parts acquired separate histories, some remaining in the cathedral, others entering the Camposanto, museums, a villa, and a London collection. Modern displays make the fragments accessible, but accessibility should not be mistaken for certainty about their original relationships. A convincing display may still embody a modern hypothesis.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-49.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-49-zoom.jpg"
+     alt="Marble statue of a standing man with short hair. He wears a wide mantle to the feet and holds one hand before his chest.">
+<figcaption>Tino di Camaino, one of the councillors of Emperor Henry VII, 1315, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_07_dignitario_di_corte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The d’Orso monument presents a similar problem, and the cathedral’s own account describes the current assembly as hypothetical. This acknowledgment matters because it prevents the authority of the present setting from concealing the uncertainty of reconstruction. A visitor sees a coherent monument; the historian must consider which parts are secure, which relationships are probable, and which elements have been lost.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-50.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-50-zoom.jpg"
+     alt="Marble statue of a standing man with hair to the neck. His gown ends below the knee and has a hood on the shoulders. One hand is closed before his chest.">
+<figcaption>Tino di Camaino, one of the councillors of Emperor Henry VII, 1315, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_08_dignitario_di_corte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Fragmentation also changes the apparent character of a sculpture. A figure once seen from below may now stand at eye level. A face belonging to a distant architectural group may appear unusually simplified when examined closely. An angel separated from its curtain or tomb may seem more autonomous than it was intended to be. These changes affect judgments about style as well as function.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-51.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-51-zoom.jpg"
+     alt="Marble statue of a standing man with short hair in a plain gown that ends above the ankles. The right hand lies on the chest and the left holds a pair of gloves.">
+<figcaption>Tino di Camaino, one of the councillors of Emperor Henry VII, 1315, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_10_dignitario_di_corte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Reconstruction is nevertheless indispensable. Without attempts to relate fragments, much of the original ambition of Tino’s work would remain invisible. The problem is not reconstruction itself but the failure to distinguish its evidential levels. Measurements, attachment points, material correspondence, provenance, documents, and iconographic compatibility support different kinds of argument. Visual resemblance alone rarely resolves every question.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-52.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-52-zoom.jpg"
+     alt="Marble statue of a standing man in a plain gown, with a broken nose and one hand on his chest. On the wall behind him is a separate marble head.">
+<figcaption>Tino di Camaino, one of the councillors of Emperor Henry VII, with the separate head of another figure, 1315, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_11_dignitario_di_corte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Neapolitan monuments require particular care because their settings include major destruction and restoration. Santa Chiara was severely damaged in the bombing of 1943 and subsequently rebuilt, and its institutional history records that rupture. Lucherini’s work on the royal tombs further challenges the assumption that Santa Chiara was conceived from the outset as a fully planned dynastic burial church. Her argument emphasizes documentary and archaeological evidence and the consequences of later restoration, encouraging an understanding of the ensemble as something that developed rather than the realization of a single initial programme.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-53.jpg"
+     alt="Marble head of a man with short hair over a broad forehead. The nose and the chin are damaged, and the head looks slightly upwards.">
+<figcaption>Tino di Camaino, head of a churchman from the group of the councillors, 1315, marble, 31 × 22 cm. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_12_testa_di_dignitario_di_corte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Uncertainty is therefore not an obstacle external to the study of Tino. It belongs to the history of his works. A responsible interpretation preserves what the fragments make possible while resisting the temptation to complete every gap.
+**Angels, Annunciation and columns.** Two angels with scrolls, each 180 cm high, stood on the front of the cathedral until 1999. The verses on the scrolls are the epitaph of the emperor. Novello and [Anna Rosa Calderoni Masetti](/scholars.html#masetti-anna-rosa-calderoni) recognised them as part of the tomb. Their wings were of metal. Two smaller angels or acolytes, 100 cm high, probably watched over the dead man inside the chamber. One holds an object under a cloth. The other once swung a censer.
 
-## Historical Significance and the Continuing Force of Tino’s Art
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-54.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-54-zoom.jpg"
+     alt="Marble statue of a young figure with long hair, cut flat at the top of the head. The right hand holds a round object under a cloth. The lower part of the gown is broken.">
+<figcaption>Tino di Camaino, angel or acolyte with an object under a cloth, from the tomb of Emperor Henry VII, 1315, marble, 100 × 32 cm. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_03_angelo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Tino di Camaino’s importance cannot be measured only by the number of surviving works or by his place between more familiar names. His sculpture gave a particularly coherent form to problems central to fourteenth-century visual culture. How could a dead person remain socially present? How could an image preserve authority while acknowledging mortality? How could a material object direct attention toward a future beyond ordinary sight? His monuments respond to these questions through the organization of bodies in space.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-55.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-55-zoom.jpg"
+     alt="Marble statue of a young figure with curly hair who looks upwards. The right hand is raised and closed. The left holds a fold of the gown with a drilled border.">
+<figcaption>Tino di Camaino, angel or acolyte, once with a censer, from the tomb of Emperor Henry VII, 1315, marble, 100 × 34 cm. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_04_angelo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The relationship between sculpture and architecture is central to that response, and it was grounded in his professional life. Tino was twice a cathedral *capomaestro* and later the director of royal building sites; he thought as a builder as well as a carver. His figures do not merely occupy decorative positions within a structure. They carry, reveal, attend, petition, and preside. A supporting virtue converts moral worth into visible stability; an angel opening a curtain turns display into ceremony; a kneeling petitioner establishes the direction of dependence; an effigy makes absence physically present.
+The Annunciation, with two figures 80 cm high, belonged to the tomb when it stood in the Camposanto. Its first position is not known.
 
-His treatment of the human body gives these relationships credibility. The figures have sufficient weight to seem subject to gravity, yet their controlled gestures allow them to express meanings beyond immediate physical action. The body becomes a meeting point between earthly experience and religious expectation, nowhere more clearly than in the tombs, where the stillness of the deceased is surrounded by images of continuing attention.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-56.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-56-zoom.jpg"
+     alt="Marble statue of a young angel with curly hair. The right hand is raised to the chest. The mantle has a wavy, drilled border and the feet stand on a rough base.">
+<figcaption>Tino di Camaino, angel of the Annunciation, from the tomb of Emperor Henry VII, 1315, marble, 80 × 25 cm. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_02_angelo_annunciante.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The diversity of his patrons demonstrates the adaptability of this language. A cathedral administration, a Ghibelline commune, a cardinal’s commemoration, a Florentine guild, a bishop’s executors, and a royal house each required different forms of distinction. His career also shows how exposed such work was to politics: the sculptor of an emperor’s tomb fought against the city that commissioned it and lost his office as a result. Through these changes Tino preserved a consistent sculptural intelligence, not a uniform treatment of every subject but a recognizable approach to the problem of making identity endure.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-57.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-57-zoom.jpg"
+     alt="Marble statue of the Virgin with a veil over her head. She lays one hand on her breast and gathers her mantle with the other. The folds end in a drilled border.">
+<figcaption>Tino di Camaino, Virgin of the Annunciation, from the tomb of Emperor Henry VII, 1315, marble, 80 × 26 cm. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_05_vergine_annunciata.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-His Neapolitan production shows how an individual artistic language could become part of a broader commemorative tradition. Later monuments adopted forms his work had helped establish, although each requires its own attribution and historical explanation. The tomb of Robert of Anjou, made by other sculptors, belongs to this wider history. At the same time, his smaller devotional works prevent his achievement from being confined to public grandeur. His art can be intimate without becoming slight, just as it can be monumental without losing the human body at its centre.
+Pieces of twisted columns are divided between Pisa and London. Eagles, naked children and other small creatures climb among leaves. Bardelloni describes the two in London as fragments of one column. The Victoria and Albert Museum lists them as two columns, 115.3 and 116.2 cm high, and knows of two more in Pisa, one of them broken.
 
-The most enduring quality of his sculpture may be its balance between solidity and exposure. Marble promises permanence, but the figures repeatedly disclose dependence. Rulers require remembrance; the dead require prayer; children require support; petitioners require a response. Authority is made visible alongside vulnerability.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-58.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-58-zoom.jpg"
+     alt="Piece of a marble column with a twisted band. Between the turns are leaves, a bird with spread wings, small animals and children.">
+<figcaption>Tino di Camaino, part of a twisted column from the tomb of Emperor Henry VII, 1315, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_06_colonnina.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Tino’s art remains compelling because it gives loss a form that is neither abstract nor merely descriptive. The deceased do not return to life, yet they continue to occupy space within a network of human and sacred relationships. Sculpture preserves their presence while acknowledging their absence. In that difficult conjunction, Tino di Camaino found the basis of an artistic language capable of serving memory, devotion, and power without allowing any one of them to exhaust the meaning of the work.
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-59.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-59-zoom.jpg"
+     alt="Broken piece of a marble column with a twisted band. A naked winged child stands between the leaves, and birds perch at the top.">
+<figcaption>Tino di Camaino, part of a twisted column with a winged child, from the tomb of Emperor Henry VII, 1315, marble. Pisa, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_elementi_dal_monumento_funebre_di_arrigo_VII,_1315,_13_colonnina.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-60.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-60-zoom.jpg"
+     alt="Tall piece of a marble column. A twisted band runs around it, and small animals and naked children climb among scrolling leaves.">
+<figcaption>Tino di Camaino, part of a twisted column from the tomb of Emperor Henry VII, about 1315, marble. London, Victoria and Albert Museum, 73-1882 or 74-1882. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_due_pilastri_da_un_monumento_funebre,_1315_ca.,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-61.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-61-zoom.jpg"
+     alt="Tall piece of a marble column with a twisted band. Large scrolling leaves fill the space between the turns, with small creatures at the bottom.">
+<figcaption>Tino di Camaino, part of a twisted column from the tomb of Emperor Henry VII, about 1315, marble. London, Victoria and Albert Museum, 73-1882 or 74-1882. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_due_pilastri_da_un_monumento_funebre,_1315_ca.,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Reconstructions.** No early drawing or description shows the whole tomb. Aceto counted seven reconstructions in 2000, and others have followed. A team with [Clara Baracchini](/scholars.html#baracchini-clara) and Novello measured the statues and the apse in three dimensions. The main proposals are those of Naoki Dan (1983) and Kreytenberg (1984). The team found that they do not agree with the measurements in many details. It offered one of its own, also hypothetical. Remains of fresco low in the apse imitate a curtain with eagles and rampant lions, the emblems of the emperor. Aceto (2000) excluded that Lupo di Francesco worked on the tomb.
+
+### Other Pisan works
+
+The Museo Nazionale di San Matteo in Pisa keeps several works that Bardelloni dates 1312–1315. An unfinished Madonna, 80 cm high, entered the Camposanto between 1810 and 1815. She asks whether it was made for the emperor's tomb.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-62.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-62-zoom.jpg"
+     alt="Unfinished marble statue of the standing Virgin with a crown and a long veil. The Child sits high on her left arm. The surface is rough and the faces are only sketched.">
+<figcaption>Tino di Camaino, Virgin and Child, unfinished, 1312–1315, marble, height 80 cm. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1315_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A square relief, also unfinished, joins three scenes: the Annunciation, the Nativity and the Annunciation to the Shepherds. It measures 70 × 68 cm and comes from Palazzo Grifoni. Bardelloni thinks that it was meant for a pulpit. [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico) gave it to Tino in 1936.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-63.jpg"
+     alt="Square marble relief, unfinished. The angel and Mary face each other at the top left. Mary lies in a cave in the middle, with the Child in the manger and two women below. Shepherds stand on the right under a tree.">
+<figcaption>Tino di Camaino, Annunciation, Nativity and Annunciation to the Shepherds, unfinished, 1312–1315, marble, 70 × 68 cm. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_formella_con_annunciazione,_nativit%C3%A0_e_annuncio_ai_pastori,_ante_1315,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-64.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-64-zoom.jpg"
+     alt="Detail of a rough marble relief. The angel and the Virgin, only sketched, face each other above the edge of a cave. The left figure crosses the hands.">
+<figcaption>Tino di Camaino, the Annunciation, detail of the unfinished relief, 1312–1315, marble. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_formella_con_annunciazione,_nativit%C3%A0_e_annuncio_ai_pastori,_ante_1315,_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-65.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-65-zoom.jpg"
+     alt="Detail of a rough marble relief. Mary leans over in the cave with her head on her arm. Below her two women sit with the newborn Child.">
+<figcaption>Tino di Camaino, the Nativity, detail of the unfinished relief, 1312–1315, marble. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_formella_con_annunciazione,_nativit%C3%A0_e_annuncio_ai_pastori,_ante_1315,_03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-66.jpg"
+     alt="Detail of a rough marble relief. Two shepherds look up to an angel beside a tree. Animals are sketched at their feet.">
+<figcaption>Tino di Camaino, the Annunciation to the Shepherds, detail of the unfinished relief, 1312–1315, marble. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_formella_con_annunciazione,_nativit%C3%A0_e_annuncio_ai_pastori,_ante_1315,_04.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A headless man, 66 cm high, holds a pair of gloves on a cord. Bardelloni takes him for a layman.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-67.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-67-zoom.jpg"
+     alt="Headless marble statue of a man in a long plain gown. A pair of gloves hangs from one hand. The other hand is closed around a lost object.">
+<figcaption>Tino di Camaino, headless man with gloves, 1312–1315, marble, 66 × 20 cm. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino_(attr.),_figura_acefala_con_guanti,_1315_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The museum also has three small evangelists, Mark, Luke and John. Aceto counted them, with a Saint Bartholomew, among the pieces of the emperor's tomb. Bardelloni thinks that they divided the panels of an altar front or of a tomb. She adds two heads of angels in poor condition.
+
+In Florence, the Museo Nazionale del Bargello owns a group of an angel who presents a kneeling man, 81 cm high. For Bardelloni it is a work of 1312–1315 from a lost tomb, where it commended the soul of the dead.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-68.jpg"
+     alt="Worn marble group. An angel stands behind a kneeling man who joins his hands in prayer. The faces are partly rubbed away.">
+<figcaption>Tino di Camaino, angel presenting a worshipper, 1312–1315, marble, height 81 cm. Florence, Museo Nazionale del Bargello, inv. 482. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino_(scuola),_angelo_con_devoto.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A wooden Virgin of the Annunciation in the Museo Bardini in Florence (inv. 729), 168 cm high, is also in Bardelloni's catalogue, with the date 1312–1315. Its angel is lost and its provenance is unknown. Aceto adds a «perhaps» when he mentions it. This Virgin, the evangelists and the two heads are not reproduced here; no free reproduction is available.
+
+## Siena and its territory
+
+### The tomb of Cardinal Riccardo Petroni
+
+The tomb in Siena Cathedral is 771 cm high. For Novello it is the only Tuscan work of Tino that is almost complete. No contract survives, but all the studies read for this page give it to him. The date depends on the cardinal's death. Petroni died in Genoa on 26 February 1314, and his body reached Siena on 31 March of the same year. Older studies, among them Aceto (2000), gave 1317, because Girolamo Gigli misread the chronicle of Agnolo di Tura in 1723; Giorgia Scarpelli corrected the mistake in 1997–1998. Bardelloni dates the tomb 1315–1318, Novello 1315–1316. The patron was probably Bindo Petroni, the cardinal's nephew and executor.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-09.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-09-zoom.jpg"
+     alt="Tall marble wall tomb against black and white stone courses. Four standing figures carry a chest with three reliefs. Above, two angels hold curtains open over the effigy. At the top is a small tabernacle with three statues and a double pointed arch.">
+<figcaption>Tino di Camaino, tomb of Cardinal Riccardo Petroni, 1315–1318, white and red marble, height 771 cm, assembled in 1951. Siena, Cathedral, chapel of Sant'Ansano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_monumento_al_cardinale_riccardo_petroni,_1314.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-69.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-69-zoom.jpg"
+     alt="Middle part of the marble tomb. Four draped men carry the chest with three reliefs and small standing apostles. Above, two angels hold a curtain open over the effigy of the cardinal.">
+<figcaption>Tino di Camaino, effigy, angels, reliefs and supporting figures, tomb of Cardinal Riccardo Petroni, 1315–1318, marble. Siena, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_al_cardinale_Riccardo_Petroni,_1314_circa,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The four figures who carry the chest are men without attributes, says [Lisa Rafanelli](/scholars.html#rafanelli-lisa-m). The chest has five reliefs. On the front are the Noli me tangere, the Resurrection and Christ with the doubting Thomas. On the left side one woman meets an angel at the empty tomb. On the right side Christ walks with the pilgrims to Emmaus. Small statues of apostles stand between the scenes.
+
+Who is the woman at the tomb? For Rafanelli she is Mary Magdalene; [Wilhelm Reinhold Valentiner](/scholars.html#valentiner-wilhelm-r) thought of the Virgin. Rafanelli reads the Noli me tangere and the Thomas as a pair, about two ways of coming to faith. Dan notes that Christ stands in the sarcophagus and puts one foot on its edge, and he finds this Resurrection new after the Maestà of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html).
+
+Above the chest the cardinal lies between two assistants, and two angels draw the curtains. In the tabernacle the Virgin sits between Peter and Paul. The chronicle of Agnolo di Tura says that the tomb stood above the altar of Saint Catherine and had «colonne alte», high columns. Bardelloni takes them for a lost canopy. The tomb was moved in the late fifteenth century, when the chapel of Saint John the Baptist was built. It was moved again several times. Carli put it together again in 1951. For Bartalini (2005) and [Silvia Colucci](/scholars.html#colucci-silvia) the double arch at the top was added when the tomb was first moved. Kreytenberg thinks that the two middle apostles have changed places.
+
+Two heads of angels are also in Siena. One is of marble, 18 cm high, in the Museo dell'Opera. The other is of wood, in the church of the Santissima Annunziata. Bardelloni dates them 1316–1318. Both were later fixed to other bodies. They are not reproduced here; no free reproduction is available.
+
+### The wooden Madonna of Anghiari
+
+The Virgin in the badia of San Bartolomeo at Anghiari, near Arezzo, is carved from a single trunk of walnut, 147 cm high. The Child was made separately. Ragghianti published it in 1936. Novello says that no one now doubts the attribution. Bardelloni dates it 1316–1318, before Tino's work for Siena Cathedral is documented; Novello puts it in the Sienese years.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-35.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-35-zoom.jpg"
+     alt="Painted wooden statue of the seated Virgin in a niche with a shell. She wears a white veil, a red gown and a dark blue mantle. The Child stands on her knee in a red and gold tunic. Flowers stand in front.">
+<figcaption>Tino di Camaino, Virgin and Child, 1316–1318, painted walnut, 147 × 71.5 cm. Anghiari, badia of San Bartolomeo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1316_circa_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-70.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-70-zoom.jpg"
+     alt="Stone altar with columns, side niches and a large shell niche in the middle. In the niche sits the painted wooden Virgin with the Child.">
+<figcaption>The altar of the Madonna of Loreto with Tino di Camaino's wooden Virgin, 1316–1318. Anghiari, badia of San Bartolomeo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1316_circa_01_entro_altare_altare_in_parte_del_1563,_attr._a_guillaume_de_marcillat.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The old colour came to light in a recent restoration. The altar around the statue dates from 1775. The object in the Child's left hand is lost, and the first home of the statue is not known.
+
+### Reliefs from shrines of saints
+
+**San Gimignano.** In the church of Sant'Agostino two joined marble slabs, together 200 cm wide, show four bishops in round frames. Between them is an opening with four lobes. Small hinges show that it once had a door. Bardelloni explains it as a window through which the faithful could come near the relics.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-71.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-71-zoom.jpg"
+     alt="Long marble relief with four half-length bishops in gilded round frames, two on each side of an opening with four lobes. White and gold triangles fill the ground.">
+<figcaption>Tino di Camaino, four holy bishops, 1318–1320, marble with gilding, 41.5 × 200 cm. San Gimignano, Sant'Agostino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bassorilievo_di_Tino_di_Camaino.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-72.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-72-zoom.jpg"
+     alt="Half-length bishop with a mitre and a beard, in a gilded round frame. He blesses and holds a book.">
+<figcaption>Tino di Camaino, first bishop from the left, 1318–1320, marble with gilding. San Gimignano, Sant'Agostino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bassorilievo_di_Tino_di_Camaino_dettaglio_1.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-73.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-73-zoom.jpg"
+     alt="Half-length bishop with a mitre in a gilded round frame, turned to the right. He points to the book in his hand. Beside him is the edge of the opening in the middle.">
+<figcaption>Tino di Camaino, second bishop from the left, 1318–1320, marble with gilding. San Gimignano, Sant'Agostino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bassorilievo_di_Tino_di_Camaino_dettaglio_2.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-74.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-74-zoom.jpg"
+     alt="Half-length bishop with a mitre in a gilded round frame. He raises one hand and holds a book. On the left is the edge of the opening in the middle.">
+<figcaption>Tino di Camaino, third bishop from the left, 1318–1320, marble with gilding. San Gimignano, Sant'Agostino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bassorilievo_di_Tino_di_Camaino_dettaglio_3.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-75.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-75-zoom.jpg"
+     alt="Half-length bishop with a mitre and a full beard, facing forward in a gilded round frame. One hand rests before him and the other holds an open book.">
+<figcaption>Tino di Camaino, fourth bishop from the left, 1318–1320, marble with gilding. San Gimignano, Sant'Agostino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bassorilievo_di_Tino_di_Camaino_dettaglio_4.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The slabs are often said to come from a shrine of the Blessed Bartolo. Kreytenberg linked them with it in 1988, and Aceto (2000) followed. Novello speaks of a supposed shrine. Bardelloni objects that San Gimignano never had a bishop, and suggests that the slabs came from Volterra. They are first mentioned in the church in the middle of the nineteenth century.
+
+A damaged bishop in the Salini collection, near Siena, probably closed the right end of the same chest.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-76.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-76-zoom.jpg"
+     alt="Damaged marble relief of a half-length bishop with a mitre in a round frame. He bends his head and lays one hand over the other. The right edge of the slab is rough.">
+<figcaption>Tino di Camaino, holy bishop, 1318–1320, marble, 50 × 40 cm. Castello di Gallico, Asciano, Salini collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_santo_vescovo,_1318-20.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Volterra.** Four reliefs of saints, each 46 × 50.5 cm, are in the diocesan museum of Volterra. They probably show Justus, Clement, Victor and Octavian. An inscription with the year 1320 speaks of moving the body of Saint Octavian to the city. A fifth slab once had an opening for the relics. The Madonna in the same format in the North Carolina Museum of Art, Raleigh (GL.60.17.4), belonged to the same shrine, as Annarosa Garzelli saw in 1969. Bardelloni and Aceto accept all the pieces, with the date 1318–1320. For Bardelloni both series, here and at San Gimignano, could also come from altars and not from shrines. An opening of this kind is typical of altars. She leaves the question open. They are not reproduced here; no free reproduction is available.
+
+## Florence
+
+### The tomb of Gastone della Torre
+
+Gastone della Torre, patriarch of Aquileia, died in Florence on 20 August 1318 after a fall from his horse. He was then in the house of the Barucci family. Bardelloni thinks that they paid for his tomb in Santa Croce. It hung above an altar at the end of the right aisle.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-16.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-16-zoom.jpg"
+     alt="Marble tomb in a museum. Two angels hold back curtains at the ends of a low chamber with the effigy of a churchman. Below is a chest with reliefs and standing figures.">
+<figcaption>Tino di Camaino, tomb of Gastone della Torre, 1318–1321, marble with traces of colour. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gastone_della_Torre.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-77.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-77-zoom.jpg"
+     alt="Full view of a marble tomb on four brackets. Two angels open curtains over the effigy. The front of the chest below has three reliefs between four standing men.">
+<figcaption>Tino di Camaino, tomb of Gastone della Torre in its modern arrangement, 1318–1321, marble; the chest is 84 × 252 cm. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The tomb was taken apart in the sixteenth century. From 1567 the chest and the effigy stood in the first cloister. After the flood of 1966 the pieces were joined again in the museum. The five reliefs are now in the wrong order. From left to right they show Emmaus, Christ with Thomas, the Resurrection, the Noli me tangere and the women at the tomb. Bardelloni says that the series should begin with the Noli me tangere and end with Thomas, as on the Petroni tomb. The first and the last are on the short sides. The four evangelists stand between the scenes.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-78.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-78-zoom.jpg"
+     alt="Marble angel at the left end of the burial chamber. He pulls back a heavy curtain with both arms.">
+<figcaption>Tino di Camaino, angel with a curtain, tomb of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-79.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-79-zoom.jpg"
+     alt="Marble angel at the right end of the burial chamber. He leans back and holds the curtain open.">
+<figcaption>Tino di Camaino, angel with a curtain, tomb of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-80.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-80-zoom.jpg"
+     alt="Head of the marble effigy of a churchman with a tall decorated mitre. His eyes are closed.">
+<figcaption>Tino di Camaino, head of the effigy of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-81.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-81-zoom.jpg"
+     alt="Left corner of the chest. A bearded evangelist with a book stands beside a relief with Thomas.">
+<figcaption>Tino di Camaino, evangelist on the chest of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-82.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-82-zoom.jpg"
+     alt="Marble relief. Christ raises one arm and shows the wound in his side. Thomas stretches out his hand towards it. An evangelist with a book stands at each side.">
+<figcaption>Tino di Camaino, the doubting Thomas, tomb of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_07_incredulit%C3%A0_di_san_tommaso.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-83.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-83-zoom.jpg"
+     alt="Marble figure of a standing evangelist in a long mantle with a book, in front of the chest.">
+<figcaption>Tino di Camaino, evangelist on the chest of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_08.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-84.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-84-zoom.jpg"
+     alt="Marble figure of a standing evangelist with a long beard and a heavy mantle, between two reliefs.">
+<figcaption>Tino di Camaino, evangelist on the chest of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_10.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-85.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-85-zoom.jpg"
+     alt="Marble relief. Mary Magdalene kneels before the risen Christ, who turns away from her. Trees fill the ground behind them.">
+<figcaption>Tino di Camaino, Noli me tangere, tomb of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_11_noli_me_tangere.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-86.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-86-zoom.jpg"
+     alt="Right corner of the chest. An old evangelist with a long beard folds his hands over his mantle. Beside him Christ stands at the edge of a relief with trees.">
+<figcaption>Tino di Camaino, evangelist at the corner of the chest, tomb of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_12.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-87.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-87-zoom.jpg"
+     alt="Marble relief. Three women in long mantles stand on the left. An angel sits on the open tomb on the right and speaks to them with a raised hand.">
+<figcaption>Tino di Camaino, the women at the tomb, tomb of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_13_marie_al_sepolcro.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-88.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-88-zoom.jpg"
+     alt="Marble panel with a coat of arms with two crossed sceptres that end in lilies. Scrolling leaves fill both sides.">
+<figcaption>Coat of arms on the tomb of Gastone della Torre, 1318–1321, marble. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_monumento_del_patriarca_di_aquileia_gastone_della_torre,_1318-19,_14_stemma.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Bardelloni, Novello and Aceto give the tomb to Tino. Novello dates it 1318–1319. Rafanelli recalls that Carli (1934) and Sandra Susman (1976) did not. Kreytenberg proposed a reconstruction in 1979. [Guido Tigler](/scholars.html#tigler-guido) corrected part of it in 2004.
+
+Several scattered pieces belong with the tomb. The Bargello Madonna, called Sedes Sapientiae, probably sat at the top. She came to the museum in 1913 from Santa Maria della Consolazione at Limite. The words on her throne are modern.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-17.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-17-zoom.jpg"
+     alt="Marble statue of the seated Virgin with a crown and a veil. She holds a closed book in her right hand. The Child sits on her left knee.">
+<figcaption>Tino di Camaino, Virgin and Child, called Sedes Sapientiae, 1318–1321, marble, 78 × 39 cm. Florence, Museo Nazionale del Bargello. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1300-1330_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A Virgin of the Annunciation, 52 cm high, stood for a time on the Bardi tomb in Santa Croce.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-89.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-89-zoom.jpg"
+     alt="Marble statue of a woman with a veil who looks upwards. She draws her wide mantle across her body with one hand.">
+<figcaption>Tino di Camaino, Virgin of the Annunciation, from the tomb of Gastone della Torre, 1318–1321, marble, height 52 cm. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_annunciata.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two standing women carried the chest. One is in Frankfurt and one in the Bargello. Frankfurt also has the group of an angel who presents the dead patriarch. The noses of both figures are restored.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-90.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-90-zoom.jpg"
+     alt="Marble statue of a young woman who bends as if under a load. She looks down to one side. One hand is on her back and the other gathers the mantle at her hip.">
+<figcaption>Tino di Camaino, caryatid from the tomb of Gastone della Torre, 1318–1321, marble, 87 × 42 cm. Frankfurt am Main, Liebieghaus, inv. 881. Photo: <a href="https://commons.wikimedia.org/wiki/File:Frankfurt,_Liebieghaus,_Tino_di_Camaino,_Engel_als_Sarkophagtr%C3%A4ger.jpg">Dguendel</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-91.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-91-zoom.jpg"
+     alt="Marble group. An angel leans over a kneeling man with crossed hands and rests a hand on him. Both look up to the left.">
+<figcaption>Tino di Camaino, angel presenting Gastone della Torre, 1318–1321, marble, 81.5 × 32 cm. Frankfurt am Main, Liebieghaus, inv. 955. Photo: <a href="https://commons.wikimedia.org/wiki/File:Frankfurt,_Liebieghaus,_Tino_di_Camaino,_Engel_mit_kniendem_Engel.jpg">Dguendel</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-92.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-92-zoom.jpg"
+     alt="Marble statue of a young woman with loose hair. Her head is bent far to one side, and her mantle is tied around the hips.">
+<figcaption>Tino di Camaino, caryatid from the tomb of Gastone della Torre, 1318–1321, marble, height 80 cm. Florence, Museo Nazionale del Bargello, inv. 495. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_cariatide_allegorica,_1318-19.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+An adoring angel from the same tomb, 86 cm high, came to Palazzo Vecchio with the Loeser collection. It is not reproduced here; no free reproduction is available.
+
+### Other Florentine tombs
+
+Bardelloni collects several figures from Florentine tombs that no longer exist. She dates them 1319–1321. A caryatid without her right arm from Palazzo Tempi, 107 cm high, had been buried in the ground. An angel from the same palace, 63.5 cm high, crosses his arms on his chest. Both are in the museum of the Cenacolo di Santo Spirito.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-93.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-93-zoom.jpg"
+     alt="Weathered marble statue of a woman with thick hair, seen from below. Her right arm is missing. The mantle falls in folds from the hip.">
+<figcaption>Tino di Camaino, caryatid, 1319–1321, marble, 107 × 40 cm. Florence, Cenacolo di Santo Spirito, Fondazione Romano, inv. MCF.FR 1946-38. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino_-_KARIATYDA_1320-1323,_marmur,_pochodzenie_Florencja_Palazzo_Bargagli_Petrucci.jpg">Tajchman</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-94.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-94-zoom.jpg"
+     alt="Weathered marble angel, seen from below. He crosses both arms on his chest and lifts his face. The lower part is broken.">
+<figcaption>Tino di Camaino, adoring angel, 1319–1321, marble, 63.5 × 43 cm. Florence, Cenacolo di Santo Spirito, Fondazione Romano, inv. MCF.FR 1946-44. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_angelo,_1300-1325_ca.,_da_palazzo_bargagli_petrucci_tempi,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two angels in London once held the curtains of a burial chamber. Bardelloni thinks of a Florentine church.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-95.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-95-zoom.jpg"
+     alt="Two damaged marble angels on a wall, far apart. The left one holds a piece of drapery. The right one lifts a large fold of a curtain.">
+<figcaption>Tino di Camaino, two angels with curtains, 1319–1321, marble, height 63.5 cm each. London, Victoria and Albert Museum, 7566-1861 and 7567-1861. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_due_angeli_reggicortina,_1320_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+An angel of the Annunciation and two small heads are in the Galleria di Palazzo Mozzi Bardini in Florence (inv. 9740, 9737 and 9736). A Franciscan friar, 97 cm high, was destroyed in Berlin in the Second World War. They are not reproduced here; no free reproduction is available.
+
+In Santa Maria Maggiore the effigy of a priest wears the arms of the Beccuti family. [Giovanni Previtali](/scholars.html#previtali-giovanni) identified him in 1972 as Bruno Beccuti, prior from 1317 to 1323. Bardelloni says that the family is also called «Del Beccuto» or «Barucci». The figure lies on an older sarcophagus that never belonged to it.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-96.jpg"
+     alt="Dark marble tomb in a chapel. A worn effigy of a priest lies on a chest with three pointed arches. A shield and two birds are carved under the arches.">
+<figcaption>Tino di Camaino, effigy of a priest of the Beccuti family, 1320–1321, marble, length 128 cm, on a sarcophagus of the thirteenth century. Florence, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_carnesecchi_di_barnardo,_sarcofago_del_1272_con_coperchio_attr._a_tino_di_camaino_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The tomb of Bishop Antonio d'Orso
+
+Antonio d'Orso, bishop of Florence, died between 9 June 1320 and 6 February 1321. His body was laid in the tomb in July 1321. Tino signed the work. The inscription, still on the inner front wall of the cathedral, calls him the son of master Camaino of Siena. It adds that he does not want to be called master while his father lives.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-10.jpg"
+     alt="Marble wall tomb on bare stone. The dead bishop sits on top of a chest with many small figures. Three lions carry the chest. Below, a base with two round arches rests on three brackets with small heads.">
+<figcaption>Tino di Camaino, tomb of Bishop Antonio d'Orso, 1320–1321, signed, marble with traces of colour and gilding, 305 × 392 cm. Florence, Cathedral, inner front wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Firenze.Duomo.monument.JPG">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The bishop is not lying down. He sits with crossed hands and closed eyes, sunk in death. Three crouching lions carry the chest. Its front was once covered with blue squares and gold lozenges.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-97.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-97-zoom.jpg"
+     alt="Marble figure of a seated bishop with a mitre. His head leans to one side, his eyes are closed and his hands lie crossed in his lap.">
+<figcaption>Tino di Camaino, the dead bishop, tomb of Antonio d'Orso, 1320–1321, marble. Florence, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Smf,_tomba_antonio_dell%27orso_by_tino_di_camaino_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The relief on the front shows the judgement of the bishop's soul. Bardelloni describes an angel in armour with the bishop's arms on each short side.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-98.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-98-zoom.jpg"
+     alt="Front of a marble chest with a crowded relief of standing figures around a kneeling man. The bishop sits above, and lion heads look out below.">
+<figcaption>Tino di Camaino, judgement of the bishop, tomb of Antonio d'Orso, 1320–1321, marble. Florence, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Smf,_tomba_antonio_dell%27orso_by_tino_di_camaino_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The base shows an allegory of death. In the middle a figure in a shaggy garment stands on a dragon. It stretches out both arms, and each hand holds a bow. It aims at the people of every rank who crowd the corners.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-99.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-99-zoom.jpg"
+     alt="Middle of the base between two arches. A bald figure in a shaggy garment stands on a dragon and holds a bow in each outstretched hand.">
+<figcaption>Tino di Camaino, Death with two bows, tomb of Antonio d'Orso, 1320–1321, marble. Florence, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Smf,_tomba_antonio_dell%27orso_by_tino_di_camaino_06.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-100.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-100-zoom.jpg"
+     alt="Left corner of the base. A man with a book, a bishop and other people sit or fall over each other above a leafy bracket with a small head.">
+<figcaption>Tino di Camaino, victims of Death, left corner of the base, tomb of Antonio d'Orso, 1320–1321, marble. Florence, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Smf,_tomba_antonio_dell%27orso_by_tino_di_camaino_05.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-101.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-101-zoom.jpg"
+     alt="Right corner of the base. A group of standing people in long gowns turns away or covers the face, above a leafy bracket with a small head.">
+<figcaption>Tino di Camaino, victims of Death, right corner of the base, tomb of Antonio d'Orso, 1320–1321, marble. Florence, Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Smf,_tomba_antonio_dell%27orso_by_tino_di_camaino_07.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The patron was Francesco da Barberino, a notary and poet, who carried out the bishop's will. Bardelloni, after Kreytenberg, gives him an important part in the subject of the base. The tomb once had a canopy and a painted curtain on the wall. It was moved, perhaps from 1379, and returned to its first place in 1903; Aceto says 1905.
+
+Two kneeling angels probably come from the canopy. They held a cloth with the soul of the bishop. They belonged to the Torrigiani family; Novello saw them in the Museo dell'Opera del Duomo.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-102.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-102-zoom.jpg"
+     alt="Marble relief of a kneeling angel in profile. He looks up to the right and holds the edge of a cloth in both hands.">
+<figcaption>Tino di Camaino, angel who lifts the soul, probably from the tomb of Antonio d'Orso, 1320–1321, marble, height about 35 cm. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_angeli_dal_monumento_di_antonio_dell%27orso,_1320-21,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-103.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-103-zoom.jpg"
+     alt="Marble relief of a kneeling angel in profile. He looks up to the left and holds the end of a broken cloth.">
+<figcaption>Tino di Camaino, angel who lifts the soul, probably from the tomb of Antonio d'Orso, 1320–1321, marble, height about 35 cm. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_angeli_dal_monumento_di_antonio_dell%27orso,_1320-21,_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+An angel with a trumpet stood outside the cathedral from 1380 to 1990. Kreytenberg placed it on the same tomb. Bartalini objected in 2005 that trumpets belong to the Last Judgement, not to the judgement of one man.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-104.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-104-zoom.jpg"
+     alt="Marble statue of a figure in a long mantle. He holds a thick trumpet to his mouth with both hands and looks down.">
+<figcaption>Tino di Camaino, angel with a trumpet, 1320–1321, marble, height about 60 cm. Florence, Museo dell'Opera del Duomo, inv. 660. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_angelo_che_suona_la_tromba,_1300-50_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The groups above the doors of the Baptistery
+
+Tino carved three groups of large marble figures for the doors of the Florence Baptistery. In the sixteenth century the consuls of the Calimala found them clumsy and worn. They replaced two of them with works by Andrea Sansovino and Giovan Francesco Rustici. Only fragments are left. Bardelloni dates them 1321–1323.
+
+**East door: the Virtues.** On 10 December 1321 the consuls decided to add a Saint Michael to the door where the Virtues «si pongono», are being placed. Bardelloni and Bartalini read this as a plan, not as proof that the statues were already up. A painted chest of about 1452 by Lo Scheggia shows three figures above this door.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-13.jpg"
+     alt="Marble head of a young woman with thick wavy hair, broken off at the neck. The tip of the nose is damaged.">
+<figcaption>Tino di Camaino, Hope, 1321–1323, marble, 34.5 × 21 cm. Florence, Museo dell'Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Opera_del_duomo_(FI),_Tino_di_Camaino,_personificazione_di_virt%C3%B9_(1320_circa)_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-12.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-12-zoom.jpg"
+     alt="Marble bust of a young woman with a crown of leaves over a veil. The veil wraps around her neck. Small buttons run down her gown.">
+<figcaption>Tino di Camaino, Faith, 1321–1323, marble, 63.5 × 44 cm. Florence, Museo dell'Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Fede_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-14.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-14-zoom.jpg"
+     alt="Marble bust of a young woman with a narrow crown and wavy hair. She holds two joined horns of plenty across her body. Flames rise from the upper one and come out of the lower one.">
+<figcaption>Tino di Camaino, Charity, 1321–1323, marble, 73.3 × 61 cm. Florence, Museo dell'Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_frammento_della_carit%C3%A0,_gi%C3%A0_su_una_porta_del_battistero,_1320-24_circa_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The third bust holds two flaming horns of plenty, joined together. One points up and one points down. For Bartalini this is Charity, with her love of God and her love of neighbour. [Pietro Toesca](/scholars.html#toesca-pietro) had already compared the Charity on the font of Pietrasanta. She holds two candles in the same way. Kreytenberg calls the figure the Erythraean Sibyl and puts her on the north door.
+
+**South door: the Baptism of Christ.** Christ stood in the middle, John on the right and an angel with the clothes on the left. A chest painted by Giovanni Toscani in the Bargello shows them in a tabernacle with three gables. The angel is lost.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-11.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-11-zoom.jpg"
+     alt="Two marble fragments. On the left the naked upper body of Christ, with a beard and long hair, raises the right hand in blessing. On the right is the bearded head of John the Baptist.">
+<figcaption>Tino di Camaino, blessing Christ (104 × 61 cm) and head of John the Baptist (53 × 28.5 cm), 1321–1323, marble. Florence, Museo dell'Opera del Duomo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_battesimo_di_cristo_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-105.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-105-zoom.jpg"
+     alt="Marble half-figure of Christ without clothes. He has long hair and a forked beard, and his right hand blesses. The left hand is broken from the arm.">
+<figcaption>Tino di Camaino, blessing Christ from the Baptism, 1321–1323, marble, 104 × 61 cm. Florence, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_cristo_benedicente_da_gruppo_del_battesimo_di_cristo_gi%C3%A0_su_una_porta_del_battistero,_1320-24_circa.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**North door: the questioning of the Baptist.** The third group showed John between a priest and a Levite, who ask him who he is (John 1:19–28). Bartalini found the subject from the order of December 1506 for the new bronzes and from the inscriptions on Rustici's bases. The head of John, 42 cm high, is in the Museo dell'Opera. The head of the priest is in the Museum of Fine Arts in Boston (1947.1447). Kreytenberg calls it a prophet. These two heads are not reproduced here; no free reproduction is available.
+
+### The Bardini Charity
+
+A large Charity with two children stands in the Museo Bardini. Sergio Risaliti, in an exhibition text, thinks that it may have stood with the Virtues of the Baptistery. Bardelloni finds the question of its place still open. She thinks of a public building, because the figure is made to be seen from below. It was said to come from the area of Rifredi, but only by hearsay.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-15.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-15-zoom.jpg"
+     alt="Marble statue of a young woman with braided hair and a low crown. She holds two naked children against her body and bends her head to one of them. Her gown has two openings at the breasts.">
+<figcaption>Tino di Camaino, Charity, 1321–1323, marble, 138 × 71 cm (Bardelloni). Florence, Museo Stefano Bardini, inv. 12. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_carit%C3%A0,_1320-24_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Her nose is restored, as are one arm of each child. Risaliti describes her as seated. He also reports two older ideas: the wife of Faustulus with Romulus and Remus, and, from Valentiner, the city of Pisa. In that case the date would be earlier.
+
+## Naples: the royal tombs
+
+### Catherine of Austria
+
+Catherine of Austria, the first wife of Charles of Calabria, died on 15 January 1323. On 27 May 1324 marbles for her tomb were on their way. Aceto dates the work 1324. It stands between two pillars of the choir of San Lorenzo Maggiore, so that it can be seen from both sides. He thinks that it was first planned for a wall.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-129.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-129-zoom.jpg"
+     alt="Tall marble canopy tomb between the pillars of a Gothic choir. Twisted columns with coloured mosaic stand on lions. A steep gable with leaves rises above the raised chest. Two gilded chairs hide the lower right corner.">
+<figcaption>Tino di Camaino, tomb of Catherine of Austria, 1324, marble with mosaic, 860 × 278 cm. Naples, San Lorenzo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naples_-_San_Lorenzo_Maggiore_-_tombeau_de_Catherine_d%27Autriche.jpg">Jean-Christophe BENOIST</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-106.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-106-zoom.jpg"
+     alt="The canopy tomb seen from one long side. Four twisted columns on lions carry a gable with a relief. The chest, with three medallions, stands high between them, and light falls through the open space.">
+<figcaption>Tino di Camaino, tomb of Catherine of Austria, side with the Man of Sorrows, 1324, marble with mosaic. Naples, San Lorenzo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Monumento_funebre_di_Caterina_d%27Austria_(1324)_05.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two women carry the chest: Hope, and Charity with two children. On one long side are Francis, Anthony of Padua and Clare. On the other the dead Christ stands between the mourners. John the Baptist and Lawrence are on the short sides. Four saints assist the dead woman: Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>7</sup></a> and Bartholomew at her head, Elizabeth and Catherine at her feet. Inside the canopy, on the back of the stigmatisation of Francis, a relief shows her presented to Christ.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-107.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-107-zoom.jpg"
+     alt="Marble statue of a woman with long hair who carries the chest on her arms and head. Two children in tunics stand at her sides and look up to her.">
+<figcaption>Tino di Camaino, Charity, tomb of Catherine of Austria, 1324, marble. Naples, San Lorenzo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Monumento_funebre_di_Caterina_d%27Austria_(1324)_11.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-108.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-108-zoom.jpg"
+     alt="Long side of a marble chest with mosaic. Three medallions show a friar with a book, Francis with raised hands and a veiled nun.">
+<figcaption>Tino di Camaino, Anthony of Padua, Francis and Clare, tomb of Catherine of Austria, 1324, marble with mosaic. Naples, San Lorenzo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Monumento_funebre_di_Caterina_d%27Austria_(1324)_09.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-109.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-109-zoom.jpg"
+     alt="Long side of a marble chest with mosaic. The dead Christ stands with crossed hands in the middle medallion. The Virgin and John mourn at the sides.">
+<figcaption>Tino di Camaino, the dead Christ between the Virgin and John, tomb of Catherine of Austria, 1324, marble with mosaic. Naples, San Lorenzo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Monumento_funebre_di_Caterina_d%27Austria_(1324)_04.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-110.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-110-zoom.jpg"
+     alt="Corner of a marble tomb with a thick twisted column and mosaic. On the short side of the chest is a bearded saint in a framed medallion with four round openings.">
+<figcaption>Tino di Camaino, John the Baptist on the short side of the chest, tomb of Catherine of Austria, 1324, marble with mosaic. Naples, San Lorenzo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Monumento_funebre_di_Caterina_d%27Austria_(1324)_12.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-111.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-111-zoom.jpg"
+     alt="Pointed marble gable with crocketed edges and mosaic. In the relief Saint Francis kneels among rocks and trees and receives the wounds from a winged Christ.">
+<figcaption>Tino di Camaino, the stigmatisation of Saint Francis, gable of the tomb of Catherine of Austria, 1324, marble with mosaic. Naples, San Lorenzo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Monumento_funebre_di_Caterina_d%27Austria_(1324),_San_Francesco_riceve_le_stimmate.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-112.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-112-zoom.jpg"
+     alt="Marble lion lying on a plinth, with a thick mane and an open mouth. The base of a column rests on its back.">
+<figcaption>Tino di Camaino, lion under a column, tomb of Catherine of Austria, 1324, marble. Naples, San Lorenzo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Monumento_funebre_di_Caterina_d%27Austria_(1324)_06.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Mary of Hungary
+
+Queen Mary of Hungary<a href="/endnotes.html#fn-mary-of-hungary" class="footnote"><sup>8</sup></a>, the widow of Charles II, died on 25 March 1323. She was buried in Santa Maria Donnaregina, the convent that she had rebuilt. The account of the queen's will, of 31 May 1326, records 154 ounces for Tino and for the Neapolitan master Gagliardo Primario. For Aceto the sum included the marble. On 21 February 1325 King Robert had asked his vicars in Rome to help Gagliardo buy it. Aceto gives the design and the direction of the work to Tino. For him Gagliardo solved practical problems and, at most, put up the structure.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-21.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-21-zoom.jpg"
+     alt="Tall marble wall tomb under a pointed canopy with coloured mosaic, lit from below. Four winged women carry the chest. Above, angels hold curtains over the effigy. The Virgin sits higher up, and a statue stands on the roof.">
+<figcaption>Tino di Camaino and Gagliardo Primario, tomb of Mary of Hungary, 1325–1326, marble with mosaic, 681 × 312 cm. Naples, Santa Maria Donnaregina Vecchia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tomba_di_Maria_di_Ungheria_WLM23_001.jpg">Mentnafunangann</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-113.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-113-zoom.jpg"
+     alt="Middle part of the tomb. Two angels hold curtains open over the effigy of the queen. Below, seven seated figures fill pointed niches on the front of the chest.">
+<figcaption>Tino di Camaino, burial chamber and chest, tomb of Mary of Hungary, 1325–1326, marble with mosaic. Naples, Santa Maria Donnaregina Vecchia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tomba_di_Maria_di_Ungheria_WLM23_003.jpg">Mentnafunangann</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Four winged Virtues carry the chest: Prudence, Temperance, Justice and Fortitude. For Aceto their bases are later. He thinks that the figures very probably changed places when the tomb left its first site. The queen's eleven sons sit in the niches of the chest. In the chamber two acolytes assist with holy water and incense. Above, one angel presents the queen to the Virgin, and another offers a model of the church. The archangel Michael stands on the gable. The tomb was moved in the sixteenth century and in 1727. It came back to the church in 1934.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-114.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-114-zoom.jpg"
+     alt="Marble statue of a winged woman on an octagonal base. A snake coils around her right hand, and she holds books in her left hand.">
+<figcaption>Tino di Camaino, Prudence, tomb of Mary of Hungary, 1325–1326, marble. Naples, Santa Maria Donnaregina Vecchia. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Prudence%22_-_Detail_of_the_sepulchre_(1325-1326)_of_Mary_of_Hungary_(%E2%80%A01323,_Queen_of_Naples_between_1285_and_1309)_by_Tino_di_Camaino_(Siena,_about_1285-Naples,_about_1337)_-_Donnaregina_Vecchia_Church-Museum_in_Naples_(29880660877).jpg">Carlo Raso</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-115.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-115-zoom.jpg"
+     alt="Marble statue of a winged woman on an octagonal base. She turns her head to one side and holds a vessel in each hand.">
+<figcaption>Tino di Camaino, Temperance, tomb of Mary of Hungary, 1325–1326, marble. Naples, Santa Maria Donnaregina Vecchia. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Temperance%22_-_Detail_of_the_sepulchre_(1325-1326)_of_Mary_of_Hungary_(%E2%80%A01323,_Queen_of_Naples_between_1285_and_1309)_by_Tino_di_Camaino_(Siena,_about_1285-Naples,_about_1337)_-_Donnaregina_Vecchia_Church-Museum_in_Naples_(29880669707).jpg">Carlo Raso</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The daughters of Charles of Calabria
+
+Two daughters of Charles of Calabria and Marie of Valois died as small children. Luisa died on 27 December 1325 at the age of one. Maria was born in 1326 and died in 1328. Aceto dates both tombs 1332. Of Maria's tomb only the damaged effigy is left in Santa Chiara. The chest was destroyed in the war.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-116.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-116-zoom.jpg"
+     alt="Damaged marble effigy of a small girl who lies on her back in a long gown. The surface is dark, cracked and worn.">
+<figcaption>Tino di Camaino, effigy of Maria of Anjou, daughter of Charles of Calabria, 1332, marble, length 98 cm. Naples, Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_giacente_di_maria,_figlia_di_carlo_duca_di_calabria_(m._1328).JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The front and the ends of the other chest were found in the ruins after 1943. They show Louis of Toulouse, Francis and a deacon, with Elizabeth and Lucy at the ends. Aceto connects them with Luisa. They are not reproduced here; no free reproduction is available.
+
+### Charles of Calabria
+
+Charles, the only surviving son of King Robert, died on 9 November 1328. On 12 April 1329 his father ordered marbles from Rome for the tomb. Tino first made a small, provisional grave. A payment dates the large monument in Santa Chiara between 1 September 1332 and 31 August 1333. Novello gives 1333–1335. It is 7.75 m high.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-127.jpg"
+     alt="Tall marble wall tomb with a pointed gable. Pairs of figures on columns carry a chest with many small figures. Above, curtains open over the effigy. The marble is dark and damaged.">
+<figcaption>Tino di Camaino and workshop, tomb of Charles of Calabria, 1332–1333, marble with mosaic, 775 × 379 cm. Naples, Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino_e_aiuti,_sepolcro_di_carlo_duca_di_calabria_(1330-33_ca.)_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-118.jpg"
+     alt="Middle part of the tomb. Curtains hang at both sides of the burial chamber. On the chest below a crowned man sits in the middle between two rows of standing men.">
+<figcaption>Tino di Camaino and workshop, chamber and chest of the tomb of Charles of Calabria, 1332–1333, marble. Naples, Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino_e_aiuti,_sepolcro_di_carlo_duca_di_calabria_(1330-33_ca.)_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Eight Virtues stand in pairs against four columns on lions. On the chest the prince sits on his throne among churchmen and lay officials. In the chamber a Franciscan bishop celebrates the funeral. The bombing of 1943 and the fire destroyed the statues of the Virgin, Louis IX and Louis of Toulouse at the top. A print of 1857 shows the tomb before that.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-119.jpg"
+     alt="Print of a tall Gothic wall tomb with a pointed gable, twisted ornament and statues. Three figures stand on the roof of the burial chamber.">
+<figcaption>The tomb of Charles of Calabria in a print published by Victor Godard-Faultrier, 1857. Image: <a href="https://commons.wikimedia.org/wiki/File:Tombeau_de_Charles_l%27Illustre,_fils_de_Robert_d%27Anjou_(%C3%89glise_de_Ste_Chiara)_-_Godard_-_Faultrier_Victor_-_1857.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+### The tombs of the cathedral
+
+In 1333 Queen Sancia had new tombs made in Naples Cathedral for Charles I<a href="/endnotes.html#fn-charles-i-anjou" class="footnote"><sup>9</sup></a>, for Charles Martel and for his wife Clemence. The archbishop Alfonso Gesualdo took them down in 1596. No document names Tino. [Luisa Becherucci](/scholars.html#becherucci-luisa) connected a statue of Justice, 100 cm high, with these tombs in an article of 1934–1935. Aceto agrees and dates it 1333–1334. It holds a sword and a globe. The photographer of this picture calls the figure Fortitude.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-120.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-120-zoom.jpg"
+     alt="Marble statue of a standing woman, seen from the side. Her hair is tied up. Her mantle covers one hand, and the other holds the end of a sword or staff.">
+<figcaption>Tino di Camaino, Justice, 1333–1334, marble, height 100 cm. Naples, Cathedral, Caracciolo chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tomba_dei_caracciolo_pasquizi_(XIV_sec),_03_fortezza_di_tino_di_camaino.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A relief of a funeral service, 42 cm high, may come from the same tombs. Bartalini published it in 1988, and Aceto dates it about 1333. It is in a private collection in Turin and is not reproduced here; no free reproduction is available.
+
+### Philip of Taranto and John of Durazzo
+
+Two brothers of King Robert were buried in San Domenico Maggiore. Philip of Taranto<a href="/endnotes.html#fn-philip-i-taranto" class="footnote"><sup>10</sup></a> died on 24 December 1331, but the inscription gives 26 December 1332. John of Durazzo died in 1335. Aceto dates both fronts 1335–1336 and gives them to Tino's workshop. They are all that is surely left of the two tombs.
+
+On one front Philip and his wife Catherine sit between six young men. On the other John receives an embassy of Albanians. These works are not reproduced here; no free reproduction is available.
+
+### Marie of Valois
+
+Marie of Valois, the second wife of Charles of Calabria, died on 6 December 1331. Her body was moved into the tomb in Santa Chiara on 22 November 1336, four months after Tino's death. His widow Landa received the last payment.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-36.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-36-zoom.jpg"
+     alt="Tall marble canopy tomb against the wall of a church, seen from the left. Statues on lions carry the chest. The marble is dark and damaged, and the top of the chamber is empty.">
+<figcaption>Tino di Camaino and workshop, tomb of Marie of Valois, 1336, marble with mosaic, about 650 × 365 cm, present state. Naples, Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino_e_aiuti,_sepolcro_di_maria_di_valois,_m._1331,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-37.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-37-zoom.jpg"
+     alt="Print of the same canopy tomb, seen at an angle. Statues on lions carry the chest with figures in niches. Angels hold curtains, and statues stand on the roof of the chamber.">
+<figcaption>The tomb of Marie of Valois before the fire of 1943, wood engraving from Gustavo Strafforello, <em>La patria</em>, 1894. Image: <a href="https://commons.wikimedia.org/wiki/File:Napoli_chiesa_di_S_Chiara_monumento_di_Maria_di_Valois.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+Hope and Charity carry the chest. A third Virtue was removed in 1704 and is in the nuns' choir. On the chest Marie sits with four of her children, between the angel and the Virgin of the Annunciation. A bishop with acolytes and weeping friars fills the chamber. For Aceto Tino himself carved the three Virtues, the effigy and part of the Annunciation, and designed the Madonna on top. An inscription added later named the dead woman as Queen Joanna I. The bombing of 1943 damaged the tomb badly.
+
+Tino was also paid on 14 July 1332 for the tomb of Matilda of Hainaut. Nothing of it is known today.
+
+## Naples and its kingdom: other works
+
+### The portal of Naples Cathedral
+
+The Virgin above the main door of Naples Cathedral is 188 cm high. She holds out a globe to the Child, who grasps a bird. Becherucci gave her to Tino. Aceto dates her about 1326 and compares the Maestà of [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html) in Siena. Francesca Baldelli thinks rather of a collaborator.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-19.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-19-zoom.jpg"
+     alt="Pointed marble lunette of a Gothic door. The crowned Virgin sits in the middle with the standing Child. Two saints stand at her sides, and a cardinal with a wide hat kneels on the right.">
+<figcaption>Tino di Camaino, Virgin and Child, about 1326; Antonio Baboccio da Piperno, Peter, Januarius and Cardinal Enrico Minutolo, 1407, marble. Naples, Cathedral, main door. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_lunetta_centrale_del_duomo_di_napoli,_con_santi_e_cardinale_di_antonio_baboccio,_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-121.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-121-zoom.jpg"
+     alt="Closer view of the lunette. The crowned Virgin holds up a globe to the standing Child. A saint stands on each side, and a cardinal kneels on the right above a long inscription.">
+<figcaption>Tino di Camaino's Virgin of about 1326 with the statues and the inscription of 1407, marble. Naples, Cathedral, main door. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_lunetta_centrale_del_duomo_di_napoli,_con_santi_e_cardinale_di_antonio_baboccio,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Antonio Baboccio made the present door in 1407 and used older pieces. Two lions under the columns are also by Tino, says Aceto.
+
+### Tombs in Naples
+
+**Giovanni and Bartolomeo di Capua.** Two pieces of the chest of the chamberlain Giovanni di Capua are kept in San Lorenzo Maggiore. They were once used as steps. The Virgin, John the Baptist and John the Evangelist are carved in medallions. Aceto dates them 1326–1328. The jurist Bartolomeo di Capua, his grandfather, died in 1328 and had his tomb in the cathedral. A Madonna in Raleigh, 45.7 × 39.4 cm, comes from it. Valentiner gave it to the museum in 1957 (inv. 57.34.11). These works are not reproduced here; no free reproduction is available.
+
+**Orso Minutolo.** The archbishop of Salerno died on 3 December 1333. His tomb is in the Minutolo chapel of Naples Cathedral. Aceto gives the design and the effigy to Tino, about 1334, and the reliefs of the chest to a helper. Kreytenberg gives him the whole tomb.
+
+**Other pieces.** A relief of Mary Magdalene in the sacristy of San Domenico Maggiore, dated 1330–1331, was probably one end of a lost chest. The museum of Santa Chiara has a Crucifixion and a Visitation from an altarpiece of 1329–1332. The back of the Crucifixion was carved again and used in the tomb of Agnes and Clemence of Durazzo, about 1410. The same museum keeps the lower half of a figure, perhaps an angel, 41 cm high. Aceto dates it 1334–1335 and knows it only from his own old photograph.
+
+A slab from the same altarpiece type shows Agnes and Elizabeth of Hungary. It is in the Salini collection. For Aceto it perhaps belonged to the high altar of Donnaregina.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-122.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-122-zoom.jpg"
+     alt="Low marble relief with two half-length crowned young women in Gothic frames. The left one holds a palm and a lamb. The right one holds a bunch of roses and carries more roses in her mantle.">
+<figcaption>Tino di Camaino, Saints Agnes and Elizabeth of Hungary, part of an altarpiece, 1329–1332, marble, 20.3 × 56 cm. Castello di Gallico, Asciano, Salini collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_sante_agnese_ed_elisabetta_d%27ungheria,_1329-32,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Works outside Naples
+
+A relief with John the Baptist and an apostle in the sacristy of Sant'Antonio in Amalfi is dated 1333–1334 by Aceto. It is part of a chest and later served as the front of a washbasin.
+
+The tomb of Enrico Sanseverino in the cathedral of Teggiano was finished for the burial of 4 November 1336. Francesco Negri Arnoldi attributed it in 1990. Aceto gives the apostles of the chest to the master and the rest to a helper. A small wooden Madonna at Ponteprimario near Maiori, 37.5 cm high, is Aceto's own proposal, with the date 1330–1332.
+
+Two reliefs in the church of the Immacolata in Foggia show Saint Francis and a prophet. Tommaso Palermo and Alessandro De Troia found them. Palermo (2023) gives them to the workshop, about 1330. Cobuzzi gives the Francis to Tino himself and places it in the altarpiece described below under Castrovillari. The works in this section without a figure are not reproduced here; no free reproduction is available.
+
+## Cava dei Tirreni
+
+The Benedictine abbey of the Santissima Trinità at Cava dei Tirreni owns many marbles by Tino. The patron was Filippo de Haya, abbot from 1316 to 1331. His brother Giovanni oversaw the royal building sites where Tino worked. Bartalini (2019) and Aceto (2011) distinguish three groups.
+
+**The high altar.** Two panels with the holy women and the soldiers, 98 and 86 cm high, remain from a large Crucifixion. A lost inscription said that Abbot Filippo had it made. A small Massacre of the Innocents was part of its base. Pieces of a seated Virgin, an apostle and two prophets suggest a second face. For Aceto one side looked to the monks and the other to the people. Kreytenberg thinks of one face only. Most of it was taken down early in the sixteenth century, when an altarpiece by Cesare da Sesto and a partner replaced it. The last parts were removed in 1911.
+
+**The altarpiece with five panels.** Bartalini put it together in 2019 and dates it about 1330. From left to right he sees a deacon martyr, John the Baptist, the Virgin, John the Evangelist and Benedict. The deacon, perhaps Lawrence or Stephen, has lost his head. The Baptist, 49 × 39 cm, came to light at an auction in Salisbury on 3 July 2019 as a work «after Tino di Camaino». It is in a private collection. The Virgin was bought in Naples in 1901 for the museum in Berlin (inv. 2652). She burned in the Friedrichshain bunker in May 1945. One piece is in the Bode-Museum, and much of the rest is in the Pushkin Museum in Moscow.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-123.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-123-zoom.jpg"
+     alt="Broken piece of a marble relief. On the left is the head of the Virgin with a leafy crown and a veil. On the right is the upper part of the Child's face with thick curls.">
+<figcaption>Tino di Camaino, Virgin and Child, surviving fragment, 1329–1331, marble, 15 × 28 cm (Aceto). Berlin, Bode-Museum, inv. 2652. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_frammento_di_madonna_col_bambino,_napoli,_1335_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**The tomb of the abbot.** Three reliefs show the Virgin with the Child, Benedict, and a saint who presents a kneeling abbot. Aceto dates them about 1332. The last saint may be Alferius, the founder of the abbey. The words on Benedict's book are modern.
+
+Two angels with curtains in Frankfurt (inv. 207 and 208) may come from this tomb, or from the royal tombs of Naples Cathedral. In 2000 Aceto rejected an older link with San Gimignano. The marbles at Cava, the Baptist and the angels in Frankfurt are not reproduced here; no free reproduction is available.
+
+A small Saint Benedict in the Louvre has often been linked with Cava, first by Valentiner in 1927. Aceto dates it 1329–1331. He thinks that it stood beside a Virgin, not on the abbot's tomb.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-124.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-124-zoom.jpg"
+     alt="Small marble statue of an old man with a short beard and thin hair. He wears a habit with wide sleeves and raises one hand to his chest.">
+<figcaption>Tino di Camaino, Saint Benedict, 1329–1331, marble, 48.3 × 16.5 × 10.2 cm. Paris, Musée du Louvre, RF 4692. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_san_benedetto,_1300-1330_ca._RF4692.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## Small marbles for devotion
+
+In Naples Tino also made small, polished reliefs and statuettes. Aceto and Novello think that they compete with paintings.
+
+### The relief of Queen Sancia
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-32.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-32-zoom.jpg"
+     alt="Small marble relief with a pointed top. The crowned Virgin sits with the standing Child. Saint Francis and Saint Clare stand at the sides, and a small queen kneels before Clare. Angels hold a cloth behind the throne.">
+<figcaption>Tino di Camaino, Virgin and Child with Francis, Clare, angels and Queen Sancia, 1332–1333, alabaster (Aceto), 51.4 × 37.8 cm. Washington, National Gallery of Art, 1960.5.1. Image: <a href="https://purl.org/nga/collection/artobject/46009">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
+</figure>
+
+The kneeling queen is Sancia of Majorca, the wife of King Robert. She has taken off her crown and hung it on her arm. Ulrich Middeldorf (1976) and Adrian Hoch (1996) dated the relief after the 1330s, because they saw her in the habit of a nun, which she took in 1344. Aceto rejects this: she wears the dress of a married woman, and a lock of hair is visible. He dates the work 1332–1333.
+
+### The two-sided triptych
+
+A small marble altar with two faces was cut in two. The front, with the Virgin, Catherine of Alexandria and John the Baptist, belongs to the Monte dei Paschi bank in Siena. The back, with the dead Christ between the Virgin and John, is in the Salini collection. Kreytenberg joined them in 2001. The measurements and the backs agree. Aceto dates the work 1329–1332 and gives part of the back to a helper.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-24.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-24-zoom.jpg"
+     alt="Marble relief with three round arches under pointed gables. The crowned Virgin holds the Child in the middle. A crowned woman saint is on the left and a bearded saint on the right.">
+<figcaption>Tino di Camaino, Virgin and Child between Catherine of Alexandria and John the Baptist, 1329–1332, marble, 55 × 65 cm. Siena, collection of the Banca Monte dei Paschi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino_tra_i_santi_caterina_d%27alessandria_e_giovanni_battista,_1329-32,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-125.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-125-zoom.jpg"
+     alt="Marble relief with three arches under pointed gables. The dead Christ, half-length with crossed hands, is in the middle. The Virgin and Saint John mourn at the sides.">
+<figcaption>Tino di Camaino and workshop, the dead Christ between the Virgin and John, back of the same altar, 1329–1332, marble, 55 × 65 cm. Castello di Gallico, Asciano, Salini collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_piet%C3%A0_coi_dolenti,_1329-32.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A smaller dead Christ, 25.5 cm high, is in a private collection in New York. [Max Seidel](/scholars.html#max-seidel) published it, and Aceto dates it 1329–1332.
+
+### The Madonna of Castrovillari and its companions
+
+A relief set into the front of Santa Maria di Castello at Castrovillari, about 50 × 32 cm, shows the Virgin offering a pomegranate to the Child. The figure above her is Christ, with two keys and a book. Aceto dates it 1332–1333. He joined it with a Baptist and with a Peter at Monticchio, near Massa Lubrense. The Baptist, 54.6 × 29 cm, was once in the Loeser collection. It is now in the Alana collection in Newark, Delaware. Cobuzzi now thinks of five panels, at least 156 cm wide. He adds the Saint Francis of Foggia and leaves the fifth panel unknown.
+
+### The Madonnas in London and Glens Falls
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-26.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-26-zoom.jpg"
+     alt="Small marble relief in a pointed frame. The crowned Virgin, half-length, holds out a small round bunch in her right hand. The curly-haired Child on her arm holds a bird and looks at her.">
+<figcaption>Tino di Camaino, Virgin and Child, about 1335, marble, 47.6 × 37.2 cm. London, Victoria and Albert Museum, A.31-1964. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Virgin_and_Child_by_Tino_di_Camaino,_V%26A_London.jpg">14GTR</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-27.jpg"
+     alt="Small marble relief in a pointed frame, very close to the one in London. The crowned Virgin holds out a round bunch to the Child, who grasps a bird.">
+<figcaption>Tino di Camaino, Virgin and Child, about 1335, marble, 48.9 × 37.8 cm. Glens Falls, New York, The Hyde Collection. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Mary_as_Queen_of_Heaven_with_the_Christ_Child,_by_Tino_di_Camaino,_c._1330,_marble_-_Hyde_Collection_-_Glens_Falls,_NY_-_20180224_120829.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The two reliefs are almost the same. The object in the Virgin's hand is read in two ways. For Aceto it is a bunch of grapes. The Victoria and Albert Museum calls it a pomegranate and the bird a chaffinch. In the photographs it is a rounded, knobbly mass. Aceto calls the relief in Glens Falls a replica by Tino himself; Novello says that the replicas are perhaps by the shop. The museum in London dates its relief about 1330.
+
+A Madonna in the Hermitage in Saint Petersburg (inv. 1056) and a standing one in the Harvard Art Museums (1943.1047) belong to the same years for Aceto. He knows the second only from photographs and is cautious. A Virgin of the Annunciation, once in Florence, is known only from a photograph published by Bartalini.
+
+### Standing statuettes
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-33.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-33-zoom.jpg"
+     alt="Marble statuette of the standing Virgin with a high pointed crown and a veil. She lifts her mantle with the right hand. The Child on her left arm holds a bird and looks up.">
+<figcaption>Tino di Camaino, Virgin and Child, 1334–1335, marble, 48.9 × 25.2 × 14.6 cm. Detroit Institute of Arts, 25.147. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1330-37_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin in Detroit repeats the pose of the Madonna in Turin with a longer, lighter body. Aceto compares two others. One is in the cathedral of San Pietro at Fondi and is 50 cm high; its Child has no head. The other is in the Ashmolean Museum in Oxford and is 57 cm high; here the Virgin has lost her head. He dates both 1330–1332. The works named in this section without a figure are not reproduced here; no free reproduction is available.
+
+## Workshop, followers and disputed works
+
+**Lucca, Villa Guinigi.** Bardelloni leaves this Madonna out of the catalogue. She says that it seems to depend on the same model as the Madonna in Turin. It is so close that some, among them the museum's catalogue of 1968, have named Tino.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-07.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-07-zoom.jpg"
+     alt="Marble statue of the standing Virgin with a pierced crown and a veil. She lifts her mantle with the right hand and holds the Child on her left arm. They look at each other.">
+<figcaption>Attributed to Tino di Camaino, Virgin and Child, marble. Lucca, Museo Nazionale di Villa Guinigi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_madonna_col_bambino,_1300-30_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Pisa, the dead Christ.** The attribution comes only from the caption of the photograph. None of the studies read for this page mentions the work.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-03.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-03-zoom.jpg"
+     alt="Marble relief in a rectangular frame. The dead Christ stands half-length under a pointed arch on two thin columns. His head falls to one side and his hands are crossed.">
+<figcaption>Attributed to Tino di Camaino, the dead Christ, marble. Pisa, Palazzo dell'Opera della Primaziale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino_(attr.),_cristo_in_piet%C3%A0,_dal_palazzo_dell%27opera_di_pisa,_1300-25_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Works before 1312.** In 1978 Kreytenberg gave Tino a part of the pulpit of Sant'Andrea in Pistoia. Clario Di Fabio (2016) gives him, about 1300, the statue above its main door. Carli (1941) gave him the lintel of the main door of Siena Cathedral; Bardelloni notes that few agreed, and moves it to the section on Ciolo di Neri.
+
+**San Domenico Maggiore.** The main portal, about 1335, with Christ and the twelve apostles, is work of the shop for Aceto. So are the large Virgin and the Saint Dominic with a kneeling king, now in the Museo di San Martino. They probably stood above this door, and the king is probably Charles II<a href="/endnotes.html#fn-charles-ii-anjou" class="footnote"><sup>11</sup></a>. A relief of Catherine of Alexandria from the cloister is the subject of a study by Naiade Chiumeo (2021). Her title calls the group «Tino di Camaino e bottega». She rejects the late date, about 1400, that Roberto Middione gave it in 2001. Paola Vitolo (2021) gives Tino a lion from the same church and thinks of the shop for a lioness.
+
+**Three Princesses.** Aceto thinks that this relief at Yale could come from the tomb of Philip of Taranto. He already sees the style of Pacio Bertini in it. [Anita Fiderer Moskowitz](/scholars.html#moskowitz-anita-fiderer) takes it away from the tomb. The pairs of angels in Cleveland and Kansas City have also been removed from that tomb and from Tino's work.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-126.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-126-zoom.jpg"
+     alt="Marble relief with three crowned young women in long gowns, side by side under small arches. The ground behind them is covered with mosaic.">
+<figcaption>Workshop of Tino di Camaino or Pacio Bertini, Three Princesses, marble. New Haven, Yale University Art Gallery. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_Camaino,_Three_Princesses_(c._1325%E2%80%931335,_Yale_University_Art_Gallery).jpg">Smuconlaw</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Galatina.** The small standing Virgin in Santa Caterina at Galatina is highly polished and had gilded details. [Giulietta Chelazzi Dini](/scholars.html#chelazzi-dini-giulietta) gave it to Tino, and Novello lists it as his. Aceto admires the carving but doubts the name. Cobuzzi rejects it.
+
+**Detroit, Justice.** The museum gives this statue to the workshop, with a late date. Parts of it are modern.
+
+<figure>
+<img src="/Images/Tino-di-Camaino/tino-di-camaino-34.jpg"
+     data-zoom-src="/Images/Tino-di-Camaino/tino-di-camaino-34-zoom.jpg"
+     alt="Marble statue of a standing young woman with an open crown. She holds a sword in her right hand and a pair of scales in her left.">
+<figcaption>Workshop of Tino di Camaino (the museum's attribution), Justice, about 1340–1370, with later parts, marble. Detroit Institute of Arts, 43.53. Photo: <a href="https://commons.wikimedia.org/wiki/File:Seguace_di_tino_di_camaino,_giustizia,_torso_del_1340-80_con_testa_di_restauro_del_1890-1820_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**Christ, once at Stuttgart.** Kreytenberg gave a bust of Christ, sold in Stuttgart in 2015, to Tino and placed it on the north door of the Baptistery. Bartalini gives it to [Agnolo di Ventura](/Content/Artists/XIV-c/Agnolo-di-Ventura.html).
+
+**Dan's proposals.** Dan (2018) connects several small figures with the Petroni tomb: a half-length Christ in the Salini collection, a Saint Agnes, a small Madonna, a Paul and two figures of John. Bartalini gave the Christ to Agnolo di Ventura in 2009. No other study read for this page discusses the rest.
+
+**Three apostles in Pisa** once given to Tino are by [Agostino di Giovanni](/Content/Artists/XIV-c/Agostino-di-Giovanni.html) for Previtali (1987). Aceto accepts this.
+
+**Followers in Naples.** The reliefs with the life of Catherine of Alexandria in Santa Chiara were given to Tino and his helpers by [Adolfo Venturi](/scholars.html#venturi-adolfo). They are now considered works of the brothers Pacio and Giovanni Bertini, about 1345; most were destroyed in 1943. The Bertini also made the tomb of King Robert, from 1343. Aceto thinks that Pacio perhaps worked with Tino at San Martino.
+
+The works in this section without a figure are not reproduced here; no free reproduction is available.
+
+## Sources
+
+**Documents and early sources**
+
+Inscriptions on the tomb of Henry VII in Pisa, on the Madonna in Turin and under the tomb of Antonio d'Orso in Florence, in the transcription of Bardelloni.
+
+Pisa, Archivio arcivescovile, Contratti 1, folio 345v, act of 19 October 1312 or 1313 (cited by Bardelloni and Pisani).
+
+Pisa, Archivio di Stato, Opera del Duomo 85, accounts of 1315 (published by Bardelloni from earlier editions).
+
+Pisa, Archivio di Stato, Acquisto Roncioni 339, Codice Orlandi, p. 8 (cited by Bardelloni).
+
+Siena, documents of 1318–1320, and Florence, documents of 1321–1322 (in the register of Bardelloni).
+
+Naples, registers of the Angevin chancery, 1325–1339, destroyed; known from older editions (in the register of Aceto 2011).
+
+Agnolo di Tura del Grasso, chronicle, in *Cronache senesi*, ed. Alessandro Lisini and Fabio Iacometti (Rerum Italicarum Scriptores, XV, 6), Bologna, 1931, p. 342 (cited by Bardelloni).
+
+Vasari, Giorgio, *Le vite de' più eccellenti pittori, scultori e architettori*, Florence, 1568 (cited by Bardelloni and Bartalini).
+
+Gigli, Girolamo, *Diario sanese*, Lucca, 1723, pp. 83–86 (cited by Bardelloni).
+
+Ciampi, Sebastiano, *Notizie inedite della sagrestia pistoiese de' belli arredi, del Campo Santo pisano e di altre opere di disegno dal secolo XII al XV*, Florence, 1810, p. 126 (cited by Pisani).
+
+Schulz, Heinrich Wilhelm, *Denkmäler der Kunst des Mittelalters in Unteritalien*, 4 vols, Dresden, 1860 (cited by Aceto and Bartalini).
+
+**Modern studies**
+
+Aceto, Francesco, "Tino di Camaino", *Enciclopedia dell'arte medievale*, XI, Rome, 2000, pp. 180–188, <a href="https://www.treccani.it/enciclopedia/tino-di-camaino_(Enciclopedia-dell%27-Arte-Medievale)/">treccani.it</a> (consulted 27 December 2026).
+
+Aceto, Francesco, entries 15 and 16, in *La collezione Salini. Dipinti, sculture e oreficerie dei secoli XII, XIII, XIV e XV*, ed. Luciano Bellosi, II, Florence, 2009, pp. 94–109 (cited by Novello).
+
+Aceto, Francesco, "Tino di Camaino a Napoli", in *Scultura gotica senese, 1260–1350*, ed. Roberto Bartalini, Turin, Allemandi, 2011, pp. 183–231.
+
+Bacci, Peleo, "Monumenti danteschi. Lo scultore Tino di Camaino e la tomba dell'«Alto Arrigo» per il duomo di Pisa", *Rassegna d'arte*, 8, 1921, pp. 73–84 (cited by Aceto, Bardelloni and Novello).
+
+Baldelli, Francesca, *Tino di Camaino*, Morbio Inferiore, 2007 (cited by Aceto, Bardelloni and Novello).
+
+Baracchini, Clara, Brogi, Callieri, Capitani, Cignoni, Fasano, Montani, Nenci, Novello, Pingi, Ponchio and Scopigno, "Interactive visualization of artwork's 3D digital reconstruction", study of the tomb of Henry VII.
+
+Bardelloni, Claudia, "L'attività toscana di Tino di Camaino", in *Scultura gotica senese, 1260–1350*, ed. Roberto Bartalini, Turin, Allemandi, 2011, pp. 119–182.
+
+Bartalini, Roberto, in *Umbri e toscani tra Due e Trecento*, ed. Luciano Bellosi, exhibition catalogue, Turin, 1988, pp. 71–80 (cited by Aceto).
+
+Bartalini, Roberto, *Scultura gotica in Toscana. Maestri, monumenti, cantieri del Due e Trecento*, Cinisello Balsamo, 2005 (cited by Bardelloni).
+
+Bartalini, Roberto, in *La collezione Salini. Dipinti, sculture e oreficerie dei secoli XII, XIII, XIV e XV*, ed. Luciano Bellosi, II, Florence, 2009, pp. 114–117 (cited in *Scultura gotica senese*, 2011).
+
+Bartalini, Roberto, "Tino di Camaino, un riscoperto «San Giovanni Battista» e i marmi della badia di Cava dei Tirreni", *Prospettiva*, 173, 2019, pp. 46–60.
+
+Bartalini, Roberto, "Da Tino di Camaino ad Agnolo di Ventura (con una nota sul ciclo scultoreo del portale settentrionale del battistero di Firenze)", in *Sulla scultura. Studi in onore di Clario Di Fabio*, 2025, pp. 311 and following.
+
+Becherucci, Luisa, "Marmi di Tino di Camaino a Napoli", *Bollettino d'arte*, s. III, 28, 1934–1935, pp. 313–322 (cited by Aceto and Novello).
+
+Calderoni Masetti, Anna Rosa, "Un tabernacolo e due «Angeli» sulla facciata del Duomo di Pisa", *Bollettino d'arte*, 79, no. 83, 1994, pp. 27–42 (cited by Bardelloni).
+
+Carli, Enzo, *Tino di Camaino scultore*, Florence, 1934 (cited by Aceto, Bardelloni and Rafanelli).
+
+Carli, Enzo, *Sculture del duomo di Siena*, Turin, 1941 (cited by Bardelloni and Novello).
+
+Chelazzi Dini, Giulietta, "Un bassorilievo di Tino di Camaino a Galatina", *Dialoghi di storia dell'arte*, 1, 1995, pp. 28–41 (cited by Aceto and Novello).
+
+Chiumeo, Naiade, "Alcuni frammenti di Tino di Camaino e bottega da San Domenico Maggiore", *Confronto*, n.s. 4, 2021, pp. 41–53 (first and last page read).
+
+Cobuzzi, Mario, catalogue entry on the Saint Francis of Foggia, pp. 106–107.
+
+Colucci, Silvia, *Sepolcri a Siena tra Medioevo e Rinascimento. Analisi storica, iconografica e artistica*, Florence, 2003, pp. 339–341 (cited by Bardelloni).
+
+Dan, Naoki, *La tomba di Arrigo VII di Tino di Camaino e il Rinascimento*, Florence, 1983 (cited by Bardelloni and Novello).
+
+Dan, Naoki, "Il sepolcro del cardinale Petroni nel Duomo di Siena di Tino di Camaino: una nuova lettura", *Accademia dei Rozzi*, 25, 49, 2018, pp. 3–13.
+
+Di Fabio, Clario, "Tino di Camaino nella bottega di Giovanni Pisano", study of Sant'Andrea in Pistoia, *Ricche Minere*, 3, 5, 2016 (first page read).
+
+Garzelli, Annarosa, *Sculture toscane nel Dugento e nel Trecento*, Florence, 1969 (cited by Bardelloni and Novello).
+
+Herzner, Volker, "Herrscherbild oder Grabfigur? Die Statue eines thronenden Kaisers und das Grabmal Heinrichs VII. von Tino di Camaino in Pisa", in *Ikonographia. Anleitung zum Lesen von Bildern (Festschrift Donat de Chapeaurouge)*, ed. Bazon Brock and Achim Preiss, Munich, 1990, pp. 27–77 (cited by Bardelloni).
+
+Hoch, Adrian S., "Sovereignty and closure in Trecento Naples: images of Queen Sancia, alias «Sister Clare»", *Arte medievale*, s. II, 10, 1996, pp. 121–139 (cited by Aceto).
+
+Kreytenberg, Gert, "Giovanni Pisano oder Tino di Camaino?", *Jahrbuch der Berliner Museen*, 20, 1978, pp. 29–38 (cited by Novello).
+
+Kreytenberg, Gert, "Tino di Camainos Grabmäler in Florenz", *Städel-Jahrbuch*, n.s. 7, 1979, pp. 33–60 (cited by Bardelloni and Rafanelli).
+
+Kreytenberg, Gert, "Das Grabmal von Kaiser Heinrich VII. in Pisa", *Mitteilungen des Kunsthistorischen Institutes in Florenz*, 28, 1984, pp. 33–64 (cited by Bardelloni and Novello).
+
+Kreytenberg, Gert, "Tino di Camaino e Simone Martini", in *Simone Martini*, ed. Luciano Bellosi, Florence, 1988, pp. 203–209 (cited by Bardelloni).
+
+Kreytenberg, Gert, "Zum gotischen Grabmal des heiligen Bartolus von Tino di Camaino in der Augustinerkirche von San Gimignano", *Pantheon*, 46, 1988, pp. 13–25 (cited by Bardelloni).
+
+Kreytenberg, Gert, "Tre contributi all'opera di Tino di Camaino", *Dialoghi di storia dell'arte*, 4–5, 1997, pp. 132–143 (cited by Aceto and Bardelloni).
+
+Kreytenberg, Gert, "Ein doppelseitiges Triptychon in Marmor von Tino di Camaino aus der Zeit um 1334", in *Medien der Macht*, ed. Tanja Michalsky, Berlin, 2001, pp. 261–274 (cited by Bartalini).
+
+Kreytenberg, Gert, "Der Kopf Heinrichs VII. Eine Bemerkung zur Pisaner Statue des thronenden Kaisers", in *Nobilis arte manus. Festschrift für Antje Middeldorf Kosegarten*, ed. Bruno Klein and Harald Wolter-von dem Knesebeck, Dresden, 2002, pp. 210–217 (cited by Bardelloni).
+
+Kreytenberg, Gert, in *Italian Sculpture from the Gothic to the Baroque*, ed. Andrew Butterfield and Anthony Radcliffe, exhibition catalogue, New York, 2002, p. 22 (cited by Bartalini).
+
+Kreytenberg, Gert, "Un Busto del Cristo di Tino di Camaino", *Studi di storia dell'arte*, 27, 2016 (cited by Bartalini).
+
+Levin, William R., "«Tanto goffe e mal fatte ... dette figure si facessino ... belle»: The Trecento Overdoor Sculptures for the Baptistry in Florence and Their Cinquecento Replacements", *Studies in Iconography*, 26, 2005, pp. 205–242 (cited by Bardelloni and Bartalini).
+
+Lopukhova, Marina, study in Russian of the reliefs of Saint Catherine in Santa Chiara, *Actual Problems of Theory and History of Art*, 9, 2019, pp. 588–595, <a href="https://doi.org/10.18688/aa199-5-52">doi.org/10.18688/aa199-5-52</a>.
+
+Masignani, Silvio, "Tino di Camaino e Lupo di Francesco: precisazioni sulla tomba dell'imperatore Arrigo VII", *Prospettiva*, 87–88, 1997, pp. 112–119 (cited by Aceto and Bardelloni).
+
+Middeldorf, Ulrich, *Sculptures from the Samuel H. Kress Collection. European Schools XIV–XIX Century*, London, 1976, pp. 5–6 (cited by Aceto).
+
+Middione, Roberto, *Museo Nazionale di San Martino. Le raccolte di scultura*, Naples, 2001 (cited by Aceto and Chiumeo).
+
+Moskowitz, Anita Fiderer, "Three Princesses", in *Gothic Sculpture in America*, I, *The New England Museums*, ed. Dorothy Gillerman, New York and London, 1989, pp. 326–327 (cited by Aceto and Chiumeo).
+
+*Museo Nazionale di Villa Guinigi, Lucca. La villa e le collezioni*, ed. Licia Bertolini Campetti and Silvia Meloni Trkulja, Florence, 1968 (cited by Bardelloni).
+
+Negri Arnoldi, Francesco, "Sulla paternità di un ignoto monumento campano e di un noto sepolcro bolognese", in *Skulptur und Grabmal des Spätmittelalters in Rom und Italien*, ed. Jörg Garms and Angiola Maria Romanini, Vienna, 1990 (cited by Aceto).
+
+Novello, Roberto Paolo, "Tino di Camaino", *Dizionario Biografico degli Italiani*, 2019, <a href="https://www.treccani.it/enciclopedia/tino-di-camaino_(Dizionario-Biografico)/">treccani.it</a> (consulted 27 December 2026).
+
+Palermo, Tommaso, study of 2023 on the reliefs of Foggia (cited by Cobuzzi).
+
+Pisani, Linda, "Una scheda per il Maestro di San Torpè a Providence", *Predella*, 27, 2010.
+
+Previtali, Giovanni, "Un'arca del 1272 ed il sepolcro di Bruno Beccuti in Santa Maria Maggiore a Firenze opera di Tino di Camaino", in *Studi di storia dell'arte in onore di Valerio Mariani*, Naples, 1972, pp. 81–89 (cited by Bardelloni and Novello).
+
+Previtali, Giovanni, "Marco Romano, Tino di Camaino, Francesco Laurana: la «Madonna col Bambino» di Carcassonne e il suo restauratore", in *«Il se rendit en Italie». Études offertes à André Chastel*, Rome, 1987, pp. 17–28 (cited by Aceto).
+
+Rafanelli, Lisa M., "Seeking Truth and Bearing Witness: The Noli Me Tangere and Incredulity of Thomas on Tino di Camaino's Petroni Tomb (1313–1317)", *Comitatus*, 37, 2006, pp. 32–64, <a href="https://doi.org/10.1353/cjm.2006.0043">doi.org/10.1353/cjm.2006.0043</a>.
+
+Ragghianti, Carlo Ludovico, "Opere sconosciute di Tino di Camaino", *La critica d'arte*, 1, 1936, pp. 272–276 (cited by Aceto, Bartalini and Novello).
+
+Risaliti, Sergio, entry on the Charity of the Museo Bardini, in an exhibition catalogue.
+
+Scarpelli, Giorgia, *L'attività toscana di Tino di Camaino ed il cantiere del Duomo di Siena*, degree thesis, Università degli Studi di Siena, 1997–1998, pp. 286–292 (cited by Bardelloni).
+
+Seidel, Max, "Das «gemeisselte Bild» im Trecento. Ein neu entdecktes Meisterwerk von Tino di Camaino", *Pantheon*, 47, 1989, pp. 4–13 (cited by Aceto).
+
+Supino, Igino Benvenuto, *Arte pisana*, Florence, 1904 (cited by Aceto, Bardelloni and Novello).
+
+Susman, Sandra C., *Tino di Camaino. His Workshop and Followers: A Problem of Connoisseurship*, PhD thesis, University of Chicago, 1976 (cited by Aceto and Rafanelli).
+
+Tigler, Guido, "Tipologie di monumenti funebri", in *Storia delle arti in Toscana. Il Trecento*, ed. Max Seidel, Florence, 2004, pp. 45–74 (cited by Bardelloni).
+
+Toesca, Pietro, *Storia dell'arte italiana*, II, *Il Trecento*, Turin, 1951, p. 264 (cited by Bartalini).
+
+Tripps, Johannes, in *Le rêve italien de la maison de Luxembourg aux XIVe et XVe siècles*, ed. Paul Margue, exhibition catalogue, Luxembourg, 1996, pp. 76–82 (cited by Bardelloni).
+
+Valentiner, Wilhelm R., "Observations on Sienese and Pisan Trecento Sculpture", *The Art Bulletin*, 9, 1927, pp. 177–220 (cited by Aceto and Novello).
+
+Valentiner, Wilhelm R., *Tino di Camaino. A Sienese Sculptor of the Fourteenth Century*, Paris, 1935 (cited by Aceto, Bardelloni and Novello).
+
+Venturi, Adolfo, *Storia dell'arte italiana*, IV, Milan, 1906 (cited by Aceto, Bardelloni and Lopukhova).
+
+Victoria and Albert Museum, London, *Virgin and Child*, A.31-1964, *Angel holding a curtain*, 7566-1861 and 7567-1861, and columns 73-1882 and 74-1882, collection records.
+
+Vitolo, Paola, catalogue entry 21, in *Giotto e compagni*, ed. Dominique Thiébaut, Paris and Milan, 2013, pp. 174–175.
+
+Vitolo, Paola, "Reimpiego e memoria in San Domenico Maggiore a Napoli. Un'aggiunta al catalogo di Tino di Camaino", in *Domus sapienter staurata. Scritti di storia dell'arte per Marina Righetti*, ed. Anna Maria D'Achille, Antonio Iacobini and Pio Francesco Pistilli, Cinisello Balsamo, 2021, pp. 574–582 (cited by Chiumeo).
