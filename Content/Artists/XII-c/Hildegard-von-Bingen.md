@@ -27,7 +27,7 @@ meta:
       - "The painters of the Rupertsberg Scivias are unknown; Führkötter and Carlevaris report that several artists were at work"
       - "Lucca: painted after her death; the idea of an earlier model from the Rupertsberg is a hypothesis of Caviness, against which Derolez argued"
       - "Salem: a cycle independent of the Rupertsberg codex"
-      - "The Rupertsberg Scivias is known only from photographs, from the plates of Singer (1917) and from the copy made at Eibingen in 1927–1933"
+      - "The Rupertsberg Scivias is known only from photographs, from the plates of Singer (1915 and 1917) and from the copy made at Eibingen in 1927–1933"
 
   - title: "CHRONOLOGY"
     pairs:
@@ -179,7 +179,7 @@ The illustrated codex from the Rupertsberg was Hs. 1 of the library at Wiesbaden
 
 The nuns saved the book in 1632 and took it to Eibingen. It came to Wiesbaden in 1814. In 1942 it was sent to Dresden for safety, together with the *Riesencodex* (Abbey of St Hildegard). It has been missing since 1945. A photographic copy in the original size was made in 1927. The nuns of Eibingen also made a painted copy on parchment between 1927 and 1933; Josepha Knips painted the miniatures.
 
-The figures below are of two kinds, and each caption says which one is shown: a photograph of the lost original, or a plate published by Singer in 1917. Singer's colour plates were made from copies painted for him. For the third vision there is also a simplified line drawing from the same book.
+The figures below are of two kinds, and each caption says which one is shown: a photograph of the lost original, or a plate published by Singer in 1917. Singer's colour plates were made from copies painted for him. For the third vision there is also a simplified line drawing from the same book. Four of the photographs come from an article that Singer published in 1915.
 
 ### The thirty-five miniatures
 
@@ -197,7 +197,7 @@ The list follows the order of the text. Subjects and numbers come from the editi
 - Vision 4, miniature 5: the soul enters the child, and its trials (fol. 22r). Reproduced below.
 - Vision 4, miniature 6: the soul in temptation.
 - Vision 4, miniature 7: the soul leaves the body (fol. 25r). Reproduced below.
-- Vision 5, miniature 8: the Synagogue, with Moses, Abraham and the prophets.
+- Vision 5, miniature 8: the Synagogue, with Moses, Abraham and the prophets (fol. 35r). Reproduced below.
 - Vision 6, miniature 9: the choirs of angels (fol. 38r).
 
 **Book II**
@@ -210,7 +210,7 @@ The list follows the order of the text. Subjects and numbers come from the editi
 - Vision 6, miniature 15: the Crucifixion, the espousal of the Church and the altar.
 - Vision 6, miniature 16: the priest at the altar and the communicants.
 - Vision 7, miniature 17: the worm in chains.
-- Vision 7, miniature 18: the tempter and the merchants.
+- Vision 7, miniature 18: the tempter and the merchants (fol. 116r). The lower part is reproduced below.
 
 **Book III**
 
@@ -219,8 +219,8 @@ The list follows the order of the text. Subjects and numbers come from the editi
 - Vision 2, miniature 21: the building of salvation. Reproduced below.
 - Vision 3, miniature 22: the tower of the counsel.
 - Vision 3, miniature 23: five virtues in the tower.
-- Vision 4, miniature 24: the pillar of the Word of God.
-- Vision 4, miniature 25: the knowledge of God.
+- Vision 4, miniature 24: the pillar of the Word of God (fol. 145v). Reproduced below.
+- Vision 4, miniature 25: the knowledge of God (fol. 146r). Reproduced below.
 - Vision 5, miniature 26: the zeal of God (fol. 153r). Reproduced below.
 - Vision 6, miniature 27: the threefold wall.
 - Vision 7, miniature 28: the pillar of the Trinity.
@@ -232,7 +232,7 @@ The list follows the order of the text. Subjects and numbers come from the editi
 - Vision 12, miniature 34: the new heaven and the new earth (fol. 224v). Reproduced below.
 - Vision 13, miniature 35: the choirs of the blessed.
 
-The other twenty-three miniatures are not reproduced here; no free reproduction is available. The Abbey of St Hildegard shows its copy of all thirty-five on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/). See also the [St. Hildegard-Akademie Eibingen](https://www.hildegard-akademie.de/).
+The other nineteen miniatures are not reproduced here; no free reproduction is available. The Abbey of St Hildegard shows its copy of all thirty-five on its [website](https://abtei-st-hildegard.de/die-scivias-miniaturen/). See also the [St. Hildegard-Akademie Eibingen](https://www.hildegard-akademie.de/).
 
 ### Hildegard and Volmar (preface, fol. 1r)
 
@@ -279,6 +279,15 @@ The last miniature of this vision shows a dying person. The soul leaves through 
   <figcaption><em>The Soul Leaves the Body</em>, <em>Scivias</em> I.4, fol. 25r of the Rupertsberg codex. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XX. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14788727323).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
+### The Synagogue (I.5, fol. 35r)
+
+A tall woman stands with closed eyes and crossed arms. She is the Synagogue, whom Hildegard calls the mother of the Incarnation of the Son of God. Moses is at her breast with the tablets of the Law. Abraham and the prophets are below, in her lap. Her blindness is Hildegard's image for the Jews who did not accept Christ.
+
+<figure>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-80.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-80-zoom.jpg" alt="Black-and-white photograph of a parchment page. At the left is a list of chapter titles in dark script. At the right a tall framed miniature shows a standing woman with closed eyes, a band around her head and crossed arms. A small man with a pointed hat and two tablets is at her breast, and a group of small bearded men sits in her lap. Her lower dress is dark, and her dark feet stand on the frame. A centimetre scale is fixed at the right edge.">
+  <figcaption><em>The Synagogue</em>, <em>Scivias</em> I.5, fol. 35r of the Rupertsberg codex. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>The Jewish Quarterly Review</em>, new series, 5, 1915, fig. 1. Cropped from the page for this site. Image: <a href="https://archive.org/details/jewishquarterlyr05drop">Internet Archive</a>, scan of the volume of 1915, public domain.</figcaption>
+</figure>
+
 ### The choirs of angels (I.6, fol. 38r)
 
 Nine rings of angels surround an empty centre. Hildegard describes them from the outside inwards. Angels and archangels form the two outer rings. Five more follow: virtues, powers, principalities, dominations and thrones. In the painted copy a gold band with red outlines of faces is one of these five. It is probably that of the powers, whose brightness, the text says, no one can look at. Next come the cherubim, full of eyes and wings, and then the seraphim, who burn like fire and form the innermost ring. The vision does not explain the empty circle.
@@ -317,6 +326,15 @@ The vision surrounds the Church with three splendours. The first, white as snow 
 
 The work is not reproduced here; no free reproduction is available.
 
+### The market of the world (II.7, fol. 116r)
+
+In the vision a market place appears near the worm, where the pleasures of the world are for sale. Some people hurry past, and others stop to buy. The photograph shows only the lower part of the miniature, with two merchants behind their tables. Singer recognised their hats as the hat worn by Jews in the Rhineland of the twelfth century. The passage that he quotes speaks only of merchants and buyers.
+
+<figure>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-81.jpg" alt="Black-and-white photograph of the lower part of a framed miniature. Two merchants in pointed hats with brims stand behind tables with goods, one at the left and one at the right. Young people reach for the goods between them. In the foreground two people stand at the left, a man in a pale robe raises one hand in the middle, and a figure in dark clothes hurries away at the right.">
+  <figcaption><em>The Market of the World</em>, <em>Scivias</em> II.7, fol. 116r of the Rupertsberg codex. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the lower part of the original, Singer, <em>The Jewish Quarterly Review</em>, new series, 5, 1915, fig. 2. Cropped from the page for this site. Image: <a href="https://archive.org/details/jewishquarterlyr05drop">Internet Archive</a>, scan of the volume of 1915, public domain.</figcaption>
+</figure>
+
 ### The fall of the angels (III.1, fol. 123r)
 
 Golden stars fill the upper field. Lower down they turn black and fall into dark waves. The text identifies the great star and its companions as Lucifer and the angels who fell with him. The colour plate also shows part of the page, with the initial E and the opening of the third book.
@@ -333,6 +351,22 @@ The building stands in a circle on a mountain, seen partly from above. Two of it
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-32.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-32-zoom.jpg" alt="Painted copy of a round miniature on a gold ground. Four walls form a slanting building: silver at the top, blue-white blocks at the right and at the lower left. Christ in red sits at the upper corner with a white rod. A winged red head stands at the left corner. Small red figures lie in two narrow compartments at the lower right. Below is a band of pale, wavy hills.">
   <figcaption><em>The Building of Salvation</em>, <em>Scivias</em> III.2. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); painted copy published in Singer, <em>Studies in the History and Method of Science</em>, Oxford, 1917, plate XXV. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14582225449).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The pillar of the Word of God and the knowledge of God (III.4, fols 145v and 146r)
+
+The pillar has three sides, and the miniature shows two of them. At the left Abraham, Moses, Joshua and a fourth figure sit one above the other, from the bottom to the top. Along the other edge are the heads of apostles, martyrs and other saints. The dove of the Holy Spirit stands in flames on the capital.
+
+<figure>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-82.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-82-zoom.jpg" alt="Black-and-white photograph of a tall, narrow miniature in a frame. A pillar with a leafy capital stands in the middle. At the left four bearded men sit one above the other, and two of them wear pointed hats. Small heads look out along the right edge of the pillar. A white bird stands on the capital in front of large flames, and dotted lines spread from the top like branches.">
+  <figcaption><em>The Pillar of the Word of God</em>, <em>Scivias</em> III.4, fol. 145v of the Rupertsberg codex. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>The Jewish Quarterly Review</em>, new series, 5, 1915, fig. 3. Cropped from the page for this site. Image: <a href="https://archive.org/details/jewishquarterlyr05drop">Internet Archive</a>, scan of the volume of 1915, public domain.</figcaption>
+</figure>
+
+In the second miniature a dark veiled figure, the Knowledge of God, stands among angels. Her followers press towards her from the left. At the right others turn away and run out of the picture. Singer called them the rebellious.
+
+<figure>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-83.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-83-zoom.jpg" alt="Black-and-white photograph of the upper part of a parchment page. A long, low miniature shows a dark veiled figure between winged angels. A group of people stands close together at the left. At the far right others with raised arms move away. Below are two columns of script and a large initial D with leaf ornament. A centimetre scale is fixed at the upper right.">
+  <figcaption><em>The Knowledge of God</em>, <em>Scivias</em> III.4, fol. 146r of the Rupertsberg codex. Formerly Wiesbaden, Landesbibliothek, Hs. 1 (lost since 1945); photograph of the original, Singer, <em>The Jewish Quarterly Review</em>, new series, 5, 1915, fig. 4. Cropped from the page for this site. Image: <a href="https://archive.org/details/jewishquarterlyr05drop">Internet Archive</a>, scan of the volume of 1915, public domain.</figcaption>
 </figure>
 
 ### The zeal of God and the enthroned figure (III.5, fol. 153r, and III.11, fol. 213v)
@@ -368,66 +402,66 @@ The two full-page drawings at the front were added later than the text. Führkö
 
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-36.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-36-zoom.jpg" alt="Full-page drawing tinted in red, blue and green. At the top Christ sits in a mandorla within a large lobed circle filled with rows of angels, with wavy bands of water at the sides. At the left a dark strip shows rebel angels and a dragon falling. In the middle six roundels show the days of creation. At the bottom, between a gate and a small tower, scenes of Paradise: an angel with a sword at the gate, the four rivers, Adam and Eve at the tree with the serpent, and their expulsion.">
-  <figcaption>Zwiefalten or Salem, <em>Initium creaturae dei: Christ among the angels, the fall of the rebel angels, the six days of creation and Paradise</em>, Salem codex, fol. 2r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0005">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>Initium creaturae dei: Christ among the angels, the fall of the rebel angels, the six days of creation and Paradise</em>, Salem codex, fol. 2r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0005">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-37.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-37-zoom.jpg" alt="Full-page drawing of a cosmic diagram. At the centre a crowned figure on a blue disc holds personifications; around it diamonds with faces, then a ring with the sun, the moon, a star and the seasons, then an outer ring with the signs of the zodiac in red and blue roundels. Figures of Dawn and Storm lie at top and bottom, a standing man and woman at the sides, and four naked wind figures blowing horns fill the corners.">
-  <figcaption>Zwiefalten or Salem, <em>Annus: the Year with the seasons, the zodiac and the winds</em>, Salem codex, fol. 2v, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0006">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-37.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-37-zoom.jpg" alt="Full-page drawing of a cosmic diagram. At the centre a crowned figure on a blue disc holds the heads of the Sun and the Moon, with two kneeling figures beside it. Around it are four lozenges with heads, then a ring with eight roundels for the weather, then an outer ring with the signs of the zodiac in red and blue roundels. Figures of Dawn and Storm lie at top and bottom. A man with a hat stands at the left and a woman with flowers at the right. In each corner a naked winged figure of a wind holds two small heads in its hands.">
+  <figcaption>Zwiefalten or Salem, <em>Annus: the Year with the weather, the zodiac and the winds</em>, Salem codex, fol. 2v, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0006">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The third and fourth images introduce the book, with a writer at a lectern and a painted panel. Large initials open the visions of the first two books.
+The third and fourth images introduce the book, with an author picture and the Tree of Jesse. Large initials open most of the visions.
 
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-38.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-38-zoom.jpg" alt="Manuscript page with two columns of a chapter summary in dark script with red initials. In the lower right, a two-storey architectural frame: above, under a gable, a standing figure on a blue ground holds a tool and a pair of tablets; below, under an arch, a hooded figure sits on a chair writing at a lectern.">
-  <figcaption>Zwiefalten or Salem, <em>The writer of the visions</em>, with the summary of the <em>Scivias</em>, Salem codex, fol. 3v, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0008">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-38.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-38-zoom.jpg" alt="Manuscript page with two columns of a chapter summary in dark script with red initials. In the lower right, a two-storey architectural frame: above, under a gable, a standing woman on a blue ground holds a stylus and a double tablet and lifts her head; below, under an arch, a hooded figure sits on a chair writing at a lectern.">
+  <figcaption>Zwiefalten or Salem, <em>Author picture: a woman with stylus and tablets, and a scribe at a desk</em>, with the summary of the <em>Scivias</em>, Salem codex, fol. 3v, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0008">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-39.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-39-zoom.jpg" alt="Manuscript page. At the left a tall painted panel with three linked roundels on a red, blue and green ground: at the top Christ enthroned with a book, in the middle a standing veiled figure, at the bottom a bearded man seated at the foot of a tree. At the right large display capitals in red, green and blue and a tall initial I with a climbing figure.">
-  <figcaption>Zwiefalten or Salem, <em>Opening page with a painted panel and display capitals</em>, <em>Incipiunt capitula libri Scivias simplicis hominis</em>, Salem codex, fol. 4r, late twelfth century. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0009">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-39.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-39-zoom.jpg" alt="Manuscript page. At the left a tall painted letter I with the Tree of Jesse on a red, blue and green ground. A bearded man lies at the bottom, and a tree grows from him. Mary sits in the middle with her hands before her breast. Christ sits above with an open book, and a dove stands in a small circle at the top. At the right large display capitals in red, green and blue and a second, smaller initial I with an animal head and paws.">
+  <figcaption>Zwiefalten or Salem, <em>The Tree of Jesse in the initial I of Incipiunt</em>, at the beginning of the chapter list, Salem codex, fol. 4r, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0009">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-40.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-40-zoom.jpg" alt="Manuscript page. In the left column the end of a list of chapters with red and green initials. At the right a heading in large green and red capitals, and below it a large painted initial E on a blue and red ground, filled with interlaced stems, leaves and small animals, followed by the letters CCE in coloured capitals.">
-  <figcaption>Zwiefalten or Salem, <em>Opening of the first book with a painted initial E</em>, Salem codex, fol. 5v, late twelfth century. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0012">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>Opening of the Protestificatio with a painted initial E</em>, Salem codex, fol. 5v, late twelfth century – c. 1220. Colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0012">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 Drawings enter the text at the end of the second book. The worm of the seventh vision lies on its back in chains, beside the chapter list of the next book. In the third book the drawings follow the visions closely, and Latin words name their parts.
 
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-41.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-41-zoom.jpg" alt="Manuscript page. At the left a large pen drawing of a coiling serpent-like monster lying on its back, its tail curling upward and its head at the bottom, bound with a blue chain fixed to a circular pit of red flames. At the right a list of chapters with red and green initials.">
-  <figcaption>Zwiefalten or Salem, <em>The horrible worm lying on its back, bound in chains</em>, <em>Scivias</em> II.7, with the chapters of the third book, Salem codex, fol. 106r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0213">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>The horrible worm lying on its back, bound in chains</em>, <em>Scivias</em> II.7, with the chapters of the third book, Salem codex, fol. 106r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0213">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-42.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-42-zoom.jpg" alt="Manuscript page. Upper left, the end of a list of chapters. At the right a crowned figure sits on a rainbow within a circle with a scalloped blue border inscribed with text. Below, a star falls into a mass of drawn shapes with small figures, and a long curving tail of stars descends to a broad band of red flames with blue circles at the bottom.">
-  <figcaption>Zwiefalten or Salem, <em>The one enthroned above the mountain and the fall of the star</em>, <em>Scivias</em> III.1, Salem codex, fol. 111r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0223">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>The one enthroned above the mountain and the fall of the star</em>, <em>Scivias</em> III.1, Salem codex, fol. 111r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0223">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-43.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-43-zoom.jpg" alt="Full-page drawing. Upper left, a large circle contains a square fortified building with towers seen from above, set among coloured mountain shapes; upper right, a crowned figure enthroned in a small circle. Below, five haloed figures stand under an arcade of five arches; at the left a crowned figure in a mandorla and a man with a banner and cross; at the right Abraham kneels at the foot of a column.">
-  <figcaption>Zwiefalten or Salem, <em>The four-cornered building on the mountain, with five figures under the arches and Abraham at the column</em>, <em>Scivias</em> III.2, Salem codex, fol. 111v, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0224">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-43.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-43-zoom.jpg" alt="Full-page drawing. Upper left, a large circle contains a square building with walls and towers, set at an angle above coloured mountain shapes; upper right, a crowned figure enthroned in a small circle. Below, five haloed figures stand under an arcade of five arches; at the left are a crowned figure in a mandorla and a figure with a cross and a banner. At the right Abraham sits at the foot of a column and holds on to it.">
+  <figcaption>Zwiefalten or Salem, <em>The building of salvation, and the tower of the counsel with five virtues and Abraham at the column</em>, <em>Scivias</em> III.2 and III.3, Salem codex, fol. 111v, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0224">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-44.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-44-zoom.jpg" alt="Manuscript page in two columns. In the upper right a large painted initial P on a blue ground filled with interlace and animals, its tail descending as a long dragon. In the lower left margin a small drawing of a winged head with staring eyes and bared teeth at the corner of a framed structure, labelled Zelus dei.">
-  <figcaption>Zwiefalten or Salem, <em>The Zeal of God</em>, with a painted initial P, <em>Scivias</em> III.5, Salem codex, fol. 135v, late twelfth century. Colours and pen drawing on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0272">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <figcaption>Zwiefalten or Salem, <em>The Zeal of God</em>, with a painted initial P, <em>Scivias</em> III.5, Salem codex, fol. 135v, late twelfth century – c. 1220. Colours and pen drawing on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0272">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-45.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-45-zoom.jpg" alt="Manuscript page. At the upper left a drawing of a ladder set diagonally between two columns, with half-length figures on its rungs; below it a large painted initial E with red and green foliage on a blue ground. At the right two columns of text.">
-  <figcaption>Zwiefalten or Salem, <em>The ladder of the virtues at the pillar of the humanity of the Saviour</em>, with a painted initial E, <em>Scivias</em> III.8, Salem codex, fol. 156r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0313">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-45.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-45-zoom.jpg" alt="Manuscript page. At the upper left a green ladder leans between two pillars, with five half-length figures who carry stones; below it a large painted initial E with red and green foliage on a blue ground. At the right two columns of text.">
+  <figcaption>Zwiefalten or Salem, <em>The ladder of the virtues at the pillar of the humanity of the Saviour</em>, with a painted initial E, <em>Scivias</em> III.8, Salem codex, fol. 156r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0313">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-46.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-46-zoom.jpg" alt="Full-page drawing in two columns. Upper left, five beasts, a dog, a lion, a horse, a pig and a wolf, hang upside down by ropes from a row of hills. Lower left, two old haloed men with staffs. Right, a woman in a blue veil stands with a monstrous head at her lower body, while a figure sits above on a disc; below, concentric circles and a large grinning monstrous head rising above coloured mountain shapes, and a second inverted head at the bottom.">
-  <figcaption>Zwiefalten or Salem, <em>The five beasts, Enoch and Elijah, and the woman with the monstrous head</em>, <em>Scivias</em> III.11, Salem codex, fol. 177r, late twelfth century. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0355">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-46.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-46-zoom.jpg" alt="Full-page drawing in two columns. Upper left, five beasts, a dog, a lion, a horse, a pig and a wolf, hang with their heads down, and a rope runs from the mouth of each to one of five peaks. Lower left, two old haloed men with staffs. Right, a woman in a blue veil stands with a monstrous head at her lower body, while a young man with a cap sits above on a red disc and plays a stringed instrument; below, a disc and a large grinning monstrous head rising above coloured mountain shapes, and a second inverted head at the bottom.">
+  <figcaption>Zwiefalten or Salem, <em>The five beasts, Enoch and Elijah, and the woman with the monstrous head</em>, <em>Scivias</em> III.11, Salem codex, fol. 177r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0355">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 <figure>
-  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-47.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-47-zoom.jpg" alt="Manuscript page in two columns. Upper right, a large painted initial E with a dragon-headed tail and interlace on a blue and red ground, and a red vertical heading. Lower left, a large circular drawing with a star-shaped border: rings of haloed figures in red and green surround a central blue disc with a crowned figure enthroned.">
-  <figcaption>Zwiefalten or Salem, <em>The choirs of the blessed around Christ enthroned</em>, with a painted initial E, <em>Scivias</em> III.13, Salem codex, fol. 196r, about 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0393">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-47.jpg" data-zoom-src="/Images/Hildegard-von-Bingen/hildegard-von-bingen-47-zoom.jpg" alt="Manuscript page in two columns. Upper right, a large painted initial E with a dragon-headed tail and interlace on a blue and red ground, and a red vertical heading. In the left column, below the end of the text, a large circular drawing with a pointed border: rings of haloed figures in red and green surround a central blue disc with a crowned figure with a book.">
+  <figcaption>Zwiefalten or Salem, <em>The choirs of the blessed around Christ enthroned</em>, with a painted initial E, at the end of <em>Scivias</em> III.12 and the beginning of III.13, Salem codex, fol. 196r, late twelfth century – c. 1220. Pen drawing and colours on parchment. Heidelberg, Universitätsbibliothek, Cod. Sal. X,16. Image: <a href="https://digi.ub.uni-heidelberg.de/diglit/salX16/0393">Universitätsbibliothek Heidelberg</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
 A third manuscript, Vat. Pal. lat. 311, was made before 1179. It has 205 leaves of 32.5 × 23 cm, and one of its scribes also worked on the Rupertsberg codex (Führkötter and Carlevaris). The spaces left for its initials are empty. The manuscript is not reproduced here; no free reproduction is available.
@@ -747,6 +781,8 @@ Destrée, *L'antependium de Rupertsberg (Bingen)*, Brussels, 1899 (cited by BALa
 Errera, *Catalogue des broderies anciennes*, 1905, no. 8 (cited by BALaT).
 
 Schipperges, Heinrich, "Hildegard von Bingen", in *Neue Deutsche Biographie*, 9, 1972, pp. 131–133.
+
+Singer, Charles, "Allegorical Representation of the Synagogue in a Twelfth Century Illuminated MS. of Hildegard of Bingen", *The Jewish Quarterly Review*, new series, 5, 1915, pp. 267–288. Online: [Internet Archive](https://archive.org/details/jewishquarterlyr05drop).
 
 Singer, Charles, "The Scientific Views and Visions of Saint Hildegard", in *Studies in the History and Method of Science*, Oxford, Clarendon Press, 1917, pp. 1–55.
 

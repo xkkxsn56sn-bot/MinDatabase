@@ -11819,6 +11819,27 @@
       "sha256": "4ff01390848ecac4971f404153f187aa902be7ff6dc07721380e9bb762adef7d"
     },
     {
+      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-80-zoom.jpg",
+      "width": 2045,
+      "height": 2815,
+      "bytes": 1305227,
+      "sha256": "16e16b0a3ae602104aa1fcd53dcc0f1c6a3484ea9234b894d4b10475d0791050"
+    },
+    {
+      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-82-zoom.jpg",
+      "width": 1272,
+      "height": 3000,
+      "bytes": 877583,
+      "sha256": "4e4cf6f402e1c2444752621b79f27dd93b13508ea65725f426b885c9c29bf73d"
+    },
+    {
+      "path": "Images/Hildegard-von-Bingen/hildegard-von-bingen-83-zoom.jpg",
+      "width": 1980,
+      "height": 1400,
+      "bytes": 685295,
+      "sha256": "f63e1b7572d858fb4d005fc50325f4e84541addee1c57163a450a219e9abdeec"
+    },
+    {
       "path": "Images/Ieuan-ap-Sulien/ieuan-ap-sulien-01-zoom.jpg",
       "width": 1922,
       "height": 3000,
