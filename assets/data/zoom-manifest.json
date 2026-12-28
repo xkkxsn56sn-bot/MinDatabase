@@ -21934,6 +21934,69 @@
       "sha256": "4b89db3db8188e4d8db038988561170e730b2aa43d55c6e37abcea1656cdd256"
     },
     {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-01-zoom.jpg",
+      "width": 2320,
+      "height": 3000,
+      "bytes": 1021156,
+      "sha256": "c1ca2577dbc8670fda8595c7e620701387557d190ac4b1849e2cf6f76ec605fb"
+    },
+    {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-02-zoom.jpg",
+      "width": 1987,
+      "height": 3000,
+      "bytes": 564158,
+      "sha256": "58bb7c19c2997bba7a2dfb278dcd375b2ad93690cf1cbcfa824aec6e44e47157"
+    },
+    {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-03-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 957395,
+      "sha256": "3a94805b3e3be332793655e570ad67b3bd434b1fa66b31323074606d9167fd3a"
+    },
+    {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-04-zoom.jpg",
+      "width": 2296,
+      "height": 3000,
+      "bytes": 1029612,
+      "sha256": "44c4588b6f14268975a4a5eaba526039a3e4a8a0061555dfd20bda4d640a8bce"
+    },
+    {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-05-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1264421,
+      "sha256": "7b418b2109178ddf138ef03e33eafa26abdd2f7fd93e625ae798bd99081c7ffa"
+    },
+    {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-06-zoom.jpg",
+      "width": 2099,
+      "height": 3000,
+      "bytes": 1212119,
+      "sha256": "d94ab33dfbc740e96be65601cc8a7bc7be18f20a3417c684490768d6c6bad402"
+    },
+    {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-07-zoom.jpg",
+      "width": 1541,
+      "height": 2353,
+      "bytes": 960216,
+      "sha256": "3e52135f29f9bd5b07e2fbfaa02cab6b294c5e0a6cb944968f78c2c571020311"
+    },
+    {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-08-zoom.jpg",
+      "width": 3000,
+      "height": 2285,
+      "bytes": 1379319,
+      "sha256": "eb1c341d9a24c314f9400aaac5a92d992c7272f20d5d7aef372850dda7393d1f"
+    },
+    {
+      "path": "Images/Paolo-da-Siena/paolo-da-siena-09-zoom.jpg",
+      "width": 2778,
+      "height": 3000,
+      "bytes": 2461735,
+      "sha256": "3e9101b4154e71be783c62c51e90af906a29b097cb056e8b05430b3dc6fcfcea"
+    },
+    {
       "path": "Images/Paolo-di-Giovanni-Fei/paolo-di-giovanni-fei-02-zoom.jpg",
       "width": 2464,
       "height": 1710,
