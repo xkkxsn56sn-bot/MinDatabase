@@ -219,12 +219,17 @@ A large cave in a mountain filled most of the scene. On the right an angel, of w
 
 Only one of the Magi survives. He wears a pointed yellow hat. Fachechi identifies him as Caspar, the youngest, because he is the last in the line; the Magi were shown in adoration, not on their journey. The same young man was once taken for Cain. Toscano read him as a shepherd, and Coor-Achenbach as one of the Magi of an Epiphany that turned the corner onto the end wall, next to the Crucifixion (Delpriori).
 
+<figure data-no-download>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-30.jpg" alt="Fresco fragment: an old man with grey hair and beard, in a blue-green robe and a red mantle, rests his cheek on his left hand and stretches out his right arm; his pale halo has raised rays and a dark border of white beads; behind him are ochre rocks; the surface is worn, with losses.">
+  <figcaption>Saint Joseph, fragment of the Nativity, detached fresco, 73.5 × 54 cm. Worcester, Massachusetts, Worcester Art Museum, inv. 1932.1. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
+
 <figure>
   <img src="/Images/Maestro-Palazze/maestro-palazze-17.jpg" alt="Tall narrow fresco fragment, photographed on a black ground beside a colour scale: a young shepherd in a short tunic and cloak raises his right hand and looks up; at the top an arm and hand reach down across a golden ground.">
   <figcaption>Shepherd, fragment of the Nativity, detached fresco, 143.1 × 46.4 cm. Cambridge, Massachusetts, Harvard Art Museums (Fogg Art Museum), inv. 1928.151. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_Le_Palazze_-_A_Shepherd_from_a_Nativity,_fragment_of_a_fresco_removed_from_Santa_Maria_inter_Angelos,_Spoleto_-_1928.151_-_Fogg_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The Saint Joseph, the Christ Child and the Magus are not reproduced here; no free reproduction is available.
+The Christ Child and the Magus are not reproduced here; no free reproduction is available.
 
 ### Last Supper and Agony in the Garden
 
@@ -274,11 +279,14 @@ The painter followed the western type, with Christ seated, and not the Byzantine
 
 This fragment is in the Worcester Art Museum (inv. 1924.20, 180 × 109.2 cm). It comes from Crucifixion A, on the east wall of the upper room (Fachechi). Delpriori too places the Crucifixion from which the Mourning Virgin comes on the short wall.
 
+<figure data-no-download>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-31.jpg" alt="Tall fresco fragment: the Virgin, with a golden halo and a red-brown mantle over a pale, worn robe with traces of green, rests her cheek on her left hand; behind her on the left stands a soldier in chain mail whose face is lost, holding a thin shaft; a red and white patterned border runs down the left side and along the bottom; there are large losses and dark stains in the plaster.">
+  <figcaption>Mourning Virgin and Longinus, fragment of the first Crucifixion of the upper room, detached fresco, 180 × 109.2 cm. Worcester, Massachusetts, Worcester Art Museum, inv. 1924.20. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
+
 On the wall itself only a few pieces of Crucifixion A remain: the foot of the cross with the skull of Adam, the legs and feet of Christ fixed with a single nail, an open right hand, the end of the arm of the cross, and part of John. The Virgin stood in the foreground opposite John. Beside her is a soldier without a halo, whom Fachechi identifies as Longinus.
 
 Two red lines run behind the Virgin's head. Davies read them as a first idea for the position of the arm of the cross. Fachechi suggests that they may be the remains of a ladder leaning against the cross. In this Crucifixion the Virgin wears a red maphorion and accepts her grief with firmness.
-
-The work is not reproduced here; no free reproduction is available.
 
 ### Madonna and Child enthroned with Saints Clare and Francis
 

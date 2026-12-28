@@ -286,7 +286,10 @@ The work is not reproduced here; no free reproduction is available.
 
 The second is in the Worcester Art Museum, Massachusetts, inventory 1922.4. It was formerly in the Langton Douglas collection in London. It shows the Madonna and Child with two angels and measures 0.70 × 0.52 m (Tartuferi). Earlier writers gave it to a Florentine painter of the thirteenth century, to Guido da Siena or to the Magdalen Master. For Bellosi its quality is more modest than Corso's, and it points towards the Magdalen Master without being his. Its chiaroscuro is inert, with compact and heavy masses of shadow in the Child's drapery. Tartuferi, in his survey of 1990, cited the Worcester Madonna as a work in which the influence of the Magdalen Master on Corso's training is clear.
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Corso-di-Buono/corso-di-buono-27.jpg" alt="Panel painting: the Virgin, half-length in a dark blue mantle, holds the Child, who lies across her arms in a white robe and touches her cheek; behind them hangs a red cloth with a quatrefoil pattern; an angel fills each upper corner; the haloes of the Virgin and Child are decorated.">
+  <figcaption>Madonna and Child with two angels, panel, 70 × 52 cm. Worcester, Massachusetts, Worcester Art Museum, inv. 1922.4. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
 
 ### The mosaics of the Baptistery
 
