@@ -1,80 +1,78 @@
 ---
 layout: entry
-title: Gentile da Rocca
-subtitle: Abruzzese Duecento painter associated with Santa Maria ad Cryptas and Celestine patronage
-dates: c. 1240-1250 - after 1294?
+title: "Gentile da Rocca"
+subtitle: "Painter in Abruzzo, author of the signed panel of 1283 from Santa Maria ad Cryptas at Fossa"
+dates: "documented 1271–1296; signed panel 1283"
+century: "XIII"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Gentile da Rocca; 'Magister Gentilis pictor' in the documents connected to him"
+        value: "Gentile de Rocca, in the signature of 1283; 'magister Gentilis pictor' in the documents connected with him"
+      - label: "Birth and death"
+        value: "Unknown"
       - label: "Origin"
-        value: "Probably Roccamorice, province of Pescara"
+        value: "Roccamorice, on the Maiella, for Enrico Santangelo and the Museo Nazionale d'Abruzzo; Rocca di Mezzo for others"
+      - label: "Activity"
+        value: "Abruzzo, second half of the thirteenth century"
       - label: "Signed work"
-        value: "The Virgin Mary Enthroned, Nursing the Child, inscribed 'A(nno). D(omini). M. CC. Octogesimo. III. Gentile. d(e). Rocca. me. pi(nxit)', Museo nazionale d'Abruzzo, L'Aquila"
-      - label: "Documents"
-        value: "A witness record of 1271 at Santa Maria della Plebe, diocese of Chieti; the Vita et miracula s. Petri Coelestini, which names him at San Onofrio on Monte Morrone"
+        value: "Virgin and Child Enthroned, 1283, from Santa Maria ad Cryptas, Fossa; Museo Nazionale d'Abruzzo (MuNDA), L'Aquila, inv. OPA 1218"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Date and place of birth unknown; 'da Rocca' most plausibly refers to Roccamorice"
-      - "Born no later than about 1240–1250, a date inferred from the document of 1271"
-      - "The Magister Gentilis of the documents is identified with the painter of the Fossa panel: Guglielmo Matthiae noted the rarity of the name in Abruzzo"
-      - "No record of his family, of named apprentices, or of his death"
-      - "The panel of 1283 is his only signed and dated work"
+      - "The panel of 1283 is his only signed work; everything else is attribution"
+      - "Acts of 1271 and 1296 name a painter called Master Gentile at Roccamorice"
+      - "That he is the painter of the panel is the identification of the scholars, not a proven fact"
+      - "The Life of Celestine V names a Master Gentile who was painting an oratory; it does not name the place"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "1271"
-        value: "A 'Magister Gentilis pictor' witnesses a document at Santa Maria della Plebe, diocese of Chieti"
+      - label: "28 February 1271"
+        value: "Master Gentile and Master Gualtiero, painters, are witnesses at San Giorgio, Roccamorice"
+      - label: "3 March 1271"
+        value: "Master Gentile, painter, is a witness to two acts in San Martino ad Plebem"
       - label: "1283"
-        value: "Signed and dated panel for Santa Maria ad Cryptas, Fossa"
-      - label: "Before 1294"
-        value: "Probable activity at the oratory of San Onofrio on Monte Morrone, before Pietro del Morrone became Pope Celestine V"
-      - label: "1919"
-        value: "Pietro Piccirilli relates the Madonna of San Pio near Fontecchio to the Fossa panel"
+        value: "Signs and dates the panel for Santa Maria ad Cryptas"
+      - label: "7 September 1296"
+        value: "An act drawn up at Roccamorice mentions the house of Master Gentile, painter, and his son Nicola"
       - label: "1976–1981"
-        value: "Restoration of the Fossa panel by the Istituto Centrale del Restauro, Rome"
+        value: "Restoration of the panel by the Istituto Centrale del Restauro, Rome"
 
   - title: "KEY WORKS"
     list:
-      - "The Virgin Mary Enthroned, Nursing the Child, tabernacle with two doors, 1283, tempera on panel, 169 × 145 cm, Museo nazionale d'Abruzzo, L'Aquila (from Santa Maria ad Cryptas)"
-      - "Frescoes of the nave of Santa Maria ad Cryptas, Fossa, in substantial part: Last Supper, Christ Pantocrator, Creation of Adam, Last Judgment (attributed)"
-      - "Crucifixion and Saints Benedict, Mauro and Anthony Abbot, oratory of San Onofrio, Monte Morrone (attributed)"
-      - "Madonna in San Pio near Fontecchio (related to the Fossa panel by Piccirilli)"
-      - "Frescoes in Santa Maria di Ronzano and fragments in San Clemente al Vomano (attributed by Ferdinando Bologna)"
+      - "Signed: Virgin and Child Enthroned, 1283, L'Aquila, Museo Nazionale d'Abruzzo"
+      - "Discussed attributions: part of the wall paintings of Santa Maria ad Cryptas, Fossa; Crucifixion in the oratory of Sant'Onofrio, Monte Morrone; three scenes in San Tommaso, Caramanico; Last Judgment in Santa Maria in Blesiano, Pescosansonesco"
+      - "Hypothesis of Ferdinando Bologna: paintings in Santa Maria di Ronzano"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Fossa frescoes: a substantial part attributed to Gentile by Enzo Carli, a view developed by Ferdinando Bologna; the cycle is dated between 1264 and 1283"
-      - "San Onofrio frescoes: attributed by Carli on stylistic grounds, with the testimony of the Vita et miracula"
-      - "Santa Maria di Ronzano and San Clemente al Vomano: attributions of Bologna"
-      - "Workshop: led by artisans associated with Montecassino, according to Matthiae"
-      - "Madonna di Ambro, discussed in this entry: its inscription read as Madonna del Lampo by Marta Vittorini, or derived from 'Amroha' by Gilberto Paolini; linked by Bologna to the Anagni frescoes and the Master of Camerino"
+      - "Fossa: much or all of the cycle for Carli; a significant part for Bologna; one of the masters for Andaloro; not his for Matthiae; several painters for della Valle"
+      - "Sant'Onofrio, Crucifixion: his for Carli and, with caution, for Matthiae; not his for Bologna and Santangelo"
+      - "San Tommaso, Caramanico: his for Pietro Piccirilli and Santangelo; not for Matthiae"
+      - "San Clemente al Vomano: proposed by Bologna in 1986, withdrawn by him in 2009"
+      - "Madonna de Ambro, L'Aquila: not his work; discussed here only as a comparison"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Clear, greenish and bluish colours, the mark of his manner according to Enzo Carli"
-      - "Elongated, frontal Byzantine figures with a more affective relation between them"
-      - "Cloth on panel, with silver leaf beneath the throne drapery, in the Fossa panel"
-      - "A skilled draughtsman of Byzantine origin, without the enamelled effects of other icons in the museum, according to Lucia Arbace"
-      - "The cycle of San Pellegrino at Bominaco as the main local antecedent; a 'common development' links Bominaco, Ronzano and Fossa, according to Valentino Pace"
-      - "Roman painting, after Pietro Cavallini, in mediated form"
-      - "A regional continuum from Bominaco to Ronzano and Fossa, in the analysis of Maria Andaloro"
+      - "Light, greenish and blue colours, for Carli the mark of his manner"
+      - "Canvas glued to the wood, with silver leaf under the cloth of the throne, in the panel of 1283"
+      - "A quatrefoil set in a square, on the collar of the Virgin, links the panel with other works for Santangelo"
+      - "Bominaco, Ronzano and Fossa share a common development for Andaloro"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Santa Maria ad Cryptas at Fossa, whose patron is identified in modern scholarship as Morel de Saour"
-      - "The Celestine community of San Onofrio, under Pietro del Morrone"
-      - "Clerical institutions of the diocese of Chieti"
-      - "Rural devotional communities, such as San Pio near Fontecchio"
+      - "Santa Maria ad Cryptas belonged to the Cistercians of Santo Spirito d'Ocre"
+      - "The donor painted in the choir is identified as Morel de Saours, lord of Ocre from 1269 to about 1282–1283"
+      - "The documents place Master Gentile near Santo Spirito a Maiella, the monastery of Pietro del Morrone, later Pope Celestine V"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "One of the very few painters of thirteenth-century Abruzzo whose name is known from documents and works"
-      - "An anchor for the reconstruction of painting in inland Abruzzo"
-      - "Matthiae saw in the Creation scenes the author's 'creative and original spirit'"
+      - "Pietro Piccirilli dated the panel to the thirteenth century in 1919, before the signature was found"
+      - "Enzo Carli read the signature and joined the panel to the wall paintings, 1938–1939"
+      - "Guglielmo Matthiae separated them again, 1969"
+      - "Enrico Santangelo proposed a new catalogue, 2017"
+      - "Related pages: Oratory of San Pellegrino in Bominaco, Maestro di Fossa"
 
 scholars:
   - title: "Andaloro, Maria"
@@ -85,187 +83,538 @@ scholars:
     url: "/scholars.html#bologna-ferdinando"
   - title: "Carli, Enzo"
     url: "/scholars.html#carli-enzo"
+  - title: "Garrison, Edward B."
+    url: "/scholars.html#garrison-edward"
+  - title: "Leone de Castris, Pierluigi"
+    url: "/scholars.html#leone-de-castris-pierluigi"
+  - title: "Lucherini, Vinni"
+    url: "/scholars.html#lucherini-vinni"
   - title: "Matthiae, Guglielmo"
     url: "/scholars.html#matthiae-guglielmo"
   - title: "Pace, Valentino"
     url: "/scholars.html#pace-valentino"
-  - title: "Paolini, Gilberto"
-    url: "/scholars.html#paolini-gilberto"
   - title: "Piccirilli, Pietro"
     url: "/scholars.html#piccirilli-pietro"
-  - title: "Vittorini, Marta"
-    url: "/scholars.html#vittorini-marta"
+  - title: "Ranucci, Cristina"
+    url: "/scholars.html#ranucci-cristina"
+  - title: "Toesca, Pietro"
+    url: "/scholars.html#toesca-pietro"
+  - title: "Van Marle, Raimond"
+    url: "/scholars.html#van-marle-raimond"
 ---
 
-## Family Origins and Social Context
+## Introduction
 
-The precise date and place of birth of *Gentile da Rocca* remain, to this day, irrecoverable from the historical record. The epithet "da Rocca" by which the painter is universally identified in the scholarly literature most plausibly refers to Roccamorice, a fortified settlement in the province of Pescara in the Abruzzo region of central Italy, and it is from this locality that the artist presumably drew both his surname and his early cultural formation. The absence of a baptismal register, a notarial birth document, or any testamentary instrument referencing his family makes it impossible to determine with certainty his parentage, the number of siblings he may have had, or the social stratum from which he emerged.
+*Gentile da Rocca* is known from one signed work. It is a panel of the Virgin nursing the Child, dated 1283. It comes from the church of Santa Maria ad Cryptas at Fossa, near L'Aquila, and is now in the Museo Nazionale d'Abruzzo in that city. The painter wrote his name and the date on the footstool of the throne.
 
-It is nonetheless reasonable to infer, given the level of technical accomplishment evident in his surviving works and the apparent access he had to costly pigments and refined support materials, that Gentile was not born into conditions of absolute poverty; rather, his family likely occupied a modest artisanal or perhaps minor mercantile rank within the social hierarchy of the Abruzzese interior. The tight-knit communities of the mountain districts of medieval Abruzzo were organized around the dual poles of ecclesiastical authority and feudal administration, and any family of sufficient means to apprentice a son to a workshop of painters must have maintained at minimum a solid relationship with local clerical patrons. The very fact that a document dated 1271 — predating the artist's signed panel by over a decade — records the testimony of a *Magister Gentilis pictor* in the church of Santa Maria della Plebe in the diocese of Chieti strongly implies that Gentile had by that date established himself as a recognized professional and thus had undergone a formal apprenticeship of several years' duration.
+Everything else given to him is an attribution. The wall paintings of the same church are the most important case, and scholars have disagreed about them since the 1930s. The Crucifixion of a hermitage above Sulmona, three scenes near Caramanico and a Last Judgment at Pescosansonesco are also discussed. [Ferdinando Bologna](/scholars.html#bologna-ferdinando) added a hypothesis about Santa Maria di Ronzano.
 
-This in turn suggests a birthdate no later than circa 1240–1250, placing his formation squarely within the culturally fertile mid-Duecento. The designation "Magister," which appears consistently in documents that scholars have connected to his person, was not lightly bestowed in the professional culture of the Italian Middle Ages; it signified formal mastery of a craft, recognized by peers and clients alike, and typically implied the headship of an independent workshop. Whether Gentile himself trained any apprentices who subsequently became identifiable figures in Abruzzese painting remains unknown, though the widespread influence of his decorative vocabulary across the region suggests the existence of a circle of followers, if not a formal bottega in the strict sense.
+This page keeps these groups apart. "Left" and "right" are always those of the viewer.
 
-It is also worth noting that the name "Gentile," uncommon in the onomastic landscape of medieval Abruzzo, was remarked upon by [Guglielmo Matthiae](/scholars.html#matthiae-guglielmo) as lending additional credibility to the identification of the *Magister Gentilis* of the documents with the painter who signed the Fossa triptych, since the coincidence of both an unusual given name and the professional title "Magister" within the same restricted geographical area argues strongly against the existence of two distinct individuals bearing such an appellation. The family's apparent connection to the mountainous terrain between the upper Pescara and Aterno valleys would have placed them within the orbit of both Celestine hermitic culture and the rich tradition of ecclesiastical patronage that characterized those valleys in the second half of the thirteenth century.
+## The painter and the documents
 
-## Patronage Networks and Commissions
+No document gives the birth or the death of the painter. The signature calls him Gentile "de Rocca", and many places in Abruzzo have a name that begins with Rocca. Enrico Santangelo argues that this one is Roccamorice, on the Maiella. The entry of the Museo Nazionale d'Abruzzo also gives Roccamorice as his birthplace. Others, among them [Lucia Arbace](/scholars.html#arbace-lucia), as Santangelo reports, call him Gentile da Rocca di Mezzo. [Cristina Ranucci](/scholars.html#ranucci-cristina), in the national biographical dictionary, does not say which Rocca is meant.
 
-The most securely documented patronage relationship in Gentile da Rocca's career is that which linked him to the ecclesiastical community responsible for the decoration of Santa Maria delle Grotte, commonly known as Santa Maria ad Cryptas, near the village of Fossa in the territory of L'Aquila. The patron who commissioned the extensive pictorial program of that church has been identified by modern scholarship as Morel de Saour<a href="/endnotes.html#fn-morel-de-saour" class="footnote"><sup>1</sup></a>, a figure whose name and status connect the patronage of the monument to the intersection of local aristocratic power and Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>2</sup></a> ecclesiastical authority.
+Santangelo's case rests on four acts. On 28 February 1271 the friars of Santo Spirito a Maiella took possession of the church of San Giorgio at Roccamorice. Teodino, abbot of Bominaco, was present. "Magistro Gentile pictore" and another painter, Master Gualtiero, were witnesses. On 3 March 1271 a vineyard at Roccamorice was given to the same monastery. The act was drawn up in the church of San Martino ad Plebem, in the diocese of Chieti, and Master Gentile was again a witness. On the same day and in the same place both painters witnessed a second act. In it Abbot Landolfo of San Martino gave up his rights over San Giorgio. Santangelo places San Martino near Abbateggio, then within the territory of Roccamorice.
 
-The commission at Santa Maria ad Cryptas represents the most ambitious and programmatically complex decorative enterprise with which Gentile can be associated, encompassing not merely the signed panel of the *Vergine in trono che allatta il Bambino* of 1283 but also, according to the attribution established by [Enzo Carli](/scholars.html#carli-enzo) and subsequently developed by [Ferdinando Bologna](/scholars.html#bologna-ferdinando), a substantial portion of the fresco cycle covering the walls of the nave. The scale of this undertaking implies a patron of considerable resources and sophisticated iconographic ambition, since the program as a whole ranges from Old Testament narratives to Christological cycles and eschatological imagery, requiring the coordination of a master painter and presumably a team of assistants over an extended period of time.
+The fourth act is dated 7 September 1296. It records a miracle that had happened at Roccamorice on 27 August. The house in the story stood next to that of "magister Gentilis pictor". Nicola, son of Master Gentile, was one of the witnesses. Santangelo concludes that the painter lived at Roccamorice.
 
-A second, critically important patronage relationship is suggested by the *Vita et miracula s. Petri Coelestini*, a fifteenth-century codex that records the testimony of a "Magister Gentilis pictor" working in the Celestine hermitage oratory of San Onofrio on Monte Morrone, in proximity to what would become the monastic complex associated with the future Pope Celestine V<a href="/endnotes.html#fn-pope-celestine-v" class="footnote"><sup>3</sup></a>. The Celestine hermitic congregation, which Pietro del Morrone established and led before his elevation to the papacy in 1294, represented one of the most spiritually and politically charged patronage environments in late-Duecento Italy, and Gentile's documented presence as a painter within that milieu indicates that his reputation had reached beyond the immediate territory of Fossa. The oratory of San Onofrio preserves a *Crocifissione* and figures of Saints Benedict, Mauro, and Anthony Abbot, which Carli and subsequent scholars have attributed to Gentile's hand on the basis of close stylistic parallels with the Fossa frescoes, and the patronage for these works would naturally have resided with the Celestine community itself under Pietro del Morrone's supervision.
+These acts are facts. That their Master Gentile is the painter of the panel is an identification made by scholars. [Pietro Piccirilli](/scholars.html#piccirilli-pietro) pointed to a Master Gentile in 1900, before the signature on the panel was known. [Enzo Carli](/scholars.html#carli-enzo) joined the documents to the panel in 1938–1939. [Guglielmo Matthiae](/scholars.html#matthiae-guglielmo) agreed in 1969, because the name was not very common.
 
-A further document of 1271, recording a "Magister Gentilis pictor" as a legal witness in the diocese of Chieti, places the painter within the broader ecclesiastical network of that diocese and hints at a relationship with clerical institutions beyond the immediate valley of the Aterno. The attribution proposed by Bologna of certain frescoes in Santa Maria di Ronzano and of fragments in the church of San Clemente al Vomano also broadens the picture of Gentile's potential patrons to include the ecclesiastical communities of the Vomano valley, another corridor of medieval religious culture in Abruzzo. The Madonna conserved in the village of San Pio near Fontecchio, which [Piccirilli](/scholars.html#piccirilli-pietro) had placed in relation to the signed Fossa panel on purely stylistic grounds as early as 1919, indicates that Gentile may have received commissions from rural devotional communities seeking portable or semi-portable devotional images distinct from monumental fresco cycles. Taken together, the pattern of Gentile's patronage reflects the characteristic structure of late-Duecento artistic commissioning in the Abruzzese interior: a dense web of ecclesiastical clients, ranging from monastic communities to rural chapels, operating under the dual spiritual authority of Benedictine and Celestine traditions.
+### The story in the Life of Celestine V
 
-## Painting Style and Technique
+A text on the life and miracles of Pietro del Morrone, the hermit who became Pope Celestine V<a href="/endnotes.html#fn-pope-celestine-v" class="footnote"><sup>1</sup></a> in 1294, also names a painter called Master Gentile. A noblewoman with leprosy was healed by water in which Brother Pietro had washed his hands. A priest told the story to the brothers of the place. The text adds that Master Gentile, the painter, heard it from the mouth of the priest, "qui tunc in tempore pingebat oratorium illius cellae". In our translation: "who at that time was painting the oratory of that cell".
 
-The stylistic physiognomy of Gentile da Rocca is defined above all by the signed and dated triptych of 1283, which constitutes the indispensable critical foundation for any attribution of further works to his hand. The triptych, painted on cloth adhered to a wooden panel, with the areas beneath the throne's drapery reinforced with silver leaf, demonstrates a technical sophistication that allies Gentile with the broader tradition of central Italian panel painting in the latter half of the Duecento.
+The passage does not say that Gentile saw the miracle, and it does not name the cell. Carli thought of the oratory of Sant'Onofrio on Monte Morrone, shortly before 1294. Santangelo proposes the hermitage of San Bartolomeo in Legio, near Roccamorice, in the 1270s. Both are hypotheses.
 
-The inscription on the *suppedaneum* of the throne — reading *A(nno). D(omini). M. CC. Octogesimo. III. Gentile. d(e). Rocca. me. pi(nxit)* in Gothic characters — is not merely a valuable biographical datum but also an index of the painter's cultural self-awareness, since the adoption of the self-referential formula "me pinxit" signals familiarity with the conventions of artistic self-presentation current in the most advanced Italian workshops of the period. The distinctive chromatic palette that Enzo Carli identified as the most immediately recognizable quality of Gentile's manner — the "inconfondibile caratteristica intonazione a colori chiari, verdini ed azzurri," or the unmistakable characteristic tone of clear, greenish, and bluish colors — sets his work apart from the weightier, more gold-saturated manner of certain contemporary Roman and Campanian painters and aligns it instead with a lighter, more translucent chromatic sensibility.
-
-This palette, characterized by the prevalence of clear, cool, and luminous tones, is visible not only in the surviving original portions of the Fossa panel, revealed by the restoration carried out between 1976 and 1981 by the Istituto Centrale del Restauro in Rome, but also in the fresco cycles that scholars have attributed to his hand or his workshop. In the frescoes of Santa Maria ad Cryptas, the narrative scenes unfold across the walls of the nave with a compositional clarity that reflects both local tradition and a degree of awareness of more sophisticated pictorial cultures; the Genesis cycle, for instance, deploys a sequence of discrete episodic fields separated by architectural framing devices, a formula broadly consistent with central Italian fresco practice of the period.
-
-The figures in Gentile's works tend toward a characteristic elongation and frontality that is firmly rooted in the Byzantine conventions still dominant in peninsular Italian painting during the Duecento, yet they are animated by a degree of psychological expressiveness — particularly evident in the tender relationship between the Virgin and the nursing Child in the Fossa panel — that anticipates the humanizing impulses of the subsequent generation. The treatment of drapery in Gentile's panels and frescoes oscillates between the rigid linearism of Byzantine convention and a nascent softening of folds that, while not yet approaching the plastic fullness of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) or the Roman renovatio, represents a local and original contribution to the transition underway in peninsular Italian painting during the second half of the century.
-
-The choice of silver leaf as a support material beneath the throne drapery in the Fossa triptych is technically noteworthy, since it indicates an awareness of Italo-Byzantine workshop practices that sought to enhance the luminosity of painted surfaces by exploiting the reflective properties of precious metal. The eschatological imagery of the Last Judgment on the counter-façade of Santa Maria ad Cryptas, attributed at least in part to Gentile's campaign of decoration, displays a particularly vivid narrative energy in its depiction of Hell — with Lucifer rendered in blue and demonic torturers assailing the condemned — that reflects the expressive urgency characteristic of Abruzzese painting in this period.
-
-## Artistic Influences and Cultural Formation
-
-The artistic culture within which Gentile da Rocca was formed and operated in the second half of the thirteenth century was shaped by the converging influences of several distinct pictorial traditions, none of which can be claimed as exclusive or primary without risk of oversimplification. The Byzantine inheritance, transmitted to the Abruzzese interior through multiple channels including the activity of Greek-trained painters in southern Italy and the importation of Byzantine icons and devotional objects, provided the fundamental syntactic framework of his figure style: the elongated proportions, the large and expressive eyes set within flattened faces, the hierarchical scaling of figures, and the use of gold and silver to denote sacred space.
-
-The influence of Roman painting, which underwent a significant renovation in the latter Duecento particularly under the impetus of *[Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html)* and the circle of workshops active in the great basilicas of the Eternal City, is perceptible in Gentile's work in a more mediated and indirect form, filtered through the general current of what [Valentino Pace](/scholars.html#pace-valentino) and other scholars have described as the "common development" linking the frescoed cycles of Bominaco, Ronzano, and Fossa. The cycle of San Pellegrino at Bominaco, painted in 1263, before the Fossa campaign, which Mauro della Valle dates between 1263 and 1283, represents the most significant local antecedent for Gentile's pictorial enterprise, and its highly refined decorative system — encompassing a complex calendar, Christological scenes, and a sophisticated handling of architectural framing — would have been known to any painter active in the Aterno valley.
-
-The Celestine connection, suggested by Gentile's documented activity at the oratory of San Onofrio sul Monte Morrone, implies a degree of exposure to the religious and aesthetic culture of the Celestine congregation, which, while primarily ascetic and spiritually conservative in character, nonetheless functioned as a significant patron of the arts in the Abruzzese interior during the decades surrounding Celestine V's pontificate. [Maria Andaloro](/scholars.html#andaloro-maria)'s analysis of the broader cultural development of Duecento painting in Abruzzo has situated Gentile's work within a regional continuum that links the artistic program of San Pellegrino at Bominaco to the later cycles of Santa Maria di Ronzano and Santa Maria ad Cryptas, suggesting a shared pool of models and compositional conventions that circulated among painters active in the mountain districts of the region.
-
-## Documented Travels and Geographical Mobility
-
-The question of Gentile da Rocca's geographical mobility must be approached with the caution appropriate to the extreme scarcity of documentary evidence, yet the distribution of works attributable to his hand across a range of sites in Abruzzo provides a meaningful basis for inference. The document of 1271 recording a "Magister Gentilis pictor" as a witness in the church of Santa Maria della Plebe in the diocese of Chieti establishes that the painter, or a figure closely identified with him, was present in the Chieti area — a location considerably removed from both Roccamorice and Fossa — at least a decade before the execution of the signed panel.
-
-This implies a degree of professional mobility consistent with the practice of itinerant painters in the medieval period, who regularly traveled between patronage sites rather than maintaining a fixed workshop in a single location. The attribution of frescoes in the oratory of San Onofrio sul Monte Morrone requires Gentile's presence at a site near Sulmona, in the Peligna valley, which again represents a distinct geographical pole within the Abruzzese interior and confirms the artist's capacity for movement across the mountain terrain. The additional attributions proposed by Ferdinando Bologna for the churches of Santa Maria di Ronzano, in the Mavone valley, and San Clemente al Vomano, in the lower Vomano valley, further extend the hypothetical itinerary of Gentile's activity to encompass a substantial arc of Abruzzese territory stretching from the Pescara basin in the west to the Adriatic foothills in the east.
-
-## Date and Cause of Death
-
-The date and cause of death of Gentile da Rocca are entirely unknown to scholarship. No document, no obituary notice, no testamentary instrument, and no funerary inscription has been identified that might shed light on the circumstances or the date of his passing. Given the chronological range of documented activity — from the 1271 witness document through the signed panel of 1283 and the probable activity at San Onofrio at a date somewhat before 1294 — it is plausible that the artist remained active until at least the final decade of the thirteenth century, and the absence of any further documentation after that period may suggest his death at some point around or after 1294, though this must remain entirely conjectural.
-
-## Principal Works
-
-### The Virgin Mary Enthroned, Nursing the Child
+## The panel of 1283
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-08.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-08-zoom.jpg" alt="The Virgin Mary Enthroned, Nursing the Child">
-  <figcaption>The Virgin Mary Enthroned, Nursing the Child, 1283, tempera on panel, 169 x 145 x 3 cm, Museo nazionale d'Abruzzo, L'Aquila. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gentile_da_rocca,_madonna_del_latte,_1283,_da_s.m._ad_cryptas_a_fossa_(AQ).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-08.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-08-zoom.jpg" alt="The crowned Virgin on a throne nurses the Child, between two open wooden doors">
+  <figcaption>Gentile da Rocca, Virgin and Child Enthroned, signed and dated 1283, tempera on canvas laid on panel, 169 × 139 × 3 cm, Museo Nazionale d'Abruzzo, L'Aquila, inv. OPA 1218. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gentile_da_rocca,_madonna_del_latte,_1283,_da_s.m._ad_cryptas_a_fossa_(AQ).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The work by Gentile da Rocca housed at the National Museum of Abruzzo (MuNDA) in L'Aquila is a wooden tabernacle with two doors—a triptych painted in tempera on wood—originating from the Church of Santa Maria ad Cryptas in Fossa, a hamlet of L'Aquila. It is one of the most valuable examples of medieval Abruzzo painting: it is the artist’s only signed and dated panel, featuring an inscription in red Gothic letters on a gold background that bears the date 1283 and the name Gentile da Rocca, establishing it as a true cornerstone of medieval artistic production.
+The Virgin sits on a wide throne and nurses the Child. She wears a red crown with a scroll ornament, a blue dress strewn with small flowers, a red belt and a red mantle. A broad collar crosses her breast. Its ornament is made of quatrefoils set in squares. The Child looks up at her, blesses with his right hand and holds a small open book. Large losses in the throne are filled with a plain brown tone.
 
-The tabernacle consists of a central panel depicting the Virgin and Child and two side panels, which are unfortunately significantly deteriorated. The background of the main panel is bordered along its perimeter by a blue and red band featuring leaf-like scrolls, while the central area features circular motifs on a background that is currently dark green. This geometric and plant-based decoration clearly evokes the Byzantine ornamental tradition, filtered through the workshops of southern and central Italy in the 13th century.
-
-The Virgin is depicted from the front, seated on a throne without a backrest or cushions, the sides of which are decorated with light-colored geometric and floral elements on a red background. At her feet lies a raised footstool of dark green, along the edge of which runs the dedicatory inscription in Gothic letters. Mary wears a dark blue tunic decorated with small geometric motifs, fastened at the waist by a belt, and a red mantle that, descending from her crowned head, partially envelops her shoulders and torso. The crown explicitly signifies her heavenly kingship, emphasizing the title of Regina Caeli in medieval iconographic tradition.
-The scene depicts the iconography of the *Virgo Lactans*—the Nursing Madonna—one of the most human and affectionate themes of medieval devotion.
-
-The Child is seated on the left leg of the Virgin and is dressed in a long dotted tunic. With his right hand, he performs the Latin gesture of blessing—three raised fingers, typical of Byzantine-medieval Christological iconography—while with his left hand he holds a tablet bearing an inscription, likely a reference to his nature as Verbum Dei, the Word of God made flesh.
-
-The two doors of the tabernacle depicted Christological stories, now almost illegible due to the poor state of preservation. On the left panel, the figure of a saint and two other unidentifiable figures remain partially visible. These doors served to protect and “close” the sacred image, giving the object a private or semi-private devotional character, typical of 13th-century altar tabernacles.
-
-The scholar [Lucia Arbace](/scholars.html#arbace-lucia) has observed that Gentile da Rocca reveals in his technique the qualities of a skilled draughtsman of Byzantine origin, without, however, achieving those enameled effects with a miniaturist flavor that characterize other medieval icons in the same museum, such as the Madonna di Ambro, the Madonna di Montereale, and the Madonna di Sivignano. This suggests that the artist, though trained in the Eastern iconographic tradition that reached Abruzzo via the Adriatic routes, possessed a technical mastery still in development compared to the great masters of contemporary miniature painting. His signature on the triptych of Santa Maria ad Cryptas, however, identifies him as one of the very few 13th-century painters from central Italy whose name, date, and work we know with certainty.
-
-### Fresco Cycle of Santa Maria ad Cryptas, Fossa
-
-#### The Last Supper
+The panel measures 169 × 139 × 3 cm in the entry of the museum, and 169 × 145 cm in the catalogue of the Fondazione Zeri. The museum describes it as tempera on panel. Ranucci is more exact: a canvas is glued to the wood, and there is silver leaf under the cloth of the throne.
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-02.jpg" alt="The Last Supper">
-  <figcaption>The Last Supper, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa. Image: <a href="https://commons.wikimedia.org/wiki/File:Derni%C3%A8re_C%C3%A8ne_-Gentile_da_Rocca.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-51.jpg" alt="Red Gothic letters on a yellow band">
+  <figcaption>Signature on the footstool, detail of the Virgin and Child Enthroned, 1283. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gentile_da_rocca,_madonna_del_latte,_1283,_da_s.m._ad_cryptas_a_fossa_(AQ).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Gentile da Rocca’s fresco of the Last Supper in the church of Santa Maria ad Cryptas in Fossa (L’Aquila) is one of the most intense and theologically profound works in the entire pictorial cycle, which dates from between 1264 and 1283. The entire cycle includes Old Testament scenes, the Marian cycle, stories of saints, the cycle of the Months, and eschatological subjects, creating a veritable medieval pictorial encyclopedia spread across the walls of the building’s single nave.
-
-The *Last Supper* stands out for the extraordinary attention to detail in the depiction of the objects arranged on the table. Gentile da Rocca depicts three types of bread: round, ring-shaped, and elongated, a sign of almost documentary-like precision regarding medieval food culture. Also appearing on the table are two jugs, several knives, and three plates bearing fish—a highly symbolic food in the Christian context, evoking both the multiplication of the loaves and fishes and the Greek acronym ΙΧΘΥΣ (Jesus Christ, Son of God, Savior).
-The apostles sit closely together around the table, framed from the front according to the Byzantine-medieval iconographic tradition still alive in 13th-century central and southern Italy. Each of them is depicted with a halo, a sign of their recognized holiness. The number of diners follows the Gospel tradition of the twelve disciples plus Christ.
-
-The most dramatically characterized figure is undoubtedly Judas. The painter isolates him from the group through a deliberate iconographic choice: Judas is smaller than the other disciples, wears no halo, and—in a compositionally disruptive element—does not sit with his companions but stands on the other side of the table. He is about to receive the bread from Jesus, but accepts it with his hands veiled by his cloak, an ambivalent gesture that in medieval ceremonial signified both reverence and dissimulation. This “separate” position of Judas—an iconographic topos that finds parallels in other Italian cycles of the thirteenth century—visualizes his exclusion from the community of the saved even at the very moment when he is still physically participating in the banquet.
-
-This Last Supper has been described as “a particularly sad representation”, because the beginning of the Passion drama is already perceptible in the composition itself: Judas’s separate presence, without a halo and with veiled hands, foreshadows the imminent betrayal. The work fits into the overall pedagogical logic of Fossa’s cycle, in which the counter-façade was reserved for themes of the Judgment and Hell, to remind the faithful—as they were leaving the church—of the consequences of sin. The Last Supper, situated within the narrative of the Passion, thus becomes a hinge between Christ’s public life and the path toward redemption, a spiritual message that Gentile da Rocca conveys with sober yet intense expressive power.
-
-#### Christ Pantocrator
+The inscription runs along the front of the footstool, in red Gothic letters. It reads A D M CC OCTOGESIM(O) III GENTIL(E) D(E) ROCCA ME PI(NXIT): "In the year of the Lord 1283 Gentile de Rocca painted me". The letters in brackets are abbreviated on the panel. Some have read "MEDI" at the end, for Rocca di Mezzo. Santangelo rejects this reading, and the photograph also shows ME PI.
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-09.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-09-zoom.jpg" alt="Christ Pantocrator">
-  <figcaption>Christ Pantocrator, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_37.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-52.jpg" alt="The Child looks up, blesses and holds an open book with red letters">
+  <figcaption>The Child with the book, detail of the Virgin and Child Enthroned, 1283. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gentile_da_rocca,_madonna_del_latte,_1283,_da_s.m._ad_cryptas_a_fossa_(AQ).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-At the very center of the composition stands Christ Pantocrator (“Almighty”), seated on a throne facing the viewer, in accordance with the strictest Byzantine iconographic tradition. The Lord wears a green tunic covered by a crimson-purple cloak; in medieval iconography, these colors symbolize human and divine nature, respectively. The golden cruciform nimbus (a cross inscribed within a circle) distinguishes him from all other figures—it is the exclusive sign of Christ’s divinity in medieval painting. His right hand is raised in a gesture of blessing according to the Greek rite, with the index and middle fingers extended and the other fingers curved to form the initials IC XC (Iesus Christus); his left hand is raised with the palm open.
+The book of the Child has an inscription too. It reads EGO SVM LVX MV(N)DI Q(V)I SEQ(V)IT(VR), "I am the light of the world; he who follows", from the Gospel of John (8:12).
 
-On either side of Christ are four figures with golden halos, two on each side, in a posture of reverence and adoration. According to sources, to the left of Christ are Saint John the Baptist and Saint Paul, while to the right are Saint Peter and Saint John the Evangelist. Their robes are rendered with linear drapery reminiscent of the classical tradition, but the solemn frontal orientation of the faces, the rigid symmetry, and the two-dimensionality of the figures betray the strong Byzantine-Cassinese influence of Gentile da Rocca’s workshop—a school that, according to Matthiae, was led by artisans associated with the Abbey of Montecassino.
-The gestures of the hands open toward Christ express both presentation and supplication, placing these saints in the role of intercessors before the divine Judge.
-
-The two additional faces—visible but lacking fully discernible bodies—are figures that partially protrude from behind the complete figures, with their heads emerging beyond the shoulders or profiles of their companions. This compositional technique, sometimes called “stirrup figures” or more technically overlapping, is a typically medieval device of Byzantine origin: the painter suggests the presence of a larger group—the heavenly court, angels, or additional saints—without having to paint each figure in full. This is not a technical limitation, but a deliberate iconographic choice: the number of those present exceeds that of the fully depicted figures, alluding to the innumerable multitude of celestial beings.
-
-The curved band at the top of the scene contains two tondos/medallions: the one on the left, with a dark disk, represents the Moon (or a nocturnal celestial body); the one on the right, a face within a circle, is likely Sol (the Sun). The presence of the Sun and Moon in the Pantocrator scene is an ancient iconographic motif, already present in early Christian and Byzantine crucifixions: the two celestial bodies symbolize Christ’s cosmic dominion over all creation—day and night, time and eternity.
-
-The Pantocrator is placed in the large lunette that separates the nave from the apse area, a position hierarchically equivalent to the apse in the great Byzantine and Norman basilicas. The style displays that synthesis of Byzantine rigor and local Abruzzese sensibility typical of Gentile da Rocca: the color fields are flat and delimited by bold outlines, but a certain softness in the treatment of the drapery already foreshadows the pre-Gothic openings that characterize the narrative scenes of the same cycle. The polychromy—ochre, minium red, sage green, white—is still perfectly legible and attests to the quality of the craftsmen involved in the project and the durability of the pigments applied dry onto the plaster.
-
-This system was widely used in 13th-century Abruzzo cycles and in Italian painting of the Cassino tradition. Six faces but only four full figures create a precise visual hierarchy: the central figures, closest to the viewer, bear the theological weight of the scene (the saints identifiable by their attributes and positions), while the partial faces in the background evoke the choral dimension of paradise, a space inhabited by a presence that transcends the boundaries of the pictorial frame itself.
-
-#### The Creation of Adam
+### The doors
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-10.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-10-zoom.jpg" alt="Creation of Adam">
-  <figcaption>The Creation of Adam, 1264–1283, fresco, church of Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_39.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-53.jpg" alt="Narrow strip of dark wood with remains of small riders, a woman in a dark mantle and a figure with a halo">
+  <figcaption>Remains of scenes on the left door, detail of the Virgin and Child Enthroned, 1283. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gentile_da_rocca,_madonna_del_latte,_1283,_da_s.m._ad_cryptas_a_fossa_(AQ).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-In the scene of the Creation of Adam, Gentile da Rocca depicts the Creator in the act of shaping or animating the male figure, following the biblical iconographic tradition of the plasma dei, the potter God who shapes man from clay. Here, God retains the same youthful, beardless appearance already seen in the previous cosmogonic scenes—a figurative consistency that the scholar Matthiae interpreted as an expression of the “author’s creative and original spirit.” The depiction of Eve follows immediately, with the female figure extracted from the side of the sleeping Adam, according to the account in the Book of Genesis (Gen 2:21–22), a compositional scheme common to both Western and Eastern medieval painting traditions.
+Two doors can be closed over the panel. The right one is bare wood. The left one keeps parts of three scenes from the childhood of Christ. According to the museum, they are the Journey and the Adoration of the Magi above, and the Presentation in the Temple below. A group of small riders is still visible at the top. Restoration between 1976 and 1981, by the Istituto Centrale del Restauro in Rome, brought the painting of the lower half of this door to light.
 
-### Crucifixion and Saints at the Oratory of San Onofrio, Monte Morrone
+### Its place in the church
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-07.jpg" alt="Crucifixion">
-  <figcaption>Crucifixion, second half of the 13th century, fresco, oratory of San Onofrio, Monte Morrone. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Eremo_di_Sant%27Onofrio_al_Morrone3.JPG">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-48.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-48-zoom.jpg" alt="Painted stone canopy with a marble frame, which holds a dark picture of the Virgin and Child">
+  <figcaption>Canopy and marble frame where the panel stood, with a copy in its place, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_59.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The small oratory of the Celestine hermitage of San Onofrio sul Monte Morrone, near Sulmona in the province of L'Aquila, preserves a fresco program that scholars, beginning with Carli, have associated with the activity of Gentile da Rocca on the basis of both stylistic analysis and the documentary testimony of the *Vita et miracula s. Petri Coelestini*. The principal surviving frescoes include a *Crucifixion* and busts of Saints Benedict, Mauro, and Anthony Abbot, subjects that reflect the dual Benedictine and Celestine spirituality of the community that inhabited and patronized the site.
+Before it went to the museum, the panel stood in a marble frame of the late fifteenth century, on the left side of the church. Mauro della Valle places it under the canopy to the left of the choir arch. Vincenzo Bindi seems to have seen it there in 1889. He described a nursing Virgin in a frame on the left, but gave no painter's name. Photographs of about 1930 show the panel under heavy repainting. An old frame hid the signature.
 
-The stylistic closeness between these frescoes and those of the Fossa nave cycle was noted by Carli as the decisive formal argument for their attribution to the same hand or workshop, with particular emphasis on the shared chromatic vocabulary — the same clear, cool, slightly verdant tonality — and the comparable handling of facial types and drapery conventions. The commission for these works would have been issued by the Celestine congregation under the oversight of Pietro del Morrone himself, who is documented as having supervised building and decorative campaigns at the Monte Morrone site during the decades preceding his elevation to the papacy as Celestine V in 1294.
+Pietro Piccirilli dated it to the thirteenth century in 1919 and compared it with a Madonna on panel at San Pio, near Fontecchio. [Edward Garrison](/scholars.html#garrison-edward) and Matthiae thought that the repainting made a fair judgement of the style impossible. This changed with the restoration. Since then, Ranucci writes, most critics have followed Carli.
 
-The codex *Vita et miracula s. Petri Coelestini* explicitly names a "Magister Gentilis pictor" as a witness to miraculous events that occurred while he was at work within the oratory, providing a uniquely personal and narrative glimpse into the conditions under which Gentile executed this commission and situating his artistic activity within the sphere of Celestine religious experience. The frescoes remain at the oratory of San Onofrio on Monte Morrone, a site of continuing historical and devotional significance.
-
-### Madonna and Child known as Madonna di Ambro
+## Santa Maria ad Cryptas at Fossa
 
 <figure>
-  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-11.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-11-zoom.jpg" alt="Madonna and Child known as Madonna di Ambro">
-  <figcaption>Madonna and Child known as Madonna di Ambro, first half of the 13th century, tempera and gold canvas mounted on panel, 179 × 66 × 4.5 cm, Museo nazionale d'Abruzzo, L'Aquila. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_di_ambito_benedettino,_madonna_de_ambro,_1200-50_ca,_da_s.m._a_grajano,_fontecchio_(AQ)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-12.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-12-zoom.jpg" alt="Pointed stone portal with a wooden door, in a wall of small pale blocks">
+  <figcaption>Portal of Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_02.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Madonna di Ambro (or Madonna de Ambro) is one of the most significant medieval icons in Abruzzo. It is housed at the National Museum of Abruzzo (MuNDA) in L'Aquila, dates to the first half of the 13th century, and is traditionally associated with the Umbrian-Abruzzese artistic tradition of the same period as Gentile da Rocca.
+The church stands below the monastery of Santo Spirito d'Ocre. Maurizio Ficari dates it to the middle of the thirteenth century and calls it a building made by and for the Cistercians of that monastery. The nave is a single hall. Two pairs of supports carry the beginnings of arches that were never finished. The choir is rectangular and has a ribbed vault. A barrel vault was planned over the nave. Della Valle thinks that it was probably never completed, and the roof is now of timber.
 
-The name derives from the incomplete inscription visible on the lower edge of the panel, the painting clearly reads “M · DI · AM · O”, which has generated two interpretive hypotheses. Scholar [Marta Vittorini](/scholars.html#vittorini-marta) has proposed reading it as *Madonna del Lampo*, placing the work within the legendary category of meteoric Madonnas, protectors against adverse weather events.
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-13.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-13-zoom.jpg" alt="Interior of the church, with painted walls and the pointed arch of the choir at the end">
+  <figcaption>Interior of Santa Maria ad Cryptas, Fossa, towards the choir. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_98.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-[Gilberto Paolini](/scholars.html#paolini-gilberto), on the other hand, suggested a derivation from “Amroha”. The work comes from the Monastery of Santa Maria a Graiano in Fontecchio, in the province of L’Aquila, and has been housed at MuNDA since 1951.
+Paintings cover almost all the walls. Those of the choir arch, the right wall, the inner façade and the choir belong to the thirteenth century. The stories of the Virgin on the left wall are later. Natsuko Kuwabara counts eleven scenes and dates them to the fourteenth century, perhaps after the earthquakes of 1315 and 1349. They replaced an earlier decoration. Their painter is not known, and they have nothing to do with Gentile. The small wooden tabernacle that gave its name to the [Maestro di Fossa](/Content/Artists/XIV-c/Maestro-di-Fossa.html) came from this church as well.
 
-The panel is a large vertical rectangle, with the Madonna’s circular golden halo extending partially beyond the upper edge of the support. The Virgin is depicted as Madonna Regina: she wears a crown on her head and her hair is gathered in a net of twisted cord with tasseled ends (pendilia) that fall over her shoulders—a detail of distinctly Byzantine imperial origin. Her face is characterized by a strict frontal pose and a fixed gaze, which lends the entire image a solemn, hierarchical majesty. The Madonna sits on a throne without a backrest, the contours of which are almost entirely illegible due to wear. Her garments consist of a blue tunic and a bright red maphorion, with folds following linear patterns in the Byzantine tradition.
+### The date
 
-The Infant Christ is held in the Virgin’s left arm, with the hierarchical proportions typical of medieval iconography; small angelic figures appear at the upper sides of the composition, an addition that enriches the image’s theophanic significance. The background is gold, an element that eliminates spatial depth to project the scene into an absolute and sacred dimension.
+Della Valle and [Maria Andaloro](/scholars.html#andaloro-maria) place the thirteenth-century paintings between 1263 and 1283. These are outer limits, not the length of the work. The first is the date of the paintings in the [Oratory of San Pellegrino in Bominaco](/Content/Churches/Oratory-of-San-Pellegrino-in-Bominaco.html), the second that of the panel. Carli and Matthiae preferred the years just before 1283. Otto Lehmann-Brockhaus proposed about 1281, and [Valentino Pace](/scholars.html#pace-valentino) the 1280s.
 
-The work belongs to the great tradition of the Virgo Lactans (or *Galaktotrophousa*, in Greek), that is, the Madonna nursing the Child. The Abruzzo variant of this iconographic type is distinguished by the addition of the royal attribute of the crown, which transforms the model into the Madonna Regina Lactans—a fusion of the maternal tenderness of the nursing gesture and the sovereign majesty derived from the Constantinopolitan imperial tradition.
+### The donors
 
-This typology is extraordinarily well represented in 12th- and 13th-century Abruzzo art, as demonstrated by the concentration of similar works (Madonna of Montereale, Madonna of Sivignano) preserved within the same museum itinerary at MuNDA.
+A family kneels on the back wall of the choir. Santangelo identified the knight in 2002 as Morel de Saours<a href="/endnotes.html#fn-morel-de-saour" class="footnote"><sup>2</sup></a>, a Frenchman who held the fief of Ocre from 1269. Bologna, [Pierluigi Leone de Castris](/scholars.html#leone-de-castris-pierluigi) and Donatella Piccirilli accepted the name. Giovanni di Bissone took Morel's place in January 1283. For Santangelo the family must therefore have been painted before that date, and the panel closed the work. No source read for this page says that Morel ordered the panel from Gentile.
 
-Stylistically, Ferdinando Bologna has linked the work to the frescoes of the Anagni Cathedral and to the works of the unknown *Master of Camerino*. The most compelling comparison, however, is with [Alberto Sotio](/Content/Artists/XII-c/Alberto-Sozio.html), a painter from Spoleto: similarities can be found in the defined features of the face and in the decorations, and his Crucifix of Spoleto (1187) constitutes the terminus post quem for dating the panel. Guglielmo Matthiae had already noted in the Madonna di Ambro a “curious vein of popular naturalism” that distinguishes it from a purely Greco-Oriental style.
+### Who painted it
 
-## Conclusion
+A second scholar with the name Piccirilli wrote a guide to Sulmona in 1932. The guide had already given the paintings of Fossa and of the hermitage to a Master Gentile, without mentioning the panel. Carli compared the wall paintings with the panel and gave much or all of the cycle to the same painter. He pointed to the light colours, greenish and blue. Della Valle adds a warning. Carli saw the walls in poor condition, the panel completely repainted, and the paintings of the hermitage only in photographs.
 
-Gentile da Rocca occupies a position of exceptional importance in the history of medieval Abruzzese art because he is one of the very few painters of the region's Duecento whose name emerges from both documentary and material evidence. The convergence of the 1271 witness record, the signed inscription of 1283, and the testimony connecting a *Magister Gentilis pictor* with the Celestine environment gives his career an unusual degree of historical visibility for a provincial master of the thirteenth century. For that reason alone, his figure serves as a crucial anchor for reconstructing the development of painting in inland Abruzzo at a moment when most artistic personalities remain anonymous.
+Matthiae did not follow him. He dated the wall paintings shortly before 1283, but found the common features too general. Bologna, after the restoration, gave Gentile a significant part of the Genesis and of the New Testament scenes, above all the Last Supper. Andaloro calls him one of the masters at work in the church. Della Valle sees several artists and one programme. For him the Virgin of the panel is close to the crowned Virgin of the choir arch, and the Child to that of the nursing Virgin there. Santangelo counts at least three painters.
 
-Yet Gentile's significance does not rest only on the rarity of his documentation. His works reveal an artist capable of translating the formal authority of Byzantine painting into a language adapted to the devotional, liturgical, and pedagogical needs of local ecclesiastical communities. In his panels and frescoes, frontality, hieratic order, and precious surface effects coexist with a more direct narrative intelligibility, allowing complex theological themes to be rendered with clarity for viewers in rural churches and monastic settings. This capacity to mediate between inherited convention and local need is one of the defining strengths of his artistic personality.
+### The choir arch
 
-The church of Santa Maria ad Cryptas remains the central monument for understanding this achievement. There, Gentile appears not simply as the maker of a single signed panel, but as the likely leading force behind a wider decorative enterprise that integrated Marian imagery, Christological narrative, eschatological warning, and biblical history into a unified visual program. Such an undertaking presupposes not only technical skill, but also organizational authority, workshop coordination, and the confidence of patrons willing to entrust a major sacred interior to his direction. In this sense, Gentile must be understood as a master operating on an ambitious monumental scale rather than as a marginal local craftsman.
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-14.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-14-zoom.jpg" alt="Wall above a pointed arch, with the Magi on the left, the Creation on the right and the nursing Virgin below it">
+  <figcaption>Wall of the choir arch, between 1263 and 1283, fresco, nave, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_18.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-His association with the Celestine world further enlarges the historical meaning of his career. The probable activity at San Onofrio sul Monte Morrone places him within one of the most spiritually charged religious circles of late thirteenth-century Abruzzo, linked to Pietro del Morrone before his elevation as Pope Celestine V. This connection suggests that Gentile's art was valued not only for its decorative function, but also for its capacity to give visual form to an ascetic and penitential religious culture deeply concerned with salvation, intercession, and the redemptive power of sacred images.
+The wall around the arch has scenes from two cycles. The childhood of Christ ends on the left, and Genesis begins on the right. Below them are two images of the Virgin. The one on the left is a crowned Virgin with the letters MR QV. Only her face and shoulders are left, and the later canopy hides most of them. The image is not reproduced here; no free photograph shows it clearly.
 
-From a stylistic point of view, Gentile da Rocca stands at an important threshold. He remains firmly rooted in the Italo-Byzantine world, as seen in his elongated figures, rigid symmetries, emphatic outlines, and luminous metallic grounds, yet his work also admits moments of tenderness, tension, and narrative immediacy that move beyond pure formula. The *Virgo Lactans* of Fossa, in particular, demonstrates how a fundamentally traditional type could be invested with a more intimate emotional force, while scenes such as the *Last Supper* or the infernal imagery of the Last Judgment show a striking ability to organize moral drama through gesture, placement, and visual contrast.
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-15.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-15-zoom.jpg" alt="Three kings with gifts approach the Virgin and Child on a throne; Joseph stands on the right">
+  <figcaption>Adoration of the Magi, between 1263 and 1283, fresco, choir arch, left side, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_90.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-His importance is equally geographical. The documentary traces and attributed works associated with him outline a network extending across the diocesan and monastic landscapes of Abruzzo, from the Chieti area to Fossa, Fontecchio, Monte Morrone, and possibly the Vomano valley. This distribution reflects the mobility of medieval painters, but it also reveals the cultural cohesion of inland Abruzzo, where artistic models circulated through churches, hermitages, monasteries, and patronage ties rather than through large urban courts alone. Gentile thus becomes a privileged witness to the ways regional art was made, transmitted, and adapted across mountain communities.
+The three kings kneel and bow in a row, and the first offers his gift to the Child. Joseph stands behind the throne. Della Valle thinks that the outermost king is a restoration.
 
-At the same time, the many uncertainties that still surround his biography are not a weakness of the subject so much as a reminder of the fragmentary nature of medieval evidence. We do not know his exact dates, his family lineage, the full composition of his workshop, or the precise extent of every work attributable to him. Even so, the surviving corpus allows scholars to perceive a coherent artistic identity, one marked by chromatic distinction, doctrinal clarity, and a persistent dialogue between local tradition and broader central Italian currents. The gaps in the record therefore sharpen, rather than diminish, the value of the works that remain.
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-16.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-16-zoom.jpg" alt="God on a throne between waters and plants, under the sun and the moon; below, the Virgin nurses the Child">
+  <figcaption>Creation of Heaven and Earth and, below, the Nursing Virgin, between 1263 and 1283, fresco, choir arch, right side, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_36.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-In the end, Gentile da Rocca should be regarded as one of the foundational figures for any serious account of thirteenth-century painting in Abruzzo. Through the signed Fossa panel, the frescoes of Santa Maria ad Cryptas, the probable Celestine commissions, and the web of comparisons generated by later scholarship, he emerges as a master who gave lasting visual form to the religious imagination of his region. His oeuvre stands at the intersection of Byzantine inheritance, regional devotion, and the first stirrings of a more affective pictorial language, making him not merely a local curiosity, but a central protagonist in the artistic history of medieval central Italy.
+God sits between the waters and the plants, with his arms raised towards the sun and the moon. The creation of heaven and earth is joined here with the parting of land and water. Below, the Virgin nurses the Child. She wears a dark mantle over her head.
+
+### The right wall: Genesis
+
+God has the features of a young Christ without a beard. In four scenes he sits on a throne without a back. Della Valle notes that this is unusual in central Italy, where he sits on a globe or stands. He finds the nearest parallel for the creation of Adam in the mosaics of San Marco in Venice.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-09.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-09-zoom.jpg" alt="God on a throne lifts both hands, under two discs for the sun and the moon and between two groups of three angels">
+  <figcaption>God Separates Day from Night, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_37.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+God lifts both hands. The dark disc on the left and the disc with a head in profile on the right stand for the sun and the moon. Three angels stand on each side of the throne.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-17.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-17-zoom.jpg" alt="God on a throne speaks towards a field of birds and a field of animals">
+  <figcaption>Creation of the Birds and the Animals, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_38.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+God speaks towards two fields. Birds fill the upper one. Horned animals, horses, a boar and beasts of prey fill the lower one.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-10.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-10-zoom.jpg" alt="On the left God speaks to Adam; on the right Eve rises from the side of the sleeping Adam">
+  <figcaption>Creation of Adam and Creation of Eve, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_39.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two scenes share this part of the wall. On the left God, on his throne, speaks to Adam, who already stands before him. On the right Eve rises from the side of the sleeping Adam.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-18.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-18-zoom.jpg" alt="God holds a long written scroll before Adam and Eve, who sit among trees">
+  <figcaption>Prohibition to Eat from the Tree, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_40.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+God stands and shows a long scroll. Its text follows Genesis 2:16–17: the first people may eat from every tree of Paradise, but not from the tree in the middle. Adam and Eve listen from a patterned bench.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-19.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-19-zoom.jpg" alt="Adam and Eve on either side of a tree with a snake around the trunk">
+  <figcaption>The Fall, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_41.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The serpent climbs the tree between Adam and Eve. Eve holds out her hand to it.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-20.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-20-zoom.jpg" alt="God pushes the damaged figures of Adam and Eve towards the right">
+  <figcaption>Expulsion from Paradise, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_42.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Expulsion is badly damaged. God, on the left, pushes Adam forward with both hands.
+
+### The right wall: prophets, riders, months and patriarchs
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-21.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-21-zoom.jpg" alt="Six men with haloes and open scrolls stand under painted arches">
+  <figcaption>Six prophets, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_43.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Six men with haloes stand under arches and hold open scrolls. Della Valle calls them saints. Émile Bertaux and Kuwabara call them prophets, and the scrolls prove them right. The first has the words of Isaiah (1:16), "Lavamini, mundi estote", and part of his name. The second has a verse of Haggai (2:7), with a name above that ends in GEVS. The third has "Vere languores nostros ipse tulit", again from Isaiah (53:4). The fourth has a verse of Zechariah (9:9), and the sixth one of Habakkuk (3:2). The fifth has "Cum venerit sanctus sanctorum", a sentence that the Middle Ages gave to Daniel. These readings are ours, from the photographs.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-22.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-22-zoom.jpg" alt="A young rider with a halo and a shield with a cross on a white horse, above a long dragon">
+  <figcaption>Saint George, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_44.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+George is certain. He wears a white tunic and rides a white horse. He has a cross on his shield and strikes the dragon with his lance.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-23.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-23-zoom.jpg" alt="A young rider with a halo on a white horse, turned to the left, beside a flowering tree">
+  <figcaption>Rider saint, identification debated, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_45.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The second rider is debated. Bertaux, Matthiae and Lehmann-Brockhaus called him Maurice. Others thought of Martin. Della Valle reads traces of the name of Menas, and Kuwabara gives Mercury. A dark shape on his hand looks like a bird.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-24.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-24-zoom.jpg" alt="Men at work in the fields under a row of painted arches">
+  <figcaption>Months from July to December, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_46.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Half of the year survives, from July to December. Bertaux described the work of each month: reaping, threshing with a flail, picking fruit, treading grapes, sowing, and killing the pig. The last field, on the right, is damaged. The other six months are lost.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-25.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-25-zoom.jpg" alt="Three seated men with haloes hold small figures in their mantles">
+  <figcaption>Abraham, Isaac and Jacob with the Souls of the Just, between 1263 and 1283, fresco, nave, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_47.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Abraham, Isaac and Jacob sit in Paradise among trees. They hold the souls of the just in the folds of their mantles. The scene belongs to the Last Judgment on the wall beside it.
+
+### The inner façade: the Last Judgment
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-26.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-26-zoom.jpg" alt="Tall inner wall covered with rows of figures, with a window above and a door below">
+  <figcaption>Last Judgment, between 1263 and 1283, with later repainting, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_07.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Judgment is painted in five bands around the window and the door.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-27.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-27-zoom.jpg" alt="Damaged figure of Christ with open hands in a round frame, under the timbers of the roof">
+  <figcaption>Christ as Judge, detail of the Last Judgment, between 1263 and 1283, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_56.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ sits in a round frame and shows his open hands. The figures beside him are damaged. Della Valle describes a Deesis, the prayer of the Virgin and John the Baptist, with angels.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-28.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-28-zoom.jpg" alt="Six apostles with books stand in a row above a crowd of the chosen">
+  <figcaption>Apostles, left side, detail of the Last Judgment, between 1263 and 1283, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_54.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-29.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-29-zoom.jpg" alt="Four apostles and two more saints with books stand in a row">
+  <figcaption>Apostles and saints, right side, detail of the Last Judgment, between 1263 and 1283, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_55.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The apostles stand in the second band, on both sides of the window.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-30.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-30-zoom.jpg" alt="Two angels with inscribed scrolls beside a standing figure, above open tombs">
+  <figcaption>Angels with Scrolls and the Resurrection of the Dead, detail of the Last Judgment, between 1263 and 1283, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_53.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two angels hold scrolls with the words of the Gospel of Matthew (25:34 and 41): VENITE BENEDICTI PATRIS MEI POSSIDETE REGNV(M) and ITE MALED(IC)TI I(N) IGNE(M) ETERNV(M). A figure in a long robe stands between them. Below, the dead rise from their tombs.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-31.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-31-zoom.jpg" alt="A group of men in long robes, their hands raised or on the breast">
+  <figcaption>The Chosen, detail of the Last Judgment, between 1263 and 1283, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_51.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-32.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-32-zoom.jpg" alt="A group of men in dark and red robes turn away from the angel">
+  <figcaption>The Rejected, detail of the Last Judgment, between 1263 and 1283, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_52.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The chosen stand on the left and the rejected on the right.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-33.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-33-zoom.jpg" alt="Damaged winged figure behind a patterned altar, with the two pans of a scale">
+  <figcaption>The Archangel Michael Weighing the Souls, detail of the Last Judgment, between 1263 and 1283, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_49.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The archangel Michael weighs the souls, to the left of the door.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-34.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-34-zoom.jpg" alt="Naked figures tormented by devils on a dark ground">
+  <figcaption>Hell, detail of the Last Judgment, repainted in the fourteenth century according to Bertaux, fresco, inner façade, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_50.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Hell is on the other side. Bertaux writes that Hell and the damned were painted again in the fourteenth century. This part is therefore no evidence for the style of Gentile.
+
+### The choir
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-35.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-35-zoom.jpg" alt="End wall of the choir with saints above, scenes of the Passion below and a stone altar in front">
+  <figcaption>Back wall of the choir, between 1263 and 1283, fresco, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_20.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-36.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-36-zoom.jpg" alt="Christ on a throne blesses and holds an open book">
+  <figcaption>Christ Pantocrator, between 1263 and 1283, fresco, choir, back wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_65.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ sits above the window of the back wall and holds an open book. Its first words seem to be EGO SV(M) LV(X) MVN(DI), the same verse as in the book of the Child on the panel. John the Baptist and Paul stand on the left, Peter and John the Evangelist on the right.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-37.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-37-zoom.jpg" alt="John the Baptist in a hairy garment and Paul with a sword">
+  <figcaption>John the Baptist and Paul, between 1263 and 1283, fresco, choir, back wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_63.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-38.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-38-zoom.jpg" alt="Peter with white hair and the young John the Evangelist with a scroll">
+  <figcaption>Peter and John the Evangelist, between 1263 and 1283, fresco, choir, back wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_64.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-39.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-39-zoom.jpg" alt="Two men with haloes and books, one young and one with white hair">
+  <figcaption>Two apostles, between 1263 and 1283, fresco, choir, left wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_66.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-40.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-40-zoom.jpg" alt="Bartholomew with a knife and a book, and a young man with a book">
+  <figcaption>Bartholomew and another apostle, between 1263 and 1283, fresco, choir, left wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_67.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Della Valle counts five apostles or saints on each side wall and calls those on the right lost. The photographs show that all five are still there. One has his name, S(ANCTVS) IACOBVS. On the left wall Bartholomew can be recognised by his name and his knife.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-41.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-41-zoom.jpg" alt="Two men with haloes above a border of palmettes, and three heads with haloes in a damaged scene below">
+  <figcaption>James and another apostle; below, fragment of a scene, between 1263 and 1283, fresco, choir, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_76.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-54.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-54-zoom.jpg" alt="Three men with haloes beside a window; below on the right, a reclining figure with a halo">
+  <figcaption>Three apostles; below, fragment of a scene, between 1263 and 1283, fresco, choir, right wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_77.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Parts of two more scenes are left below them. One has three figures with haloes, the other a figure lying down. Their subject is not certain.
+
+### The choir: the Passion
+
+The story begins on the left wall with the Last Supper and goes on along the back wall. The right wall is almost completely lost.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-42.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-42-zoom.jpg" alt="Christ and the apostles behind a long table, with Judas alone in front of it">
+  <figcaption>The Last Supper, between 1263 and 1283, fresco, choir, left wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_70.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ sits at the left end of the table, and John leans on his breast. The other apostles sit beside them. Judas stands alone in front of the table, with his hands under his cloak. He and John have no halo. On the cloth are four bowls of fish, knives, two jugs and a chalice.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-43.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-43-zoom.jpg" alt="Judas embraces Christ in a crowd of soldiers; Peter cuts the ear of a kneeling man">
+  <figcaption>The Kiss of Judas, between 1263 and 1283, fresco, choir, left wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_73.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Judas embraces Christ among the soldiers. Peter cuts off the ear of Malchus.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-44.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-44-zoom.jpg" alt="Pilate on a high throne; beside him two men whip Christ at a column">
+  <figcaption>Pilate and the Flagellation, between 1263 and 1283, fresco, choir, back wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_71.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Pilate sits on the left. On the right Christ stands bound to the column between two men with whips.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-45.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-45-zoom.jpg" alt="Christ on the cross between the Virgin and John, with two small angels above">
+  <figcaption>Crucifixion, between 1263 and 1283, fresco, choir, back wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_72.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Crucifixion stands in the middle of the wall, behind the altar. Della Valle compares its place to that of an altarpiece. For Santangelo it is by a separate painter, not by Gentile.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-46.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-46-zoom.jpg" alt="The body of Christ on a tomb, with three women, John, Joseph and Nicodemus">
+  <figcaption>The Entombment, between 1263 and 1283, fresco, choir, back wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_68.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ lies on the tomb. Three women mourn him, and John holds his hand to his face. The two men on the right have their names beside them, IOSE(PH) and NICHODEMVS. Santangelo finds the quatrefoil in a square of the panel here too.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-47.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-47-zoom.jpg" alt="A knight with a shield with a white cross kneels in front of nine other figures">
+  <figcaption>The donor and his family, between 1263 and 1283, fresco, choir, back wall, Santa Maria ad Cryptas, Fossa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fossa_(AQ)_-_Chiesa_di_Santa_Maria_ad_Cryptas_74.jpg">Pietro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The knight kneels first, with a shield that has a white cross on a blue ground. His wife and children follow him, and one of them wears the habit of a monk. Della Valle counts ten persons. The inscription above them is worn, and Leosini, Bertaux, Pietro Piccirilli and Matthiae read it in different ways. All of them saw a form of the name Guglielmo, and the letters GVLIEL can still be read. On the photograph the letters above the knight look like MORELL, and those above his wife end in VXOR EI(VS), "his wife". The last names on the right are D(OMI)NA IOH(ANN)A and VGETTA. This reading is ours and agrees with the name proposed by Santangelo.
+
+## Sant'Onofrio on Monte Morrone
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-07.jpg" alt="Christ on the cross between the Virgin and John, with two flying angels above">
+  <figcaption>Crucifixion, last quarter of the thirteenth century, attributed to Gentile da Rocca by some scholars, rejected by others, fresco, 134.5 × 115.5 cm, oratory of Sant'Onofrio, Monte Morrone, Sulmona. Image: <a href="https://commons.wikimedia.org/wiki/File:Eremo_di_Sant%27Onofrio_al_Morrone3.JPG">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The hermitage of Sant'Onofrio lies on the slope of Monte Morrone, near Sulmona. Pietro del Morrone lived there before he became pope. Its small oratory has a painted Crucifixion. The catalogue of the Fondazione Zeri gives it a size of 134.5 × 115.5 cm. The Virgin and John stand beside the cross. John holds his head in his hand. Two angels fly above, each with a crown.
+
+The guide of 1932 and Carli gave this Crucifixion to Gentile. Matthiae accepted the idea with some hesitation and preferred it to the attribution of Fossa. Many followed. [Vinni Lucherini](/scholars.html#lucherini-vinni) compared the painting with the Crucifixion of Fossa in 1999 and thought of one workshop. In 2007, as Santangelo reports, she gave it to Gentile. Della Valle does not see the same hand, but finds the idea of a workshop interesting. Bologna rejected the attribution in 1986. Santangelo rejects it too. He points to the drawing of the nose and to the halo, which has no ornament in its cross. He gives the painting to an unknown artist of the last quarter of the thirteenth century, close to Giunta Pisano and [Cimabue](/Content/Artists/XIII-c/Cimabue.html).
+
+A lunette above the Crucifixion has the Virgin with the Child, who touches her cheek. Santangelo gives it to the same painter. On the opposite side are Benedict, Maurus and Anthony Abbot, at half length. He sees another hand in them, from the same years. These works are not reproduced here; no free reproduction is available.
+
+## Works given to him by some scholars
+
+### San Tommaso, Caramanico
+
+A pillar of the church of San Tommaso, near Caramanico, has three scenes: the Deposition, the Descent into Limbo and the Entombment. Pietro Piccirilli gave them to Gentile, and Santangelo agrees. He compares the faces with those of the Last Supper and the Entombment at Fossa. Matthiae rejected the attribution and dated the scenes to 1238. Lucherini and della Valle find them close to Fossa in style.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-49.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-49-zoom.jpg" alt="Christ with a staff pulls an old man by the wrist, between two crowds">
+  <figcaption>Descent into Limbo, attributed to Gentile da Rocca by Pietro Piccirilli and Santangelo, second half of the thirteenth century, fresco, San Tommaso, Caramanico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Affresco_Cristo_e_San_Tommaso,_chiesa_di_San_Tommaso_Apostolo,_Caramanico_Terme_(AQ)_-_panoramio.jpg">Fabio Poggi</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ stands on the dark figure of the defeated Devil and takes Adam by the wrist. The names of Adam and Eve are written beside them. A crowd of the just waits on both sides.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-50.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-50-zoom.jpg" alt="The body of Christ is taken from the cross; below, mourners stand behind the body">
+  <figcaption>Deposition and, below, the Entombment, attributed to Gentile da Rocca by Pietro Piccirilli and Santangelo, second half of the thirteenth century, fresco, San Tommaso, Caramanico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Affresco_Deposizione,_chiesa_di_San_Tommaso_Apostolo,Caramanico_Terme_(AQ)_-_panoramio.jpg">Fabio Poggi</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A man on a ladder takes the body of Christ from the cross, and the Virgin holds one of his arms. Below, the body lies on a cloth, and the mourners stand behind it.
+
+### Santa Maria in Blesiano, Pescosansonesco
+
+Leone de Castris attributed the Last Judgment of this church to Gentile in 2003. Santangelo accepts it. The Virgin of the panel and this painting have the same quatrefoil in a square. Pace had spoken only of an influence from Fossa. The work is not reproduced here; no free reproduction is available.
+
+### Ronzano and San Clemente al Vomano
+
+In 1983 Bologna suggested that Gentile also worked in Santa Maria di Ronzano, at Castel Castagna. Ranucci says that he had in mind the large painting of the Last Judgment. Della Valle writes instead that Ronzano has no Last Judgment, only some of its parts. The date is debated as well. Bologna read 1181, and Pace 1281. In 1986 Bologna proposed Gentile for a fragment in San Clemente al Vomano. He withdrew the idea in 2009, as Santangelo reports. The painting of Ronzano is not reproduced here; no free reproduction is available.
+
+## Related works
+
+Two other paintings stand near this group, without his name. The church of Santo Spirito d'Ocre has a ruined Crucifixion with kneeling donors. A catalogue of 1972 compared it with the Creation at Fossa. Donatella Piccirilli thinks that the donors may be the same family. The work is not reproduced here; no free reproduction is available.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-55.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-55-zoom.jpg" alt="Bust of Christ with a book on a green ground, and beside it the damaged heads of the Virgin and Child">
+  <figcaption>Blessing Christ and, on the right, remains of a Virgin and Child, circle of Gentile da Rocca according to Santangelo, early 1270s, fresco, façade, San Bartolomeo in Legio, Roccamorice. Photo: <a href="https://commons.wikimedia.org/wiki/File:Eremo_di_san_Bartolomeo_-_panoramio_(7).jpg">Fabio Poggi</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The hermitage of San Bartolomeo has a blessing Christ on its façade and the remains of a Virgin and Child beside him. Santangelo places the painting in the circle of Gentile, in the early 1270s. He suggests, as a possibility, the painter Gualtiero of the documents of 1271. The open book of Christ still shows the words EGO SVM LVX MVNDI QVI SEQVITVR, the same verse again.
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-56.jpg" alt="Face of Christ with long brown hair and a yellow halo with a patterned cross">
+  <figcaption>Blessing Christ, detail, circle of Gentile da Rocca according to Santangelo, early 1270s, fresco, façade, San Bartolomeo in Legio, Roccamorice. Photo: <a href="https://commons.wikimedia.org/wiki/File:Roccamorice_-_Eremo_di_San_Bartolomeo_in_Legio_07.jpg">Fernando Blasioli</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Santangelo compares the long double line of the nose and the shape of the eyes with those of the Virgin of 1283.
+
+## The Madonna de Ambro, a comparison
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-11.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-11-zoom.jpg" alt="Crowned Virgin in a dark dress and red mantle nurses the Child">
+  <figcaption>Attributed to Alberto Sotio, Madonna and Child, called Madonna de Ambro, after 1187, tempera and gold on canvas laid on panel, 173 × 66 × 4.5 cm, Museo Nazionale d'Abruzzo, L'Aquila, inv. OPA 52. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_di_ambito_benedettino,_madonna_de_ambro,_1200-50_ca,_da_s.m._a_grajano,_fontecchio_(AQ)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This panel is not a work of Gentile. It is shown here because it has the same subject and hangs in the same room of the museum. The Virgin is crowned and nurses the Child. She wears a dark dress and a red mantle. The museum attributes it to Alberto Sotio, a painter of Spoleto, and dates it after 1187. It is painted in tempera and gold on canvas laid on panel. It comes from the church of Santa Maria a Graiano at San Pio di Fontecchio. Its name derives from the inscription on the lower edge, now damaged. The upper part of the halo was replaced in 1950.
+
+The two panels show how long the image of the nursing queen lasted in this region. Lucherini has studied this type, in which the Virgin is at the same time queen and nursing mother.
+
+## Critical fortune
+
+The first judgements on the paintings of Fossa were often severe. [Raimond van Marle](/scholars.html#van-marle-raimond) and [Pietro Toesca](/scholars.html#toesca-pietro) thought little of them. Bertaux was more favourable. He looked to the art of northern Europe and compared the months with those of Amiens. Carli saw a decline of local painting, but he gave the painter a name. Andaloro set Bominaco, Ronzano and Fossa in one line of development. Della Valle, in 2006, asked for more caution about single hands. The most recent proposal is that of Santangelo, in 2017. It moves the painter from the valley of the Aterno to the Maiella.
+
+## Sources
+
+**Inscriptions, documents and early sources**
+
+Fossa, Santa Maria ad Cryptas, inscriptions on the wall paintings (read on photographs).
+
+L'Aquila, Museo Nazionale d'Abruzzo, inscriptions on the panel of 1283 (read on photographs; the signature is printed by Ranucci and Santangelo).
+
+Roccamorice, act of 28 February 1271, and San Martino ad Plebem, two acts of 3 March 1271, in the register of Celestine documents by Adolfo Morizio, doctoral thesis, Università di Padova, 2008 (cited by Santangelo).
+
+Roccamorice, act of 7 September 1296, edited by Marini, 1999 (cited by Santangelo).
+
+"Vita et miracula s. Petri Caelestini", in *Analecta Bollandiana*, X, 1891, p. 391.
+
+Zanotti, Ludovico, *Digestum scripturarum Coelestinae Congregationis* (1643), I, L'Aquila, 1994, p. 259 (cited by Ranucci and Santangelo).
+
+**Modern studies**
+
+Andaloro, Maria, "Abruzzo", section on painting, in *Enciclopedia dell'Arte Medievale*, I, Rome, Istituto della Enciclopedia Italiana, 1991.
+
+Andaloro, Maria, "Connessioni artistiche fra l'Umbria meridionale e l'Abruzzo nel Trecento", in *Dall'Albornoz all'età dei Borgia*, Todi, 1990, p. 345 (cited by Ranucci).
+
+Bertaux, Émile, *L'art dans l'Italie méridionale*, I, Paris, Fontemoing, 1904, pp. 296–300.
+
+Bindi, Vincenzo, *Monumenti storici ed artistici degli Abruzzi*, I, Naples, 1889, pp. 857–861.
+
+Bologna, Ferdinando, "Santa Maria ad Ronzanum", in *La Valle siciliana o del Mavone*, Rome, 1983, pp. 147–224 (cited by Ranucci and Santangelo).
+
+Bologna, Ferdinando, "San Clemente al Vomano", in *La valle del medio e basso Vomano*, Rome, 1986, pp. 345–347 (cited by Ranucci and Santangelo).
+
+Bologna, Ferdinando, "Le arti nel monastero e nel territorio di Sant'Angelo d'Ocre", in *Sant'Angelo d'Ocre*, Castelli, 2009, pp. 184–209 (cited by Santangelo).
+
+Carli, Enzo, "Affreschi benedettini del XIII secolo in Abruzzo", in *Le Arti*, 1, 1938–1939, pp. 442–463 (cited by Ranucci, della Valle and Santangelo).
+
+della Valle, Mauro, "Osservazioni sui cicli pittorici di San Pellegrino a Bominaco e di Santa Maria ad Cryptas di Fossa in Abruzzo", in *ACME. Annali della Facoltà di Lettere e Filosofia dell'Università degli Studi di Milano*, LIX, 3, 2006, pp. 101–158.
+
+Ficari, Maurizio, "Architettura dei cistercensi e architettura cistercense in Abruzzo nel XIII secolo: una ricognizione", in *San Giovanni in Venere: storia, arte e archeologia di un'abbazia benedettina adriatica*, edited by Aldo Giorgio Pezzi and Maria Cristina Rossi, Pescara, Carsa, 2017, pp. 27 ff.
+
+Fondazione Federico Zeri, Bologna, photograph catalogue, entries 2689 (panel of 1283) and 2842 (Crucifixion of Sant'Onofrio), <a href="https://catalogo.fondazionezeri.unibo.it/">catalogo.fondazionezeri.unibo.it</a> (consulted 28 December 2026).
+
+Garrison, Edward B., *Studies in the History of Medieval Italian Painting*, Florence, 1960–1962, pp. 380, 382 (cited by Ranucci).
+
+Herde, Peter, "Celestino V, papa", in *Dizionario Biografico degli Italiani*, Rome, Istituto della Enciclopedia Italiana, <a href="https://www.treccani.it/enciclopedia/papa-celestino-v_(Dizionario-Biografico)/">treccani.it</a> (consulted 28 December 2026).
+
+Kuwabara, Natsuko, "Sull'iconografia delle Storie della Vergine nel ciclo trecentesco di Fossa", in *Santa Maria ad Cryptas: storia, arte, restauri*, edited by Michele Maccherini and Luca Pezzuto, Rome and Naples, Paparo, 2021, pp. 74–83.
+
+Lehmann-Brockhaus, Otto, *Abruzzen und Molise*, Munich, 1983, pp. 186–188 (cited by della Valle and Ranucci).
+
+Leone de Castris, Pierluigi, in *Dalla valle del Fino alla valle del medio e alto Pescara*, Teramo, 2003, p. 474 (cited by Santangelo).
+
+Lucherini, Vinni, "Pittura tardoduecentesca in Abruzzo", in *Dialoghi di Storia dell'Arte*, 8–9, 1999, pp. 80–89 (cited by della Valle and Santangelo).
+
+Lucherini, Vinni, "Le due corone", in *La croce. Iconografia e interpretazione*, edited by Boris Ulianich, Naples, 2007, pp. 149–159 (cited by Santangelo).
+
+Lucherini, Vinni, "Un raro tema iconografico nella pittura abruzzese del Duecento: la Madonna regina allattante", in *Medioevo: i modelli*, edited by Arturo Carlo Quintavalle, pp. 682–687 (cited by della Valle).
+
+Marle, Raimond van, *The Development of the Italian Schools of Painting*, I, The Hague, 1923, pp. 447–449 (cited by della Valle).
+
+Matthiae, Guglielmo, *Pittura medievale abruzzese*, 1969, pp. 45–64, 69–72 (cited by Ranucci, della Valle and Santangelo).
+
+Museo Nazionale d'Abruzzo, L'Aquila, entries "Madonna con Bambino", inv. OPA 1218, and "Madonna con Bambino detta Madonna di Ambro", inv. OPA 52, <a href="https://museonazionaledabruzzo.it/opere/madonna-con-bambino-2/">museonazionaledabruzzo.it</a> (consulted 28 December 2026).
+
+Pace, Valentino, "Pittura del Duecento e del Trecento in Abruzzo e Molise", in *La pittura in Italia. Il Duecento e il Trecento*, Milan, 1986, II, p. 443 (cited by Ranucci and della Valle).
+
+Pace, Valentino, "Profilo della pittura medievale abruzzese", in *Abruzzo*, XIV, 1, 1976, pp. 61 ff.
+
+Piccirilli, Donatella, "Committenza francese in Abruzzo nella prima età angioina", in *L'Abruzzo in età angioina*, edited by D. Benati and A. Tomei, Cinisello Balsamo, 2005, pp. 49–65 (cited by della Valle and Santangelo).
+
+Piccirilli, G., *Guida di Sulmona*, Sulmona, 1932, p. 157 (cited by Ranucci and Santangelo).
+
+Piccirilli, Pietro, *L'abbazia di S. Spirito di Sulmona e l'eremo di Celestino V sul monte Morrone*, Lanciano, 1900, pp. 34–35 (cited by Ranucci and Santangelo).
+
+Piccirilli, Pietro, "Su e giù per l'Abruzzo", in *Pagine d'arte*, VII, 1919, p. 71 (cited by Ranucci).
+
+Ranucci, Cristina, "Gentile da Rocca", in *Dizionario Biografico degli Italiani*, 53, Rome, Istituto della Enciclopedia Italiana, 2000, <a href="https://www.treccani.it/enciclopedia/gentile-da-rocca_(Dizionario-Biografico)/">treccani.it</a> (consulted 28 December 2026).
+
+Rusconi, A. J., "Attraverso l'Abruzzo. Santa Maria ad Cryptas", in *Emporium*, XXIV, 1906, pp. 449–463.
+
+Santangelo, Enrico, "'Proposta' per Gentile da Rocca", in *Per l'Arte in Abruzzo. Nuovi studi*, Teramo, Ricerche&Redazioni, 2017, pp. 17–49.
+
+Toesca, Pietro, *Il Medioevo*, Turin, 1927, II, p. 997 (cited by della Valle).

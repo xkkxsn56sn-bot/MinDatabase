@@ -9719,6 +9719,293 @@
       "sha256": "5f6680a42499f54cda05ffedccef1081d2c2431298ed0202dd1330d50435dede"
     },
     {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-12-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1682066,
+      "sha256": "57a554437b073a4ebf16f41230fae8f60781e7594d74b979ea8a854658324d8f"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-13-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1279463,
+      "sha256": "ccd997d1ea2437b47802f401610b23b86fc1f693d966accec14d8b5ffe87233c"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-14-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1249241,
+      "sha256": "f4b2b9a461755c2bd083054e0e15312a07d8f0d4a2fd29dbeeee6764795455ba"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-15-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1153796,
+      "sha256": "d9488b208a0859485833b3185ad7ee9fd0f0f894fdf730b70bddf708263742a7"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-16-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1309465,
+      "sha256": "df2fe677e79096042be0a1c0ca5d296a9ca25ccdcab23c14ba3f7df462cd9221"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-17-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1349190,
+      "sha256": "eb1b7d13d90bfacd187d886ec3acac57c68ca8dee448b5cb3c274804e385da08"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-18-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1357821,
+      "sha256": "3e7ebeacfc09b6492b06013c1c5e045f22a54a96b27eabb8d04fdb87329487f2"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-19-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1278024,
+      "sha256": "651d12c4a68ff15eebb0bd00ec61d6c5f42bb073b6a2312f2517a03209032742"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-20-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1207200,
+      "sha256": "69b10caa8cbe0e0cb5d9b9d7fd9687898a47e2371e8115f18aa0b762c0a00dcb"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-21-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1312038,
+      "sha256": "0cfcce0abac869a6ba7f27e930a3d441c5f03fa3eafbca771ebe624b14af808d"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-22-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1421513,
+      "sha256": "9d3b297b4cf097d76f22ae627ab4e091917d545522d4bc051643f90c165f8a18"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-23-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1134679,
+      "sha256": "1dc4904e63fefe2b9709862b45366371007e99b60472b3c1fb3e8644d031a810"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-24-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1246110,
+      "sha256": "9fbfccd7dc0adf93b3eedc000f39056b3e16094a2add9456d23641e834ecb998"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-25-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1316939,
+      "sha256": "2441faa5bbe43195803c8d48784843c393694e7691985ebe9966bcad338ac287"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-26-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1114753,
+      "sha256": "85095ec8dca82e1863f277a31dca7ec135994c8568d76dd9b1b233ebf0b4e474"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-27-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1052304,
+      "sha256": "41313b4a8d1a98646d29e85b932b5b669bf11bb4c94284564c5811b04fefddd7"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-28-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1110633,
+      "sha256": "78aef2ee22b096298b1cf2cc2dceec03c14ceef344dc835905fae4c375104914"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-29-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1102166,
+      "sha256": "d98fb2c9426e390c76f341eece9104cc34df1bd8ebfb3e8dde822614f33b23ef"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-30-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1146916,
+      "sha256": "f879145f9695735f2c6aff99e070c95778b24d5716d94ddcbf30ed050c419c52"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-31-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1094206,
+      "sha256": "79a57fd0c4fc820e0e318d7b236f90698991b463131ead9dd4ed3327a3bc8d1d"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-32-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1128999,
+      "sha256": "4ec7586e7d9c491aa24528db011ede6a734e5fb71361476f122af78ed1906f46"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-33-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1127999,
+      "sha256": "c125a78e13122e0c30ca0b02c88e81d65d8f02dede35869012ec3796626653f0"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-34-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1159050,
+      "sha256": "24547a53ae0924bae46bce2b20a9b44ab829894db4c8ba701200ca68ed64b82c"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-35-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1323697,
+      "sha256": "844082c286631de56f302ebacd72bb23520473c8ee1460000d0105165ee88bc3"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-36-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1039299,
+      "sha256": "9fa0bb8e3e0c32c0773fa28308f85ab8a97d00ad41515b81b755dd85b3c057d0"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-37-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1116765,
+      "sha256": "c2f7f254aacb67f94bac05f58f1556011e1e290f7c7e2a051c16ee7715794a13"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-38-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1255793,
+      "sha256": "cee70a4d66879cb0a4219f6df2cc593067e0a28fe43201a00ca0cdab7c0847fa"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-39-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1225033,
+      "sha256": "46b51f8777652209baf6d1872cb2bca401f03762e4c8d64345460c122f5b5750"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-40-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1159629,
+      "sha256": "176de912bdf2f4d9b3a9d3886210a3d42fe279ef87d8a13f7d6324ee9e03220d"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-41-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1209514,
+      "sha256": "7a2b14ab8fcb9130bd949e6457404b2c97c33f5342f1353ffbe7dcef4b4f7ef3"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-42-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1301469,
+      "sha256": "71dfd771c847e4b20be2f7faf0b9938af17709e0e91cf8c76ff7cd8bc574c475"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-43-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1225885,
+      "sha256": "80ed2fd1cf98784c22a3eb1bb4c526ddbc406e2754572c7b0cfa87218c34a18c"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-44-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1362506,
+      "sha256": "f2afe9d9adb9dae5e6e31ea018af306deeee2a7f0ca61fda15a7b00199002923"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-45-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1324043,
+      "sha256": "cab96eda8acacb920b1badb388b955919cff73d3f1ab343d50fac5b9801b97a4"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-46-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1542469,
+      "sha256": "621abbca617157f5e85f003775e75f99e152598892d1f9425cf04bb4fc8e92cf"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-47-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1239851,
+      "sha256": "792af203f4291c3b5fb8fe9ff67d118c5d51002f6fef07170afdd4489539ef82"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-48-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1373199,
+      "sha256": "f7de2e393fbb69b6adc52623354f5e74e686c13f15986d49b7bb62e45b22a150"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-49-zoom.jpg",
+      "width": 1995,
+      "height": 3000,
+      "bytes": 1558350,
+      "sha256": "1d5da6c69e474b2b2ea3d72ef4de35717627efefc1afa27c2b3892b46724c148"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-50-zoom.jpg",
+      "width": 1995,
+      "height": 3000,
+      "bytes": 1301123,
+      "sha256": "0163dd9f80fd42519f7f06b5383f03fc814523b8d00be23d1b21225098a9b9c5"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-54-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1184315,
+      "sha256": "f8512fedba3f6f1234512d120c27806f4657cc4dc08b18c4f7a8b057927de9e3"
+    },
+    {
+      "path": "Images/Gentile-da-Rocca/gentile-da-rocca-55-zoom.jpg",
+      "width": 3000,
+      "height": 1995,
+      "bytes": 1663815,
+      "sha256": "624362a9d266c421f793cd906d97662f819ce68e9d90b535d7791d2b0e80970c"
+    },
+    {
       "path": "Images/Georgios-Kalliergis/georgios-kalliergis-12-zoom.jpg",
       "width": 3000,
       "height": 2250,
