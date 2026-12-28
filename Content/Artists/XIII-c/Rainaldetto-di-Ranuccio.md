@@ -134,7 +134,7 @@ That Rainaldetto trained with Simeone and Machilone is a reasonable hypothesis, 
 
 The diocese of Spoleto extended across the Apennines towards the Marches, and the Spoletan painters worked across this territory. Fabriano, where one of Rainaldetto's signed crosses is now kept, lies on the routes that connected Umbria with the Adriatic. [Alessandro Delpriori](/scholars.html#delpriori-alessandro) has argued that the duchy of Spoleto and the Marches formed a single artistic territory in the thirteenth century.
 
-The second half of the century was dominated, in Umbria, by the decoration of the basilica of San Francesco at Assisi, which drew painters from Tuscany, Rome and beyond. The Maestro di San Francesco, who painted the nave of the Lower Church and signed a cross dated 1272 for Perugia, is the painter most often compared with Rainaldetto.
+The second half of the century was dominated, in Umbria, by the decoration of the basilica of San Francesco at Assisi, which drew painters from Tuscany, Rome and beyond. The Maestro di San Francesco, who painted the nave of the Lower Church and a cross dated 1272 for Perugia, is the painter most often compared with Rainaldetto.
 
 The Franciscan movement favoured the image of the suffering Christ. The *Christus patiens*, dead on the cross, with closed eyes and a body bent by death, became the image of the Passion on which friars and laity were invited to meditate. Rainaldetto's crosses belong to this devotional climate.
 

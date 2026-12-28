@@ -505,7 +505,7 @@ The photograph was taken in 2016. It shows only the upper part of the façade, w
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Detail cropped for this page. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of the Maestro di San Francesco* is dated 1272. It comes from the Franciscan church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria. Its painter takes his name from his frescoes in the lower church of San Francesco at Assisi. He was the leading painter of Umbria in the third quarter of the thirteenth century.
+*The cross of the Maestro di San Francesco* is dated 1272. It comes from the Franciscan church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria. Its painter takes his name from a panel of Saint Francis in the Museo della Porziuncola. He also painted the nave of the lower church at Assisi. He was the leading painter of Umbria in the third quarter of the thirteenth century.
 
 The dead Christ hangs on the cross, his body bent to the left. His head falls on his shoulder. His body is pale and thin, with a red loincloth. Behind him the panel is blue, with a patterned border. At the ends of the arms stand the Virgin and Saint John in full figure on gold.
 
@@ -528,7 +528,7 @@ The photograph was taken in the Galleria Nazionale in 2020. For this page the ba
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, detail with Saint Francis. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_07_francesco.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the foot of the cross of the Maestro di San Francesco. Saint Francis kneels at the feet of Christ and kisses them. He wears his brown habit and a gold halo. Blood runs from the wounds of the feet. The image is one of the finest early representations of this motif.
+*This detail* shows the foot of the cross of the Maestro di San Francesco. Saint Francis kneels at the feet of Christ and stretches out his hands towards them. He wears his brown habit and a gold halo. Blood runs from the wounds of the feet. The image is one of the finest early representations of this motif.
 
 The feet of Christ are large and pale. They are crossed and pierced by a single nail. Blood flows from the wound in thin red streams. The feet rest on a small ledge. The painter has modelled them with soft shading.
 

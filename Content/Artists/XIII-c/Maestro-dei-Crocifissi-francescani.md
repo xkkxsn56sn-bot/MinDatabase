@@ -13,8 +13,6 @@ meta:
         value: "The name reflects the subject that dominates the known works and the Franciscan Order, which commissioned almost all of them"
       - label: "Activity"
         value: "Painted crosses, among them processional crucifixes, for Franciscan patrons in Assisi, the Marches, Bologna and Faenza; active in the 1260s and 1270s"
-      - label: "Dated work"
-        value: "Painted cross from San Francesco al Prato, Perugia, inscribed ANNO DOMINI MCCLXXII TEMPORE GREGORI P.P.X. (1272); Pinacoteca Nazionale dell'Umbria, Perugia"
       - label: "Documents"
         value: "None: no notarial deed, guild registration or chronicle entry has been linked to him with confidence"
 
@@ -33,8 +31,6 @@ meta:
         value: "Presumed training in Assisi; the two processional crucifixes now in Assisi and Cologne"
       - label: "Late 1260s and early 1270s"
         value: "Moves northward into Emilia-Romagna; the Franciscans of San Francesco in Bologna become his principal patrons"
-      - label: "1272"
-        value: "Date inscribed on the cross from San Francesco al Prato, Perugia, in the pontificate of Gregory X"
       - label: "c. 1270–1275"
         value: "The cross now in Faenza and the two mourners now in Washington"
       - label: "After the mid-1270s"
@@ -50,7 +46,6 @@ meta:
     list:
       - "Double-sided processional crucifix (Christus patiens), Assisi, Museo del Tesoro of the Basilica of San Francesco; the cornerstone of the corpus"
       - "Double-sided processional crucifix, Cologne, Wallraf-Richartz Museum"
-      - "Painted cross, 1272, from San Francesco al Prato, 410 × 328 cm, Perugia, Pinacoteca Nazionale dell'Umbria"
       - "Croce di Santa Maria del Borgo, 309 × 196 cm, Bologna, Pinacoteca Nazionale; from the church of Santa Maria in Borgo"
       - "Painted crosses from the Muzzarelli Chapel and the conventual library of San Francesco, Bologna"
       - "Mourning Madonna and Mourning Saint John the Evangelist, 1270–75, lateral fragments of a painted cross, Washington, National Gallery of Art"
@@ -83,12 +78,10 @@ meta:
       - "The Franciscans of San Francesco in Bologna, for several large painted crosses"
       - "The Muzzarelli family, Bolognese merchants, as an example of lay patronage linked to Franciscan churches"
       - "Probably the Franciscan community of Faenza, where the church of San Francesco was begun in 1271; Saint Francis alone at the foot of the cross points to a Franciscan commission"
-      - "The Perugia cross, made for San Francesco al Prato, names Pope Gregory X in its inscription"
 
   - title: "RECEPTION AND LEGACY"
     list:
       - "Ranked by modern scholarship among the most significant Italian painters of the thirteenth century, between Giunta Pisano and Cimabue"
-      - "The Perugia cross shows Saint Francis kneeling at the foot of the cross, perhaps the earliest example of this detail in Italy"
       - "Local painters and miniaturists in Bologna appear to have been influenced by his mature Bolognese works"
       - "His solutions for the painted cross contributed to the visual culture from which the next generation drew, culminating in Cimabue and Giotto"
       - "Scholarly history: Sirén (1922), Sandberg-Vavalà (1929), Boskovits, Lunghi, Zappasodi and Lollini (2023)"
@@ -183,19 +176,6 @@ The earliest of the Master's securely attributed works, and the one upon which O
 
 The lateral *tabelloni* beside the body of Christ show the full-length figures of the grieving Virgin and the mourning Saint John the Evangelist, their faces registering grief through conventions drawn from Byzantine iconographic tradition but inflected with a new emotional directness characteristic of the Franciscan devotional aesthetic. The reverse face of the cross presents a different iconographic program, consistent with the processional function of the object, which required it to be visually meaningful from both sides as it was carried through the sacred and civic spaces of Assisi. The commission was almost certainly issued by the Franciscan community of the basilica itself, possibly in connection with the liturgical requirements of the community during the crucial decades following the canonization of Francis (1228) and the formal consecration of the basilica (1253), when the decoration of the sacred space was proceeding at an intense pace. This work has been at the center of all scholarly discussions of the Master's career since Sirén's initial attribution, and it remains the cornerstone of his attributed corpus, the work against which all other attributions are measured and evaluated.
 
-### Christus patiens, 1272
-
-<figure>
-  <img src="/Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-07.jpg" data-zoom-src="/Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-07-zoom.jpg" alt="Christus Patiens - Galleria Nazionale dell'Umbria, Perugia">
-  <figcaption>Christus patiens, 1272, tempera and gold leaf on wooden panel, 410 × 328 cm, Galleria Nazionale dell'Umbria, Perugia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-The monumental cross, originally from the Perugian church of San Francesco al Prato, stands unanimously recognized as the crowning achievement of the artist's career. Its date is exceptionally well documented: along the lower terminus of the vertical arm, the inscription *ANNO DOMINI MCCLXXII TEMPORE GREGORI P.P.X.* fixes its creation to 1272, during the pontificate of Gregory X<a href="/endnotes.html#fn-gregory-x" class="footnote"><sup>4</sup></a>, who had been recently crowned at St. Peter's. The explicit mention of the pope is read as evidence both of the favor Gregory enjoyed in Franciscan circles and of his probable residence in Perugia — then a papal city — between 1272 and 1273.
-
-The work belongs to the tradition of the *croce dipinta* of Byzantine origin, a format that flourished with particular intensity in Umbria during the thirteenth century, driven by a Franciscan spirituality that demanded images inviting the faithful to meditate on the human suffering of Christ. The body of Jesus is rendered with conspicuous emotional engagement — more human and less hieratic than earlier models — reflecting the cosmopolitan artistic culture that had taken root in Perugia by the sixth decade of the century and that the master absorbed and transformed into something distinctly his own. Flanking the horizontal arms are two full-length figures of the mourners: the Virgin Mary to the left, St. John the Evangelist to the right. The upper lunette presents Christ in Glory, surrounded by angels and the Virgin in prayer. The most iconographically significant detail — and perhaps the earliest of its kind in Italy — appears in the *soppedaneo*: the figure of St. Francis kneeling at the foot of the cross, depicted in miniature as he reaches to touch the bleeding feet of Jesus.
-
-The technique is tempera and gold on wood, animated by a rich and skillfully orchestrated chromatic scheme. The blue ground of the cross body is overlaid with floral geometries in golden rosettes, producing an almost mosaic-like effect of great preciousness. Gold heightening traces the contours of the figures, articulates the folds of the drapery, and constructs those meticulous geometrical patterns that the Galleria Nazionale dell'Umbria identifies among the composition's highest qualities. This decorative opulence also responds to a concrete circumstance of the Umbrian context: the relative scarcity of goldsmiths' workshops in the region made painted crosses particularly sought after as precious substitutes for metalwork furnishings.
-
 ### Christus patiens, 1255-60
 
 <figure>
@@ -241,3 +221,12 @@ The large painted crucifix preserved in the Pinacoteca Comunale di Faenza, trans
 Executed in tempera on canvas applied over a wooden panel and measuring a substantial 198 by 157 centimeters, the work combines the formal conventions of the *Christus patiens* tradition with an exceptionally rich decorative program that employs gold and silver leaf, inlaid *pasta vitrea* of deep lapis-lazuli blue, and semiprecious stones to create a jewel-like luminosity of remarkable intensity. The figure of Christ is rendered with the circular brushstroke technique in the torso and abdomen that is one of the most distinctive manual signatures of the Master's painting practice, visible in multiple works of the corpus and understood by art historians as a key criterion of attribution. 
 
 The connection of the work to the Franciscan community of Faenza is strongly suggested by the presence of Saint Francis alone at the foot of the cross, an iconographic choice that signals a Franciscan institutional commission, and reinforced by the plausible identification of its original location as the church of San Francesco in Faenza, whose construction began in 1271. The work was first attributed to the Master by Evelyn Sandberg-Vavalà in 1929, and it has since been accepted by most scholars as one of the most important documents of his late style, exhibiting the full formal maturity of his painterly language alongside a decorative ambition that reflects the resources of a prosperous provincial Franciscan patron. Its current display in the Pinacoteca Comunale di Faenza places it within a museum context that allows visitors to appreciate its exceptional material richness and its significance within the broader history of medieval painting in Romagna.
+
+### For Comparison: the Cross of 1272 by the Maestro di San Francesco
+
+<figure>
+  <img src="/Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-07.jpg" data-zoom-src="/Images/Maestro-Crocifissi-francescani/maestro-crocifissi-francescani-07-zoom.jpg" alt="Large painted cross with the dead Christ, by the Maestro di San Francesco. Galleria Nazionale dell'Umbria, Perugia">
+  <figcaption>Maestro di San Francesco, painted cross from San Francesco al Prato, dated 1272, tempera and gold leaf on wooden panel, 489 × 352 cm, Galleria Nazionale dell'Umbria, Perugia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+*This cross* is not by the Maestro dei Crocifissi francescani. It comes from the church of San Francesco al Prato in Perugia. John Renner (2020) writes that it is unanimously attributed to the Maestro di San Francesco. The inscription gives the date 1272 and names Pope Gregory X<a href="/endnotes.html#fn-gregory-x" class="footnote"><sup>4</sup></a>. At the foot of the cross a small Saint Francis kneels and stretches out his hands towards the feet of Christ.

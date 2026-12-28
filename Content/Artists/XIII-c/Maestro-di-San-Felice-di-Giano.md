@@ -611,7 +611,7 @@ The photograph shows the whole cross against a white wall. The light is even and
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of the Maestro di San Francesco* is dated 1272. It comes from the church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria, the same museum as the dossal of Giano. The Maestro di San Francesco takes his name from his paintings in the lower church of San Francesco at Assisi. The name was coined by Henry Thode in 1885.
+*The cross of the Maestro di San Francesco* is dated 1272. It comes from the church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria, the same museum as the dossal of Giano. The Maestro di San Francesco takes his name from a panel of Saint Francis in the Museo della Porziuncola. The name was coined by Henry Thode in 1885.
 
 The cross shows the dead Christ, bent to the side. His head falls on his shoulder, and his body is long and thin. The panel behind him is dark blue, with a patterned border. At the ends of the arms are half-figures of the Virgin and Saint John. At the top a medallion shows Christ, above a panel with angels.
 
