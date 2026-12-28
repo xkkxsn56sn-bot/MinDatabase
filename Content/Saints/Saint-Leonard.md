@@ -460,7 +460,16 @@ The panel was a compartment of a triptych by Angelo Puccinelli, a painter from L
 
 The triptych stands in the church of San Leonardo in Arcetri, outside Florence. The Fondazione Zeri dates it about 1390–1410. A note by Everett Fahy in its record narrows the date to the years between the Medici Madonna of 1409 and the polyptych of Collina of 1412. Leonard is at the far left, beside Anthony Abbot. He is young and tonsured, in a red dalmatic with gold panels. Long iron fetters and a chain hang from one hand, and the other holds a dark book.
 
-### XV. Jacobello del Fiore, triptych in Stockholm
+### XV. The Embriachi workshop, a small plaque in Ravenna
+
+<figure data-no-download>
+  <img src="/Images/Saint-Leonard/saint-leonard-98.jpg" alt="A tall, narrow cream-coloured plaque carved in relief, set against dark red cloth: a young tonsured man in a long robe with wide sleeves and a broad collar holds a book against his chest, with a pair of fetters hanging below it; above him is a small battlemented tower with arched windows, and below him a plain rounded base; strips of the neighbouring plaques show at the edges.">
+  <figcaption>Workshop of the Embriachi, Saint Leonard, small plaque, c. 1391–1410, bone, 14.9 × 2.3 × 1.2 cm. Ravenna, Museo Nazionale, inv. 5690. Detail. Image: Musei nazionali di Ravenna, su concessione del Ministero della Cultura - Musei nazionali di Ravenna. Further reproduction or duplication by any means is prohibited.</figcaption>
+</figure>
+
+This small bone plaque comes from the workshop of the Embriachi. Leonard stands as a young tonsured deacon. He holds a book and a pair of fetters.
+
+### XVI. Jacobello del Fiore, triptych in Stockholm
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-87.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-87-zoom.jpg" alt="An open triptych with gilded frames: in the centre the Adoration of the Magi in a rocky landscape, with the Crucifixion above; on the wings the Annunciation at the top and pairs of small saints under arches below.">
@@ -474,7 +483,7 @@ The triptych stands in the church of San Leonardo in Arcetri, outside Florence. 
 
 The Fondazione Zeri gives this folding triptych to the Venetian painter Jacobello del Fiore and dates it about 1405–1410. The museum dates it about 1410. The Fondazione Zeri also records an attribution to an unknown painter of Romagna. The journey and the Adoration of the Magi fill the centre. Leonard is in the lowest row of the left wing, beside George. He is a monk in a black habit, with a tonsure and a short grey beard. His fetters are small and thin, and he holds them up in front of his shoulder.
 
-### XVI. Pietro Lianori, Virgin and Child with saints
+### XVII. Pietro Lianori, Virgin and Child with saints
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-89.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-89-zoom.jpg" alt="The Virgin on a high Gothic throne holds the standing Child, who wears a yellow robe; at the left two saints with a staff and a scroll; at the right an old man with a long white beard, in black, holds fetters and a red book beside a man who carries a child on his shoulder.">
@@ -483,7 +492,7 @@ The Fondazione Zeri gives this folding triptych to the Venetian painter Jacobell
 
 This signed canvas by the Bolognese painter Pietro Lianori is dated about 1420 by the Fondazione Zeri. It came from the Salara and Gozzadini collections in Bologna. Leonard stands at the right, next to the throne, with Christopher beside him. He is not the young deacon of Florence but an old monk with a long white beard and a black habit. He holds up his fetters in one hand and a red book in the other.
 
-### XVII. Bicci di Lorenzo, two works
+### XVIII. Bicci di Lorenzo, two works
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-44.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-44-zoom.jpg" alt="Two framed gold-ground panels side by side: at the left the Virgin in blue on a throne with the Child, a small donor in dark blue kneeling at her feet; at the right two standing saints under two arches.">
@@ -509,7 +518,7 @@ The panels at Empoli are dated 1423. Simone Guiducci, the donor, kneels before t
 
 About 1430 Bicci painted the Virgin between George and Leonard above an arch of the Porta San Giorgio in Florence. Ugo [Procacci](/scholars.html#procacci-ugo) published the fresco and its underdrawing in 1961. It is much faded. George, with the red cross, is at the left, Leonard at the right.
 
-### XVIII. The window at Eymoutiers
+### XIX. The window at Eymoutiers
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-90.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-90-zoom.jpg" alt="A tall stained-glass window of two lights in a dark church: a mitred bishop in red and a tonsured saint in blue in the upper row, a crowned king and John the Baptist in the lower row; the Crucifixion in the tracery.">
@@ -523,7 +532,7 @@ About 1430 Bicci painted the Virgin between George and Leonard above an arch of 
 
 Eymoutiers lies in the Limousin, the region of Leonard's sanctuary. This window of the fifteenth century shows him at the upper right, opposite a bishop in red. He is young and tonsured and wears a dalmatic. Its blue ground with gold fleurs-de-lis is the pattern of the arms of France, and a crowned king in the lower row also wears it. One hand holds a book, the other a long yellow rod with a stack of shackles.
 
-### XIX. The fresco at Beram
+### XX. The fresco at Beram
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-49.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-49-zoom.jpg" alt="A framed fresco with a green ground: at the left a woman saint in red and yellow, in the middle a tonsured saint in a dark cloak with a crozier, an open book and a chain, at the right a crowned woman in yellow with a small tower.">
@@ -532,7 +541,7 @@ Eymoutiers lies in the Limousin, the region of Leonard's sanctuary. This window 
 
 The church of Sveta Marija na Škriljinah at Beram, in Istria, was painted in the second half of the fifteenth century. The Fondazione Zeri dates the frescoes about 1450–1480 and records an attribution to Vincent of Kastav beside its own label of an anonymous painter. On the north wall Leonard stands between Apollonia and Barbara, in a dark cloak, with a crozier, a book and a chain.
 
-### XX. Domenico di Michelino, three works
+### XXI. Domenico di Michelino, three works
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-50.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-50-zoom.jpg" alt="A painted wall under a round arch: at the top a scene with a saint and prisoners; below it a band with ornament; then a cross with the instruments of the Passion on a dark ground between two standing women saints.">
@@ -560,7 +569,7 @@ The panel at Dijon is dated 1450–1480 by the Fondazione Zeri. Berenson gave it
 
 The third work is one of two small painted pilasters with saints. Here Leonard is a deacon in a dark green dalmatic, with a red book in one hand and thin fetters hanging from the other.
 
-### XXI. Neri di Bicci, Trinity
+### XXII. Neri di Bicci, Trinity
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-55.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-55-zoom.jpg" alt="God the Father, framed by dark angels, holds the arms of the cross on which Christ hangs; at the left a deacon with a gridiron stands behind a kneeling John the Baptist; at the right a young deacon in a red dalmatic holds up iron fetters behind a kneeling Francis.">
@@ -569,7 +578,7 @@ The third work is one of two small painted pilasters with saints. Here Leonard i
 
 Neri di Bicci entered this altarpiece of 1463 in his account book. It is in the sacristy of San Niccolò Oltrarno in Florence. Leonard stands at the right in a red dalmatic and holds up his fetters, opposite Lawrence with the gridiron. John the Baptist and Francis kneel at the foot of the cross.
 
-### XXII. Mino da Fiesole, two altarpieces
+### XXIII. Mino da Fiesole, two altarpieces
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-57.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-57-zoom.jpg" alt="A white marble altarpiece with three shell niches between pilasters: the seated Virgin with the standing Child at the centre, a young deacon with a pair of fetters at the left, another deacon at the right; dark marble panels below.">
@@ -590,7 +599,7 @@ Diotisalvi Neroni ordered the first altarpiece in 1464 for the church of San Lor
 
 The second altarpiece faces the tomb of the bishop Leonardo Salutati in the cathedral of Fiesole. The inscription on the tomb is of 1466. Mino placed the Virgin between Leonard, the bishop's name saint, and Remigius, the saint who in the legend taught Leonard the faith. In front are the Child, the young John the Baptist and a seated man, perhaps Joseph.
 
-### XXIII. Cosimo Rosselli in Fiesole
+### XXIV. Cosimo Rosselli in Fiesole
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-92.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-92-zoom.jpg" alt="A fresco in a painted shell niche: a young tonsured deacon with a gold halo stands in a pale green dalmatic with a white collar and tassels; he holds a thin grey bar in one hand and a red book in the other.">
@@ -604,7 +613,7 @@ The second altarpiece faces the tomb of the bishop Leonardo Salutati in the cath
 
 Cosimo Rosselli painted the chapel of the bishop Leonardo Salutati, where Mino's altarpiece and the bishop's tomb also stand. The Fondazione Zeri lists the four Evangelists, Leonard, John the Baptist and angels, with a wide date between 1460 and 1507. It cites a study of 1977 by Anna Padoa Rizzo on the chapel and the early work of the painter. Leonard, the name saint of the bishop, is a young deacon in a pale green dalmatic. He holds a red book in one hand and a thin grey bar in the other, worn at the top, perhaps what remains of his fetters.
 
-### XXIV. The altarpiece in Arcetri
+### XXV. The altarpiece in Arcetri
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-61.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-61-zoom.jpg" alt="A wide panel in a painted frame, photographed from the side with a strong reflection: the archangel with Tobias under the middle arch, a naked saint pierced by arrows at the left, a young deacon in a dark dalmatic with fetters at the right.">
@@ -613,7 +622,7 @@ Cosimo Rosselli painted the chapel of the bishop Leonardo Salutati, where Mino's
 
 San Leonardo in Arcetri has this panel of Raphael and Tobias between Sebastian and Leonard. Zeri gave it to a painter he called the Master of the Arcetri Altarpiece and the foundation dates it 1450–1474. Others placed it in the school of Neri di Bicci. Leonard is a deacon in a dark dalmatic, with fetters.
 
-### XXV. Nicola di Maestro Antonio, altarpiece
+### XXVI. Nicola di Maestro Antonio, altarpiece
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-62.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-62-zoom.jpg" alt="A large altarpiece in a gold frame: the Virgin sits under an arch with the Child; at the left a dark-skinned saint in a red robe with a dark blue panel and Jerome in red reading; at the right John the Baptist and Francis; a very small female donor kneels on the chequered floor.">
@@ -627,7 +636,7 @@ San Leonardo in Arcetri has this panel of Raphael and Tobias between Sebastian a
 
 The painter from Ancona signed the altarpiece, which bears the date 1472. Leonard, at the far left, has a short beard and a red robe with a dark blue panel. He carries a book and his fetters and points towards the Virgin.
 
-### XXVI. Girolamo da Cremona, Redeemer with saints
+### XXVII. Girolamo da Cremona, Redeemer with saints
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-64.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-64-zoom.jpg" alt="A tall round-topped panel on a stone wall: Christ in a white cloth stands on a green base and blesses; at the left a young man in pink and, behind him, a young saint in dark clothes; at the right an old bearded saint and John the Baptist in red; the head of a donor at the bottom.">
@@ -641,7 +650,7 @@ The painter from Ancona signed the altarpiece, which bears the date 1472. Leonar
 
 The panel in the cathedral of Viterbo is dated 1472. Zeri published it as a work of Girolamo da Cremona in 1950. Other scholars, among them Roberto [Longhi](/scholars.html#longhi-roberto), thought of Liberale da Verona. The Fondazione Zeri names Leonard among the four saints. He is the young man in dark clothes behind John the Evangelist, at the left.
 
-### XXVII. The fresco at Orta
+### XXVIII. The fresco at Orta
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-66.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-66-zoom.jpg" alt="A fresco of a tonsured young saint standing under a painted arch, in a dalmatic with a rich gold and dark pattern and a dark stole across the breast; he holds up a pair of fetters in one hand and a book in the other; the letters &quot;S. LE NARDV&quot; stand beside his head.">
@@ -650,7 +659,7 @@ The panel in the cathedral of Viterbo is dated 1472. Zeri published it as a work
 
 The fresco in the basilica on the island of San Giulio is by an anonymous Piedmontese painter of the last quarter of the fifteenth century, according to the Fondazione Zeri. Leonard is named by an inscription. He wears a richly patterned dalmatic and a deacon's stole across the breast, and holds up his fetters.
 
-### XXVIII. Workshop of Ghirlandaio, altarpiece in San Lorenzo
+### XXIX. Workshop of Ghirlandaio, altarpiece in San Lorenzo
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-96.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-96-zoom.jpg" alt="A framed altarpiece: an old bearded saint in black sits on a high throne with a shell; at the left a young tonsured deacon in red and gold holds iron fetters and a book; at the right a young man in blue and orange leans on a sword; three small scenes and two coats of arms below.">
@@ -664,7 +673,7 @@ The fresco in the basilica on the island of San Giulio is by an anonymous Piedmo
 
 The Fondazione Zeri gives this altarpiece to the workshop of Domenico Ghirlandaio, after Berenson, and dates it 1480–1494. Anthony Abbot sits on the throne between Leonard and Julian. Leonard, at the left, is a young tonsured deacon in a red and gold dalmatic. He holds his fetters by the stem in one hand and a book in the other. The first scene of the predella is his. Three men chained together at the wrists come up to him, and he holds out a hand to the first. The other scenes show the temptations of Anthony and Julian killing his father and mother.
 
-### XXIX. Agnolo di Donnino, Leonard and James
+### XXX. Agnolo di Donnino, Leonard and James
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-94.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-94-zoom.jpg" alt="Two half-length saints in front of a stone frieze with an inscription: at the left a tonsured deacon in profile, in a dark green dalmatic with gold embroidery and red tassels, with a blue book; at the right a long-haired man in green and red with a tall staff and a book.">
@@ -673,7 +682,7 @@ The Fondazione Zeri gives this altarpiece to the workshop of Domenico Ghirlandai
 
 The panel is a fragment of an altarpiece of the Virgin with saints. Another fragment, with Bartholomew and Julian, is in the Ashmolean Museum in Oxford. The Louvre acquired the picture with the Campana collection and placed it at Avignon in 1976. The Fondazione Zeri calls the painter Agnolo di Domenico di Donnino. The French state catalogue gives the work to him and his brother Donnino together, under the name del Mazziere. Older attributions were to the school of Perugino and to Jacopo del Sellaio. The inscription names the two saints. Leonard is at the left, in profile, young and tonsured, in a dark green dalmatic with gold embroidery. His hand rests on a blue book. No fetters are visible in the fragment.
 
-### XXX. Boltraffio and Marco d'Oggiono, Resurrection
+### XXXI. Boltraffio and Marco d'Oggiono, Resurrection
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-67.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-67-zoom.jpg" alt="Christ in a grey cloth rises with a white banner with a red cross above an open red marble tomb; at the lower left a tonsured saint in a dark, richly worked dalmatic kneels with joined hands, iron fetters on the ground in front of him; at the lower right a kneeling woman in red and green holds a dish.">
@@ -684,7 +693,7 @@ The confraternity of Santa Liberata in Milan ordered this altarpiece on 14 June 
 
 The contract asked for Leonard at the right hand of Christ and Lucy at his left. Leonard kneels in a dark dalmatic, with his fetters on the ground. The museum follows the view that Boltraffio painted the two saints and Marco the figure of Christ and the landscape.
 
-### XXXI. The high altar of Pesenbach
+### XXXII. The high altar of Pesenbach
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-68.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-68-zoom.jpg" alt="A painted and gilded relief: a crowned queen lies back at the lower left among women; a crowned king stands with joined hands beside a tonsured saint in a gold cope, with a mitred bishop behind him; a deer hunt and horsemen in the hills behind.">
@@ -708,7 +717,7 @@ The contract asked for Leonard at the right hand of Christ and Lucy at his left.
 
 The church of Pesenbach in Upper Austria is dedicated to Leonard and dates from the second half of the fourteenth century. Its winged altar bears the date 1495. The four reliefs shown here follow his legend. In the first the saint stands beside a king while a queen lies back among her women. In the second he draws a prisoner by the hands from a tower while the guard sleeps. The third shows him with men in the stocks, the fourth in a pulpit.
 
-### XXXII. Pietro Orioli, Visitation
+### XXXIII. Pietro Orioli, Visitation
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-95.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-95-zoom.jpg" alt="A round-topped panel: Mary in blue and Elizabeth in grey join hands before a triumphal arch; three saints at the left, a bishop and a Dominican at the right; in the right foreground a tonsured monk in black kneels, looks at the viewer and holds iron shackles and a red book.">
@@ -717,7 +726,7 @@ The church of Pesenbach in Upper Austria is dedicated to Leonard and dates from 
 
 The Fondazione Zeri dates this altarpiece by the Sienese painter Pietro di Francesco Orioli about 1495. Mary and Elizabeth meet before a triumphal arch. Anthony Abbot, Anthony of Padua and John the Baptist are at the left, Nicholas of Bari and a Dominican saint at the right, Thomas Aquinas according to the Fondazione Zeri. Leonard kneels in the right foreground in a black habit and looks out at the viewer. He holds a bar with two iron shackles and a red book.
 
-### XXXIII. Pinturicchio in Spoleto
+### XXXIV. Pinturicchio in Spoleto
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-72.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-72-zoom.jpg" alt="A fresco in a curved wall: the Virgin sits with the Child before a wide landscape with trees and a lake; at the left John the Baptist; at the right a young tonsured saint in a red dalmatic; damaged areas at the lower edge.">
@@ -731,7 +740,7 @@ The Fondazione Zeri dates this altarpiece by the Sienese painter Pietro di Franc
 
 Pinturicchio painted the end wall of the Eroli chapel in the cathedral of Spoleto in 1497. The Virgin sits in a wide landscape between John the Baptist and Leonard, who wears a red dalmatic. Parts of the surface are lost.
 
-### XXXIV. Dürer and the pilgrim's badge
+### XXXV. Dürer and the pilgrim's badge
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-74.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-74-zoom.jpg" alt="A small woodcut in a frame with curling leaves: a tonsured bearded saint with rays around his head stands before a fence and a landscape with a town, a book in one hand and a chain hanging from the other.">
@@ -747,7 +756,7 @@ Two small objects close the fifteenth century. Albrecht Dürer's woodcut, of abo
 
 The pilgrim's badge of lead and tin was made in England or France in the fifteenth century. The figure has a crozier at one side and a chain with a ring at the other.
 
-### XXXV. Andrea del Sarto, Raphael with Tobias
+### XXXVI. Andrea del Sarto, Raphael with Tobias
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-76.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-76-zoom.jpg" alt="The archangel in green walks hand in hand with a boy in blue and orange, a small dog at the right; at the left a young saint in a dark green dalmatic with red sleeves holds a book and fetters above a kneeling man with long hair.">
@@ -756,7 +765,7 @@ The pilgrim's badge of lead and tin was made in England or France in the fifteen
 
 Andrea del Sarto painted this panel in 1512. It was in the church of Santa Lucia at Settimello and later in the Palazzo Pitti. Leonardo Morelli, the donor, kneels at the left below his name saint, who holds a book and fetters.
 
-### XXXVI. Lorenzo Bregno in Cesena
+### XXXVII. Lorenzo Bregno in Cesena
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-77.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-77-zoom.jpg" alt="Three marble statues on brackets against a wall: a bearded man with a child on his shoulder, a bearded saint in a long habit in the middle, a young man in Roman dress with a small stag at the right.">
@@ -770,7 +779,7 @@ Andrea del Sarto painted this panel in 1512. It was in the church of Santa Lucia
 
 Lorenzo Bregno received the contract for the three statues in the cathedral of Cesena in 1514. They were carved in Venice between that year and 1517. Leonard stands between Christopher and Eustace. He is a bearded man in a monk's habit and holds a pair of fetters.
 
-### XXXVII. Correggio, four saints
+### XXXVIII. Correggio, four saints
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-79.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-79-zoom.jpg" alt="Four full-length saints in a dark wood: Peter with keys, Martha in a green veil with a small dragon at her feet, Mary Magdalen in yellow and red with a jar, and at the right a bearded man in a brown habit who looks up and holds iron fetters.">
@@ -779,7 +788,7 @@ Lorenzo Bregno received the contract for the three statues in the cathedral of C
 
 The Metropolitan Museum dates the canvas about 1515. Leonard is the bearded man in a brown habit at the right, who looks up and holds his fetters. The other saints are Peter, Martha and Mary Magdalen.
 
-### XXXVIII. Benedetto Buglioni in Badia Tedalda
+### XXXIX. Benedetto Buglioni in Badia Tedalda
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-80.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-80-zoom.jpg" alt="A glazed terracotta altarpiece in white, blue, green and purple within a frame of classical form: the Virgin and Child on a throne between four standing saints; small scenes in the base.">
@@ -793,7 +802,7 @@ The Metropolitan Museum dates the canvas about 1515. Leonard is the bearded man 
 
 Payments for this altarpiece in glazed terracotta are recorded in 1517. Leonard stands at the far left, tonsured, with large fetters. Michael, Jerome and Benedict are the other saints. In the base are Francis receiving the stigmata, the dead Christ and Jerome in the desert.
 
-### XXXIX. Girolamo dai Libri, Virgin and Child with saints
+### XL. Girolamo dai Libri, Virgin and Child with saints
 
 <figure>
   <img src="/Images/Saint-Leonard/saint-leonard-83.jpg" data-zoom-src="/Images/Saint-Leonard/saint-leonard-83-zoom.jpg" alt="A tall round-topped painting: the Virgin and Child sit below a large laurel tree in a hilly landscape with a peacock on a bare branch; four saints stand at the sides, second from the left a young tonsured deacon in a yellow dalmatic with fetters; three angels make music in front.">
@@ -808,7 +817,6 @@ The works in this section are not reproduced here; no free reproduction is avail
 
 - Pietro Lorenzetti, Saint Leonard, 1310–1320, panel, 97 × 58 cm. Riggisberg, Abegg-Stiftung.
 - Anonymous painter, Saints Leonard and Stephen, c. 1388–1390, frescoes on the piers of the arch in the former chapel. Pavia, Castello Visconteo, Musei Civici.
-- Workshop of the Embriachi, small plaque with Leonard as a deacon with book and fetters, c. 1391–1410, bone, 14.9 × 2.3 × 1.2 cm. Ravenna, Museo Nazionale.
 - Hours of Catherine of Cleves, Utrecht, c. 1440. New York, Morgan Library & Museum, M.917/945, pp. 288–289.
 - Giovanni da Modena, Virgin and Child between Saints Leonard and Catherine, c. 1450, fresco. Bologna, San Petronio.
 - Panel of a rood screen commissioned by Ralph Segrym, Leonard with crozier and manacles, Norwich, c. 1450–1470, 102.2 × 79 cm. London, Victoria and Albert Museum, 23-1894.
