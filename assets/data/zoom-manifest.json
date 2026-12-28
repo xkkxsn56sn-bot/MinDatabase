@@ -5428,6 +5428,69 @@
       "sha256": "57e4855e88bc41c47685c1d5801f3f8a4ee163c83d16969608dd6b18ad5110b6"
     },
     {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-13-zoom.jpg",
+      "width": 3000,
+      "height": 1931,
+      "bytes": 1315221,
+      "sha256": "326eebb7b3218c679ccfc7313d982a5c1c9bcca5695b522536385ebd636e6921"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-14-zoom.jpg",
+      "width": 3000,
+      "height": 1495,
+      "bytes": 1134372,
+      "sha256": "6583ee708080220c6ced99dd2a070749ae80430d1022be77260baa9de0dcf3f3"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-15-zoom.jpg",
+      "width": 3000,
+      "height": 2344,
+      "bytes": 2165087,
+      "sha256": "5ad7ff7d51ec77afd123d1074b07ef5ccf0eff5b00bb869b556ba12ebf1e6129"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-16-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1298008,
+      "sha256": "8fc3d76cb0e6dab1fcbcc268118926fdba60b713ffd51eadefd7ba029f080f14"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-17-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1364944,
+      "sha256": "2e56b7292dd525500614d3f432c800943d7d7129d915f5573a84b1e976cb254b"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-18-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1317192,
+      "sha256": "ea1b037c15464aae287f97bebcfd7883486630b388b9a6ed7b660631429db990"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-26-zoom.jpg",
+      "width": 2089,
+      "height": 2812,
+      "bytes": 1519603,
+      "sha256": "f5d35aeb4e3163ed9939bbaa9499272835bb1962b58055d8e2c2a7f18af0170d"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-27-zoom.jpg",
+      "width": 1870,
+      "height": 2260,
+      "bytes": 1235939,
+      "sha256": "81c647913a4a79cb380b5e862968e06c53de1331c40de2ce260bca7102109682"
+    },
+    {
+      "path": "Images/Caterino-di-Marco-da-Venezia/caterino-di-marco-da-venezia-29-zoom.jpg",
+      "width": 2116,
+      "height": 2716,
+      "bytes": 1051964,
+      "sha256": "3c7957b8c03a90c57f13594a196559eadfe482ec0a7bc59f4403f871f4e7c8d4"
+    },
+    {
       "path": "Images/Cavallini/cavallini-01-zoom.jpg",
       "width": 3000,
       "height": 2087,
