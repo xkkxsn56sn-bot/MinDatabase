@@ -1,6 +1,6 @@
 ---
 layout: entry
-title: "Book of Dimma (Trinity College Dublin MS 59)"
+title: "Book of Dimma, Dublin, Trinity College Library, MS 59"
 subtitle: "An Irish pocket Gospel book of the late eighth century, renamed after a legendary scribe and sealed inside its shrine"
 dates: "Late 8th century; the name Dimma written over erasures, late 10th–early 11th century; enshrined 12th century; shrine regilded c. 1380–1407"
 century: "VIII"

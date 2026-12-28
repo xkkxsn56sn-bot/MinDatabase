@@ -359,6 +359,18 @@ html[data-theme="dark"] .meta-block__list a:hover {
   font-weight: 700;
 }
 
+/* Titolo inglese dei codici, tra parentesi sotto quello latino. */
+.entry__title:has(+ .entry__english-title) {
+  margin-bottom: 0.35rem;
+}
+
+.entry__english-title {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.4rem, 1.2vw + 0.9rem, 2rem);
+  font-weight: 600;
+  text-align: center;
+}
+
 .entry__meta-line {
   margin: 0.25rem 0 0;
   text-align: center;

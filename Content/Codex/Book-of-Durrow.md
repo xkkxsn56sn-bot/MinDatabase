@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Book of Durrow"
+title: "Codex Durmachensis, Dublin, Trinity College Library, MS 57"
+english_title: "Book of Durrow"
 subtitle: "The earliest surviving fully decorated Insular Gospel book, made in a Columban milieu in the second half of the seventh century, with six carpet pages and the evangelist symbols in the older order of Irenaeus"
 dates: "Second half of the 7th century (Alexander: middle of the second half); c. 682–686 at Iona (Werner); place of origin unresolved"
 century: "VII"

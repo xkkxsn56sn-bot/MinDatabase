@@ -1,6 +1,6 @@
 ---
 layout: entry
-title: "Book of Mulling"
+title: "Book of Mulling, Dublin, Trinity College Library, MS 60"
 subtitle: "An Irish pocket Gospel book of the later eighth century, named from a copied colophon, with a circular device on its last leaf and a shrine of 1402"
 dates: "Gospels, second half of the 8th century; office on the last leaf c. 800 (Lawlor); shrine 1402"
 century: "VIII"

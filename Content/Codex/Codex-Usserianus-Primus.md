@@ -1,6 +1,6 @@
 ---
 layout: entry
-title: "Codex Usserianus Primus (MS 55)"
+title: "Codex Usserianus Primus, Dublin, Trinity College Library, MS 55"
 subtitle: "A ruined Old Latin Gospel book of the early seventh century, the earliest surviving Irish book of the Gospels, with the first decorated page of the Insular tradition"
 dates: "Early 7th century (Lowe: saec. vii in.); a fifth-century Continental origin has been argued (Dumville 1999)"
 century: "VII"

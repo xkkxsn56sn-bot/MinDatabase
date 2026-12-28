@@ -1,6 +1,6 @@
 ---
 layout: entry
-title: "Codex Petropolitanus Purpureus"
+title: "Codex Petropolitanus Purpureus, Sankt-Peterburg, Rossijskaja nacional'naja biblioteka, Gr. 537"
 subtitle: "The purple Gospels of St Petersburg, Codex N or 022: a sixth-century Greek Gospel book written in silver and gold on purple parchment, now dispersed in leaves and fragments, whose largest surviving portion was bought in 1896 at the expense of Nicholas II"
 dates: "Sixth century; damaged and dismembered in or before the twelfth to thirteenth centuries; at Sarmısaklı near Kayseri in the nineteenth century; in St Petersburg since 1896"
 century: "VI"

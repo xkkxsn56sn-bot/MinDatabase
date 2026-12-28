@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Book of Armagh (Liber Ardmachanus, MS 52)"
+title: "Liber Ardmachanus, Dublin, Trinity College Library, MS 52"
+english_title: "Book of Armagh"
 subtitle: "The Canon of Patrick: the Patrician dossier, the only complete New Testament of the early Irish church and the Life of Martin, written at Armagh by Ferdomnach in 807–808"
 dates: "807–808: the Gospel of Matthew finished on 21 September 807, under the abbot Torbach (d. 16 July 808)"
 century: "IX"

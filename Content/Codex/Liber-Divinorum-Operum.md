@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Liber Divinorum Operum"
+title: "Liber Divinorum Operum, Lucca, Biblioteca Statale, MS 1942"
+english_title: "Book of Divine Works"
 subtitle: "Hildegard of Bingen's Book of Divine Works and its only illuminated manuscript, Lucca, Biblioteca Statale, MS 1942, with ten full-page miniatures painted a generation after her death"
 dates: "Text c. 1163–1174; Lucca codex c. 1210–1230"
 century: "XIII"

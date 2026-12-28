@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Morgan Beatus (MS M.644)"
+title: "Beatus, Commentary on the Apocalypse, New York, Morgan Library, MS M.644"
+english_title: "Morgan Beatus"
 subtitle: "Illuminated copy of the Commentary on the Apocalypse of Beatus of Liébana, written and painted by Maius in the Kingdom of León"
 dates: "c. 940–945 (Williams); the ciphered date in the colophon is read as 926"
 century: "X"

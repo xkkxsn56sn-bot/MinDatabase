@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Scivias of Hildegard of Bingen"
+title: "Scivias, Wiesbaden, Hochschul- und Landesbibliothek, Hs. 1 (lost); Heidelberg, Cod. Sal. X,16"
+english_title: "Know the Ways"
 subtitle: "Hildegard's first visionary book, with the thirty-five miniatures of the lost Rupertsberg codex, the Riesencodex of Wiesbaden and the drawings of the Salem codex in Heidelberg"
 dates: "Text 1141–1151; Rupertsberg codex c. 1165–1180 (lost 1945); Riesencodex c. 1180–1190; Salem codex late 12th century – c. 1220"
 century: "XII"

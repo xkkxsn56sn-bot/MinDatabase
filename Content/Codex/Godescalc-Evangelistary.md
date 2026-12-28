@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Godescalc Evangelistary"
+title: "Evangelistarium Godescalci, Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203"
+english_title: "Godescalc Evangelistary"
 subtitle: "A book of Gospel readings in gold and silver on parchment tinted purple, completed by Godescalc for Charlemagne and Queen Hildegard in 781–783, the earliest dated manuscript of Charlemagne's court school"
 dates: "781–783"
 century: "VIII"

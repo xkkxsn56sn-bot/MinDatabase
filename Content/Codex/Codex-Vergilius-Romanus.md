@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Vergilius Romanus"
+title: "Codex Vergilius Romanus, Città del Vaticano, BAV, Vat. lat. 3867"
+english_title: "Roman Vergil"
 subtitle: "The Roman Vergil, Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3867: a late antique codex of Virgil's poems in rustic capitals, with nineteen surviving miniatures"
 dates: "Fifth or sixth century; at Saint-Denis in the Middle Ages; in the Vatican Library by 1475"
 century: "V"

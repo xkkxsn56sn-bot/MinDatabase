@@ -41,6 +41,7 @@ Campi emessi:
   {%- endif -%}
   {
     "title": {{ p.title | jsonify }},
+    "english_title": {{ p.english_title | default: "" | jsonify }},
     "subtitle": {{ p.subtitle | default: "" | jsonify }},
     "section": {{ section | jsonify }},
     "century": {{ century | jsonify }},

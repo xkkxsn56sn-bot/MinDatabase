@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{{ page.title }} | Medieval Visions</title>
+    <title>{{ page.title }}{% if page.english_title %} ({{ page.english_title }}){% endif %} | Medieval Visions</title>
     {%- include canonical.html %}
     <link
       rel="stylesheet"
@@ -17,6 +17,9 @@
     <article class="entry">
       <header class="entry__header">
         <h1 class="entry__title">{{ page.title }}</h1>
+        {%- if page.english_title %}
+        <p class="entry__english-title">({{ page.english_title }})</p>
+        {%- endif %}
 
         {% if page.subtitle %}
         <p class="entry__meta-line">

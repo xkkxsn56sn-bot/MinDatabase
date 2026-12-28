@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Codex Usserianus Secundus (MS 56)"
+title: "Codex Usserianus Secundus, Dublin, Trinity College Library, MS 56"
+english_title: "Garland of Howth"
 subtitle: "The Garland of Howth: an Irish Gospel book of about 800, with the most divergent Old Latin text of Matthew among first-millennium Latin manuscripts"
 dates: "c. 800 (late 8th to early 9th century)"
 century: "IX"

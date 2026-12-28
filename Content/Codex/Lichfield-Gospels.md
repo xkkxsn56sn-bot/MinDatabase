@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Lichfield Gospels"
+title: "Codex Lichfeldensis, Lichfield, Cathedral Library, MS 1"
+english_title: "Lichfield Gospels"
 subtitle: "The Gospel book of St Chad: an Insular manuscript of the eighth century, preserving Matthew, Mark and the opening of Luke, with two evangelist portraits, a cross-carpet page and the earliest Old Welsh written in its margins"
 dates: "First half or middle of the 8th century, after the Lindisfarne Gospels and before the Book of Kells; place of origin unresolved, Lichfield the most argued"
 century: "VIII"

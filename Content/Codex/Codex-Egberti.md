@@ -1,6 +1,6 @@
 ---
 layout: entry
-title: "Codex Egberti"
+title: "Codex Egberti, Trier, Stadtbibliothek, Hs. 24"
 subtitle: "The Gospel lectionary made for Archbishop Egbert of Trier, with the earliest surviving extensive narrative cycle of the life of Christ in a Western book"
 dates: "Made for Egbert, archbishop of Trier 977–993; the codex c. 977–993 (UNESCO nomination), c. 980–993 in other descriptions"
 century: "X"

@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Codex Aureus of Lorsch (Lorsch Gospels)"
+title: "Codex Aureus Laureshamensis, Città del Vaticano, BAV, Pal. lat. 50; Alba Iulia, Batthyaneum, R II 1"
+english_title: "Lorsch Gospels"
 subtitle: "Imperial luxury Gospel book of the Carolingian Renaissance, its Gospel text written in golden uncial and bound with carved ivory covers"
 dates: "c. 810 (before 814; a minority view extends book or covers into the 820s)"
 century: "IX"

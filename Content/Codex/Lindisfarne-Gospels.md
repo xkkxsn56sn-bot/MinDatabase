@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Lindisfarne Gospels"
+title: "Codex Lindisfarnensis, London, British Library, Cotton MS Nero D IV"
+english_title: "Lindisfarne Gospels"
 subtitle: "Illuminated Latin Gospel book made at Lindisfarne, with Aldred's Old English gloss, the oldest surviving translation of the Gospels into any form of English"
 dates: "c. 715–720 (production at Lindisfarne); Old English gloss added c. 950–970 at Chester-le-Street"
 century: "VIII"

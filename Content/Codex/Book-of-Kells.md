@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Book of Kells"
+title: "Codex Cenannensis, Dublin, Trinity College Library, MS 58"
+english_title: "Book of Kells"
 subtitle: "Dublin, Trinity College Library, MS 58: a Latin Gospel book from the world of Iona and Kells"
 dates: "c. 800 (late 8th – early 9th century)"
 century: "IX"

@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Codex Aureus of Saint Emmeram"
+title: "Codex Aureus Sancti Emmerami, München, Bayerische Staatsbibliothek, Clm 14000"
+english_title: "Codex Aureus of Saint Emmeram"
 subtitle: "The Gospel book written in gold for Charles the Bald in 870 by the scribes Liuthard and Beringar, given by Arnulf of Carinthia to Saint Emmeram in Regensburg, with its original gold and jewelled cover"
 dates: "870, according to its colophon; at Saint Emmeram in Regensburg from the 890s, in Munich since 1811"
 century: "IX"

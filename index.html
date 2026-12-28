@@ -1847,6 +1847,8 @@
                 e._haystack = norm(
                   e.title +
                     " " +
+                    e.english_title +
+                    " " +
                     e.subtitle +
                     " " +
                     e.section +
@@ -1897,7 +1899,9 @@
 
             var t = document.createElement("span");
             t.className = "site-search__title";
-            t.textContent = e.title;
+            t.textContent = e.english_title
+              ? e.title + " (" + e.english_title + ")"
+              : e.title;
             a.appendChild(t);
 
             var m = document.createElement("span");
