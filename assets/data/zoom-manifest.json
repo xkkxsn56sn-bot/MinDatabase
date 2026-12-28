@@ -10706,6 +10706,34 @@
       "sha256": "b6e81ff2e61c10e68cd68453eafeff8718b1b5aeb56d83fe52c30cbea09e0bb6"
     },
     {
+      "path": "Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-07-zoom.jpg",
+      "width": 3000,
+      "height": 1993,
+      "bytes": 1189555,
+      "sha256": "716358c8804ef99eec60b1d685046b27c83936023d066d2f5e6988277375a1f4"
+    },
+    {
+      "path": "Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-13-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 985448,
+      "sha256": "aff62fb33b5d3ab19b8cf0af2c4d32d15147801b7636100ea31b173995a51ca0"
+    },
+    {
+      "path": "Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-14-zoom.jpg",
+      "width": 3000,
+      "height": 2427,
+      "bytes": 1706635,
+      "sha256": "8d85fab5c43ec3ef5ec9e27e6b8cdf428c398139eda9b3b6c77f982994a4c279"
+    },
+    {
+      "path": "Images/Giovanni-di-Apparecchiato/giovanni-di-apparecchiato-15-zoom.jpg",
+      "width": 1640,
+      "height": 2520,
+      "bytes": 788078,
+      "sha256": "1bfd180cd7fb5da3c43a35803e4bec711cf9d04dc3beaf67660131568e11937a"
+    },
+    {
       "path": "Images/Giovanni-di-Balduccio/giovanni-di-balduccio-01-zoom.jpg",
       "width": 1448,
       "height": 3000,
