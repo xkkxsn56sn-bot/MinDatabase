@@ -228,8 +228,8 @@ Only one of the Magi survives. He wears a pointed yellow hat. Fachechi identifie
 </figure>
 
 <figure>
-  <img src="/Images/Maestro-Palazze/maestro-palazze-17.jpg" alt="Tall narrow fresco fragment, photographed on a black ground beside a colour scale: a young shepherd in a short tunic and cloak raises his right hand and looks up; at the top an arm and hand reach down across a golden ground.">
-  <figcaption>Shepherd, fragment of the Nativity, detached fresco, 143.1 × 46.4 cm. Cambridge, Massachusetts, Harvard Art Museums (Fogg Art Museum), inv. 1928.151. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_Le_Palazze_-_A_Shepherd_from_a_Nativity,_fragment_of_a_fresco_removed_from_Santa_Maria_inter_Angelos,_Spoleto_-_1928.151_-_Fogg_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-34.jpg" alt="Tall narrow fresco fragment on a black ground: a young shepherd in a short tunic and cloak raises his right hand and looks up; at the top an arm and hand reach down across a golden ground.">
+  <figcaption>Shepherd, fragment of the Nativity, detached fresco, 143.1 × 46.4 cm. Cambridge, Massachusetts, Harvard Art Museums (Fogg Art Museum), inv. 1928.151. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_Le_Palazze_-_A_Shepherd_from_a_Nativity,_fragment_of_a_fresco_removed_from_Santa_Maria_inter_Angelos,_Spoleto_-_1928.151_-_Fogg_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The Christ Child and the Magus are not reproduced here; no free reproduction is available.
