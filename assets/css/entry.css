@@ -118,6 +118,11 @@ html[data-theme] body {
   hyphens: auto;
 }
 
+/* Long unbroken inscriptions: break rather than overflow the column. */
+.entry__content blockquote {
+  overflow-wrap: break-word;
+}
+
 .entry__grid {
   display: grid;
   grid-template-columns: clamp(220px, 24vw, 320px) minmax(0, 1fr) clamp(
@@ -174,8 +179,10 @@ html[data-theme] body {
     max-height: none;
   }
 
+  /* overflow-wrap: long web addresses must not widen the page on a phone */
   .entry__content {
     order: 3;
+    overflow-wrap: break-word;
   }
 
   .entry__theme-toggle {
@@ -539,7 +546,7 @@ html[data-theme="dark"] .entry__content blockquote {
 }
 
 .entry__content figure.figure--right.figure--right-400 img {
-  max-width: 400px;
+  max-width: min(400px, 100%);
   max-height: 400px;
   width: auto;
   height: auto;
@@ -553,7 +560,7 @@ html[data-theme="dark"] .entry__content blockquote {
 }
 
 .entry__content figure.figure--center-800 img {
-  max-width: 800px;
+  max-width: min(800px, 100%);
   max-height: 800px;
   width: auto;
   height: auto;
