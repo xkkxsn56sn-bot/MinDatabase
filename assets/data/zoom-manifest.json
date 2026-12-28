@@ -18042,6 +18042,34 @@
       "sha256": "bcb67f259b0fb0dc82f8aa3d4208ff8ba655ffdcdf3e30b882043b62e6dbcca6"
     },
     {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-03-zoom.jpg",
+      "width": 1515,
+      "height": 1639,
+      "bytes": 441402,
+      "sha256": "726affff44d1050767927147b7f263954ba8166a268ace2836739b3db20e3f01"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-04-zoom.jpg",
+      "width": 2289,
+      "height": 3000,
+      "bytes": 1072545,
+      "sha256": "d44ddab7abe50a59548a1e01fa481dcc2608bd06ae44a751f154ec6285103ada"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-05-zoom.jpg",
+      "width": 1439,
+      "height": 3000,
+      "bytes": 1436874,
+      "sha256": "6713e27eb8338a7081cf174d15d9d3477056f3882bdc43f5976324e91d8b70cf"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-08-zoom.jpg",
+      "width": 1569,
+      "height": 2400,
+      "bytes": 721196,
+      "sha256": "af953993411209d0d912874f20892cfcf714e2c85f71545695126315b57cc34d"
+    },
+    {
       "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-09-zoom.jpg",
       "width": 1240,
       "height": 1723,
@@ -18054,6 +18082,118 @@
       "height": 2400,
       "bytes": 492845,
       "sha256": "5fea0519dcc97f86f5be7b6e7909b647883d0992a14d366150d58f0ecf4c9192"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-11-zoom.jpg",
+      "width": 2122,
+      "height": 1599,
+      "bytes": 904622,
+      "sha256": "02761608105546a8ea4b9d4f82d526e6c6dab83e8a0248a17f69201d48e3dad9"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-15-zoom.jpg",
+      "width": 1630,
+      "height": 1372,
+      "bytes": 619015,
+      "sha256": "136d0580e6b2d1e22cbf877592bc31d475ae2bb6334168aaaf8e676c392c6c8e"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-17-zoom.jpg",
+      "width": 2360,
+      "height": 3000,
+      "bytes": 1304002,
+      "sha256": "4e3439bdc3303c7e4990d2fce2e3c2649bf90ab92735a87e216984b9d5f18550"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-18-zoom.jpg",
+      "width": 2909,
+      "height": 2669,
+      "bytes": 1325465,
+      "sha256": "53b04cc761f7cc0db86d58eafab969e8eeadfbba0786b949f5e47d7447113fbe"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-19-zoom.jpg",
+      "width": 2736,
+      "height": 2592,
+      "bytes": 1186825,
+      "sha256": "ed80a5ed1ec228481fb724a16160a9595392de6867bdd56f536aaeabae2afe94"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-20-zoom.jpg",
+      "width": 3000,
+      "height": 2014,
+      "bytes": 1339916,
+      "sha256": "cca3968d0e042dcd6be0e584be322374cfbce477bf29fc010d0f9201a026d431"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-21-zoom.jpg",
+      "width": 3000,
+      "height": 2210,
+      "bytes": 1717237,
+      "sha256": "92dea387a0fd5622dc627950d67592f799f1dc4ceb3bb574514e4a285d2dc33b"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-22-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1159764,
+      "sha256": "e3e1890ec3e7f5a152e38f21add05258dd137894c7d3c46286684caa821707d7"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-23-zoom.jpg",
+      "width": 1605,
+      "height": 3000,
+      "bytes": 992045,
+      "sha256": "1970f5553ea7f5c350b9078751d855370af58c0f23c5fe9338e168fa9a9a803d"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-24-zoom.jpg",
+      "width": 2818,
+      "height": 3000,
+      "bytes": 1475257,
+      "sha256": "cad4b0fa2028d513d622bacdc8361177467c43824728d8f214bda31c007d0ad7"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-25-zoom.jpg",
+      "width": 1400,
+      "height": 3000,
+      "bytes": 1473593,
+      "sha256": "3130c1ce304861d812546140682b5ecff6a011a7246a0ef980b4bbe60daaf2c8"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-26-zoom.jpg",
+      "width": 1376,
+      "height": 3000,
+      "bytes": 1501730,
+      "sha256": "3d80be1637db789635e4673d8e8bff7cc6d323fe45bcff4849d6066009f4f5b7"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-27-zoom.jpg",
+      "width": 1424,
+      "height": 3000,
+      "bytes": 874572,
+      "sha256": "cbbaf57f0ad9b78349b9329fcea4c907b60fb0a2f63dd0faa5b18e8d384f7860"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-28-zoom.jpg",
+      "width": 1985,
+      "height": 3000,
+      "bytes": 1885431,
+      "sha256": "3aa81f05c5fcad91a7d2f4d26257999b47e6082e87c93a71d87e72c8bfe1562a"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-29-zoom.jpg",
+      "width": 3000,
+      "height": 2107,
+      "bytes": 1838843,
+      "sha256": "75142c28ad746180f9d4e7c5995b6df320c05221e184c5dbade0bbaf62e879eb"
+    },
+    {
+      "path": "Images/Maestro-di-San-Francesco/maestro-di-san-francesco-30-zoom.jpg",
+      "width": 2202,
+      "height": 3000,
+      "bytes": 1172109,
+      "sha256": "e2f28e93fbe7a840952a39929e53c95403f6557a38f20a0a8d69e19070214cdc"
     },
     {
       "path": "Images/Maestro-di-San-Martino/maestro-di-san-martino-01-zoom.jpg",
