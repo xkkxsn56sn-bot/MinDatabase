@@ -17755,6 +17755,153 @@
       "sha256": "85faf7fcaf39d5998857879e500b2646953fe3d2fc1541e272e5cbc5ce500eee"
     },
     {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-07-zoom.jpg",
+      "width": 2114,
+      "height": 3000,
+      "bytes": 1400527,
+      "sha256": "384e0b7ac12411f56660bfc068f991e716ae269f6ab654470fdba82c9d972d77"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-08-zoom.jpg",
+      "width": 1608,
+      "height": 3000,
+      "bytes": 1184918,
+      "sha256": "045590415d4d708825c0fd1f3e6ca04eb8aeefe50859c6fe003f05f854715033"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-09-zoom.jpg",
+      "width": 3000,
+      "height": 2644,
+      "bytes": 1622909,
+      "sha256": "5c26434d751ee7b38c9414384accc54d1c86480dd8ba193c1545db63e5493773"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-10-zoom.jpg",
+      "width": 3000,
+      "height": 2775,
+      "bytes": 1791292,
+      "sha256": "e5fe24cab3c65d0d49b5197251f2010ff0517a95ef12200e6fe86ce63a6d3ff0"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-11-zoom.jpg",
+      "width": 3000,
+      "height": 2358,
+      "bytes": 1424485,
+      "sha256": "f45ecba6afd1ee3254f6ab2ffadba7ff66d703a72fe05626e1765f1d3e2041ad"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-12-zoom.jpg",
+      "width": 3000,
+      "height": 2277,
+      "bytes": 1819092,
+      "sha256": "ee14a4d4164ac3818e4830dcf1c9db5d9cb463e28802aa059009377dc896f7db"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-13-zoom.jpg",
+      "width": 3000,
+      "height": 2291,
+      "bytes": 1763062,
+      "sha256": "daca89186f3e9b237d3efb768af6202c49b5dc8bbcd18af980e0548bf16d08f9"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-14-zoom.jpg",
+      "width": 3000,
+      "height": 2260,
+      "bytes": 1568037,
+      "sha256": "0d29c16a875a76a01d017ef6363670adccfaee603176b37a4258fef917897b95"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-15-zoom.jpg",
+      "width": 3000,
+      "height": 2227,
+      "bytes": 1506207,
+      "sha256": "bf0c1682ca754fa4b1add0631e859fceefc219900fcd0cb499e690abdee862d7"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-16-zoom.jpg",
+      "width": 2232,
+      "height": 3000,
+      "bytes": 1662319,
+      "sha256": "565287eaf17d370e67e84177e7421a2983ce8ee4a9f2a850366728ab8a903aad"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-17-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1926289,
+      "sha256": "60a27ef892d401771df491ec59360c05a240f7089214879b2f2454dd2696b126"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-18-zoom.jpg",
+      "width": 3000,
+      "height": 2429,
+      "bytes": 1367082,
+      "sha256": "fa30668d1a40669a394e14305689c87d5b39bf5f6a20893206ad61fcf9712f92"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-19-zoom.jpg",
+      "width": 1581,
+      "height": 3000,
+      "bytes": 1151070,
+      "sha256": "511a649d465e0f2b40955aec9a6af98a73e8037ac91d680e39ec4b747b3cdaab"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-20-zoom.jpg",
+      "width": 1500,
+      "height": 3000,
+      "bytes": 857476,
+      "sha256": "a42faba4f5397ee21e320040f80b3e3b07a37de72d9fc4d89b0368a5bcd90877"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-21-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1526257,
+      "sha256": "930a39b958cb9a96151aa04c60d862debdd22d8c0d6bd85a877188661ad6969f"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-22-zoom.jpg",
+      "width": 2160,
+      "height": 3000,
+      "bytes": 1393579,
+      "sha256": "f9703af8be5a2e9a43f7f1db32430468ed6b0adeca0b3674b5247a88af11239e"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-23-zoom.jpg",
+      "width": 3000,
+      "height": 2436,
+      "bytes": 1627966,
+      "sha256": "e34b759410ba874392ec478c1c9e3a6f345dacc408fd5c3e112731e28e2da126"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-24-zoom.jpg",
+      "width": 3000,
+      "height": 2403,
+      "bytes": 1438332,
+      "sha256": "41674f00c491fd323ff8e23d1168f366df307a13a525683fa889b2a5519dcd13"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-25-zoom.jpg",
+      "width": 1143,
+      "height": 1723,
+      "bytes": 979727,
+      "sha256": "924d38c95a306f19ce7ee608ce1e7c3f42d0416ee7b38c6d605378e579db2005"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-26-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1417912,
+      "sha256": "ab5d95ec5e241f96feab235d826310e94e3c08ed7f2c800a280a2c3935481b78"
+    },
+    {
+      "path": "Images/Maestro-delle-Tempere-Francescane/maestro-delle-tempere-francescane-27-zoom.jpg",
+      "width": 2008,
+      "height": 3000,
+      "bytes": 2040250,
+      "sha256": "00a00a49ebd27463feca902b2fcf03d9ca8295d43c76c5d58d86847a3cd2b4e6"
+    },
+    {
       "path": "Images/Maestro-di-Campodonico/maestro-di-campodonico-09-zoom.jpg",
       "width": 3000,
       "height": 1720,
