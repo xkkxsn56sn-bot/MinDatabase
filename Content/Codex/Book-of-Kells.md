@@ -1,7 +1,7 @@
 ---
 layout: entry
 title: "Book of Kells"
-subtitle: "Dublin, Trinity College Library, MS 58 — the most lavishly decorated Gospel book to survive from the Insular world"
+subtitle: "Dublin, Trinity College Library, MS 58: a Latin Gospel book from the world of Iona and Kells"
 dates: "c. 800 (late 8th – early 9th century)"
 century: "IX"
 
@@ -9,403 +9,706 @@ meta:
   - title: "CORE DATA"
     pairs:
       - label: "Shelfmark"
-        value: "Dublin, Trinity College Library, MS 58; also catalogued historically as MS A. I. 58"
+        value: "Dublin, Trinity College Library, MS 58; formerly A. 1. 6"
       - label: "Other names"
-        value: "Latin Codex Cenannensis; Irish Leabhar Cheanannais"
+        value: "Codex Cenannensis; the great Gospel of Colum Cille"
       - label: "Date"
-        value: "Late eighth or early ninth century, generally dated to around 800; no colophon or internal date"
+        value: "Close to 800 for Trinity College Dublin; proposals range from the middle of the eighth century to the ninth"
       - label: "Contents"
-        value: "The four Gospels in Latin, Vulgate with Old Latin readings, with the Eusebian canon tables, breves causae, argumenta and fragmentary lists of Hebrew names"
+        value: "The four Gospels in Latin, with part of a list of Hebrew names, canon tables, summaries (breves causae) and prefaces (argumenta)"
       - label: "Extent"
-        value: "340 vellum folios (680 pages), probably about 370 at first; about 330 × 250–255 mm, larger before the trimming of 1821"
+        value: "340 vellum folios, numbered to 339; about 330 × 255 mm after trimming; about thirty folios lost"
       - label: "Binding"
-        value: "Four volumes, one for each Gospel, since the rebinding of 1953"
+        value: "Four volumes since 1953"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "No colophon, contemporary notice or internal date survives to say where or exactly when the book was made"
-      - "None of the scribes or artists recorded their names, and their number is not known"
-      - "The old tradition that Columba wrote the book himself cannot be sustained: script and decoration are well over a century later than his death"
-      - "The book is incomplete: leaves are lost at the beginning and end, John breaks off at John 17:13, and the portraits of Mark and Luke do not survive"
-      - "Some ornament was never finished and survives only in outline"
-      - "Gerald of Wales's 'work of an angel' describes a book he saw at Kildare and cannot be securely attached to MS 58"
+      - "No scribe's note, date or patron's name survives in the book"
+      - "Place of origin not settled: Iona, Iona and Kells, Kells, Northumbria or eastern Scotland"
+      - "Leaves are missing at the beginning, at the end and inside the book; John breaks off in chapter 17"
+      - "No page of symbols survives before Luke, and no portrait of Mark or Luke"
+      - "Part of the decoration was never finished, as in the genealogy on fols. 29v–31r"
+      - "The Gospel book that Gerald of Wales saw at Kildare is not securely this one"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Around 563"
-        value: "Columba founds the monastery on Iona, later head of the familia Columbae"
-      - label: "Around 800"
-        value: "Date generally given to the book, within a range from the late eighth to the early ninth century"
-      - label: "795, 802 and 806"
-        value: "Viking raids on Iona; 68 members of the community killed in 806"
+      - label: "About 561"
+        value: "Monastery of Iona founded by Columba, according to Trinity College Dublin"
+      - label: "806"
+        value: "Sixty-eight members of the community of Iona killed (Annals of Ulster)"
       - label: "807–814"
-        value: "The new monastery of Kells built; its church consecrated in 814"
-      - label: "1006 (1007)"
-        value: "Annals of Ulster: 'the great Gospel of Colum Cille' stolen from Kells for its shrine and recovered without its gold; the first secure notice of the book"
-      - label: "c. 1033–1161"
-        value: "Dates of the Kells charters written into its blank spaces and margins"
-      - label: "1661"
-        value: "Sent to Dublin around 1653–54, the book passes to Trinity College Dublin through Henry Jones, Bishop of Meath"
+        value: "New monastery built at Kells; its church finished in 814 (Annals of Ulster)"
+      - label: "878"
+        value: "Shrine of Colum Cille brought to Ireland (Annals of Ulster)"
+      - label: "1007"
+        value: "The great Gospel of Colum Cille stolen at Kells and found again; often given as 1006, and perhaps this book"
+      - label: "Late 11th–12th century"
+        value: "Irish charters of Kells copied on empty pages"
+      - label: "1621"
+        value: "James Ussher counts 344 leaves"
+      - label: "About 1653"
+        value: "Sent to Dublin; at Trinity College from about 1661"
       - label: "1953"
-        value: "Rebound into four volumes, one for each Gospel, after the bindings of 1742, 1821 and the later nineteenth century"
+        value: "Rebound in four volumes by Roger Powell"
 
   - title: "KEY WORKS"
     list:
-      - "The Virgin and Child, fol. 7v, the earliest surviving Virgin and Child in a Western codex"
-      - "Portraits of Matthew, fol. 28v, and John, fol. 291v, the only surviving evangelist portraits"
+      - "Canon tables, fols. 1v–6r"
+      - "Virgin and Child, fol. 7v"
+      - "Symbols of the evangelists, fols. 27v, 129v and 290v"
+      - "Saint Matthew, fol. 28v, and Saint John, fol. 291v"
       - "Christ Enthroned, fol. 32v"
-      - "The Carpet Page, fol. 33r, the only carpet page in the codex"
-      - "The Chi Rho page, fol. 34r, for Trinity College Dublin 'the single most famous page in medieval art'"
-      - "The Arrest of Christ, fol. 114r, and the Temptation of Christ, fol. 202v, the two surviving narrative miniatures"
-      - "Thirteen full pages of decorated text and countless smaller initials, figures and creatures"
+      - "Carpet page, fol. 33r"
+      - "Chi Rho page, fol. 34r"
+      - "Arrest of Christ, fol. 114r, and Temptation of Christ, fol. 202v"
+      - "Openings of Matthew, fol. 29r, Mark, fol. 130r, Luke, fol. 188r, and John, fol. 292r"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Place of origin: Iona (the majority view and the position of Trinity College Dublin); begun at Iona and finished at Kells; Kells alone; Northumbria; a Pictish or eastern Scottish centre such as Dunkeld"
-      - "Portmahomack in Easter Ross: proposed by Victoria Whitworth (2025), drawing on Martin Carver's excavation; a minority view and contested"
-      - "Occasion: the dedication of the new church at Kells (814) or the bicentenary of Columba's death (around 797); plausible but conjectural"
-      - "Scribes: several (Lowe); three hands A–C (a 1974 study); one 'great scribe' (Brown, 1972); four hands A–D (later Trinity College Dublin scholarship, now generally accepted); two craftsmen (the most recent view)"
-      - "Whether scribes and artists were the same people remains unresolved"
-      - "Blue: lapis lazuli in older literature; indigo or woad according to the Raman analysis"
-      - "Fol. 32v once read as Matthew or an author portrait, now as Christ enthroned; the large figure around John on fol. 291v read as God the Father, Christ or the divine Word"
+      - "Columba as scribe or owner: a medieval tradition, given up by later scholars"
+      - "Origin at Iona: Burkitt, Dodwell, Mac Lean and, with reserve, Nordenfalk; the majority view for Trinity College Dublin"
+      - "Begun at Iona and finished at Kells: Friend and Henry"
+      - "Eastern Scotland under Northumbrian influence: Brown, as reported by Whitworth; Pictish links: Isabel Henderson and Whitworth"
+      - "Scribes: one (Brown, MacGabhann) or four main ones (Trinity College Dublin)"
+      - "Fol. 7v, model: an icon from Rome (Kitzinger), more than one icon (Nordhagen, Wright), Coptic art (Werner, Henry) or the artist himself (George Henderson)"
+      - "Fol. 32v: Christ (Plunket, Petrie, Robinson) or an evangelist (Westwood, Abbott, Sullivan)"
+      - "Fol. 114r: the Arrest, the Agony in the garden or a scene after the Last Supper"
+      - "Fol. 291v, figure behind the frame: Christ (Robinson, Pulliam) or an ornamental device (Nordenfalk)"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Insular majuscule (Insular half-uncial), with 'head-under-wing' line endings and red-dotted initials"
-      - "Vellum from about 185 calfskins, a reasoned estimate rather than a documented count; quires of eight to ten folios"
-      - "Palette identified by Raman spectroscopy (2004–2006): indigo, red lead, orpiment, vergaut, carbon and iron-gall black, gypsum white and orcein purple"
-      - "No gold leaf: the gold effects are orpiment, with up to three pigments laid over a base layer"
-      - "Each Gospel introduced by a page of evangelist symbols, an evangelist portrait and an ornamented incipit"
-      - "Frontal, hieratic figures in frames that become crosses; ornament compared with the Tara Brooch and the Ardagh Chalice"
-      - "The end of the sequence of Insular gospel books, after Durrow and Lindisfarne; a text carelessly copied"
+      - "Insular majuscule in long lines, usually seventeen to nineteen to a page"
+      - "Vulgate text with older Latin readings, often carelessly copied"
+      - "More than two thousand decorated initials; interlace, spirals, animals and small human figures"
+      - "Pigments identified in 2009: indigo, red lead, orpiment, vergaut, carbon and iron-gall ink, gypsum and orcein"
+      - "Court school of Charlemagne as a model for the canon tables: Friend and Nordenfalk; rejected by Netzer"
+      - "Influence of northern France: proposed by Henry, rejected by Dodwell"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The Columban monastic world, with Iona as the principal house of the familia Columbae"
-      - "Kells, County Meath, founded from 807 after the Viking raids on Iona, which was not abandoned"
-      - "A ceremonial altar book and relic, for occasions such as Easter, rather than a working service book"
-      - "Venerated at Kells as 'the great Gospel of Colum Cille' and kept in a gold cumdach"
-      - "The Kells charters in its margins, among the earliest written Irish"
-      - "Trinity College Dublin since 1661; on display in the Old Library since the mid-nineteenth century"
+      - "The monasteries of Columba, with Iona and later Kells at their head"
+      - "Possible occasions: a new shrine for Columba in the mid-eighth century (Meyvaert) or the second centenary of his death in 797 (Henry)"
+      - "Probably made for solemn feasts rather than for daily services"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "From the nineteenth century an emblem of Irish identity, its ornament taken up as a 'Celtic' style by antiquarians and the Arts and Crafts movement"
-      - "Motifs on coins, stamps, jewellery and typography; the animated film The Secret of Kells (2009)"
-      - "More than 500,000 visitors a year; one million in a single year in 2018"
-      - "Facsimile by Faksimile Verlag Luzern (1990) with a commentary volume; full digital copy online since 2012"
-      - "The Trinity College Dublin conference of 1992, published in 1994"
-      - "The Old Library Redevelopment Project and the Book of Kells Experience, announced in October 2023"
+      - "Kept at Kells in the Middle Ages as a relic of Colum Cille"
+      - "Described by Westwood in 1843, Robinson in 1908 and Sullivan in 1914"
+      - "Shown in the Old Library of Trinity College Dublin since the middle of the nineteenth century"
 
 scholars:
-  - title: "Brown, Michelle P."
-    url: "/scholars.html#brown-michelle-p"
+  - title: "Abbott, Thomas Kingsmill"
+    url: "/scholars.html#abbott-thomas-kingsmill"
+  - title: "Alexander, Jonathan James Graham"
+    url: "/scholars.html#alexander-jonathan-james-graham"
+  - title: "Bioletti, Susie"
+    url: "/scholars.html#bioletti-susie"
   - title: "Brown, Thomas Julian"
     url: "/scholars.html#brown-thomas-julian"
   - title: "Carver, Martin"
     url: "/scholars.html#carver-martin"
+  - title: "Dodwell, Charles Reginald"
+    url: "/scholars.html#dodwell-charles-reginald"
+  - title: "Farr, Carol"
+    url: "/scholars.html#farr-carol"
+  - title: "Grabar, André"
+    url: "/scholars.html#grabar-andre"
+  - title: "Henderson, George David Smith"
+    url: "/scholars.html#henderson-george-david-smith"
+  - title: "Henry, Françoise"
+    url: "/scholars.html#henry-francoise"
+  - title: "Kitzinger, Ernst"
+    url: "/scholars.html#kitzinger-ernst"
   - title: "Lowe, Elias Avery"
     url: "/scholars.html#lowe-elias-avery"
+  - title: "Meehan, Bernard"
+    url: "/scholars.html#meehan-bernard"
+  - title: "Meyvaert, Paul"
+    url: "/scholars.html#meyvaert-paul"
+  - title: "Nordenfalk, Carl"
+    url: "/scholars.html#nordenfalk-carl"
+  - title: "Nordhagen, Per Jonas"
+    url: "/scholars.html#nordhagen-per-jonas"
+  - title: "O'Reilly, Jennifer"
+    url: "/scholars.html#oreilly-jennifer"
+  - title: "Petrie, George"
+    url: "/scholars.html#petrie-george"
+  - title: "Powell, Roger"
+    url: "/scholars.html#powell-roger"
+  - title: "Todd, James Henthorn"
+    url: "/scholars.html#todd-james-henthorn"
+  - title: "Ussher, James"
+    url: "/scholars.html#ussher-james"
+  - title: "Werckmeister, Otto Karl"
+    url: "/scholars.html#werckmeister-otto-karl"
+  - title: "Werner, Martin"
+    url: "/scholars.html#werner-martin"
   - title: "Whitworth, Victoria (née Victoria Thompson)"
     url: "/scholars.html#whitworth-victoria"
+  - title: "Wright, David H."
+    url: "/scholars.html#wright-david-h"
 ---
 
 ## Introduction
 
-The *Book of Kells* (Dublin, Trinity College Library, MS 58; also catalogued historically as MS A. I. 58; Latin *Codex Cenannensis*; Irish *Leabhar Cheanannais*) is a late eighth- or early ninth-century Insular gospel book, generally dated to around the year 800. It contains the four Gospels in Latin, based on Jerome's Vulgate (completed 384) but heavily interspersed with Old Latin (*Vetus Latina*) readings, together with the standard prefatory apparatus of an early medieval gospel book: the Eusebian canon tables, the *breves causae* (summaries of the gospel narratives), the *argumenta* (prefaces characterising the evangelists), and fragmentary lists of Hebrew names. It is written in a bold, disciplined Insular majuscule and is the most lavishly decorated manuscript to survive from the Insular world — the artistic tradition shared by Ireland, Anglo-Saxon England, Scotland and the Irish and English monastic foundations on the Continent between roughly the sixth and ninth centuries.
+The Book of Kells (Dublin, Trinity College Library, MS 58) contains the four Gospels in Latin, written and painted on vellum around the year 800. It takes its name from the monastery of Kells, in County Meath, where it was kept in the Middle Ages. No note by a scribe, no date and no name of a patron survives in it.
 
-Its fame rests not on its text, which is in fact carelessly transcribed, but on the incomparable extent and refinement of its ornament. Trinity College Dublin, which has held the manuscript since the 1660s, describes the Chi Rho page (folio 34r) as "the single most famous page in medieval art," and the Annals of Ulster called the book "the most precious object of the western world."
+This page describes the book, its text, the opinions on where and when it was made, and then the decorated pages one by one, in the order of the leaves. Left and right are always those of the viewer.
 
-It has become, over the last two centuries, the pre-eminent emblem of early medieval Irish civilisation and a touchstone of national identity. Trinity College Dublin records that the book "has been on display in the Old Library at Trinity College from the mid 19th century, and now attracts in excess of 500,000 visitors a year"; in 2018 the exhibition passed one million visitors in a single year for the first time. This entry surveys what can responsibly be said about the manuscript — its historical context, the vexed questions of its origin and date, its codicology, materials, script and decoration, its function and later history, and the shape of the scholarship — while flagging, throughout, the many points on which the evidence is genuinely contested and the several claims, some of them widespread, that do not survive scrutiny.
+## The Book
 
-## Historical and Cultural Context: Columba, Iona and the *familia Columbae*
+The library of [Trinity College Dublin](https://www.tcd.ie/library/research-collections/book-of-kells.php) counts 340 folios, now about 330 × 255 mm. The leaves were severely trimmed, and their edges gilded, when the book was rebound in the nineteenth century. Older authors give 339 leaves. The difference comes from the numbering: the number 36 is used for two leaves, so the last leaf is called 339 although there are 340.
 
-The Book of Kells is a product of the Columban monastic world. Colum Cille ("dove of the church"), latinised as [Columba](/Content/Papers/Columba.html), was an Irish aristocrat-monk (traditionally born 521, died 597) who around 563 founded a monastery on Iona, a small island of the Inner Hebrides off the western coast of Scotland. Iona became the principal house of a far-flung monastic confederation — the *familia Columbae* or *paruchia* of Columba — spanning Ireland and northern Britain, and it played a central role in the conversion of the Picts of Scotland and, via Lindisfarne, of Northumbria. Iona was a European centre of learning and artistic production; the community's intellectual culture is embodied in the writings of Adomnán, its ninth abbot, whose *Vita Columbae* (Life of Columba) is among the great works of early medieval hagiography.
+The Gospels are written in long lines, usually between seventeen and nineteen to a page according to Edward Sullivan, who published twenty-four colour plates of the manuscript in 1914. The script is Insular majuscule, a large and rounded book hand used in Ireland and Britain.
 
-The manuscript's association with Columba is explicit and ancient: in the Irish annals it is called "the great Gospel of Colum Cille," and it was venerated at Kells as a relic of the saint. A tradition, already reported in the medieval period and repeated into the modern era, held that the book was the work of Columba's own hand. This tradition cannot be sustained: the style of script and the fully developed decorative repertoire are datable on palaeographic and art-historical grounds to well over a century after Columba's death, making his authorship impossible.
+The binder [Roger Powell](/scholars.html#powell-roger), who rebound the book in 1953, published a study of its leaves and gatherings in 1956. He found gatherings of between four or five and twelve leaves, and more than fifty single leaves. Since 1953 the book has been bound in four volumes.
 
-The move to Kells was precipitated by the Viking Age. Iona was raided in 795, again in 802, and in 806, when 68 members of the community were killed at the beach still called Martyrs' Bay; the group is commemorated as the "Martyrs of Iona," and the Irish annals record the killing of the community of Iona — 68 people — by the heathens. In response, the Columban monks began a new monastery at Kells (Irish *Ceanannas* / *Cenannas*, in County Meath); the Annals of Ulster record the "building of the new *civitas* of Colum Cille at Ceninnus," construction proceeding from 807 to the consecration of the church in 814, the year in which Cellach, abbot of Iona, resigned. It is important to correct a widespread oversimplification: the raids did not lead to the immediate abandonment of Iona.
+### The order of the contents
 
-As recent archaeological synthesis puts it (Current Archaeology, "Iona in the Viking Age: laying a 'zombie narrative' to rest"), "these shocks did not lead to the abandonment of the monastery. An influential community of scholars remained on the island, suffering another Viking raid in 825." In 825 the monk Blathmac was martyred at Iona by Vikings after refusing to reveal the hiding place of Columba's shrine — an event that reached the Continent in a poem by Walahfrid Strabo of Reichenau. Only later in the ninth century (the principal relics were moved to Ireland in 878, per the annals) did Kells decisively supersede Iona as the head of the Columban community. A further Columban foundation, Dunkeld in eastern Scotland, was established around 818, and around 849 the relics of Columba were divided between the two new centres. This dispersed, mobile, cross-insular world — in which holy men, artists, relics, books and materials moved repeatedly between Ireland and Scotland — is precisely what makes the manuscript's origin so difficult to fix.
+- Fol. 1r: the end of a list of Hebrew names, with the symbols of the evangelists.
+- Fols. 1v–6r: the canon tables, which show the passages that the Gospels have in common.
+- Fol. 7v: the Virgin and Child.
+- From fol. 8r: summaries of the Gospels (*breves causae*) and short prefaces on the evangelists (*argumenta*).
+- Fols. 27v–129r: Matthew.
+- Fols. 129v–187v: Mark.
+- Fols. 188r–290r: Luke.
+- Fols. 290v–339v: John, which now breaks off in chapter 17.
 
-## The Question of Origin and Date
+### Lost and unfinished pages
 
-No colophon, contemporary notice or internal date survives to tell us where or exactly when the Book of Kells was made, and the question has generated more than a century of scholarly controversy. The competing hypotheses can be summarised as follows:
+Trinity College reckons that about thirty folios were lost in the Middle Ages and the early modern period. Leaves are missing at the beginning and at the end, and also inside the book: Heather Pulliam, in a thesis on the manuscript of 1998, lists gaps after fols. 177v, 239v and 330v.
 
-- the book was made entirely at Iona
-- it was begun at Iona and completed (or continued) at Kells
-- it was made entirely at Kells
-- it was made in Northumbria or in a Pictish/eastern Scottish centre (Dunkeld has been named, and more recently Portmahomack); and
-- a connection has been proposed with the 806 raid or, alternatively, with a commemoration of Columba.
+Pages with the four symbols of the evangelists survive before Matthew (fol. 27v), Mark (fol. 129v) and John (fol. 290v). There is none before Luke. Portraits of Matthew and John survive, and none of Mark or Luke. For [Charles Reginald Dodwell](/scholars.html#dodwell-charles-reginald) the plan of the book included the missing pages. Trinity College also presumes that the two portraits were made on single leaves and then lost.
 
-The current majority academic opinion, and the position taken by Trinity College Dublin itself, attributes the book to the scriptorium of Iona, while frankly acknowledging that "there is no way of knowing if the book was produced wholly at Iona or at Kells, or partially at each location." The Italian art-historical tradition reflects the same consensus: the Treccani *Enciclopedia dell'Arte Medievale* states that there is broad agreement (*ampio accordo tra gli studiosi*) that the book was made at Iona in the second half of the eighth century to honour the memory of Columba and reached Kells only about a century later. A commonly floated hypothesis links the book's creation to the dedication of the new church at Kells (completed 814), the making of a magnificent gospel book being a fitting adornment for the altar of the new *civitas*; others have connected it to the bicentenary of Columba's death (597), which would point to a date around 797. These associations are attractive and chronologically plausible but remain conjectural; they cannot be documented.
+The decoration was never finished. The genealogy of Christ in Matthew, on fols. 29v–31r, has only part of its ornament. Sullivan points out other unfinished places on fols. 29r and 183r.
 
-The dating range advanced in the literature runs from the late eighth to the early ninth century, clustering on "around 800." The manuscript belongs at the culminating point of a sequence of Insular gospel books, and its place in that sequence is itself an argument for its late date. The relevant comparanda include the Cathach of St Columba (an early psalter, traditionally associated with Columba himself), the [Book of Durrow](/Content/Codex/Book-of-Durrow.html) (later seventh century), the Durham Gospels, the Echternach Gospels, the [Lindisfarne Gospels](/Content/Codex/Lindisfarne-Gospels.html) (early eighth century), the [Lichfield/St Chad Gospels](/Content/Codex/Lichfield-Gospels.html), the Book of Armagh (early ninth century, also at Trinity College), the St Gall Gospels, and the Turin and Milan (Ambrosiana) fragments. The Book of Kells shares with these the standard Insular decorative programme — evangelist symbols, incipit pages with enlarged and ornamented initials, cross-carpet pages, canon tables — and its handling of these elements is manifestly the most elaborate and the most technically advanced, which places it at the end of the series rather than the beginning. Italian and broader Mediterranean connections in the Insular tradition — iconographic models, the transmission of Coptic and Byzantine motifs — bear on the sources of particular images (see The Decoration below) rather than on the place of manufacture.
+## The Text
 
-Two important points of scholarly attribution must be handled carefully, because the popular literature frequently garbles them.
+The text is based on the Vulgate, the Latin version of Jerome, who completed the Gospels in 384, mixed with readings from older Latin translations. The Dublin scholar [Thomas Kingsmill Abbott](/scholars.html#abbott-thomas-kingsmill), who published its variants in 1884, judged that the correctness of the text did not match the beauty of the writing. He also noted that the scribe sometimes put two versions of the same phrase side by side.
 
-First, the *eastern-Scottish/Pictish* possibility in the origin debate does not originate with recent journalism; the palaeographer T. J. (Julian) [Brown](/scholars.html#brown-thomas-julian), in his influential 1972 paper "Northumbria and the Book of Kells," set out the range of possibilities as including Northumbria, eastern Scotland and Iona.
+The copying is often careless. Trinity College explains many of the errors by eye-skip: the scribe's eye jumped from one word to a similar one, and letters or whole words were left out. In the words of [Françoise Henry](/scholars.html#henry-francoise), as Pulliam reports them, the scribe did not care very much, because the book had to be above all a beautiful object. Pulliam adds that the summaries follow an old Latin version and do not match the text of the Gospels, and that the section numbers needed to use the canon tables are almost all missing from the margins.
 
-Second, the most prominent recent argument for a Pictish origin is that of Dr [Victoria Whitworth](/scholars.html#whitworth-victoria), in *The Book of Kells: Unlocking the Enigma* (2025), who has proposed the Pictish monastery of Portmahomack in Easter Ross (north-east Scotland) as the place of production. Her case rests in part on the archaeological excavation of Portmahomack (1994–2007, led by [Martin Carver](/scholars.html#carver-martin) of the University of York), which is understood to have revealed the first-known evidence for the widescale manufacture of parchment in northern Europe, and on the close resemblance of Pictish carved stone ornament to the decoration of Kells.
+The best-known mistake is on fols. 218v and 219r. The text of fol. 218v was copied again on fol. 219r. The first copy was not erased. It was cancelled with small red crosses.
 
-This is a minority view and is contested: the intense cross-insular movement of people, objects and materials makes any single attribution difficult in the absence of a colophon or contemporary reference. It should be stressed — because the claim is often misattributed in the popular literature — that not every widely read modern account of the manuscript endorses a Pictish origin; several are persuaded, like the current majority, that it was created in the Columban monastery of Iona, while remaining candid about the limits of what can be known: really very little is known for certain about the book's origin or date, and it may be Irish, Scottish or English.
+One passage drew the attention of nineteenth-century scholars. At John 3:5–6, on fol. 297v, the text has an addition about the Spirit, "because God is spirit". John Obadiah Westwood reported it in 1843 and compared it with the old Latin Gospels of Vercelli. Sullivan noted that the words had been corrected.
 
-## Codicology and Material Construction
+## Date and Place
 
-The Book of Kells today comprises 340 vellum folios (680 pages). The manuscript is incomplete: portions are missing at the beginning and end, and the Gospel of John terminates prematurely at John 17:13; around thirty folios are reckoned to have been lost in the medieval and early modern periods, and it is generally estimated that the book originally contained something closer to 370 leaves. Some of these losses — including the presumed portrait miniatures of Mark and Luke, which do not survive whereas those of Matthew and John do — are thought to reflect the loss of single decorated leaves that became detached over time. Others may never have been executed, since the manuscript was in several respects left unfinished, with some ornament surviving only in outline.
+### The tradition of Columba
 
-The support is vellum (prepared calfskin). The number of calves required has become one of the manuscript's most-repeated "facts": the standard figure, widely cited in the modern literature, is around 185 calfskins. This estimate deserves careful handling. It is a reasoned calculation, not a documented count, and it has real implications: as Medievalists.net summarises the point, "Researchers have determined that 185 calves were needed to make the original manuscript – and that would require having a herd of 1,200 animals." Since only one or two bifolia could be obtained from a very young calf, that scale of herd both testifies to the wealth of the producing monastery and suggests that skins were gathered from more than one estate, or over a considerable period.
+The Annals of Ulster call the Gospel book of Kells the great Gospel of Colum Cille, the Irish name of [Columba](/Content/Papers/Columba.html), founder of the monastery of Iona. He died in 597. In 1846 John O'Donovan still believed that the book belonged to the time of the saint, and [James Henthorn Todd](/scholars.html#todd-james-henthorn) also placed it in the sixth century. Later authors gave up this date.
 
-Some sources give figures up to 340; about 185 is the scholarly estimate most commonly cited, and it is an estimate with genuine uncertainty. Physical examination shows that most gatherings were cut so that the calf's spine runs horizontally across the middle of the opening, following standard practice, while two gatherings use leaves cut with the spine running vertically, taken from calves killed at around two or three months; these slightly thicker skins were preferred for pages of major decoration.
+### Iona and Kells
 
-The quire (gathering) structure follows the Insular norm of quires of eight to ten folios (four to five bifolia), with irregularities arising from losses and repairs. The text is written in iron-gall and coloured inks.
+Trinity College gives about 561 as the date of the monastery of Iona, on an island off the west of Scotland. The Annals of Ulster record that sixty-eight members of the community were killed there in 806. In 807 they record the building of a new monastery at Kells, and in 814 the completion of its church.
 
-The book's binding history is one of repeated intervention and, in the nineteenth century, damage. The manuscript was rebound by John Exshaw in 1742; it was rebound again in 1821, an operation in which the pages were heavily trimmed, so that parts of some illustrations and text were cut away and lost — the single most regrettable episode in its physical history. It was sent to London for rebinding later in the nineteenth century (an episode, around 1874, that caused public alarm that the national treasure had been removed from Ireland), but that binding deteriorated, and by the mid-twentieth century several leaves had come loose. In 1953 an eminent conservation binder rebound the manuscript into four volumes, one for each Gospel — the form in which it survives today, delicately easing out bulges that had developed in some leaves in the process. That treatment is still regarded as exemplary and continues to protect the book.
+Iona was not abandoned. The archaeologists Adrián Maldonado, Ewan Campbell, Thomas Owen Clancy and Katherine Forsyth stress that the community continued on the island after the raids. The annals still mention killings there in 825. In 878, according to the Annals of Ulster, the shrine of Colum Cille was brought to Ireland. Dodwell takes 878 as the year of the final move to Kells.
 
-The manuscript now measures approximately 330 × 250–255 mm; it was substantially larger before the nineteenth-century trimming, and the edges were gilded in the course of that rebinding.
+### The dates proposed
 
-## Pigments and Materials
+Sullivan collected the opinions of his time in 1914. O'Donovan and Todd chose the sixth century. Westwood, Margaret Stokes and Middleton chose the seventh. Zimmermann proposed about 700. Stanford Frederick Hudson Robinson did not go earlier than the eighth century, and Abbott chose the eighth. Johan Brunn and Macalister chose the ninth. Sullivan himself argued for the ninth century, and inclined to its later part. Today Trinity College places the writing close to the year 800.
 
-The pigment palette of the Book of Kells has been the subject of important scientific work that has corrected long-standing assumptions. Older accounts, relying on visual inspection and comparison with medieval recipe books, produced descriptions that were, as researchers later put it, "incomplete and somewhat speculative." Between 2004 and 2006 a team associated with the Library of Trinity College Dublin undertook a large-scale, non-invasive analysis using micro-Raman spectroscopy, examining 681 sites across the four volumes with two separate laser wavelengths (632.8 and 532 nm) — the most extensive Raman spectroscopic investigation of a single medieval manuscript undertaken to that point. A complementary, non-invasive MOLAB investigation using additional spectroscopic techniques was subsequently published, corroborating and extending the findings.
+More recently, [Paul Meyvaert](/scholars.html#meyvaert-paul), in an article of 1989 cited by Dodwell, dated the book earlier, towards the middle of the eighth century. In 1977 [Carl Nordenfalk](/scholars.html#nordenfalk-carl) had reached a different result. He compared the canon tables with books made at the court of Charlemagne around 800, and so placed the Book of Kells in the last years before the monks left Iona. Douglas Mac Lean, in a lecture of about 2001, thought that it was most probably made at Iona in the middle or the second half of the eighth century.
 
-The palette identified by the 2009 study comprised "blue (indigo), red–orange (red lead), yellow (orpiment), green (vergaut), black (carbon and iron gall ink), and white (gypsum)," together with purple (orcein). The yellow, orpiment (arsenic sulphide), was known in the Middle Ages as *auripigmentum* ("gold colour"); the green, a copper compound, has — reacting with damp — actually perforated the vellum on a number of folios; the reds derive from red lead (minium) and from organic sources that are harder to identify precisely (older literature cites kermes among them).
+### The places proposed
 
-The single most important corrective concerns blue. Older literature, some of it very influential, asserted that the Book of Kells used ultramarine derived from lapis lazuli — a mineral then obtainable only from Afghanistan — and this claim was often deployed to argue for the manuscript's cosmopolitan reach and expense. The Raman analysis found no lapis lazuli: of the 106 blue sites examined, all but four were identified as containing indigo (the blue deriving from indigo or the related woad, native to northern Europe). Trinity College Dublin now states plainly that "blue from lapis lazuli was probably not used in the manuscript as had previously been thought." This is a genuine and significant correction to the older scholarship, and it should be reported as such.
+**Iona.** Trinity College reports that most scholars now think of Iona. Francis Crawford Burkitt held this view in 1935 (cited by Dodwell). Dodwell found it probable that the book was both made and finished there. Nordenfalk also inclined to Iona, with reserve. Roger Stalley, in the *Enciclopedia dell'arte medievale*, writes of a wide agreement that the book was made at Iona in the second half of the eighth century, in honour of Columba, and came to Kells a century later.
 
-Equally important, and often misunderstood: the Book of Kells uses no gold leaf. The shimmering, metallic-gold passages that strike every viewer are produced by orpiment, the yellow arsenic sulphide, deployed as an economical and visually convincing substitute for gold. The artists built up their effects by layering — Trinity notes they "employed a technique of adding as many as three pigments on top of a base layer" — a method that contributes to the extraordinary richness and depth of the colour.
+**Iona and Kells.** Albert Mathias Friend in 1939, and later Henry, thought that the book was begun at Iona and finished at Kells (both cited by Dodwell). Trinity College states that there is no way of knowing whether it was made wholly at Iona, wholly at Kells, or partly in each place.
 
-## Script and Palaeography
+**Northumbria and eastern Scotland.** In 1972 [Thomas Julian Brown](/scholars.html#brown-thomas-julian) listed the features of script and decoration that the book shares with Northumbrian manuscripts such as the [Lindisfarne Gospels](/Content/Codex/Lindisfarne-Gospels.html). Dodwell cites him for an origin in Northumbria. The historian [Victoria Whitworth](/scholars.html#whitworth-victoria), who summarises the article in detail, reports a different conclusion. For Brown the scribe had been taught by a Northumbrian master. The best place for the book, however, was a great centre under Northumbrian influence in eastern Scotland.
 
-The Book of Kells is written in Insular majuscule (also called Insular half-uncial), the most formal Insular book hand, here represented at its most accomplished. The script is characterised by rounded, broad letters, wedge-shaped or triangular serifs on the ascenders, generous use of ligatures and Insular abbreviations (including Tironian *notae*), and the decorative device — later called by Irish scribes "head-under-wing" or "turn-in-the-path" — whereby the end of a line of text is completed on the line above, tucked in to save space and to please the eye. The text is generally laid out in long lines (typically around seventeen to nineteen per page), and enlarged, red-dotted initials mark divisions, with letters characteristically diminishing in size after an enlarged opening initial.
+**Pictland.** Isabel Henderson, in 1982, showed many links between the book and the carved stones of the Picts in eastern Scotland (cited by Whitworth). Whitworth herself continued this line in 2025. She points to the monastery of Portmahomack, in north-east Scotland, where [Martin Carver](/scholars.html#carver-martin) excavated a workshop for making vellum. She does not claim that this proves where the book was made.
 
-The number of scribes is a genuinely contested question, and the popular accounts are frequently muddled; the matter must be stated carefully with the correct attributions. [E. A. Lowe](/scholars.html#lowe-elias-avery), in the *Codices Latini Antiquiores*, spoke of several scribes. An influential 1974 study identified three, naming them Hand A, Hand B and Hand C and distinguishing them by script and by their use of ink and colour: Hand A, conservative and restrained, using brown gall ink, responsible for much of the preliminary matter and for John; Hand B, an "extrovert" fond of coloured inks (notably purple) and inconsistent in the number of lines per page; and Hand C, to which the bulk of the text was assigned.
+### The occasion
 
-T. J. (Julian) Brown, by contrast, argued in 1972 for essentially a single "great scribe" who varied his style for different sections — a view shared by other palaeographers of the period. It is therefore an error, though a common one, to credit Brown with the addition of a fourth scribe: the four-scribe scheme, adding a Hand D, is due to later scholarship at Trinity College Dublin, which doubted that a single Hand C wrote the bulk of the text and identified a fourth hand by its more angular, elongated letter-forms and a distinctive serif on the letter *s*. That scholarship even floated the possibility of a fifth scribe (Scribe E) that "awaits identification," and the resulting four-scribe scheme has become the generally accepted view. Most recently, a doctoral thesis and a subsequent book have argued, against the whole trend, that the entire manuscript is the work of only two individuals — a "Scribe-Artist" and a "Master-Artist" — and that the script is the work of a single person, produced over two campaigns.
+Two scholars connected the book with an event in the cult of Columba. Meyvaert suggested, with caution, the solemn transfer of his relics to a new shrine, around the middle of the eighth century. Henry thought of the second centenary of his death, in 797. Both are cited by Dodwell. No document confirms either idea.
 
-The related question — whether scribes and artists were the same individuals — remains unresolved. Trinity College Dublin identifies "the extent to which there was an identity between scribe and artist" as "among the key unanswered questions about the manuscript." One influential account distinguishes artistic roles (a "goldsmith," a "portrait painter," an "illustrator"), implying some specialisation, while a more recent model collapses the distinction by positing craftsmen who were both scribes and artists. The library's own recent formulation is appropriately cautious: none of the scribes or artists recorded their names, "and indeed we don't even know how many there were, such is the relative consistency of the script."
+### Models from the Continent
 
-Textually, the Book of Kells is a **Vulgate gospel book** with a substantial admixture of Old Latin readings — a mixed, "Irish" type of text. Its transcription is notoriously careless. Trinity College Dublin notes that the copying was "remarkably careless, in many cases due to eye-skip, with letters and whole words omitted." The most striking example is the accidental repetition of a whole passage: text copied on folio 218v was copied again on folio 219r, and the redundant version on 218v was elegantly cancelled by the addition of small red crosses rather than being erased.
+Several opinions should be kept apart. Friend and Nordenfalk saw models from the court school of Charlemagne in the canon tables, and Nordenfalk also in the portrait of John. Nancy Netzer, cited by Mac Lean, disagreed about the tables. The Irish scholar Ailerán had already written a Latin poem on canon tables with the symbols in the seventh century, so the type was known before Charlemagne. If she is right, the canon tables no longer give a date around 800. Henry saw influence from northern France, and compared the initials with those of a psalter now in Amiens. For Dodwell there is no proof that the two psalters she cites, in Amiens and Stuttgart, are older than the Book of Kells.
 
-It has often been suggested — plausibly, though it cannot be proved — that the Irish-trained scribes sometimes relied on memory rather than closely following their exemplar. The Eusebian canon tables, designed as a practical concordance of parallel gospel passages within decorated arcades, are in Kells so thoroughly subordinated to decoration that they are effectively unusable as a reference tool: the arcades are treated as ornamental fields rather than functional architecture, and the last two tables are compressed into a grid (a form first seen in Insular manuscripts such as the Book of Durrow). The prefatory *breves causae* and *argumenta* likewise follow the Insular pattern.
+## Scribes and Artists
 
-## The Decoration
+No scribe or artist left his name, and their number is disputed.
 
-### Programme and structure
+The palaeographer [Elias Avery Lowe](/scholars.html#lowe-elias-avery), cited by Pulliam, called the script a masterpiece of calligraphy. Sullivan believed that more than one scribe had worked on the text. Brown thought of a single scribe (cited by Whitworth). Trinity College distinguishes four main scribes. One of them wrote only text and left the initials to an artist. Another, perhaps the last, liked bright inks and filled empty spaces by repeating passages. Nordenfalk found the letters so uniform that he could not say whether there was one scribe or several.
 
-The decoration of the Book of Kells is both more extensive and more inventive than that of any other surviving Insular gospel book, and its colours are far more diverse than those of the Book of Durrow or the Lindisfarne Gospels. Each Gospel was introduced by a consistent programme: a page of the four evangelist symbols, an evangelist portrait, and an ornamented incipit. Ten full-page illuminations survive, including two evangelist portraits (Matthew and John), three pages of the four evangelist symbols together, a single carpet page, the Virgin and Child, a portrait of the enthroned Christ, and the narrative miniatures of the Arrest and the Temptation. There are thirteen surviving full pages of decorated text, and countless smaller decorated initials, interlinear figures and marginal creatures throughout.
+For the large pages Trinity College speaks of three artists. The one who made the Chi Rho page (fol. 34r) has been compared to a goldsmith. Nordenfalk gave the Virgin (fol. 7v) and the Temptation (fol. 202v) to the same artist. He linked the green of the Arrest (fol. 114r) with these two pages, but found the head of Christ there closer to the figures on fols. 32v and 291v.
 
-The four evangelist symbols — the Man (Matthew), the Lion (Mark), the Calf/Ox (Luke) and the Eagle (John), derived from the vision of Ezekiel and the Apocalypse — recur throughout the manuscript, both singly and grouped in a single frame divided into quadrants, an arrangement that visually asserts the unity of the fourfold gospel. Portraits of Matthew (folio 28v) and John (folio 291v) survive, each shown enthroned holding his book; the portraits of Mark and Luke are lost. Christ himself is represented four times: as the infant in the Virgin's lap (folio 7v), enthroned and flanked by angels and peacocks (folio 32v), arrested (folio 114r), and tempted (folio 202v).
+Donncha MacGabhann reduced the whole team to two people in his thesis of 2016 and his book of 2022. In the summary given by Whitworth, a Master-Artist made the great ornamental pages, such as fols. 33r and 34r. A Scribe-Artist wrote almost all the text and painted the other pages, among them fols. 7v and 202v.
 
-### Matthew the Evangelist
+Whether scribes and artists were the same people is, for Trinity College, one of the main open questions.
 
-<figure data-no-download>
-  <img src="/Images/Book-of-Kells/book-of-kells-f028v-alt.jpg" alt="Saint Matthew seated frontally inside an arched frame, holding a small red book at waist height, with a halo around his curly head; beasts' heads and interlace fill the columns and arch, and a border of interlace with stepped corners and round projections surrounds the page.">
-  <figcaption>Portrait of Saint Matthew, Dublin, Trinity College Library, MS 58, fol. 28v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 28v, reproduced with permission.</figcaption>
+## Pigments
+
+Between 2004 and 2006 the pigments were examined with micro-Raman spectroscopy, a method that identifies materials with a laser and without taking samples. The authors, [Susan Bioletti](/scholars.html#bioletti-susie), Rory Leahy, John Fields, [Bernard Meehan](/scholars.html#meehan-bernard) and Werner Blau, published the results in 2009. They tested 681 points and identified these materials:
+
+- blue: indigo;
+- orange-red: red lead;
+- yellow: orpiment, a sulphide of arsenic;
+- green: vergaut, a mixture of blue and yellow;
+- black: carbon and iron-gall ink;
+- white: gypsum.
+
+They also discuss a purple, orcein, which is a dye from lichens.
+
+Trinity College adds that the blue may come from indigo or from woad, a plant of northern Europe, and that lapis lazuli was probably not used, although older authors had believed so. It also describes a copper green that reacted with damp and made holes in some leaves. This does not agree with the green of the 2009 study. The painters laid up to three pigments over a base layer.
+
+The strong yellow often looks like gold. Dodwell thought that it was partly meant to imitate gold. He wrote that real gold is found in only one letter, but did not say which.
+
+## The Decorated Pages
+
+The pages follow in the order of the leaves. Some of the reproductions are old plates, printed between 1868 and 1914, and their colours are not always reliable.
+
+### Hebrew Names and the Symbols of the Evangelists (fol. 1r)
+
+The first leaf is worn, cut irregularly and set into a new sheet. The left column has the end of a list of Hebrew names with their meanings. The right column shows the four symbols of the evangelists, turned sideways and now hard to see. Westwood already noticed that they hold books. The work is not reproduced here; no free reproduction is available.
+
+### The Canon Tables (fols. 1v–6r)
+
+The canon tables were drawn up by Eusebius of Caesarea in the fourth century. Columns of numbers show which passages are found in all four Gospels, in three, in two, or in one only. In the Book of Kells they fill ten pages. The first eight, fols. 1v–5r, are set under painted arches. The last two, fols. 5v and 6r, are plain grids.
+
+In the arches the symbols of the evangelists appear above the columns. On fol. 2v a bearded man at the top holds the tongues of two beasts. On fol. 3r a fair-haired figure looks out from a roundel at the top, and on fol. 4r another bearded head crowns the frame. Éamonn Ó Carragáin, cited by Pulliam, saw Christ in the figure on fol. 2v.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f005r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f005r-zoom.jpg" alt="A page of columns of numbers under a large painted arch that holds two smaller arches; an eagle and a calf stand above the columns, and a man and a lion with wings fill the upper corners.">
+  <figcaption>Canon Table, Dublin, Trinity College Library, MS 58, fol. 5r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate I. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n44/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-The portrait of Matthew occupies the recto-facing verso preceding the *Liber generationis* incipit, and belongs to the prefatory apparatus that the Kells master conceived for each Gospel: symbol page, evangelist portrait, decorated incipit. Only two of the four author portraits survive in the codex — Matthew on fol. 28v and John on fol. 291v — the leaves bearing Mark and Luke having been lost, a lacuna that gives the present folio disproportionate weight in any reconstruction of the manuscript's original programme.
+Nordenfalk noted that two pages after the ten tables were left empty, and thought that a series of twelve had been planned. Friend compared the tables with two Gospel books of the court school of Charlemagne, made around 800 (cited by Nordenfalk). They too have full-length symbols under the arch and rectangular fillings at its sides. For Nordenfalk the model is clearest in the first four tables. On fol. 5r, with canons VI to VIII, two smaller arches cut into the large one, and the painter moved two of the symbols out into the corners. Netzer did not accept a Carolingian model, because Ailerán's poem shows that tables of this kind were already known to an Irish scholar in the seventh century.
 
-The evangelist is presented frontally and hieratically, seated within an architectural aedicule whose columns and arch have been almost entirely dissolved into ornament. He wears a deep purple-maroon mantle strewn with trefoil clusters of dots over a lilac-pink tunic; the drapery is articulated not by modelling but by heavy contour lines that channel the cloth into symmetrical, calligraphic folds falling in a broad lyre-shaped cascade over the knees. His left hand, rendered in unmodulated white, holds a small codex against the body — the attribute of authorship reduced to an emblematic rectangle of orange panels rather than an object of use. Below, the feet emerge splayed and flattened over a lozenge-diapered ground, entangled with a knot of serpentine forms at the base of the throne.
+### The Virgin and Child (fol. 7v)
 
-The head is the compositional and expressive focus: a mass of tightly spiralling blond curls, enormous frontal eyes with pinpoint pupils, a long straight nose, and a forked beard rendered in fine parallel strokes. The nimbus, banded in orange and pink and interrupted by triangular wedges, is framed by the inner arch, from whose springing points two beast heads project inward toward the halo. Two further zoomorphic heads — beaked, avian, with reptilian eyes — surmount the flanking columns at mid-height, a device familiar from Insular metalwork in which structural members terminate in animal protomes.
-
-The frame is the most audacious element. Rather than a rectangle, the miniature is enclosed in a stepped cruciform surround: the rectilinear border is interrupted at the four sides by circular bosses and semicircular lobes filled with knotwork and interlaced hexagrams, while the corners resolve into stepped panels of dense fret and key pattern. The effect is to superimpose a cross-carpet structure upon an author portrait, so that the evangelist is simultaneously presented as writer and as inhabitant of a cross — an assimilation of image to sign entirely characteristic of Kells. The border compartments themselves rehearse the full Insular repertoire: interlaced ribbon animals with elongated jaws and lappets in the vertical bands, spiral-and-trumpet triskeles in the lower corner roundels, and step patterns and diaper fields in the panels flanking the throne.
-
-Chromatically the page depends on a restricted but subtly varied palette — orpiment yellow standing in for gold (the Kells illuminators used no gold leaf), red lead, a plant- or insect-derived purple-lake, verdigris, and a blue whose identification has been contested: the traditional attribution to lapis lazuli has been challenged by more recent Raman analyses at Trinity favouring indigo or woad. Areas of the ground remain reserved vellum, whose warm tone functions as an active colour rather than as neutral support.
-
-Typologically, the image descends from the late antique author portrait transmitted through Mediterranean exemplars — the lineage visible in the Ezra miniature of the Codex Amiatinus and, in Insular terms, in the Lindisfarne evangelists. But where Lindisfarne preserves a residual illusionism and the fiction of the scribe at work, the Kells Matthew has abandoned narrative pretext altogether. The figure does not write, does not turn, does not occupy space; he is an icon of the Gospel rather than its author caught in the act. This is the same aesthetic logic that governs the manuscript's initial pages, and it situates fol. 28v firmly within the late phase of Insular illumination around or shortly after 800, whether one accepts an Iona origin, a Kells origin, or the compromise position of a work begun in the Columban west and completed in Ireland.
-
-### John the Evangelist
-
-<figure data-no-download>
-  <img src="/Images/Book-of-Kells/book-of-kells-f291v-alt.jpg" alt="Saint John seated frontally on a cushioned throne, holding a red book in his raised left hand and a quill in his right, with a large round halo; the figure sits in a stepped frame with four cross-shaped panels of interlace, and small beasts at the outer corners.">
-  <figcaption>Portrait of Saint John, Dublin, Trinity College Library, MS 58, fol. 291v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 291v, reproduced with permission.</figcaption>
-</figure>
-
-The portrait of John immediately precedes the *In principio erat uerbum* incipit on fol. 292r, and forms with it the culminating decorative statement of the codex. It is the second and last of the surviving evangelist portraits, its companion on fol. 28v representing Matthew; the corresponding leaves for Mark and Luke are lost. Of the two survivors, the John page is by some distance the more complex, both formally and iconographically, and it is the only image in the manuscript in which the frame is explicitly inhabited by a second figure.
-
-John is seated frontally on a low throne whose lateral bolsters terminate in golden roundels bearing small crosses. He holds a quill in his right hand, lowered toward a vessel at his feet, and supports an open book — its cover set with lozenge-shaped ornament — with his raised left hand. He is therefore shown in the act of writing, a residual survival of the late antique author portrait that the Matthew miniature had abandoned entirely. Even here, however, the gesture is emblematic rather than practical: the pen does not touch the page, the arms are held in rigid heraldic symmetry, and the body is disposed without weight, the feet splayed outward beyond the throne on a rendered ground line rather than planted upon it.
-
-The drapery is treated in three chromatic registers — a maroon-brown mantle over the shoulders, a purple-lilac undergarment visible at the arms, and a broad olive-green skirt across the knees — each articulated by ribbed contour lines that converge in a knotted, lyre-shaped fold at the centre and dissolve into spiral terminals over the thighs. The head repeats the physiognomic type of the Matthew portrait: a mass of tightly curled blond hair framing an oversized frontal face, enormous eyes with minute pupils, a long nose, and a forked beard rendered in fine parallel gold strokes. The nimbus is an elaborate concentric construction of orange rays, an inner band of stepped and dotted ornament, and an outer ring of animal interlace, flanked at either side by two circular medallions containing blue-and-white star patterns.
-
-The frame is the page's most audacious element and its principal iconographic argument. A stepped border in orange, blue and yellow expands at each of the four cardinal points into a large panel filled with a cross of dense interlace, so that the evangelist is enclosed within a structure that is simultaneously a rectangle and a cross. Between the arms, in the re-entrant corners, are square fields of key pattern, diaper and zoomorphic interlace; beyond the frame, at the four outer corners, ribbon-bodied beasts with elongated jaws and lappets uncoil across the bare vellum in a lighter, more sketch-like manner.
-
-What distinguishes the folio from every other page in the manuscript is the presence of a second, far larger figure surrounding the first. A haloed head appears above the upper cross-arm, two hands emerge at the mid-points of the left and right borders, and two feet project below the lower arm. Nothing else of this body is shown; it exists only at the four extremities, cruciform in its very disposition, with the frame itself standing in for the torso. The identification remains debated — God the Father and Christ have both been proposed, as has a more general conception of the divine Word within which the evangelist of the Logos is enclosed — and the discussion is complicated by the fact that the outer margins were trimmed, most severely during the nineteenth-century rebinding, so that the head and hands are now partially cut away. Any reconstruction of the original proportions of that enveloping figure is therefore conjectural.
-
-Technically the page depends on the same restricted palette as the rest of the codex: orpiment for the yellow that substitutes for gold leaf, which the Kells illuminators did not employ; red lead; a purple lake; verdigris and copper greens for the olive tones of the skirt; and a blue whose identification has been contested, with recent Raman analysis at Trinity favouring indigo over the lapis lazuli traditionally assumed. Large areas of reserved vellum function as an active tonal ground rather than as neutral support, and the deliberate thinning of ornament toward the outer corners suggests a designer working outward from a fully resolved centre.
-
-### The Virgin and Child
+The Virgin sits on a high-backed throne seen from the side. The back of the throne ends, at the upper left, in the head of an animal with a long interlaced tongue. She wears a purple mantle and has a large halo with three small crosses. The Child sits on her lap and turns towards her. He has no halo. His right hand rests on his mother's right hand, and his left hand is on her breast. Mac Lean explained the touching hands through the Irish poems of Blathmacc, which speak of the favour given under the right hand of Christ. Both of the Virgin's feet are right feet, and both of the Child's are left feet, as Sullivan observed.
 
 <figure data-no-download>
   <img src="/Images/Book-of-Kells/book-of-kells-f007v-alt.jpg" alt="The Virgin seated on a throne, holding the Child on her lap, with four angels around her, inside a frame of interlace with stepped corners; at the lower right a small panel with six heads in profile.">
   <figcaption>The Virgin and Child, Dublin, Trinity College Library, MS 58, fol. 7v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 7v, reproduced with permission.</figcaption>
 </figure>
 
-Positioned within the prefatory quires, facing the *Breves causae* of Matthew on fol. 8r, this miniature holds a singular place in the history of Western manuscript illumination: it is the earliest surviving representation of the Virgin and Child in a Western codex. Its presence in a Gospel book is anomalous — the page belongs to no established Insular prefatory scheme — and its function has been variously explained as a devotional image, as a statement of the Incarnation prefacing the genealogical opening of Matthew, or as a reflection of contemporary Marian cult within the Columban familia.
+Four angels surround the throne. Three hold a staff that ends in a disc, and the fourth holds a branch. Westwood called the staffs *flabella*, the fans used in the liturgy. Nordenfalk thought that the discs were too small for this and called them sceptres.
 
-The Virgin is seated in three-quarter profile on a low throne with a stepped, cross-panelled footboard, her body turned toward the viewer's right while her head remains frontal — a compositional torsion unique in the manuscript and difficult to reconcile with the rigidly frontal figures elsewhere in the codex. She wears a deep maroon-purple mantle over a lilac-violet undergarment, both articulated by fine ribbed contour lines and sprinkled with white dots; a lozenge-shaped brooch marks the breast. Her head is veiled beneath an elaborate golden crown or diadem set within a nimbus bearing three crosses. The face conforms to the Kells physiognomic type — enormous frontal eyes, long nose, small mouth — but is markedly narrower and more attenuated than that of the evangelists. The feet, oddly, are shown splayed and turned outward at the base in a manner that has troubled commentators, sometimes read as a misunderstood transposition from a metalwork or sculptural model.
+A small panel at the right edge contains the busts of six men. They turn their backs to the Virgin and look towards the facing page, fol. 8r, where the summary of Matthew begins with the birth of Christ. Pulliam explains them as readers who look at the text of the Nativity. She also cites [Jennifer O'Reilly](/scholars.html#oreilly-jennifer) and [George Henderson](/scholars.html#henderson-george-david-smith), who saw in them the Christian people. Nordenfalk suggested that they might be monks of the artist's own community.
 
-The Child sits across her lap, held with both hands, his body in profile and his head turned back and upward toward her in a gesture of address that has no exact Insular precedent. He wears green and orange garments; his hair is rendered in loose golden curls. The asymmetry of the group — the Virgin's left arm crossing the body to support him — introduces a degree of narrative interaction absent from the codex's other figural pages.
+Dodwell calls this the earliest image of the Virgin and Child to survive in a Western manuscript. An older example in another material is carved on the wooden coffin of [Saint Cuthbert](/Content/Saints/Saint-Cuthbert.html), who was laid in it at Lindisfarne in 698. Dodwell considers it a good century older than the miniature, and refers to the study of the coffin by [Ernst Kitzinger](/scholars.html#kitzinger-ernst). In both images the Virgin and the Child face in opposite directions. Nordenfalk thought that both go back to a Mediterranean model, probably a Byzantine icon.
 
-Four winged angels attend the throne. The upper pair, in maroon and blue-green mantles with lilac and blue feathered wings, hold flabella; the lower pair, at either side of the throne, hold further liturgical implements, one bearing a flowering rod or fan. Their scale is markedly reduced relative to the central group, in the hierarchical manner familiar from Byzantine and Coptic prototypes. Two circular medallions filled with interlace and small human figures flank the Virgin's shoulders, and a lunette of animal interlace crowns the composition above her head.
+The model of the picture has been discussed for a long time. Mac Lean reviewed the main opinions:
 
-The most discussed feature lies at the right margin: a rectangular panel projecting outward from the frame containing six half-length male figures in three rows, turned in profile toward the Virgin. They are generally read as an audience of monks or of the faithful directing their gaze at the image, and the panel's placement — breaking the frame rather than sitting inside it — has been taken as a deliberate device linking the depicted scene to the space of the beholder, or possibly to the text of the facing page.
+- **A single model from Rome.** In 1956 Kitzinger proposed one common model for the coffin and the miniature. He looked for it in the Greek style of painting practised in Rome in the seventh and eighth centuries, and compared the mosaic of the Adoration made for Pope John VII between 705 and 707.
+- **More than one icon.** In 1977 [Per Jonas Nordhagen](/scholars.html#nordhagen-per-jonas) saw a compromise between two types of icon, the tender Virgin (*Eleousa*) and the Virgin who shows the way (*Hodegetria*). For [David Wright](/scholars.html#wright-david-h) several images were available to Insular artists.
+- **A Coptic model.** In 1972 [Martin Werner](/scholars.html#werner-martin) thought of the Virgin nursing her child in the art of Christian Egypt. Henry agreed, because the breasts are clearly marked.
+- **The artist's own work.** George Henderson believed that the painter invented the unusual features. Jane Hawkes found it of little use to look for one fixed type of icon.
 
-The frame itself comprises multiple concentric registers: an inner gold band, a broad zone of ribbon-bodied serpentine interlace in green, blue and yellow at the sides, a band of bird-headed interlace above and below, and stepped corner panels in green filled with key pattern and zoomorphic ornament. The palette is notably richer in greens and copper tones than the evangelist portraits, and shows more extensive surface abrasion, particularly along the left border and the lower register.
+Mac Lean rejected the Coptic model. The raised wings of the two lower angels, used as an argument for Egypt, are also found on an ivory from Constantinople and on the icon called the Madonna della Clemenza, in Santa Maria in Trastevere in Rome.
 
-Stylistically the page has long been associated with the hand conventionally designated the "Portrait Painter," and its Mediterranean debts — the enthroned Theotokos type, the flanking angels with flabella, the frontal crowned Virgin — point to an eastern iconographic source transmitted through Rome, whether via a portable icon, an ivory, or an illuminated model. The related composition on the eighth-century St Cuthbert's coffin at Durham confirms that such a prototype was circulating in the Insular world; the precise channel of transmission remains unresolved.
+He pointed instead to Iona. The Virgin and Child with angels is carved there on the crosses of Saint Oran and Saint Martin, and on the related cross of Kildalton, on Islay. The cross of Saint Martin has four angels, like the miniature. Devotion to Mary was alive at Iona in the eighth century: Nordenfalk and Mac Lean both recall the Latin hymn to the Virgin by Cú Chuimne, who died in 747 according to Mac Lean.
 
-### Christ Enthroned
+### The Beginning of the Summary of Matthew (fol. 8r)
+
+The page opens the summary with the words *Nativitas Christi in Bethlem Iudeae*, "The birth of Christ in Bethlehem of Judaea". The text goes on with the gifts of the Magi, the killing of the children and the return from Egypt. The large letters stand in coloured bands inside a broad frame. A seated man with an open book is painted at the left, and the head of another man ends the frame at the top. At the foot, a later hand has copied the same words. Sullivan attributes it to Gerald Plunket, who owned or used the book in the sixteenth century.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f008r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f008r-zoom.jpg" alt="A page of large ornamental letters in horizontal bands inside a frame, with a seated man holding an open book at the left and a line of later handwriting at the foot.">
+  <figcaption>Beginning of the Summary of Matthew, Dublin, Trinity College Library, MS 58, fol. 8r. From Stanford Frederick Hudson Robinson, <em>Celtic Illuminative Art</em>, Dublin, 1908, plate XXIX. Image: <a href="https://archive.org/details/gri_000033125001120712/page/n154/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+### The Four Symbols before Matthew (fol. 27v)
+
+A yellow cross divides the page into four fields. The man is at the upper left, the lion at the upper right, the calf at the lower left and the eagle at the lower right. They stand for Matthew, Mark, Luke and John. All four have wings and a halo.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f027v.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f027v-zoom.jpg" alt="Four winged creatures with haloes in the four fields of a cross: a man at the upper left, a lion at the upper right, a calf at the lower left and an eagle at the lower right.">
+  <figcaption>The Four Symbols of the Evangelists, Dublin, Trinity College Library, MS 58, fol. 27v. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate IV. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n50/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+### Saint Matthew (fol. 28v)
+
+A man with fair curls and a beard is shown under an arch, facing the viewer. One hand holds a book in front of him. The other is hidden in the folds of the mantle. The heads of a calf and an eagle rise at the two sides of the throne, and two lions' heads appear near the halo.
 
 <figure data-no-download>
-  <img src="/Images/Book-of-Kells/book-of-kells-f032v-alt.jpg" alt="Christ seated frontally under an arch, holding a red book, with two peacocks above his head and two pairs of small figures in the side panels, inside a frame of interlace with roundels on each side.">
+  <img src="/Images/Book-of-Kells/book-of-kells-f028v-alt.jpg" alt="Saint Matthew seated frontally inside an arched frame, holding a small red book at waist height, with a halo around his curly head; beasts' heads and interlace fill the columns and arch, and a border of interlace with stepped corners and round projections surrounds the page.">
+  <figcaption>Portrait of Saint Matthew, Dublin, Trinity College Library, MS 58, fol. 28v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 28v, reproduced with permission.</figcaption>
+</figure>
+
+These animals explain the name given to the figure. They are the symbols of Luke, John and Mark. The missing symbol is the man, so the figure himself must be Matthew. Robinson used this argument in 1908.
+
+### The Beginning of Matthew (fol. 29r)
+
+The words are *Liber generationis*, "The book of the generation". The letters L, I and B fill most of the page. The I crosses the long curve of the L. The B ends in a large circle, with the letters E and R inside it. At the left stands a man with a book. A smaller figure is painted at the top.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f029r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f029r-zoom.jpg" alt="Large ornamental letters L, I and B covered in spirals and interlace, with a standing man holding a red book at the left and a smaller figure at the top.">
+  <figcaption>Beginning of the Gospel of Matthew, Dublin, Trinity College Library, MS 58, fol. 29r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate VI. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n54/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+Sullivan thought that both figures might represent the evangelist. The larger one is more roughly drawn, and he took it for a later addition made to fill an empty space. He also found several unfinished details, such as the red letter E in the circle of the B, whose dark outline stops halfway.
+
+The genealogy of Christ follows on fols. 29v–31r. Its frames were begun and never completed.
+
+### Christ Enthroned (fol. 32v)
+
+A bearded man with long fair hair is shown under an arch, with a book in his left hand. Two peacocks stand on vines beside his head. The vines grow from two vessels. Four smaller figures fill the sides. The two below have wings. The two above have no visible wings, although Nordenfalk called all four angels. The central figure has no halo, but there is a small cross above his head.
+
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f032v-alt.jpg" alt="Christ facing the viewer under an arch, holding a red book, with two peacocks above his head and two pairs of small figures in the side panels, inside a frame of interlace with roundels on each side.">
   <figcaption>Christ Enthroned, Dublin, Trinity College Library, MS 58, fol. 32v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 32v, reproduced with permission.</figcaption>
 </figure>
 
-The Christ Enthroned page precedes the Carpet Page (fol. 33r) and the *Christi autem generatio* monogram page at fol. 34r within the opening quire of Matthew.
+The pose is not clear. The figure seems to stand. Nordenfalk noticed a cushion behind the body at one side, and explained it as the remains of a model in which Christ sat on a throne. The traditional title of the page follows this idea.
 
-The identification of the figure has itself been contested. Older scholarship read the page as a portrait of the evangelist Matthew or as a generic author portrait; the presence of the cross-inscribed nimbus, the attendant angels, and the placement of the page within the Nativity sequence of Matthew's text have secured the now-standard reading of Christ enthroned in majesty. This makes fol. 32v the counterpart to the Virgin and Child of fol. 7v.
+The name of the figure has also been discussed. The page faces an ornamental cross and stands before the birth of Christ in Matthew. Westwood and Abbott saw an evangelist, and Sullivan proposed Mark or Luke. Gerald Plunket, [George Petrie](/scholars.html#petrie-george) and Robinson saw Christ. Plunket even wrote *Jesus Christus* in the white spaces beside the arch. The words were later removed. Trinity College, Nordenfalk and Pulliam also call the figure Christ. Pulliam connects the peacocks, the vines and the vessels with the Eucharist.
 
-Christ is presented frontally, seated within an arched aedicule, holding a book with orange-red covers against his left side while the right hand — rendered in unmodulated white with elongated fingers — is brought across the chest in a gesture midway between blessing and support. He wears a maroon-brown mantle over a blue tunic strewn with small orange dots; the drapery falls in ribbed, symmetrical channels that resolve at the knees into a broad triangular cascade and, at the hem, into an interlaced knot from which the bare feet emerge splayed outward. The head, framed by a mass of loosely spiralling golden hair, bears the enormous frontal eyes and forked beard characteristic of the codex's figural style; the nimbus is a plain arc surmounted by a stepped cross, its simplicity conspicuous against the density of everything around it.
+Sullivan thought that three corner pieces of the frame and the two discs at the feet were by a weaker hand.
 
-The arch above springs from two elaborate vessels — chalice or amphora forms with lobed feet — from which issue confronted peacocks with blue-and-orange bodies and chequered wings, their necks entwined with vine tendrils. The motif is unmistakably Mediterranean in origin: the peacock as emblem of incorruptibility and the vine springing from the eucharistic vessel belong to the repertoire of Early Christian sarcophagi and mosaic, transmitted to the Insular world through imported models. Their appearance here, flanking the head of Christ, gives the page an explicitly eucharistic and resurrectional register absent from the evangelist portraits.
+### The Carpet Page (fol. 33r)
 
-Four attendant figures occupy the flanking compartments, disposed in two vertical pairs. The upper pair, in blue and maroon mantles with feathered wings, hold their hands raised toward the central figure; the lower pair, more compressed and partly dissolved into the surrounding ornament, are winged likewise, their draperies rendered in green, blue and gold. Their diminished scale relative to Christ follows the hierarchical convention seen also on fol. 7v.
-
-The frame is a stepped rectangle interrupted at the mid-points of the vertical borders by circular lobes containing knotwork, and at the upper and lower centre by semicircular projections. Its bands are filled with dense ribbon-animal interlace in blue, orange and green, while stepped corner panels carry key pattern and fret. Two large roundels sit at the base of the composition beneath the feet, filled with faint spiral and cross designs that appear unfinished or abraded — one of several passages on this folio where the decorative programme was left incomplete, notably also the two blank white fields in the spandrels above the arch, which were evidently reserved for ornament never executed.
-
-That incompleteness is itself of interest. Together with the unfinished passages elsewhere in the codex, it supports the long-standing hypothesis that the manuscript's decoration was interrupted — a circumstance frequently, though not conclusively, connected with the Viking raids on Iona at the beginning of the ninth century and the subsequent transfer of the Columban community to Kells.
-
-### The Arrest of Christ
+The page has no text and no figures. Pages of pure ornament like this one are called carpet pages, and this is the only one in the book. A cross with two pairs of arms is made of eight round medallions joined by bands. Between the arms are six panels filled with interlace. Small squares mark the corners of the frame.
 
 <figure>
-  <img src="/Images/Book-of-Kells/book-of-kells-f114r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f114r-zoom.jpg" alt="Christ standing frontally under an arch with his arms held out, gripped by two smaller figures on either side; the arch frames three lines of large script, and two cross-shaped panels stand on the columns.">
-  <figcaption>The Arrest of Christ, Dublin, Trinity College Library, MS 58, fol. 114r. Image: <a href="https://commons.wikimedia.org/wiki/File:KellsFol114rArrestOfChrist.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Book-of-Kells/book-of-kells-f033r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f033r-zoom.jpg" alt="A page of pure ornament: a cross with two pairs of arms, made of eight round medallions of spiral ornament joined by bands, with six panels of interlace between the arms, inside a rectangular frame with small squares at the corners.">
+  <figcaption>The Carpet Page, Dublin, Trinity College Library, MS 58, fol. 33r. Image: <a href="https://commons.wikimedia.org/wiki/File:KellsFol033rCarpetPage.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-This is one of only two full-page narrative miniatures drawn from the Gospel text to survive in the codex, its counterpart being the Temptation of Christ on fol. 202v. This page belongs to the Gospel of Matthew and the Temptation to that of Luke; both interrupt the text at a point of doctrinal weight rather than following any regular decorative scheme, which has led to the reasonable inference that the manuscript's original programme envisaged a fuller Christological cycle, either abandoned or lost.
+Nordenfalk compared the double cross with the one in the [Book of Durrow](/Content/Codex/Book-of-Durrow.html), where squares take the place of the medallions. He noticed that all eight medallions have the same scrollwork in black and white, against the red and yellow of the rest.
 
-The page is governed by an architectural framework: two columns on stepped, polychrome plinths support an arch of three concentric bands — outer green, a central register of fine interlace, and an inner orange moulding — whose apex is crowned by two confronted beast heads with curled snouts, their necks entwined in a knot. The capitals take the unusual form of stepped crosses filled with interlace, so that the structure enclosing the scene is doubly a cross. Within the tympanum stands the inscription in ornamental majuscule: *Et ymno dicto exierunt in montem Oliueti* (Matthew 26:30), "and when they had said a hymn, they went out unto Mount Olivet". The verse names not the arrest itself but the departure that precedes it, and from the initial letters a vine bearing trefoil clusters uncoils downward across the field, terminating in tendrils that pass behind Christ's shoulders.
+### The Chi Rho Page (fol. 34r)
 
-Christ occupies the centre, frontal, taller than his companions, his head framed by tightly spiralling golden hair and a long forked beard. He wears a red-purple mantle over a blue tunic; the drapery is articulated by heavy contour lines that resolve, at the hem and at the cuffs, into open knotwork loops — the garment literally dissolving into ornament. His arms are drawn outward and slightly upward, and each is grasped at the wrist by one of the two flanking figures. These wear cloaks of blue-grey and ochre, are shown in profile with prominent noses and reddish hair, and are markedly smaller in scale.
-
-The iconographic reading of the group has been much debated, and the ambiguity appears deliberate. The two men perform the act of seizure, yet their gesture is not violent: they hold rather than drag, their bodies incline toward Christ, and no weapons, torches, or crowd — the standard apparatus of Arrest imagery — are present. The resulting configuration, a frontal Christ with arms extended between two attendant figures beneath an arch, closely resembles both the Crucifixion between two thieves and the late antique type of Christ upheld by angels. Several commentators have therefore read the page as a compressed image in which Arrest, Passion and glorification are held simultaneously, the narrative moment functioning as a sign rather than as an event. The frontality and impassivity of the central figure — his gaze directed at the beholder, not at his captors — supports this.
-
-Technically the folio is more sparely worked than the great decorated pages. Large areas of vellum are left reserved, the palette is restricted to blue, ochre, green, red lead and purple lake, and the modelling of the two subsidiary figures is thinner and more abraded, particularly in the lower left drapery. The columns and plinths show the loss of pigment common to the manuscript's green passages.
-
-One further feature deserves note: the faint English annotation across the upper margin, in a post-medieval hand, paraphrasing the Gethsemane narrative — Christ's departure after supper and his prayer that the cup might pass. Such marginal glosses, added while the manuscript was at Kells and later in Dublin, belong to the codex's early modern reception rather than to its original conception, but they document the continued use of the book as an object of reading and not merely of display.
-
-### The Temptation of Christ
-
-<figure data-no-download>
-  <img src="/Images/Book-of-Kells/book-of-kells-f202v-alt.jpg" alt="Christ in half-figure above the gable of a temple shaped like a shrine, with a black winged devil on the right, crowds of heads on the left and at the bottom, and a small figure in a doorway at the centre.">
-  <figcaption>The Temptation of Christ, Dublin, Trinity College Library, MS 58, fol. 202v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 202v, reproduced with permission.</figcaption>
-</figure>
-
-The second of the two surviving full-page narrative miniatures, this folio stands within the Gospel of Luke, facing the text of the third temptation (Luke 4:9–13), in which the devil sets Christ upon the pinnacle of the Temple and challenges him to cast himself down. It is by common consent the most intellectually complex image in the codex: densely populated, iconographically layered, and organised around a structure that is simultaneously architecture, ornament and ecclesiological argument.
-
-The composition is dominated by the Temple, rendered not as a building in space but as a steeply pitched, wholly frontal gable seen as pure pattern. Its roof and walls are divided into horizontal registers filled with imbricated shingle motifs in green, blue, orange and red-brown, bands of interlace, and rows of lobed forms resembling stylised tiles or scales. The device is unmistakably that of an Insular reliquary shrine — the house-shaped *cumdach* familiar from surviving Irish metalwork — so that the Temple of Luke's narrative is assimilated to the reliquary that houses a saint's remains, and by extension to the Church itself.
-
-Christ appears half-length at the apex, emerging from behind the roofline rather than standing upon it. He wears a blue-grey mantle over a maroon tunic ornamented with trefoil dot-clusters, and holds a small scroll or rod. His head, framed by curling golden hair, is set within a large nimbus banded in pink and orange and inscribed with crosses. Six winged angels attend him: two large pairs whose wings spread laterally behind the halo, and two further heads emerging directly above it, their bodies compressed into the space between wings.
-
-To the right stands the devil, and this figure is among the most arresting inventions in early medieval art. He is drawn in black outline with almost no internal colour, emaciated, his ribs and limbs rendered as a skeletal armature, with ragged dark wings and wild pale hair. His raised hand gestures toward Christ. The contrast in technique is deliberate and total: everything else on the page is filled, patterned, coloured; the tempter alone is void, a negative presence within the ornamental field.
-
-At the left, a crowd of some dozen figures presses toward the Temple in overlapping rows, heads only visible, one holding what appears to be a flowering rod or staff. Below, a second and larger crowd — twenty or more heads in five ranks — fills the lower register beneath the building, separated from the upper scene by the Temple's base. In the doorway between them, framed in a rectangular opening, stands a single half-length figure, haloed, in a maroon garment with crossed bands. His identification is disputed; readings have included Christ himself, an ecclesiastical figure, or a personification of the Church, and the ambiguity is likely intentional given the reliquary-Temple conceit surrounding him.
-
-The frame is a stepped rectangle interrupted at the mid-points of the vertical borders by cruciform projections filled with knotwork, and at the lower corners by green-ground panels of interlace. In the two upper corners, outside the stepped border, appear two further figures — winged, holding books, and set diagonally — generally read as evangelist symbols or attendant angels bearing the Gospel.
-
-The theological reading most frequently advanced connects the page to the eucharistic and ecclesiological concerns visible elsewhere in the codex: Christ, tempted upon the Temple, is shown enthroned upon the Church, attended by the heavenly host above and the faithful below, while the adversary is expelled to the margin and denied substance. The abundant Insular parallels — the house-shrine, the shingled roof, the crowd of frontal heads — situate the invention firmly in an Irish visual culture rather than in any Mediterranean prototype, even where individual motifs derive from imported models.
-
-The condition is generally good, though the pigments show localised abrasion, particularly across the lower crowd and along the right margin near the devil, where the vellum is stained.
-
-### The Chi Rho Monogram
+After the genealogy, Matthew begins the story of the birth of Christ at 1:18: *Christi autem generatio*. The page has only three words. The first is the Greek abbreviation of the name of Christ, chi, rho and iota, written XPI. The chi fills most of the page with one long curved stroke. At the lower right come a sign for *autem*, like the letter h, and the word *generatio*.
 
 <figure data-no-download>
   <img src="/Images/Book-of-Kells/book-of-kells-f034r-alt.jpg" alt="A whole page filled by the large letters XPI, covered in spirals and interlace, with small human heads and animals hidden in the ornament and the words h generatio at the lower right.">
   <figcaption>The Chi Rho Monogram, Dublin, Trinity College Library, MS 58, fol. 34r. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 34r, reproduced with permission.</figcaption>
 </figure>
 
-The *Christi autem generatio* page is the most celebrated single folio of the codex and, by wide agreement, the culminating achievement of Insular ornament. It marks the point in Matthew 1:18 where, after the genealogy, the narrative of the Incarnation properly begins: "Now the generation of Christ was in this wise." The illuminator has responded by expanding the nomen sacrum XPI to fill almost the entire page, so that the remaining words — *h generatio*, in small ornamental majuscule at the lower right — are reduced to a residue at the foot of the design, and the sacred name becomes not a word to be read but an object to be contemplated.
+The large shapes are filled with spirals, discs, interlace and animals. The rho ends in a beardless head with reddish hair.
 
-The composition is governed by the great diagonal of the Chi, whose upper left arm sweeps across the page in a broad curve terminating in a lobed, spiral-filled expansion, while the lower left limb descends to a second terminal below. The shaft's spine is drawn as a pink-lilac band edged in gold, and along its entire length is a lattice of compartments filled with tightly wound spiral-and-trumpet patterns, key fret, chequer, and interlaced ribbon. At the point where the arms cross, a diamond-shaped lozenge is inset within a stellate field of interlace — a form whose eucharistic and cosmological readings have been much discussed, the lozenge appearing elsewhere in Insular art as a sign of the Word or of the four quarters of the world.
-
-To the right, the Rho descends as a vertical stem with a large looped bowl, its shaft rendered in orange and gold, terminating below in a bearded human head whose hair spirals into the surrounding ornament. Beside it the letter I is set within a rectangular field of interlace panels in blue, green and red, framed in pink and gold.
-
-Within the ornament, at a scale that rewards only the closest inspection, the illuminator has embedded a series of living forms. Along the lower left arm of the Chi, three winged angels appear in profile, holding books, their bodies elongated to follow the curve of the letter. Near the base of the Chi's descending limb, two cats crouch with their backs to one another while mice or rats nibble at a circular wafer held between them, a second pair of rodents perched upon the cats' backs; the group has long been read as a eucharistic allusion, the host contested between the profane and its guardians, though a more playful reading as marginal invention is also defensible. Nearby, an otter grasps a fish in its jaws — the fish being among the oldest cryptograms for Christ — and a moth or butterfly appears within the interlace above.
-
-The technique is of extraordinary refinement. The spiral fields are executed at a density approaching the limits of what the unaided eye can resolve, and the tiny triple-spiral roundels distributed across the Chi's arms are constructed from lines drawn at a fineness that has repeatedly provoked comparison with metalwork — specifically with the chip-carved and filigree ornament of pieces such as the Tara Brooch and the Ardagh Chalice. The palette relies on orpiment yellow standing in for gold, since no gold leaf was employed anywhere in the manuscript, together with red lead, purple lake, verdigris, and a blue whose identification as indigo rather than lapis lazuli has been supported by recent Raman analysis at Trinity. Substantial areas of reserved vellum function as an active ground.
-
-Beyond its technical accomplishment, the page performs a specific theological operation. By dissolving the name of Christ into ornament while seeding that ornament with animate life — angels above, beasts and insects below — the illuminator constructs an image of the Incarnation as the entry of the Word into creation, the whole hierarchy of being gathered within the letters of the divine name. This reading, developed most influentially in the scholarship of the later twentieth century, has largely displaced earlier accounts that treated the page as decorative exuberance without programme.
-
-### The Carpet Page
+Three angels are placed along the left side of the long stroke of the chi. One is alone and two are together. According to Pulliam two of them hold books and the third holds *flabella*. Robinson described the objects of the third as two sceptres. The detail reproduced here shows the two that are together.
 
 <figure>
-  <img src="/Images/Book-of-Kells/book-of-kells-f033r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f033r-zoom.jpg" alt="A page of pure ornament: a rectangular frame with stepped corners enclosing eight panels of interlace arranged around a cross of gold bands, with circular medallions of spiral ornament where the bands meet.">
-  <figcaption>The Carpet Page, Dublin, Trinity College Library, MS 58, fol. 33r. Image: <a href="https://commons.wikimedia.org/wiki/File:KellsFol033rCarpetPage.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Book-of-Kells/book-of-kells-f034r-d01.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f034r-d01-zoom.jpg" alt="An enlarged detail with two angels, one above the other, beside a long curved stroke filled with interlaced animals; around them are discs and spirals.">
+  <figcaption>Two of the Three Angels, detail of the Chi Rho page, Dublin, Trinity College Library, MS 58, fol. 34r. From Stanford Frederick Hudson Robinson, <em>Celtic Illuminative Art</em>, Dublin, 1908, plate XLI. Image: <a href="https://archive.org/details/gri_000033125001120712/page/n204/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-This is the only carpet page in the codex, and its uniqueness is one of the manuscript's most persistent puzzles. In the Insular tradition established by the Lindisfarne Gospels and the Book of Durrow, the cross-carpet page is a recurrent structural element, placed before each Gospel as a threshold between text and text. In Kells the type appears once only, immediately preceding the Chi-Rho page on fol. 34r, and its solitary status has generated two competing explanations: either the decorative programme was left incomplete, consistent with the unfinished passages elsewhere in the codex, or the designer deliberately reserved the form for this single position, at the threshold of the Incarnation narrative.
+Above the single angel are two moths, face to face. Nordenfalk counted two, and two can be seen in Sullivan's plate of the page. Pulliam, who follows Suzanne Lewis, calls them butterflies with a chrysalis between them. Ingo Walther and Norbert Wolf also describe butterflies, and read the otter, the cats and mice, and the butterflies as signs of water, earth and air.
 
-The design is organised as a rectangular field enclosing eight octagonal panels arranged in four rows of two, separated by a lattice of broad interlaced bands in gold and pink-lilac. Where these bands intersect, at the centre of the field and along the vertical axis, they open into circular medallions filled with dense spiral-and-trumpet ornament; four larger roundels of the same kind occupy the mid-points of the left and right sides, and two more, of the greatest diameter, sit at the upper and lower ends of the central axis. The whole assembly reads simultaneously as a grid and as a cross, the vertical spine and lateral arms of gold banding constituting a cruciform armature over which the octagonal fields are distributed.
+At the foot of the long stroke two cats sit facing each other. Between them two mice hold a round wafer marked with a cross, and two more mice climb on the backs of the cats. To Nordenfalk the cats seem to hold the others by the tail. To the right, a black otter has caught a fish.
 
-Within the octagons the ornament is exclusively zoomorphic: ribbon-bodied beasts with elongated jaws, lappets and attenuated limbs, interlaced into symmetrical knots so tightly that the individual creatures resolve only under sustained inspection. Their colouring — orange, green, lilac, yellow — is applied in short alternating passages along each body, a technique that further dissolves the animal into pattern. The circular medallions, by contrast, are given over to pure spiral work: triple-spiral triskeles and trumpet-shaped voids executed at a fineness comparable to the Chi-Rho page, and again inviting the standard comparison with contemporary Irish metalwork of the Tara Brooch and Ardagh Chalice class.
+These animals have been read in different ways. Robinson saw the mice as unworthy people who take the bread of the Eucharist. Sally Mussetter in 1977 and Lewis in 1980, both cited by Pulliam, also connected the scene with the Eucharist. Nordenfalk saw above all a close observation of nature, and compared it with Irish poetry and with the lives of saints who were helped by animals.
 
-The outer border is a stepped rectangle with projecting corner panels containing further zoomorphic interlace and, at the four inner corners, small squares of dark chequer and fret. Beyond the frame, at the mid-points of all four sides, sit detached ornamental bosses: knotted panels flanked by beast heads, floating free upon the reserved vellum. These external accents recall the terminal fittings of a metal book-shrine, and reinforce the long-observed reading of the carpet page as a painted equivalent of a decorated cover or reliquary lid.
+### The Arrest of Christ (fol. 114r)
 
-Chromatically the folio is restrained by comparison with the Chi-Rho: orpiment yellow substituting for gold, a soft purple lake for the framing bands, muted verdigris green, and red-orange, applied over substantial areas of reserved vellum which functions as the dominant ground. The surface shows notable abrasion, especially across the upper left and lower right octagons and along the outer border, where pigment loss has flattened the original contrasts.
+Christ stands under an arch, larger than the two men beside him. They are shown from the side, with red hair and pointed beards, and they hold his arms. Two beasts' heads meet at the top of the arch. Two plants grow from vessels above the heads of the men.
 
-Functionally, the page performs the work such images always perform in Insular Gospel books. It offers no narrative, no letter, no figure — nothing to be read — and thereby marks a caesura, a moment of enforced pause and contemplation before the eye turns the leaf to encounter the name of Christ unfolded across fol. 34r. The two pages should be understood as a designed pair.
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f114r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f114r-zoom.jpg" alt="Christ standing frontally under an arch with his arms held out, gripped by two smaller figures on either side; the arch frames three lines of large script, and two cross-shaped panels stand on the columns.">
+  <figcaption>The Arrest of Christ, Dublin, Trinity College Library, MS 58, fol. 114r. Image: <a href="https://commons.wikimedia.org/wiki/File:KellsFol114rArrestOfChrist.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-## Function and Audience
+Under the arch are words from Matthew 26:30, *Et hymno dicto exierunt in montem Oliveti*, "And when they had sung a hymn, they went out to the Mount of Olives". The arrest itself is told only later, at 26:50. This distance has caused a long discussion.
 
-What was such a book *for*? The scholarly consensus is that the Book of Kells was not a working service book for daily use but a great ceremonial gospel book — a display and altar book, and effectively a relic-object. Two features point this way: the sumptuousness of the decoration, to which far more care was devoted than to the accuracy of the text; and the carelessness of the transcription, which would have been unacceptable in a book intended for constant liturgical reading. Trinity College Dublin concludes that it was "designed for ceremonial use on special liturgical occasions such as Easter rather than for daily services." Its later medieval role as the venerated "great Gospel of Colum Cille," and the theft of it for its precious *cumdach* (shrine), confirm its status as a treasure and relic.
+- **The Arrest.** Westwood, Robinson, Sullivan and Nordenfalk saw the moment when Christ is seized. For Nordenfalk the two plants suggest the garden of Gethsemane. He recalled that Adomnán of Iona, in his book on the holy places, described the olives and vines of the Mount of Olives.
+- **The Agony in the garden.** Gerald Plunket wrote an English note at the top of the page. In Robinson's reading, he understood the two men as angels who comfort Christ.
+- **The Last Supper.** Petrie, cited by Westwood, thought that Christ was supported by two disciples after the supper. Lewis and O'Reilly, cited by Pulliam, started from the position of the picture in the text, near the Last Supper, and gave it a meaning wider than the arrest alone.
 
-The most sustained scholarly engagement with function and audience situates the book within early Western liturgy and argues for its performative and evangelical dimension — the physical splendour of the gospel serving as an instrument of conversion and devotion. This line of study offers detailed close readings of the Temptation and Arrest miniatures, connecting them to lectionary readings for particular occasions, including Quadragesima Sunday and Holy Thursday, and considers the book's possible use in the divine office as well as at Mass, drawing on liturgists, palaeographers and exegetes — Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>1</sup></a>, Augustine, Tyconius and Maximus of Turin among them. These arguments have been found valuable but demanding, and some of the specific liturgical correlations proposed remain debated rather than settled.
+Stalley calls the subject controversial, and adds that it is generally taken as the arrest. Dodwell thought that the composition might come from Italy. He found a general likeness to the same scene in a sixth-century Italian manuscript, the Gospels of Saint Augustine (Cambridge, Corpus Christi College, MS 286). The comparison is Henry's.
 
-Complementary to this liturgical approach is an exegetical and theological reading pursued by other scholars. On this view the decorated pages are not illustrations but visual exegesis — condensed theological statements drawing on the Fathers (Jerome, Augustine, Gregory the Great<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>2</sup></a>, Isidore) and on Insular writers (Adomnán, Bede) — in which image and text together expound the meaning of Scripture. The relationship between the decorated pages and the liturgical year, and between image and patristic commentary, is on this reading the key to the book's design.
+### The Words of Christ to the Disciples (fol. 114v)
 
-## Later History and Provenance
+The back of the same leaf continues with Matthew 26:31: *Tunc dicit illis Iesus: omnes vos scandalum*, "Then Jesus says to them: you will all fall away". The word *Tunc* is the largest. Its first letter ends in the head of a beast. Sullivan noted that part of the text at the foot was rewritten later. The enlarged detail reproduced here shows the right side of the frame. The first two letters of the word *omnes* are at its left edge.
 
-The Book of Kells is almost invisible in the historical record before the eleventh century. Its first secure notice is the entry in the Annals of Ulster (placed under 1006, and generally referred to the event of 1007) reporting that "the great Gospel of Colum Cille" — "the most precious object of the western world" — was stolen by night from the western sacristy of the great stone church at Cenannas (Kells) "on account of its wrought shrine," and recovered "after two months and twenty nights, its gold having been taken off it, and with a sod over it." The Old Irish word rendered "shrine" is *cumdach* (in the annal, *comdaigh*), the ornamented metal book-shrine or cover in which precious gospel books were kept; the theft was evidently for the gold cover, which was never recovered, and the loss of leaves at the beginning and end of the book is often attributed to the violence of its removal from that cover. This entry is also the first evidence placing the book at Kells.
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f114v-d01.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f114v-d01-zoom.jpg" alt="An enlarged detail of a frame filled with interlace, with two animal heads forming a bracket at the right and two tall letters at the left edge.">
+  <figcaption>Detail of the Frame with Two Letters of the Word Omnes, Dublin, Trinity College Library, MS 58, fol. 114v. From Stanford Frederick Hudson Robinson, <em>Celtic Illuminative Art</em>, Dublin, 1908, plate XXXVIII. Image: <a href="https://archive.org/details/gri_000033125001120712/page/n190/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The manuscript remained at Kells through the Middle Ages, venerated as a relic of Columba — a status confirmed by a fifteenth-century poem added to folio 289v. Its presence at Kells is documented from the late eleventh and twelfth centuries by the celebrated Kells charters: records of land transactions concerning the monastery, written in Irish into the blank spaces and margins of the manuscript (chiefly on folios 5v–7r and 27r). These charters — recording grants and purchases datable between roughly 1033 and 1161 — are primary evidence of the first importance: not only do they fix the book's whereabouts, but they are among the earliest surviving specimens of written Irish and of legal deeds in the Irish language from before the Norman invasion, edited in the nineteenth century for the Irish Archaeological Society and studied since. The practice of copying transactions into a sacred book was a means of investing them with permanence and, as one scholar put it, "the permanency of divine sanction." The Annals of Tigernach add that in 1090 relics of Columba, including "two gospels," were brought to Kells from Donegal — one of the two probably being the Book of Kells and the other perhaps the Book of Durrow.
+### The Crucifixion Text and a Blank Page (fols. 123v and 124r)
 
-The famous medieval literary notice of a great Irish gospel book — Gerald of Wales (Giraldus Cambrensis), in his *Topographia Hibernica* (c. 1188), describing a manuscript so intricate that "you might believe it was the work of an angel, not of a man" — must be handled with care, because it is routinely and wrongly applied to the Book of Kells. Gerald explicitly locates the book he saw at Kildare, not Kells, and describes it as made in the time of St Brigid at angelic dictation. Whether Gerald was describing the Book of Kells, a lost "Book of Kildare," or another manuscript altogether is genuinely uncertain and much debated; the honest position is that his phrase captures the reception of Insular illumination in general and cannot be securely attached to MS 58. Modern commentators (and the "work of an angel" framing itself) also underline that the description is rhetorical admiration, not a literal claim about the book's manufacture.
+The words on fol. 124r are from Matthew 27:38: *Tunc crucifixerant Christi cum eo duos latrones*, "Then they crucified with him two thieves". The Vulgate has *crucifixi sunt*, "were crucified". Part of the text is laid out in the shape of an X, the Greek letter chi. Three small panels in the frame contain groups of heads. They look towards the facing page.
 
-Following the rebellion of 1641 and the ruin of the church at Kells, and with Cromwellian cavalry garrisoned in the town, the book was sent to Dublin around 1653–54 for safekeeping — by the governor of Kells (named in Trinity's account as Charles Lambert, Earl of Cavan). A few years later it passed to Trinity College Dublin through Henry Jones, formerly scoutmaster-general to Cromwell's army in Ireland and Vice-Chancellor of the University, who gave it (together with the Book of Durrow) when he became Bishop of Meath in 1661. It has remained at Trinity ever since, and has been on public display in the Old Library since the mid-nineteenth century.
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f124r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f124r-zoom.jpg" alt="A framed page with a large T in the form of a beast, text written along the arms of an X, and three small groups of human heads in the frame.">
+  <figcaption>The Crucifixion Text of Matthew, Dublin, Trinity College Library, MS 58, fol. 124r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate XI. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n64/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The modern conservation history has already been sketched (see Codicology and Material Construction above): the damaging trim of 1821, the controversial London rebinding of the later nineteenth century, and the exemplary rebinding into four volumes in 1953. In 2000 the volume containing Mark was sent to Canberra for an exhibition of illuminated manuscripts — only the fourth time the book had gone abroad — and suffered what was described as "minor pigment damage," attributed to vibration during the long flight; the episode reinforced the library's caution about travel. Two of the four volumes are normally on display at any one time, one open at a major decorated page and one at pages of text, with the openings rotated periodically to limit light exposure. A full digital surrogate has been made freely available through Trinity College Dublin's Digital Collections since 2012, allowing every page to be examined at high resolution online (with an iPad/Android version also produced).
+That page, fol. 123v, is empty. The text on its front stops early. Meehan, cited by Pulliam, concluded from the preparation of the leaf that a full-page picture had been planned. Henry thought of a Crucifixion.
 
-Most recently, the manuscript's setting has been transformed by the Old Library Redevelopment Project, a major conservation programme to modernise environmental control and fire protection in the eighteenth-century building. From 2023 the Long Room's roughly 200,000 books were "decanted" — cleaned, measured, tagged and moved to climate-controlled storage — and a new immersive exhibition, the Book of Kells Experience, was launched (announced October 2023) with digital reconstructions and 360-degree presentations. Trinity has stated that the Old Library and Long Room will remain open to visitors until the end of 2027, when restoration and construction works are scheduled to begin; during that phase the Book of Kells is to be displayed in the restored eighteenth-century Printing House, before an eventual return. The exhibition's revenues help underwrite the redevelopment.
+### The Four Symbols before Mark (fol. 129v)
 
-## Facsimiles, Reception and Scholarship
+The four symbols appear again, now inside circles in the four fields of a cross. The order is the same as on fol. 27v. Each main symbol is accompanied by smaller ones. Sullivan noted that every symbol has a sceptre.
 
-The Book of Kells has been reproduced and studied for well over a century. A landmark of modern reproduction is a major 1974 study, with a large body of colour reproductions. The definitive facsimile is the *Faksimile Verlag Luzern* edition of 1990 (*The Book of Kells: MS 58, Trinity College Library Dublin*), a strictly limited, full-colour reproduction accompanied by a scholarly commentary volume — the single most important modern scholarly apparatus for the manuscript. Later accessible introductory books by the Library's former Keeper of Manuscripts remain the standard starting point, and a well-loved popular guide has also long been in circulation.
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f129v.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f129v-zoom.jpg" alt="Four circles in the fields of a cross, with a winged man, a lion, a calf and an eagle, each with smaller winged creatures beside the circle.">
+  <figcaption>The Four Symbols of the Evangelists, Dublin, Trinity College Library, MS 58, fol. 129v. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate XII. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n66/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The manuscript's afterlife as a cultural symbol is itself a substantial subject. From the nineteenth century, amid the movement for Irish cultural and political self-assertion, the Insular ornament of Kells was appropriated as a distinctively "Irish" or "Celtic" style — a process advanced by antiquarians of the period and by the Arts and Crafts movement (Elizabeth and Lily Yeats among them, whose Cuala Press and embroidery drew on Kells motifs, as in the Honan Chapel textiles in Cork) — and it became visual evidence of a pre-colonial "golden age." Its motifs have since permeated coins, stamps, jewellery, typography, graphic design, tattoo art and Irish dance costume. In popular culture the manuscript inspired the acclaimed animated film *The Secret of Kells* (Cartoon Saloon, directed by Tomm Moore and Nora Twomey, 2009), which reimagines the book's making as a fable of art, learning and the Viking threat, and which has itself become the object of academic analysis (on medievalism, race and Irish identity). The tourism dimension — the book as the anchor of one of Ireland's most visited cultural attractions — is now inseparable from its scholarly and conservation life, as the funding model of the Old Library redevelopment makes explicit.
+### The Beginning of Mark (fol. 130r)
 
-## Historiography
+The words are *Initium evangelii Iesu Christi*, "The beginning of the Gospel of Jesus Christ". The letters I, N and I form one large shape like an H, and the others are scattered around it. Pulliam uses this page to show how hard such openings are to read.
 
-Scholarship on the Book of Kells has moved through recognisable phases. Nineteenth- and early twentieth-century work, including an early Trinity catalogue tradition and a popular 1914 study, was preoccupied with description, with the antiquarian recovery of Insular art, and with the manuscript's role in national self-image. The mid-twentieth century brought rigorous palaeography and codicology — E. A. Lowe's *Codices Latini Antiquiores* and further technical study of the vellum and make-up — and a foundational strand of art history whose three-scribe scheme and division of the artists' work set the terms of debate. T. J. Brown's 1972 paper reframed the origin question and the count of scribes; further work placed the book within the developmental sequence of Insular gospel books.
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f130r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f130r-zoom.jpg" alt="Three tall letters joined in the shape of an H and covered in interlace, with a crouching man caught by a beast at the upper right.">
+  <figcaption>Beginning of the Gospel of Mark, Dublin, Trinity College Library, MS 58, fol. 130r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate XIII. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n68/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The decisive event in modern Kells studies was the 1992 conference at Trinity College Dublin, whose published proceedings (1994) gathered the field's leading figures and remain a reference point. From the 1980s onward the emphasis shifted decisively toward iconography, liturgy and exegesis — including the work of [Michelle P. Brown](/scholars.html#brown-michelle-p) — asking not merely how the book looks but what it means and how it functioned. Comparative work on Insular scriptoria, further study of the wider Irish artistic context, and analysis of the manuscript's geometric construction have all enriched the picture. The twenty-first century has added scientific analysis (the 2004–2009 pigment studies) and renewed, sometimes provocative, debate on origin (the Pictish/Portmahomack hypothesis) and on the number of hands (the two-craftsmen model), alongside the accessible authority of the Library's own scholarship and the discursive candour of other modern commentators.
+At the upper right a man is caught by a beast. Robinson saw a man in the grip of a dragon. Sullivan proposed Mark with his lion. For Pulliam he is a naked man bitten by the animal.
 
-The questions that remain genuinely open are substantial: where, precisely, the book was made and how the labour was divided between Iona, Kells and possibly other centres; how many scribes and artists worked on it, and whether scribes and artists were the same people; the exact original extent and the fate of the lost leaves; the intended programme of decoration and why it was left unfinished; and the precise meaning of its most enigmatic images. On none of these is the last word likely to be written soon.
+### The Third Hour (fol. 183r)
 
-## Conclusion
+The page marks the Crucifixion in Mark 15:25: *Erat autem hora tertia*, "And it was the third hour". The letters stand in panels. An angel with a book is seated in the ornament. At the upper right the head of a figure appears behind the frame, and the hem of his robe comes out at the lower left. Sullivan described the page as unfinished.
 
-The Book of Kells occupies a position in the history of Western art that few other single objects can claim: it is at once a liturgical book, a national relic, a scientific specimen and a permanent subject of academic dispute, and it has been all four of these things, in shifting proportions, for well over a millennium. Any attempt to sum up what is securely known about it has to hold that plurality in view rather than resolve it, because the manuscript's identity has never settled into a single, stable meaning. What can be said with confidence is comparatively modest — a date of around 800, a Columban milieu, an origin most probably though not certainly at Iona — and it is precisely the gap between that modest core of certainty and the manuscript's vast cultural reputation that makes responsible discussion of it so difficult, and so necessary.
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f183r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f183r-zoom.jpg" alt="Three bands of ornamental letters in a light frame, with a seated angel holding a book at the left and a head above the frame at the upper right.">
+  <figcaption>The Third Hour, Dublin, Trinity College Library, MS 58, fol. 183r. From Stanford Frederick Hudson Robinson, <em>Celtic Illuminative Art</em>, Dublin, 1908, plate XXVIII. Image: <a href="https://archive.org/details/gri_000033125001120712/page/n150/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The debate over origin and date, surveyed above, is unlikely to be settled by any single new discovery, because the absence of a colophon means that every proposed answer — Iona, Kells, Northumbria, Pictish Scotland — is an inference from indirect evidence: script forms, decorative parallels, the movements of relics and communities in a genuinely mobile cross-insular world. The Portmahomack hypothesis has usefully complicated a consensus that had, for a time, hardened into something closer to received wisdom than the evidence warranted, and whatever its ultimate fate in the scholarship, it has performed the valuable service of reminding readers that the Iona attribution, however probable, remains an attribution and not a fact. The honest position, restated once more, is that the book could in principle have been produced wholly or partly in more than one of these places, by a community whose personnel and materials were themselves in motion.
+### The End of Mark (fol. 187v)
 
-The codicological and material findings are, by contrast, considerably more secure, because they rest on physical examination rather than stylistic argument. The reckoning of some 185 calfskins, the identification of the pigment palette through non-invasive spectroscopy, and above all the correction of two long-repeated errors — that the blue is lapis lazuli and that the shimmering passages are gold leaf — represent the clearest gains of the last generation of scholarship. These are not minor housekeeping details: they change how the book's economics and ambition should be understood, substituting a picture of extraordinary skill exercised on regionally available materials for one of unlimited cosmopolitan expenditure, and they show how much of the traditional account of the manuscript was received rather than verified.
+The last words of Mark are written between two long beasts, which stand at the sides like columns. Their thin green forelegs cross the page and form a large X. An angel is painted at the left and a winged lion, the symbol of Mark, at the right. Westwood described the page in 1843. The work is not reproduced here; no free reproduction is available.
 
-The question of the scribes and artists remains, deliberately, unresolved in this account, because it is unresolved in the scholarship. Three hands, four hands, two collaborating craftsmen: each scheme rests on a defensible reading of letterforms and ink, and none commands the kind of consensus that would let a general account simply adopt it. What can be said is that the manuscript's script, for all its variation, maintains a consistency that has made the individual hands difficult to isolate with certainty — itself a testament to the coherence of the scriptorium's training, whatever its precise personnel turned out to be. The related question of whether scribe and artist were ever the same person is, if anything, even further from resolution, and probably will remain so absent new physical or documentary evidence.
+### The Beginning of Luke (fol. 188r)
 
-Of the decoration itself little more needs to be added beyond what the individual folios have already shown: the Chi Rho page as the single most sustained meditation on a name in the whole of medieval art; the evangelist portraits balancing hieratic stillness against the residual memory of a late antique author at work; the Virgin and Child anticipating, by any reasonable dating, every other surviving Western image of the subject; the Temptation page compressing architecture, ornament and ecclesiology into a single reliquary-shaped Temple. Across all of these the manuscript's illuminators worked a narrow, regionally sourced palette — indigo, orpiment, red lead, verdigris, purple lake — into effects of a richness that rival and arguably exceed anything achieved elsewhere in the Insular world, and did so while leaving substantial passages unfinished, a fact that is itself evidence for the disruption, whether from the Viking raids or from more mundane constraints of time and personnel, that seems to have overtaken the project before its programme was complete.
+One word fills almost the whole page: *Quoniam*, "Since" (Luke 1:1). The Q is a rectangle with half-circles on its sides and a lozenge at its centre. The other letters are small and stand at the lower right. Sullivan noted that the binder cut off part of the ornament.
 
-On function, the surviving evidence points consistently away from a working service book and toward a ceremonial altar book and relic, its lavish ornament and careless text both explicable on that reading: a book made to be displayed and venerated on the great feasts of the liturgical year was under no obligation to be accurate in every line, only to be magnificent. Its subsequent history as an object of theft, of Irish charters copied into its margins for the protective sanctity a sacred book conferred, and of controversial early modern rebindings, confirms that later custodians related to the manuscript above all as a treasure and a relic rather than as a text to be read continuously. That the same object should, from the nineteenth century onward, have been pressed into service as the emblematic artefact of a national culture, and later still as the anchor of a major tourist attraction, is a natural extension of a status the book had already held for the better part of a thousand years before modern Ireland existed to claim it.
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f188r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f188r-zoom.jpg" alt="A large letter Q in the form of a rectangle with rounded projections and a lozenge at its centre; small letters with entangled men stand at the lower right.">
+  <figcaption>Beginning of the Gospel of Luke, Dublin, Trinity College Library, MS 58, fol. 188r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate XIV. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n70/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The historiography traced here shows a field that has moved, in barely more than a century, from antiquarian description through rigorous codicology and palaeography to iconographic, liturgical and exegetical interpretation, and most recently to scientific analysis capable of overturning assumptions that earlier generations had treated as settled. Each phase has corrected as much as it has added: the count of scribes has been revised more than once, the identification of the blue pigment has been reversed, and the very question of where the book was made has been reopened by archaeological work at a site that earlier scholarship had scarcely considered. There is no reason to think this pattern of revision has ended, and a responsible account of the manuscript should expect, rather than resist, further correction as new evidence and new techniques are brought to bear.
+Several small men are entangled in the last letters. Some of them drink or are held by the jaws of beasts. Robinson thought of the "many" named in the same verse, who had tried to write the story before Luke. Meehan, cited by Pulliam, saw the damned at the Last Judgement. Pulliam saw people who receive the Eucharist unworthily, and pointed to a monk with a ladle.
 
-What endures through all of this revision is the object itself, and the plain fact that no amount of scholarly uncertainty about its origin, its makers or its precise meaning has ever diminished the force of encountering it. The Book of Kells asks to be read on two registers at once — as a monument whose grandeur is beyond serious dispute, and as a set of open historical problems that responsible study must keep visibly open rather than paper over with false certainty. Holding those two registers together, rather than collapsing one into the other, is the only honest way to write about a manuscript that has spent twelve centuries accumulating meanings its makers could not have anticipated, and that shows no sign of having finished doing so.
+### In the Days of Herod (fol. 188v)
+
+The preface of Luke ends at the top of the page. The story then begins at Luke 1:5 with *Fuit in diebus Herodis*, "There was in the days of Herod". The F is a long beast. The work is not reproduced here; no free reproduction is available.
+
+### The Genealogy of Christ in Luke (fols. 200r–202r)
+
+Luke 3:23–38 names the ancestors of Christ back to Adam and to God. In this book the list fills five pages. Each line begins with *Qui fuit*, "who was", and the repeated Q forms a decorated column at the left.
+
+At the lower right of fol. 200r a man with a spear and a round shield sits or kneels beside the text. Westwood saw an Irish warrior in him.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f200r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f200r-zoom.jpg" alt="A list of names with a column of coloured initials at the left; at the lower right sits a man with a round shield and a spear.">
+  <figcaption>Genealogy of Christ in Luke, Dublin, Trinity College Library, MS 58, fol. 200r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate XV. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n72/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+On fol. 200v the column of initials continues, made of twisted beasts and ribbons. No separate figure stands among the names.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f200v.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f200v-zoom.jpg" alt="A list of names in three columns, with a tall band of linked and coloured initials at the left.">
+  <figcaption>Genealogy of Christ in Luke, Dublin, Trinity College Library, MS 58, fol. 200v. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate XVI. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n74/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+On fol. 201r a man whose body ends in a fish's tail is placed beside the names Juda, Joseph and *Iona*, the Latin form of Jonah. Three birds stand below him. With one hand he grasps the last letter of the word *fuit* before the name *Iona*. Two readings connect him with the origin of the book. Both remain hypotheses.
+
+Meyvaert, cited by Pulliam, saw an allusion to Columba. *Columba* is Latin for "dove", and *Iona* means the same in Hebrew. Adomnán, abbot of Iona, made this very comparison in the preface to his Life of Columba. Walther and Wolf suggested that the word might point to the island where the book was made. There is a difficulty: according to William Reeves, who edited Adomnán, the oldest manuscript of the Life always calls the island *Ioua*, with a *u*, and *Iona* is a later form.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f201r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f201r-zoom.jpg" alt="A list of names with a column of coloured initials; in the middle a man whose body ends in a fish tail, and three birds below him.">
+  <figcaption>Genealogy of Christ in Luke, Dublin, Trinity College Library, MS 58, fol. 201r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate XVII. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n76/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+On fol. 201v a seated man holds a cup beside the names of Jacob, Isaac and Abraham. A winged creature is further down. Pulliam connects the cup with the Eucharist, and follows O'Reilly's reading of the genealogy as a text on the priesthood of Christ. The work is not reproduced here; no free reproduction is available.
+
+The list ends on fol. 202r. Below the last names is a bust above a strip of two ornamental panels. Westwood copied the bust in 1868.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f202r-d01.jpg" alt="A drawn detail in colour: the head and shoulders of a man above a long strip with two panels of interlaced animals.">
+  <figcaption>Bust at the End of the Genealogy of Christ, drawn detail, Dublin, Trinity College Library, MS 58, fol. 202r. From John Obadiah Westwood, <em>Fac-similes of the Miniatures and Ornaments of Anglo-Saxon and Irish Manuscripts</em>, London, 1868, plate VIII. Image: <a href="https://archive.org/details/facsimilesofmini00west/page/n218/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+### The Temptation of Christ (fol. 202v)
+
+Christ appears from the waist up above the roof of a building, the Temple of Jerusalem. It looks like a wooden church or a house-shaped shrine. A thin black devil with wings stands at the right. For Luke this is the third temptation (4:9–12): the devil asks Christ to throw himself down from the Temple.
+
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f202v-alt.jpg" alt="Christ in half-figure above the gable of a temple shaped like a shrine, with a black winged devil on the right, crowds of heads on the left and at the bottom, and a small figure in a doorway at the centre.">
+  <figcaption>The Temptation of Christ, Dublin, Trinity College Library, MS 58, fol. 202v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 202v, reproduced with permission.</figcaption>
+</figure>
+
+Two angels hover above the head of Christ. Two more, with books, fill the upper corners of the frame. The purple halo has three small crosses. At the left is a group of nine people. One round object among them looks like a shield. A person with two crossed staffs stands in the door of the Temple, and rows of heads fill the space below.
+
+Christ holds a narrow purple object. Nordenfalk described a scroll, as Westwood had done. Pulliam saw a slender glass chalice.
+
+According to Pulliam, [Carol Farr](/scholars.html#farr-carol) explained the picture as the temptation of the Church, with Christ as its head. She connected it with Psalm 90, which the devil quotes in the story and which speaks of the shield of truth. Nordenfalk thought that the figure in the door was Christ again, after his victory over the devil, and that the rows of heads might be the monks of the house. He knew the half-length Christ on the roof only from two Gospel books of Otto III, made at Reichenau and now in Aachen and Munich. He also recalled a poem by Prudentius on Christ as the cornerstone of the Temple.
+
+Henry connected the black devil with the art of the Eastern Church (cited by Dodwell). Cormac Bourke, cited by Whitworth, compared it with a figure on a carved stone at Saint Vigeans, in eastern Scotland.
+
+### Full of the Holy Spirit (fol. 203r)
+
+The page opposite the Temptation begins the story at Luke 4:1: *Iesus autem plenus Spiritu Sancto*, "And Jesus, full of the Holy Spirit". The large letters give only the first three words, inside a frame. Sullivan considered it inferior to the other large pages. The work is not reproduced here; no free reproduction is available.
+
+### The Morning of the Resurrection (fol. 285r)
+
+The text is Luke 24:1, which begins *Una autem sabbati*, "And on the first day of the week". Four winged angels sit or stand around the large letters. The women who come to the tomb are not shown, and neither is Christ. Werner, cited by Pulliam, linked the angels with a ceremony of Holy Week and Easter. Pulliam was not convinced. The work is not reproduced here; no free reproduction is available.
+
+### The Four Symbols before John (fol. 290v)
+
+The third page of symbols is built on a large X with a lozenge at its centre. The man is at the top, the lion at the left, the eagle at the right and the calf at the bottom. The figure shown here does not come from a photograph. It is a drawn copy, printed in colour in 1868.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f290v.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f290v-zoom.jpg" alt="A drawn copy in colour: a large X with a lozenge at its centre, a winged man at the top, a lion at the left, an eagle at the right and a calf at the bottom.">
+  <figcaption>The Four Symbols of the Evangelists, drawn copy, Dublin, Trinity College Library, MS 58, fol. 290v. From John Obadiah Westwood, <em>Fac-similes of the Miniatures and Ornaments of Anglo-Saxon and Irish Manuscripts</em>, London, 1868, plate IX. Image: <a href="https://archive.org/details/facsimilesofmini00west/page/n222/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+### Saint John (fol. 291v)
+
+John sits on a cushioned throne and faces the viewer. He holds a long pen in his right hand and lifts a closed book in his left. A small inkwell stands near his foot. His halo is a large wheel with three discs.
+
+<figure data-no-download>
+  <img src="/Images/Book-of-Kells/book-of-kells-f291v-alt.jpg" alt="Saint John seated frontally on a cushioned throne, holding a red book in his raised left hand and a quill in his right, with a large round halo; the figure sits in a stepped frame with four cross-shaped panels of interlace, and small beasts at the outer corners.">
+  <figcaption>Portrait of Saint John, Dublin, Trinity College Library, MS 58, fol. 291v. Image: <a href="https://digitalcollections.tcd.ie/">The Board of Trinity College Dublin</a>, TCD MS 58, fol. 291v, reproduced with permission.</figcaption>
+</figure>
+
+Another figure is hidden behind the frame. Its hands come out at the two sides and its feet at the bottom. At the top only the neck and part of a beard remain, because a binder cut the head away.
+
+This figure has no agreed meaning. Robinson saw Christ with a nail in each hand. Sullivan took the object in the hand for a later addition, perhaps a taper. Pulliam also saw nails, and understood the figure as Christ, the Word of God, who stands behind John and his book. For Nordenfalk the head, hands and feet are a way of giving life to the frame, as when a border ends in the head and legs of an animal. He did not think it necessary to see Christ embracing the universe.
+
+Nordenfalk derived the white cloth on the throne and the gesture with the pen from the court school of Charlemagne. Pulliam also reports a debate on the eyes of John. For [Otto Karl Werckmeister](/scholars.html#werckmeister-otto-karl) he looks up in contemplation, and [André Grabar](/scholars.html#grabar-andre) disagreed.
+
+### The Beginning of John (fol. 292r)
+
+The words are *In principio erat Verbum et Verbum*, "In the beginning was the Word, and the Word". The letters I, N and P are joined in one large form. A seated figure with a book is at the top. At the upper right a smaller man drinks from a cup in front of a beast.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f292r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f292r-zoom.jpg" alt="Tall ornamental letters joined together, with a seated man holding a book at the top centre and a smaller man facing a beast at the upper right.">
+  <figcaption>Beginning of the Gospel of John, Dublin, Trinity College Library, MS 58, fol. 292r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate XIX. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n80/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+Sullivan took the figure with the book for John. Henry and George Henderson, cited by Pulliam, saw the Word itself, that is, Christ. For Henry and Pulliam the smaller man with the cup is John. For Henderson he is Christ in his Passion. Another part of the ornament has been read as a man playing a harp, an idea that Robinson and Sullivan both report.
+
+## Initials and Small Figures
+
+Almost every page of text has painted initials. Pulliam counts more than two thousand. Many join two letters into one sign. Nordenfalk counted more than four hundred forms of *Et*, "and", and found no two exactly alike. He thought that the scribe himself made the initials, often before he wrote the words that follow.
+
+Animals and small figures fill the ends of lines and the spaces between them. Some mark words that belong to another line. Irish scribes had names for such signs, among them "head under the wing" and "turn in the path".
+
+On fol. 19v the first lines end the preface to John. Below, a large Z opens a summary of Luke, with the angel who appears to Zacharias. The last part of the word *pastoribus*, "to the shepherds", stands on the line above the rest, with a small animal beside it. Sullivan points out these habits as common in early Irish manuscripts.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f019v.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f019v-zoom.jpg" alt="A page of rounded script with a large ornamental letter Z in the middle, coloured initials and a small animal between the words.">
+  <figcaption>Text Page with the End of the Preface to John, Dublin, Trinity College Library, MS 58, fol. 19v. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate III. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n48/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+On fol. 48r, beside Matthew 7:7–11, are a cat, a hound, a hare and a large mouse or rat with something to eat. Westwood called it cheese, and Pulliam a cheese or a cake. On fol. 58v, at Matthew 10:33, an initial ends in a human head, which Pulliam takes as probably that of Christ.
+
+On fol. 89r a rider crosses the page at Matthew 20:20. The legs of the horse disappear behind the words. Westwood noted his green cloak. Whitworth compared him with the riders on Pictish stones.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f089r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f089r-zoom.jpg" alt="Lines of rounded script with a man on horseback at the right, the legs of the horse cut off by the line of writing below.">
+  <figcaption>Rider between the Lines of the Text, detail, Dublin, Trinity College Library, MS 58, fol. 89r. From Stanford Frederick Hudson Robinson, <em>Celtic Illuminative Art</em>, Dublin, 1908, plate XX. Image: <a href="https://archive.org/details/gri_000033125001120712/page/n118/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+On fol. 104r the text is Matthew 24:19–24, on the last days. Sullivan's caption gives it wrongly as Mark 13:17–22.
+
+<figure>
+  <img src="/Images/Book-of-Kells/book-of-kells-f104r.jpg" data-zoom-src="/Images/Book-of-Kells/book-of-kells-f104r-zoom.jpg" alt="A page of rounded script with large coloured initials at the left and a blue bird at the end of a line.">
+  <figcaption>Text Page of Matthew, Dublin, Trinity College Library, MS 58, fol. 104r. From Edward Sullivan, <em>The Book of Kells</em>, London, 1914, plate X. Image: <a href="https://archive.org/details/bookofkells0000unse_m2w7/page/n62/mode/1up">Internet Archive</a>, public domain.</figcaption>
+</figure>
+
+A second rider is on fol. 255v, beside Luke 17:3, "Take heed to yourselves". He has the tonsure of a monk. Pulliam connects him with the word "brother" in the same verse. Whitworth noticed that the legs of his horse are crossed and that it seems to sink onto the word for "sin". Meehan, cited by Pulliam, thought that the riders had no special purpose.
+
+## The Use of the Book
+
+Trinity College concludes from the rich decoration and the careless text that the book was made for solemn occasions such as Easter, and not for daily services. Pulliam goes further, and believes that it could not have been used for study or for reading aloud at Mass.
+
+Farr, in a book of 1997, studied the places where the full-page pictures stand. She linked them with the passages read on certain days of the Church year (cited by Pulliam). O'Reilly explained several pages through the biblical commentaries known to the monks. Pulliam warned that such texts can support almost any reading, and asked that the images themselves be studied first.
+
+## Kells, Dublin and Trinity College
+
+### The theft of 1007
+
+The Annals of Ulster record, under the year 1007, that the great Gospel of Colum Cille was stolen at night from the western sacristy of the stone church of Kells. The entry calls it "the chief relic of the western world", on account of its ornament made by human hands. It was found after two months and twenty nights, without its gold and covered by a sod. Many authors give the date as 1006.
+
+Scholars differ on what this proves. For Sullivan and Trinity College the stolen book was the Book of Kells. Dodwell is more careful. It *may* have been this book, because leaves are missing at its beginning and end. For him the first certain link with Kells is the group of charters copied into it in the twelfth century. Whitworth also treats the charters as the earliest direct evidence, and the annals as indirect.
+
+### The Irish charters
+
+Property deeds of the monastery were copied in Irish on empty pages and spaces. They fill the free space on fols. 5v–7r and 27r. Trinity College dates the copies to the late eleventh and the twelfth century. O'Donovan published them in 1846. He dated the deeds from the eleventh to the twelfth century, and thought that the copies were made together in the later twelfth. For him they showed that the Irish wrote legal deeds in their own language before the Anglo-Norman invasion.
+
+A poem in honour of the book as a relic of Colum Cille was added on fol. 289v in the fifteenth century.
+
+### Gerald of Wales
+
+In the twelfth century Gerald of Wales saw a Gospel book at Kildare so fine that it seemed "the work of an angel, not of a man". Nordenfalk thought that it was possibly the Book of Kells. Sullivan and Dodwell disagreed. Dodwell gives two reasons. Gerald saw the book at Kildare and linked it with Saint Brigid. He also said that it had almost as many pictures as pages, which is not true of the Book of Kells.
+
+### From Kells to Dublin
+
+After the monastery was dissolved, the book was in the hands of Gerald Plunket of Dublin. He wrote several notes in it. One is dated 1568. On 24 August 1621 [James Ussher](/scholars.html#ussher-james), then bishop-elect of Meath, counted the leaves and wrote down the number 344.
+
+The sources disagree on how the book came to Trinity College:
+
+- **Trinity College** relates that the church of Kells lay in ruins after the rising of 1641. Around 1653 Charles Lambert, Earl of Cavan and governor of Kells, sent the book to Dublin for safety. It came to the College through Henry Jones, who became Bishop of Meath in 1661.
+- **Sullivan** relates that Ussher acquired the book from Plunket, and that it came to the College in 1661 with part of Ussher's library, five years after his death.
+
+The book has been shown in the Old Library since the middle of the nineteenth century.
+
+### Bindings
+
+Sullivan blamed "an ignorant and mischievous bookbinder", about a hundred years before his own time, for cutting the margins and part of the paintings. Dodwell and Trinity College also place this damage in the nineteenth century. Powell found traces of several bindings, among them one of about 1830 and one of 1895, the last before his own.
+
+## Copies and Studies
+
+Westwood described the book leaf by leaf in *Palaeographia sacra pictoria*, first issued in 1843, with two coloured plates. In 1868 he published larger copies in *Fac-similes of the Miniatures and Ornaments of Anglo-Saxon and Irish Manuscripts*. Abbott printed the variants of the text in 1884. Robinson published a series of photographs in 1908, together with pages from the Books of Durrow and Lindisfarne. Sullivan's book of 1914, reprinted in 1920, made the main pages known in colour. Its last plates reproduce initials copied by Helen Campbell D'Olier.
+
+A facsimile in three volumes, by Alton and Meyer, appeared at Bern in 1951. In his catalogue of Insular manuscripts [Jonathan James Graham Alexander](/scholars.html#alexander-jonathan-james-graham) described the manuscript as no. 52. Dodwell names these two works, and Henry's book of 1974, as the basis for any study.
+
+## Sources
+
+**The manuscript**
+
+Trinity College Dublin, The Library, "The Book of Kells". Online: [Trinity College Dublin](https://www.tcd.ie/library/research-collections/book-of-kells.php).
+
+Abbott, Thomas Kingsmill, *Catalogue of the Manuscripts in the Library of Trinity College, Dublin*, Dublin, 1900, no. 58. Online: [Internet Archive](https://archive.org/details/catalogueofmanus00trinuoft).
+
+*The Annals of Ulster*, years 806–878 and 1007. Online: [CELT, University College Cork](https://celt.ucc.ie/published/T100001A.html).
+
+**Early literature**
+
+Westwood, John Obadiah, *Palaeographia sacra pictoria*, London, 1843. Online: [Internet Archive](https://archive.org/details/palaeographiasac00west_0).
+
+O'Donovan, John, "The Irish Charters in the Book of Kells", in *The Miscellany of the Irish Archæological Society*, vol. 1, Dublin, 1846, pp. 127–158. Online: [Internet Archive](https://archive.org/details/b28754281).
+
+Westwood, John Obadiah, *Fac-similes of the Miniatures and Ornaments of Anglo-Saxon and Irish Manuscripts*, London, 1868. Online: [Internet Archive](https://archive.org/details/facsimilesofmini00west).
+
+Abbott, Thomas Kingsmill, *Evangeliorum versio antehieronymiana*, vol. 1, Dublin, 1884. Online: [Internet Archive](https://archive.org/details/evangeliorumvers01abbo).
+
+Robinson, Stanford Frederick Hudson, *Celtic Illuminative Art in the Gospel Books of Durrow, Lindisfarne, and Kells*, Dublin, 1908. Online: [Internet Archive](https://archive.org/details/gri_000033125001120712).
+
+Sullivan, Edward, *The Book of Kells*, London, 1914. Online: [Internet Archive](https://archive.org/details/bookofkells0000unse_m2w7). Second edition, London, 1920. Online: [Internet Archive](https://archive.org/details/TheBookOfKells).
+
+Adomnán, *Life of Saint Columba, Founder of Hy*, edited by William Reeves, Edinburgh, 1874. Online: [Internet Archive](https://archive.org/details/lifeofsaintcolum00adamuoft).
+
+**Modern studies**
+
+Powell, Roger, "The Book of Kells, the Book of Durrow. Comments on the Vellum, the Make-up and Other Aspects", *Scriptorium* 10, 1956, pp. 3–21. Online: [Persée](https://www.persee.fr/doc/scrip_0036-9772_1956_num_10_1_2647).
+
+Nordenfalk, Carl, *Celtic and Anglo-Saxon Painting: Book Illumination in the British Isles 600–800*, New York, 1977, introduction and plates 39–47.
+
+Dodwell, Charles Reginald, *The Pictorial Arts of the West 800–1200*, New Haven and London, 1993, chapter 5.
+
+Stalley, Roger, "Kells", in *Enciclopedia dell'arte medievale*, Rome. Online: [Treccani](https://www.treccani.it/enciclopedia/kells_(Enciclopedia-dell'-Arte-Medievale)/).
+
+Pulliam, Heather, *Opening the Senses: The Gospel Book as an Instrument of Salvation as Articulated by the Minor Decoration and Full-Page Illustrations of the Book of Kells*, thesis, University of St Andrews, 1998. Online: [St Andrews Research Repository](https://research-repository.st-andrews.ac.uk/handle/10023/15322).
+
+Bioletti, Susan; Leahy, Rory; Fields, John; Meehan, Bernard; Blau, Werner, "The Examination of the Book of Kells Using Micro-Raman Spectroscopy", *Journal of Raman Spectroscopy* 40, 2009, pp. 1043–1049. Abstract. Online: [DOI](https://doi.org/10.1002/jrs.2231).
+
+Mac Lean, Douglas, "Coptic vs. Hellenizing-Roman: the Kells Virgin and Child", lecture, text dated 2001. Typescript.
+
+Maldonado, Adrián; Campbell, Ewan; Clancy, Thomas Owen; Forsyth, Katherine, "Iona in the Viking Age: Laying a 'Zombie Narrative' to Rest", *Current Archaeology* 381. Online: [The Past](https://the-past.com/feature/iona-in-the-viking-age-laying-a-zombie-narrative-to-rest/).
+
+Walther, Ingo; Wolf, Norbert, *Codices illustres: The World's Most Famous Illuminated Manuscripts, 400 to 1600*, Cologne, 2001 and later editions, pp. 80–85.
+
+Whitworth, Victoria Thompson, "The Book of Kells and Eastern Pictland, Revisited", University of Glasgow, 2025, pp. 161–180. Online: [DOI](https://doi.org/10.36399/tbj0tt06).
+
+**Cited through other authors**
+
+Alton and Meyer, *Evangeliorum quattuor codex Cenannensis*, 3 vols, Bern, 1951; Alexander, *Insular Manuscripts*, no. 52; Burkitt, "Kells, Durrow and Lindisfarne", *Antiquity* 9, 1935; Friend, "The Canon Tables of the Book of Kells", 1939, pp. 611–641; Kitzinger, "The Coffin-Reliquary", in *The Relics of Saint Cuthbert*, Oxford, 1956, pp. 202–307; Henry, *Irish Art during the Viking Invasions*, London, 1967, and *The Book of Kells*, London, 1974; Meyvaert, "The Book of Kells and Iona", *The Art Bulletin* 71, 1989, pp. 6–19. Cited by Dodwell.
+
+Brown, "Northumbria and the Book of Kells", *Anglo-Saxon England* 1, 1972, pp. 219–246. Cited by Dodwell and Whitworth.
+
+MacGabhann, *The Making of the Book of Kells: Two Masters and Two Campaigns*, thesis, University of London, 2016, and *The Book of Kells: A Masterwork Revealed*, Leiden, 2022; Isabel Henderson, study of Pictish art and the Book of Kells, 1982. Cited by Whitworth.
+
+Mussetter, "An Animal Miniature on the Monogram Page of the Book of Kells", *Mediaevalia* 3, 1977; Lewis, "Sacred Calligraphy: The Chi Rho Page in the Book of Kells", *Traditio* 36, 1980, pp. 139–159; O'Reilly, "The Book of Kells, Folio 114r: A Mystery Revealed yet Concealed", in *The Age of Migrating Ideas*, and "Exegesis and the Book of Kells: The Lucan Genealogy"; Werner, "Crucifixi, Sepulti, Suscitati: Remarks on the Decoration of the Book of Kells"; Farr, *The Book of Kells: Its Function and Audience*, London, 1997; studies by Meehan, George Henderson, Werckmeister, Grabar and Ó Carragáin. Cited by Pulliam.
+
+Kitzinger on the coffin of Saint Cuthbert, 1956; Nordhagen, Jarrow Lecture, 1977; Wright, review of Kitzinger; Werner on the Virgin and Child of fol. 7v, 1972; Henry and George Henderson on the same page; Hawkes on the Virgin and Child in Insular sculpture; Netzer on the canon tables. Cited by Mac Lean.

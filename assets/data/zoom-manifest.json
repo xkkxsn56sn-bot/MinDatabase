@@ -4329,6 +4329,41 @@
       "sha256": "5a269f34d446a25d6f3d454cfdf6ffb3c3233e7a88bef5dd1bf0f611437fb43a"
     },
     {
+      "path": "Images/Book-of-Kells/book-of-kells-f005r-zoom.jpg",
+      "width": 1889,
+      "height": 2580,
+      "bytes": 949092,
+      "sha256": "e248edbf728a0d6c898104afdc9e8d29462a77e238bb093c82805d7d74b6849d"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f008r-zoom.jpg",
+      "width": 2105,
+      "height": 3000,
+      "bytes": 1729555,
+      "sha256": "bef500c201a9fe3876e7f287ec430a3bec685d39e65bc7a6e93a0bda4e76d1e5"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f019v-zoom.jpg",
+      "width": 1857,
+      "height": 2719,
+      "bytes": 740707,
+      "sha256": "f010d178102be64149240347be1f57f321271d67356aea512e9b064ba1b407b8"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f027v-zoom.jpg",
+      "width": 1853,
+      "height": 2463,
+      "bytes": 982259,
+      "sha256": "4a30e9ca1717e878932e2bee10ce413c8b4073ca203f127d4a44abb518169c3b"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f029r-zoom.jpg",
+      "width": 1887,
+      "height": 2716,
+      "bytes": 1051736,
+      "sha256": "8e8ac23dbf8e4ce7dbae9d4f29c1b829a089672636b4e30b6e54e046d9250c0d"
+    },
+    {
       "path": "Images/Book-of-Kells/book-of-kells-f033r-zoom.jpg",
       "width": 1338,
       "height": 1778,
@@ -4336,11 +4371,109 @@
       "sha256": "9aec686a38e151d7b29c2078fa6bbc8bd9380ebe9c5c99d815c9e69d3617ef50"
     },
     {
+      "path": "Images/Book-of-Kells/book-of-kells-f034r-d01-zoom.jpg",
+      "width": 2279,
+      "height": 3000,
+      "bytes": 2165954,
+      "sha256": "83a43cec9f9506cf594b735e65d33bbe4bf2db208d0b9451644c8d5315214b2a"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f089r-zoom.jpg",
+      "width": 3000,
+      "height": 2284,
+      "bytes": 1686437,
+      "sha256": "d01d5078fd4cf2fde5f7b5cb0e3f55b01f74e0fa7ebcf911ecbe1aa41344446f"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f104r-zoom.jpg",
+      "width": 1868,
+      "height": 2723,
+      "bytes": 781662,
+      "sha256": "1bccbe5c17973bf5547bdfe567b049c10bcc84c0fac5e6fdf02bda3a5f7ed948"
+    },
+    {
       "path": "Images/Book-of-Kells/book-of-kells-f114r-zoom.jpg",
       "width": 1500,
       "height": 1952,
       "bytes": 991790,
       "sha256": "d46885350a9008520bcf3902e8e40030464d73bc46bb724c78796b02759d935d"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f114v-d01-zoom.jpg",
+      "width": 1918,
+      "height": 2895,
+      "bytes": 1285145,
+      "sha256": "30eb1d1e4fcde0cd9b632d4c6e769b6c8002e2d9fd680371f69f17df730805aa"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f124r-zoom.jpg",
+      "width": 1898,
+      "height": 2763,
+      "bytes": 1064023,
+      "sha256": "24a0a124fd717a6b913f51fb367683c3498e210ba5143fba856e8a7af0e179c4"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f129v-zoom.jpg",
+      "width": 1898,
+      "height": 2565,
+      "bytes": 1006261,
+      "sha256": "85304e39d9f0744d325310240879069b13901d22dfca6f1215a65892f7414931"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f130r-zoom.jpg",
+      "width": 1905,
+      "height": 2664,
+      "bytes": 1222312,
+      "sha256": "1206613a446b73b85da75531a8a7da0a727e4b45e24a8903c881e9887d8c0a65"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f183r-zoom.jpg",
+      "width": 2011,
+      "height": 3000,
+      "bytes": 1403670,
+      "sha256": "88d401f88d5f5e631031888782251d7d6a6b0e03122b902df154d1bf9bafa729"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f188r-zoom.jpg",
+      "width": 1893,
+      "height": 2715,
+      "bytes": 1112008,
+      "sha256": "e122882581148a20b1eeca3b88554b4a097ce9cce58cd83b17c93ccc08ad246c"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f200r-zoom.jpg",
+      "width": 1857,
+      "height": 2729,
+      "bytes": 780741,
+      "sha256": "20eaa1f706670e946f30c03b7f68f3813f65b704a56ba0163463585bd2523ff7"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f200v-zoom.jpg",
+      "width": 1893,
+      "height": 2713,
+      "bytes": 766112,
+      "sha256": "1da86684653a5cd1612d9de1fc090cf0d45a9db69bb1f4d74ee55888f30f98b9"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f201r-zoom.jpg",
+      "width": 1835,
+      "height": 2691,
+      "bytes": 731377,
+      "sha256": "aa0631a4b39de06218a4b201bf1b32f73287a72bc7e9664863342d4f4aab9f8a"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f290v-zoom.jpg",
+      "width": 1340,
+      "height": 1734,
+      "bytes": 438032,
+      "sha256": "c80097bbafe5e2c3d75c755b11ff8cba06a3eecadaee168533cbb45624859c52"
+    },
+    {
+      "path": "Images/Book-of-Kells/book-of-kells-f292r-zoom.jpg",
+      "width": 1863,
+      "height": 2672,
+      "bytes": 1134028,
+      "sha256": "5ace8c1b4739d57e412010bef638aca8a9837cb32eb6f32aadebc2028a41955d"
     },
     {
       "path": "Images/Book-of-Mulling/book-of-mulling-context-charter-horn-zoom.jpg",
