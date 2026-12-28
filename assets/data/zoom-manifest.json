@@ -3321,6 +3321,62 @@
       "sha256": "b67f2df1a70a2cf6fcfe05532fd2b2f1e934261c14d4e7c1898ebdc0b8ff49b4"
     },
     {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-101-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 853224,
+      "sha256": "056e593e17f1754549d857cf639a008b3858b6e1c922c5fb065d5b08f539d35c"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-102-zoom.jpg",
+      "width": 1944,
+      "height": 2472,
+      "bytes": 834590,
+      "sha256": "c9aa61e450e548d9e577d3b5749fc7e943ae4d31c21c660d55ce0e7d5d058d0a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-103-zoom.jpg",
+      "width": 1680,
+      "height": 3000,
+      "bytes": 604548,
+      "sha256": "a480b6966a719a58dc7b7f7234fcbcd7feff8865e9a05fdfe7b9eb6a335c2585"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-104-zoom.jpg",
+      "width": 1680,
+      "height": 3000,
+      "bytes": 711966,
+      "sha256": "e9ecc13d17a539dbdfca0a54d53ef9f5d5f32b2e69babfd5b1a19cee4a037e11"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-105-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 890769,
+      "sha256": "ba041905cec0c1cc94924062a92768fae71766cd8b358a57ca47d36c10fc4a4a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-106-zoom.jpg",
+      "width": 1823,
+      "height": 3000,
+      "bytes": 1080358,
+      "sha256": "08ee7b2559dbcef42b7519be8aa569d9b96eef54b6f2bb1889837d9eb150295e"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-108-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 941002,
+      "sha256": "5b5bb540fc7307a662836c5ed73a7100c3e7ed5f348c9b65a0cd97a737746226"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-109-zoom.jpg",
+      "width": 1944,
+      "height": 2592,
+      "bytes": 799085,
+      "sha256": "f8e08599f4ae559d008e758d179578fd383bfcd457a39bd5c9d2251745597f4b"
+    },
+    {
       "path": "Images/Benedetto-Antelami/benedetto-antelami-11-zoom.jpg",
       "width": 2000,
       "height": 3000,
@@ -3328,11 +3384,81 @@
       "sha256": "58e7865a944cd740bfdbb2154d4d3fb88b3ba7b11ad5cff5a481bd5dacd063aa"
     },
     {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-110-zoom.jpg",
+      "width": 3000,
+      "height": 1680,
+      "bytes": 1161515,
+      "sha256": "456d33925f746fed3329a4f003d4dc18e3564f736b0537835f27b1cdd12645f1"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-111-zoom.jpg",
+      "width": 2181,
+      "height": 3000,
+      "bytes": 1822253,
+      "sha256": "7884750cf84755f1a6b55dec426049d4ffc95e463bb00863671daa08a1734b6a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-112-zoom.jpg",
+      "width": 2121,
+      "height": 3000,
+      "bytes": 1457262,
+      "sha256": "3c3d87d24413b9be3570170918427c9859e89e5cda191470639888475fba9647"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-113-zoom.jpg",
+      "width": 2050,
+      "height": 3000,
+      "bytes": 1479276,
+      "sha256": "da79624d7040878e30bb75913312b8fa60560088e8e728c833bbd8271c5a08b3"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-114-zoom.jpg",
+      "width": 3000,
+      "height": 2395,
+      "bytes": 1823869,
+      "sha256": "2b21f357a2ef8c948d8e30775d45f132a256fd840843edf172b802231f30bbc2"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-117-zoom.jpg",
+      "width": 1862,
+      "height": 2053,
+      "bytes": 1001540,
+      "sha256": "17b125873a5d8d9d75874669dd888fd4a7ddf684215bba8ea1eb4dc1577e1513"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-118-zoom.jpg",
+      "width": 1751,
+      "height": 1764,
+      "bytes": 766160,
+      "sha256": "108d4bd05a356552f1d349039ca5561f276f1fc827bc6ea3d5cfef80a8800c5f"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-119-zoom.jpg",
+      "width": 3000,
+      "height": 2573,
+      "bytes": 1268013,
+      "sha256": "35e7ec11f6c77ca4f6657b3682371a59df6ea10e3b69578494c2939a2f3496de"
+    },
+    {
       "path": "Images/Benedetto-Antelami/benedetto-antelami-12-zoom.jpg",
       "width": 2000,
       "height": 3000,
       "bytes": 1113095,
       "sha256": "e14ca3843bf7ba78c3b1cf054c7db99926df1c40251277e3fe419955e6c58788"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-120-zoom.jpg",
+      "width": 1680,
+      "height": 3000,
+      "bytes": 791271,
+      "sha256": "e3e6ef3271f6f73b5daf56deec757f4ff958dc88a8419d606385b774790dcbe0"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-121-zoom.jpg",
+      "width": 2891,
+      "height": 2226,
+      "bytes": 1653535,
+      "sha256": "24d27b1501524c8c3c7c7f617c4c34e834a2c4eaff39ed1baa7939e26022d93c"
     },
     {
       "path": "Images/Benedetto-Antelami/benedetto-antelami-13-zoom.jpg",
@@ -3431,6 +3557,419 @@
       "height": 3000,
       "bytes": 751611,
       "sha256": "9d117c727ce95a68e1217e204df18aaa828eafc2b386065ae1bffa2cd7b178b8"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-27-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 924087,
+      "sha256": "08866cb8ebc2cc3f0645800ab77e146bdd2160f250eceb991f29feaefc33f790"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-28-zoom.jpg",
+      "width": 1652,
+      "height": 1928,
+      "bytes": 627596,
+      "sha256": "0c939ca3a18c2a2d19c370b215bc96441267a372e682ee7bde080b532f94fc90"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-29-zoom.jpg",
+      "width": 1748,
+      "height": 2132,
+      "bytes": 703021,
+      "sha256": "9ae83f1a34914d6c105ef903797a6b4aea6271a3843ecf2611d2ba8b24b3165e"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-30-zoom.jpg",
+      "width": 1748,
+      "height": 2188,
+      "bytes": 704935,
+      "sha256": "4f0f46c4ddaea41dc5290317dd66df2bc71e840ba3bb8e9e5f9c46a01d98b714"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-31-zoom.jpg",
+      "width": 1720,
+      "height": 2080,
+      "bytes": 629210,
+      "sha256": "18c6fe6222ae7acb323c485a58b588c378f80c7efb3181c23eeb7b3d40fccdd0"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-32-zoom.jpg",
+      "width": 1692,
+      "height": 1896,
+      "bytes": 645306,
+      "sha256": "2c098416d7797c794ef12f5b9b39cb4b2ee6b91a238a5fdee5e2bbbb47354885"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-33-zoom.jpg",
+      "width": 1920,
+      "height": 2276,
+      "bytes": 799672,
+      "sha256": "2b7454b036534bd058f4b2661764914419179f68947bd7d9861a7097a17b9f0c"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-34-zoom.jpg",
+      "width": 1728,
+      "height": 2076,
+      "bytes": 628520,
+      "sha256": "4db29c724cecd100b8d4fa925d46dd62f161e81f6776146512f419fe53f3b3f8"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-35-zoom.jpg",
+      "width": 1904,
+      "height": 2228,
+      "bytes": 641701,
+      "sha256": "a0e91d0bd8a316a66cec40398a909f337f7a98406d9d4147794a97fab542ec5f"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-36-zoom.jpg",
+      "width": 1820,
+      "height": 2116,
+      "bytes": 752014,
+      "sha256": "82297547897b477ba8ffb0930bdd6d58e1ab47cb4ef189054c546613437b1c8a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-37-zoom.jpg",
+      "width": 1700,
+      "height": 2152,
+      "bytes": 546941,
+      "sha256": "e435b8ca158e14444d69bb984852682d9bdb8bdf80ef3ddc4622f9fe93538c79"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-38-zoom.jpg",
+      "width": 1656,
+      "height": 1976,
+      "bytes": 508596,
+      "sha256": "6d038781ece7e0db7e189004570443fa01338c7cc6e04ce5003e421627950623"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-39-zoom.jpg",
+      "width": 1816,
+      "height": 2124,
+      "bytes": 712893,
+      "sha256": "11204993a871183edbd85b8d428e3646d56ade6e111b271a579725385ab0008f"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-40-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1244366,
+      "sha256": "e50a4935ed1a965ad6b5952a22da59255058f1f34bb0766ba18adb8f67973d30"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-41-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 905208,
+      "sha256": "5823579671e52fb2064391d1e6c9e2dc489a7efe664fbfb3b0ed0a94ac078ec8"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-42-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 867069,
+      "sha256": "bea0553636b59ecd93fa380cde0168003d372d7f82ab6c1705f6d4744240f86a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-43-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 925686,
+      "sha256": "746144b8d26da5045172e96038fb1b7b760b06650f48e3b5bfe65f8a901723e0"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-44-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 924499,
+      "sha256": "4b26363e55d270eefc49ff414e0179107ce4de2a9e63ef4ef37e1cfc27481aae"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-45-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 917448,
+      "sha256": "8494a7dcc8a006fa9fca57946742abe92a9c6bddf4c54a7a98b7011e699fa607"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-46-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 891224,
+      "sha256": "0d6c8d1bedbf13fef6f8089ecec0dee57e7a1caf83cdd2e231fbfd1a0f99b647"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-47-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 918484,
+      "sha256": "a455196d789b5e65df1cf6b3ea440eef2c199d3407da007d28f067c4f2fc596e"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-48-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 918809,
+      "sha256": "3a2ef47270ab7332ba5f6e6dbde66ecd170138d63dd8ff163f0be9cbf10eb080"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-49-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 861887,
+      "sha256": "6fe671d9a3dbe3086018b3a138a6e4e32dee0f6be1801396ff3d41536002d8ff"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-50-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 907849,
+      "sha256": "bb3123c535c20ce5c86835752b7a660b3878a4ff810b8456f6957575309b97c8"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-51-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 894673,
+      "sha256": "f9e30c279a1c4e69b2b2f49a847f56f9eca8544d98119533f2ee022c23bc1fd9"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-52-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 923221,
+      "sha256": "fa00da02d7096502dd63cd40a17954654f5065a3990757be9d30d633769d3077"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-53-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 912199,
+      "sha256": "6c57db14c63824f09e5021beb3a6e0e34d205066025c3d18d309d66403324f9d"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-54-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 922632,
+      "sha256": "439315a3dadcee8ff06a7b0c10eb6b756592d9c655f522cdcb4395734a2497f7"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-55-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 937091,
+      "sha256": "6e389d18572ce98a444952569439f1d4a811c4ca49ce2f0e2994aa8d5ba49591"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-56-zoom.jpg",
+      "width": 3000,
+      "height": 1997,
+      "bytes": 1655436,
+      "sha256": "5462dbafdd211cf166b805a692e28489b1dab51258b594de3654826108a2993e"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-70-zoom.jpg",
+      "width": 1956,
+      "height": 1818,
+      "bytes": 638810,
+      "sha256": "e34c386eb3a3d69abe8c3a18904ad800529c54803b25f08ae0f41bda9b7403af"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-71-zoom.jpg",
+      "width": 3000,
+      "height": 327,
+      "bytes": 312326,
+      "sha256": "f545d80c7492e1d90bba6acab2f7051749ad1ae41dad0d332e7da41e6d664416"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-72-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1451509,
+      "sha256": "017c6ef2b0f83ddcca1f0e7bdbacf2213016642788648270db191f5390b3444f"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-73-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 869823,
+      "sha256": "b21c2f535088c1b84f5a678073f105efdc1a1e298cddfa14ec4e7071b1644a00"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-74-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 888060,
+      "sha256": "0a83e6d6de9f079934cc354d2fbe1d5d70dd648fd3c5c74e03dce7c4e27a9e4d"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-75-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 772661,
+      "sha256": "1ef5e65a6d5206ee45bb6c9971684b9428b06b34c9a19a9153adb541ee18e029"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-76-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1045351,
+      "sha256": "f4e5b9fa5cce764db2a4bc91ad4e1f875d4dc05976099220d305bc816a41c060"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-77-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 915837,
+      "sha256": "d998b817ed9c7f0e2a478836cee186fa118609d1b2e9147066a26d4e6b05266a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-78-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 872341,
+      "sha256": "6b56c24db2ca0e37dfaf4617300a3f5ba07d29258c498adaf4d7eedac0249866"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-79-zoom.jpg",
+      "width": 1944,
+      "height": 2592,
+      "bytes": 736400,
+      "sha256": "ceb045262af925840df4a852a77ca5ba0f52e49c5f440d6ea63bf3092e2787b4"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-80-zoom.jpg",
+      "width": 1944,
+      "height": 2592,
+      "bytes": 863321,
+      "sha256": "8fe4dec64783353b7f30b68407bb8ea09bfa4d17fd61ccc410b77c4251913a49"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-81-zoom.jpg",
+      "width": 2464,
+      "height": 856,
+      "bytes": 424771,
+      "sha256": "cf0dd55d56bc5a12fe6983b3ada286c0af2a93b4456f3c023e2abcf93396ed43"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-82-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 885933,
+      "sha256": "e3d0c578691475cd25ad8323767b15746248f715f5a3ef8dd4b58bfde3936c23"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-83-zoom.jpg",
+      "width": 2592,
+      "height": 1356,
+      "bytes": 718020,
+      "sha256": "ac002bdacc4a589e48f7956ec016bd52b301aaf39bb465e0b7b08de5de87eb39"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-84-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 949571,
+      "sha256": "44b2dfe10bd2a054019b7df927308fcba59975cfcac9f7ba5741b873a6c51aa6"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-85-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 909862,
+      "sha256": "f4e1b6fe15c70e398f7bf96dcf9e36ade967e1d84274d8d5d317f1f9bf07624b"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-86-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 1016202,
+      "sha256": "075f7e6563009b5818f32214279ea3c95c5dea1fad04cb6d327997ecdff2a450"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-87-zoom.jpg",
+      "width": 2592,
+      "height": 1719,
+      "bytes": 967132,
+      "sha256": "5f803c938fc8fad254cc5076281461fe00e3d1cd77601d33cf32f5690c352352"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-89-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 916704,
+      "sha256": "ed9ea87c2ce83324252d80834df016ee8096616a4db86c230730aaeef3e7cf5a"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-90-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 830618,
+      "sha256": "4fc28f4528530072207e226deae8acc6c6006f50406b27ac75eac7e5b2af24b1"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-91-zoom.jpg",
+      "width": 1944,
+      "height": 2592,
+      "bytes": 849516,
+      "sha256": "980b1d11a8ea44e07d7ff64cc518ee7ce874f4ead71d35717fbde40fc06d3dfd"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-92-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 861752,
+      "sha256": "d66b16bfce7c7307a9c61d28ee8d9ea77ae123cdd0895ac69855cf0d5e4f452f"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-93-zoom.jpg",
+      "width": 1944,
+      "height": 2592,
+      "bytes": 863001,
+      "sha256": "1ca1d1e6850ef7e18ce4b95a656f0f476557822d8939f48bb270de4cc308b735"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-94-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 864176,
+      "sha256": "f08ff98ec491733b200b6bf65fda8891105830b50a547ee6cd7a5bcf40a67670"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-95-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 908020,
+      "sha256": "c614a3b214a5bb314cf38cc8d566c32d824974a4cb2763db7d8d02a00484d38d"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-96-zoom.jpg",
+      "width": 2592,
+      "height": 1044,
+      "bytes": 570098,
+      "sha256": "795e3d397a2ee38f6e31d3c2261f3842dc2f2c0762575a2b425f3e95ca02fdf9"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-97-zoom.jpg",
+      "width": 2592,
+      "height": 1044,
+      "bytes": 520462,
+      "sha256": "44c7b2a1f27f30d61dc7d340678a00f1122048c5ab881f561d35c71df0e32d11"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-98-zoom.jpg",
+      "width": 2592,
+      "height": 1026,
+      "bytes": 529439,
+      "sha256": "1e732ae2660d63bbb2f8f8f853f7a3ba602f363b5925ab65c57f94a73596a796"
+    },
+    {
+      "path": "Images/Benedetto-Antelami/benedetto-antelami-99-zoom.jpg",
+      "width": 3000,
+      "height": 1786,
+      "bytes": 1417621,
+      "sha256": "234cc0e2c5e3f7417fefc923f1a6cafb50808a8f7b2f4a01266dd92b80fc8a60"
     },
     {
       "path": "Images/Berlinghiero-di-Melanese/berlinghiero-di-melanese-01-zoom.jpg",
