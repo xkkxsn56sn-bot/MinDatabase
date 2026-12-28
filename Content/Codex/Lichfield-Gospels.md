@@ -85,7 +85,7 @@ meta:
     list:
       - "Programme of the great Insular Gospel books: evangelist portraits, symbols page, carpet page and decorated openings"
       - "Ornament close to the Lindisfarne Gospels, but looser and heavier in execution"
-      - "A palette dominated by violet and mauve, without the bright imported blues of Lindisfarne and Kells"
+      - "A palette dominated by violet and mauve, without the bright blues of Lindisfarne and Kells"
       - "Text with many Old Latin readings, closest to the Hereford Gospels"
 
   - title: "PATRONAGE AND SETTING"
@@ -214,7 +214,7 @@ The pigments have suffered badly from water, abrasion and flaking. Powell sugges
 
 The colour scheme is the most distinctive feature of the decoration. The dominant colours are a strong violet of dark reddish hue and lighter mauves; with them appear a dark blue-green, a pale blue, brown, orange and yellow. No other Insular manuscript has a closely similar palette.
 
-The Lindisfarne Gospels and the Book of Kells use more colours and brighter ones, including a strong blue that was probably imported. The colours of Lichfield could have been made from materials available in the region, from lichens and plants; the absence of a strong blue suggests that the scriptorium did not use imported pigments.
+The Lindisfarne Gospels and the Book of Kells use more colours and brighter ones, including a strong blue. In the Book of Kells this blue is indigo, which can also be made from woad, a plant of northern Europe. The colours of Lichfield could have been made from materials available in the region, from lichens and plants.
 
 Robert Stevick observed that the colours now visible were only part of a layered process, building up colour and texture in successive applications. The painters of Lichfield were skilled in the use of colour even where they had fewer materials than the scriptoria of Lindisfarne and Iona.
 

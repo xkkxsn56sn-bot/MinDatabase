@@ -406,7 +406,7 @@ Non-invasive analysis by Raman spectroscopy has identified the pigments of the b
 
 No blue, no white pigment and no gold have been found. White is the reserved vellum, and pink effects are obtained with red dots over bare vellum. The palette was confirmed by the Durham study of the earliest Northumbrian manuscripts by Andrew Beeby, Richard Gameson and colleagues (*Scriptorium* 69, 2015), which uses Durrow as a point of comparison.
 
-The contrast with the Book of Kells is instructive. The Raman study of Kells published in 2009 identified, besides red lead, orpiment and a copper green, indigo, gypsum white and an organic purple. Durrow uses essentially three mineral pigments with ink and vellum. The difference measures how far the resources of an Insular scriptorium grew in the century or more between the two books.
+The contrast with the Book of Kells is instructive. The Raman study of Kells published in 2009 identified red lead, orpiment, indigo, gypsum white, an organic purple and vergaut, a green mixed from blue and yellow. Durrow uses essentially three mineral pigments with ink and vellum. The difference measures how far the resources of an Insular scriptorium grew in the century or more between the two books.
 
 Technically, the paint is laid flat, without modelling or gradation; contours are drawn in dark ink and often accompanied by rows of red dots. The precision of the interlace, in which every strand passes alternately over and under, implies careful preliminary layout of each page before any colour was applied.
 

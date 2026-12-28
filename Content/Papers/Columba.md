@@ -63,9 +63,9 @@ meta:
     list:
       - "The Cathach as Columba's autograph: traditional, unprovable, and hard to reconcile with a palaeographical date that may fall after his death"
       - "The Book of Durrow: made at Durrow, at Iona or in Northumbria - still debated"
-      - "The Book of Kells: begun at Iona and finished at Kells is the majority view, not a certainty"
+      - "The Book of Kells: made at Iona is the majority view according to Trinity College Dublin, not a certainty; Friend and Henry thought that it was begun at Iona and finished at Kells"
       - "Bridei son of Maelchon converted by Columba: claimed by Bede, not by Adomnán"
-      - "Rejected: Columba's burial at Downpatrick with Patrick and Brigit, a twelfth-century tradition; Greek iconoclast refugees in Columban scriptoria; lapis lazuli and gold in the Book of Kells"
+      - "Rejected: Columba's burial at Downpatrick with Patrick and Brigit, a twelfth-century tradition; Greek iconoclast refugees in Columban scriptoria; lapis lazuli in the Book of Kells"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -248,7 +248,7 @@ The monastery built at Kells between 807 and 814 replaced Iona as the head of th
 
 In the churchyard stand high crosses that continue the Iona tradition, among them the South Cross, whose inscription, *Patricii et Columbe crux*, "the cross of Patrick and Columba", joins the two saints, probably in the ninth century; its panels pair Old Testament scenes of deliverance with images of Christ.
 
-It was at Kells that the great Gospel book now named after the monastery was kept for most of the Middle Ages. Its origin is unresolved: the majority view is that it was made around 800, begun on Iona and finished, or continued, at Kells after 807; others place it entirely at one or the other. The Annals of Ulster record under 1007 that "the great Gospel of Colum Cille" was stolen from the western sacristy of the stone church of Kells and found after two months and twenty days, stripped of its gold and hidden under a sod. The gold was that of its shrine; the manuscript itself contains no gold, and its blues have been shown by analysis to be indigo, not the lapis lazuli long assumed in the literature. The book and its history are treated on the page on the [Book of Kells](/Content/Codex/Book-of-Kells.html).
+It was at Kells that the great Gospel book now named after the monastery was kept for most of the Middle Ages. Its origin is unresolved: Trinity College Dublin reports that most scholars now think of Iona; others hold that it was begun there and finished at Kells, or leave the question open. Its date is placed between the middle of the eighth century and about 800. The Annals of Ulster record under 1007 that "the great Gospel of Colum Cille" was stolen from the western sacristy of the stone church of Kells and found after two months and twenty days, stripped of its gold and hidden under a sod. The gold was that of its shrine; the strong yellow of the manuscript is orpiment, although Dodwell wrote that real gold is found in one letter, and its blues have been shown by analysis to be indigo, not the lapis lazuli long assumed in the literature. The book and its history are treated on the page on the [Book of Kells](/Content/Codex/Book-of-Kells.html).
 
 ## X · Metalwork and the wider Insular world
 

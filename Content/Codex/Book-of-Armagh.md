@@ -189,7 +189,7 @@ Graves argued that the only abbot of Armagh in the time of the second Ferdomnach
 
 To make the erased letters visible, Graves applied a weak solution of gallic acid in spirits of wine. The writing reappeared for a time; then the reagent darkened, and the passages are now illegible. The date of the Book of Armagh rests on Graves's reading, published with facsimiles in the *Proceedings of the Royal Irish Academy*.
 
-In January 1847 Graves added a further observation. In the margin of Mark 13:21 the name *Cellach* is written in the same Greek-style letters. He connected it with Cellach, abbot of Iona, who fled to Ireland after the Viking raids and founded the monastery of Kells in 807: the prophecy of the destruction of Jerusalem in that chapter may have recalled the fate of Iona.
+In January 1847 Graves added a further observation. In the margin of Mark 13:21 the name *Cellach* is written in the same Greek-style letters. He connected it with Cellach, abbot of Iona, who fled to Ireland after the Viking raids and began to build the monastery of Kells in 807: the prophecy of the destruction of Jerusalem in that chapter may have recalled the fate of Iona.
 
 ## The Patrician Dossier
 
