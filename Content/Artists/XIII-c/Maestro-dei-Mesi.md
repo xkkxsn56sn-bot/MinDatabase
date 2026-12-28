@@ -63,7 +63,7 @@ meta:
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Formation in the Po valley after Benedetto Antelami, whose Months in the Baptistery of Parma (1210–1215) are the main model"
+      - "Formation in the Po valley after Benedetto Antelami, whose Months in the Baptistery of Parma (before 1216, according to Quintavalle) are the main model"
       - "Knowledge of the frieze of Cremona Cathedral and perhaps of the lost Porta dei Leoni of Bologna (1220–1223)"
       - "Affinities with the Gothic sculpture of the Île-de-France"
       - "Figures almost in the round, standing on ledges in front of a back slab"
@@ -193,7 +193,7 @@ What survives, however, is enough to show the extraordinary richness of the cycl
 
 ## Sources and Models
 
-The Months of the Baptistery of Parma, carved by Benedetto Antelami and his workshop in 1210–1215, are the most important precedent for the Ferrara cycle. Like them, the Ferrara Months are large figures almost in the round, rather than small reliefs on an archivolt.
+The Months of the Baptistery of Parma, attributed to Benedetto Antelami and his workshop and dated before 1216 by [Arturo Carlo Quintavalle](/scholars.html#quintavalle-arturo-carlo), are the most important precedent for the Ferrara cycle. Like them, the Ferrara Months are large figures almost in the round, rather than small reliefs on an archivolt.
 
 The frieze of the Months on the porch of Cremona Cathedral offered another model. Several motifs, such as the horses treading the sheaves in July, appear in Parma, Cremona and Ferrara alike.
 
@@ -255,7 +255,7 @@ Venturi's link with Antelami in 1904 and the discovery of six slabs in 1931–19
 
 [Mario Salmi](/scholars.html#salmi-mario) studied the Pieve of Arezzo and its Months. Gnudi's essay of 1976 defined the Master's corpus around Ferrara, Forlì and Venice.
 
-[Arturo Carlo Quintavalle](/scholars.html#quintavalle-arturo-carlo) catalogued the Months in the Antelami exhibition of Parma in 1990. Angelo Andreotti devoted a monograph to the Master in 1987.
+Quintavalle catalogued the Months in the Antelami exhibition of Parma in 1990. Angelo Andreotti devoted a monograph to the Master in 1987.
 
 The restoration of 2002 and the new museum renewed interest in the cycle. Ute Dercks studied the iconography of each slab, and Guido Tigler reconstructed the portal and the Master's move to Venice.
 
