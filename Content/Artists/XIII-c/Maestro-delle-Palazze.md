@@ -200,9 +200,12 @@ The works below follow the order of the cycle as Fachechi reconstructs it. Sizes
 
 The Annunciation is in the Glencairn Museum at Bryn Athyn, Pennsylvania (inv. 08.FS.07, 213.9 × 145 cm). It opened the cycle, on the south wall of the upper room (Fachechi).
 
-The scene takes place in the open air, under a trilobed arch. The top of the arch and its right side are lost; a roof beam set into the wall while the fresco was still in place damaged them. The angel is on the right. The Virgin stands in front of her throne, an arrangement that Fachechi calls very uncommon. Her left hand and the tilt of her head show that she accepts her role.
+<figure data-no-download>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-32.jpg" alt="Tall fresco within a painted border of red and white bands with dark lozenges and dots: on the left the Virgin, in red with a golden halo, stands with her head tilted and one hand raised; on the right an angel with golden wings, in a blue-green robe and a red mantle, stretches out an arm towards her; at the upper left is the beginning of an arch; there are large losses at the upper right and along the bottom.">
+  <figcaption>Annunciation, detached fresco, 213.9 × 145 cm. Bryn Athyn, Pennsylvania, Glencairn Museum, inv. 08.FS.07. Image: Glencairn Museum, Academy of the New Church, Bryn Athyn, Pennsylvania.</figcaption>
+</figure>
 
-The work is not reproduced here; no free reproduction is available.
+The scene takes place in the open air, under a trilobed arch. The top of the arch and its right side are lost; a roof beam set into the wall while the fresco was still in place damaged them. The angel is on the right. The Virgin stands in front of her throne, an arrangement that Fachechi calls very uncommon. Her left hand and the tilt of her head show that she accepts her role.
 
 ### Nativity
 
@@ -360,6 +363,11 @@ Fachechi compares the Christ of this Crucifixion, the best preserved of the thre
 
 The fresco is in the Glencairn Museum at Bryn Athyn (inv. 08.FS.06, 295.4 × 296.5 cm). It was painted to the right of Crucifixion C (Fachechi). Delpriori calls it a Last Judgment with a Madonna of Mercy.
 
+<figure data-no-download>
+  <img src="/Images/Maestro-Palazze/maestro-palazze-33.jpg" alt="Nearly square fresco: at the top Christ sits on a throne in a pointed mandorla, his arms spread; on each side are rows of haloed half-length figures in framed compartments and, below them, angels blowing long trumpets, four on the left and three on the right; at the lower left the Virgin of Mercy opens her red mantle over two groups of people; in the centre and on the right stand two more groups, two figures in the first wearing crowns, with small white tombs at their feet.">
+  <figcaption>Second Coming with the Virgin of Mercy, detached fresco, 295.4 × 296.5 cm. Bryn Athyn, Pennsylvania, Glencairn Museum, inv. 08.FS.06. Image: Glencairn Museum, Academy of the New Church, Bryn Athyn, Pennsylvania.</figcaption>
+</figure>
+
 For Fachechi the scene is a Second Coming, not a Last Judgment. It shows no Hell and no damned, and Christ neither shows his wounds nor makes the gesture of rejection usual in Judgments. Seven angels with seven trumpets, three on one side and four on the other, announce his coming, as in the Book of Revelation. Christ is enthroned in a mandorla with both hands open, among angels and saints shown at half length.
 
 The Virgin of Mercy stands at Clare's right, in the canonical position in relation to Christ. On her tunic are twelve stars, perhaps an allusion to the woman of the Apocalypse. The faithful kneel under her mantle, and come from all walks of life (Fachechi). Among them Fachechi recognises:
@@ -371,11 +379,11 @@ The Virgin of Mercy stands at Clare's right, in the canonical position in relati
 
 Fachechi identifies the pope as Boniface VIII, the reigning pope. Maureen Miller, in the same volume, recognises him as Gregory IX, the founder of the monastery.
 
-Closer to the centre, among the risen, two larger women stand in the foreground. They are the only figures with red shoes. Small empty white tombs at their feet bear inscriptions that are now very hard to read. Fachechi writes that the two women "may" be Clare and her younger sister Agnes, and adds that the conditional is necessary. Agnes holds a lamb.
+Closer to the centre, among the risen, two larger women stand in the foreground. They are the only figures with red shoes. Small empty white tombs at their feet bear inscriptions that are now very hard to read. Fachechi writes that the two women "may" be Clare and her younger sister Agnes, and adds that the conditional is necessary. In her reading, Agnes holds a lamb; both women wear a crown, which she calls a crown of justice.
 
 Van Marle saw in this fresco the first example of the Virgin of Mercy known to him. For Fachechi it is among the first examples of the subject, and the first she knows in a scene of the Second Coming. She suggests that the earthquake of 1298, or the Jubilee of 1300, may explain the choice.
 
-The fresco at Glencairn is not reproduced here; no free reproduction is available. Its second detachment in Spoleto is shown below.
+The second detachment of this fresco, in Spoleto, is shown below.
 
 ### The second detachments in Spoleto
 
