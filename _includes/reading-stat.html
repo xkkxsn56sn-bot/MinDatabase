@@ -6,11 +6,13 @@
   Arrotondamento al valore piu' vicino (mezzo minuto in piu' prima di
   dividere), minimo 1 minuto.
   Forma per fascia:
-    sotto i 60 minuti     "N words · about N min"
-    da 60 a 120 minuti     "N words · about H h M min" (M omesso se zero)
-    oltre 120 minuti      nessuna stima: "N words · N figures", perche' di un
+    sotto i 60 minuti     "N words · about N min · N images"
+    da 60 a 120 minuti     "N words · about H h M min · N images" (M omesso se zero)
+    oltre 120 minuti      nessuna stima: "N words · N images", perche' di un
                           catalogo interessa l'ampiezza e non il tempo di lettura
-  Le figure sono i blocchi <figure> del corpo.
+  Le immagini sono i tag <img> del corpo, contati a ogni build: una figura solo
+  audio non conta, una figura con due immagini vale due. Con una sola immagine
+  "1 image"; senza immagini la voce manca.
 {%- endcomment -%}
 {%- assign words = content | strip_html | number_of_words -%}
 {%- assign wpm = site.reading_wpm | default: 250 -%}
@@ -18,9 +20,8 @@
 {%- assign minutes = words | plus: half | divided_by: wpm -%}
 {%- if minutes < 1 -%}{%- assign minutes = 1 -%}{%- endif -%}
 {%- if minutes > 120 -%}
-  {%- assign figures = content | split: "<figure" | size | minus: 1 -%}
   {%- capture reading_text -%}
-    {{ words }} words{% if figures > 0 %} · {{ figures }} {% if figures == 1 %}figure{% else %}figures{% endif %}{% endif %}
+    {{ words }} words
   {%- endcapture -%}
 {%- elsif minutes >= 60 -%}
   {%- assign hours = minutes | divided_by: 60 -%}
@@ -33,6 +34,7 @@
     {{ words }} words · about {{ minutes }} min
   {%- endcapture -%}
 {%- endif -%}
+{%- assign images = content | split: "<img" | size | minus: 1 -%}
 <p class="entry__meta-line">
-  <span class="entry__reading">{{ reading_text | strip }}</span>
+  <span class="entry__reading">{{ reading_text | strip }}{% if images > 0 %} · {{ images }} {% if images == 1 %}image{% else %}images{% endif %}{% endif %}</span>
 </p>
