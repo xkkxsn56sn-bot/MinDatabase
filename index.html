@@ -505,6 +505,17 @@
         outline-offset: 1px;
       }
 
+      .site-search__intro {
+        margin-bottom: 1rem;
+        color: var(--text-light);
+      }
+
+      .site-search__note {
+        margin: 0.75rem 0 0;
+        font-size: 0.86rem;
+        color: var(--text-light);
+      }
+
       .site-search__status {
         margin: 0.6rem 0 0;
         font-size: 0.86rem;
@@ -850,6 +861,30 @@
         display: none;
       }
 
+      /* ── SEARCH + NEWSLETTER, SIDE BY SIDE ── */
+      .home-tools {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+        margin-bottom: 3rem;
+      }
+
+      .home-tools > .site-search,
+      .home-tools > .newsletter-signup {
+        margin-bottom: 0;
+      }
+
+      /* Con molti risultati cresce solo il riquadro della ricerca. */
+      .home-tools > .newsletter-signup {
+        align-self: start;
+      }
+
+      @media (max-width: 900px) {
+        .home-tools {
+          grid-template-columns: minmax(0, 1fr);
+        }
+      }
+
       /* Riserva: se la libreria Formspree non carica, i messaggi restano
          nascosti invece di comparire come conferme mai avvenute. */
       [data-fs-success],
@@ -1149,31 +1184,6 @@
         </p>
       </section>
 
-      <section class="site-search" aria-labelledby="site-search-label">
-        <label
-          class="site-search__label"
-          id="site-search-label"
-          for="site-search-input"
-        >
-          Search the site
-        </label>
-        <input
-          type="search"
-          id="site-search-input"
-          class="site-search__input"
-          placeholder="Artist, church, codex, keyword…"
-          autocomplete="off"
-          spellcheck="false"
-        />
-        <p
-          class="site-search__status"
-          id="site-search-status"
-          role="status"
-          aria-live="polite"
-        ></p>
-        <ul class="site-search__results" id="site-search-results"></ul>
-      </section>
-
       <section class="content-grid">
         <div class="card">
           <h3>Artists</h3>
@@ -1238,6 +1248,100 @@
         </div>
       </section>
 
+      <div class="home-tools">
+        <section class="site-search" aria-labelledby="site-search-label">
+          <label
+            class="site-search__label"
+            id="site-search-label"
+            for="site-search-input"
+          >
+            Search the site
+          </label>
+          <p class="site-search__intro">
+            Look up artists, churches, codices, saints and papers by name, or
+            try a subject such as fresco, mosaic or Siena.
+          </p>
+          <input
+            type="search"
+            id="site-search-input"
+            class="site-search__input"
+            placeholder="Artist, church, codex, keyword…"
+            autocomplete="off"
+            spellcheck="false"
+          />
+          <p class="site-search__note">
+            Results appear as you type. The search covers titles, short
+            descriptions and keywords, not the full text of the entries. Accents
+            can be left out: “niccolo” also finds Niccolò.
+          </p>
+          <p
+            class="site-search__status"
+            id="site-search-status"
+            role="status"
+            aria-live="polite"
+          ></p>
+          <ul class="site-search__results" id="site-search-results"></ul>
+        </section>
+
+        <section
+          class="newsletter-signup"
+          aria-labelledby="newsletter-signup-heading"
+        >
+          <h2 id="newsletter-signup-heading">Newsletter</h2>
+          <p>
+            New entries are published irregularly, as research allows. Leave an
+            address here and you will be told when something new appears.
+          </p>
+
+          <form
+            id="newsletter-form"
+            class="newsletter-form"
+            action="https://formspree.io/f/xvkpkgdr"
+            method="POST"
+          >
+            <label for="newsletter-email">Email address</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="your@email.com"
+              autocomplete="email"
+              required
+              data-fs-field
+            />
+
+            <button type="submit" data-fs-submit-btn>Subscribe</button>
+
+            <!-- Campo esca: invisibile all'utente, compilato solo dai bot.
+             Formspree scarta le sottomissioni che lo contengono. -->
+            <div class="newsletter-honeypot" aria-hidden="true">
+              <label for="newsletter-gotcha">Leave this field empty</label>
+              <input
+                type="text"
+                id="newsletter-gotcha"
+                name="_gotcha"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </div>
+          </form>
+
+          <p class="newsletter-note" data-fs-error="email"></p>
+          <p class="newsletter-note" data-fs-error></p>
+          <p class="newsletter-note" data-fs-success>
+            Thank you — your address has been recorded.
+          </p>
+
+          <p class="newsletter-note">
+            The address is used for these notices only, is never shared, and can
+            be removed at any time by writing to
+            <a href="mailto:contact@medievalvisions.com"
+              >contact@medievalvisions.com</a
+            >.
+          </p>
+        </section>
+      </div>
+
       <section class="intro">
         <h2>Purpose & Scope</h2>
         <p>
@@ -1255,65 +1359,6 @@
           We welcome contributions from scholars and researchers who wish to
           share their expertise and expand the collective knowledge of medieval
           art.
-        </p>
-      </section>
-
-      <section
-        class="newsletter-signup"
-        aria-labelledby="newsletter-signup-heading"
-      >
-        <h2 id="newsletter-signup-heading">Newsletter</h2>
-        <p>
-          New entries are published irregularly, as research allows. Leave an
-          address here and you will be told when something new appears — a few
-          messages a year, no more.
-        </p>
-
-        <form
-          id="newsletter-form"
-          class="newsletter-form"
-          action="https://formspree.io/f/xvkpkgdr"
-          method="POST"
-        >
-          <label for="newsletter-email">Email address</label>
-          <input
-            type="email"
-            id="newsletter-email"
-            name="email"
-            placeholder="your@email.com"
-            autocomplete="email"
-            required
-            data-fs-field
-          />
-
-          <button type="submit" data-fs-submit-btn>Subscribe</button>
-
-          <!-- Campo esca: invisibile all'utente, compilato solo dai bot.
-           Formspree scarta le sottomissioni che lo contengono. -->
-          <div class="newsletter-honeypot" aria-hidden="true">
-            <label for="newsletter-gotcha">Leave this field empty</label>
-            <input
-              type="text"
-              id="newsletter-gotcha"
-              name="_gotcha"
-              tabindex="-1"
-              autocomplete="off"
-            />
-          </div>
-        </form>
-
-        <p class="newsletter-note" data-fs-error="email"></p>
-        <p class="newsletter-note" data-fs-error></p>
-        <p class="newsletter-note" data-fs-success>
-          Thank you — your address has been recorded.
-        </p>
-
-        <p class="newsletter-note">
-          The address is used for these notices only, is never shared, and can
-          be removed at any time by writing to
-          <a href="mailto:contact@medievalvisions.com"
-            >contact@medievalvisions.com</a
-          >.
         </p>
       </section>
     </main>
