@@ -267,6 +267,11 @@
         text-wrap: balance;
       }
 
+      header .subtitle .quote-source {
+        font-size: 0.85em;
+        font-style: italic;
+      }
+
       header .tagline {
         font-size: 0.95rem;
         opacity: 0.9;
@@ -1099,7 +1104,7 @@
           <h1>Medieval Visions</h1>
           <p class="subtitle" id="medieval-quote">
             <span class="quote-original" lang="la">&ldquo;Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.&rdquo;</span>
-            <span class="quote-translation">What writing offers to those who read, a picture offers to the unlearned who look. (Gregory the Great, letter to Serenus of Marseille, 600)</span>
+            <span class="quote-translation">What writing offers to those who read, a picture offers to the unlearned who look. <span class="quote-source">(Gregory the Great, letter to Serenus of Marseille, 600)</span></span>
           </p>
           <script>
             (function () {
@@ -1148,7 +1153,11 @@
               original.textContent = "\u201c" + q[1] + "\u201d";
               var translation = document.createElement("span");
               translation.className = "quote-translation";
-              translation.textContent = q[2] + " (" + q[3] + ")";
+              translation.textContent = q[2] + " ";
+              var source = document.createElement("span");
+              source.className = "quote-source";
+              source.textContent = "(" + q[3] + ")";
+              translation.appendChild(source);
               el.textContent = "";
               el.appendChild(original);
               el.appendChild(translation);
@@ -1871,7 +1880,7 @@
         if (!input || !results || !status) return;
 
         var index = null;
-        var loading = false;
+        var loading = null; // promessa del caricamento in corso
         var MAX_RESULTS = 12;
 
         // Minuscole e diacritici rimossi, cosi' "niccolo" trova "Niccolò".
@@ -1883,10 +1892,11 @@
         }
 
         function loadIndex() {
-          if (index || loading) return Promise.resolve();
-          loading = true;
+          if (index) return Promise.resolve();
+          // Caricamento gia' in corso (dal focus): chi cerca aspetta quello.
+          if (loading) return loading;
           status.textContent = "Loading index…";
-          return fetch("/search-index.json")
+          loading = fetch("/search-index.json")
             .then(function (r) {
               if (!r.ok) throw new Error(r.status);
               return r.json();
@@ -1910,11 +1920,11 @@
             })
             .catch(function () {
               status.textContent = "Search index unavailable.";
-              index = [];
             })
             .then(function () {
-              loading = false;
+              loading = null;
             });
+          return loading;
         }
 
         function render(matches, query) {
@@ -1973,6 +1983,9 @@
         }
 
         function search() {
+          // Indice non caricato: resta l'avviso, il prossimo tasto riprova.
+          if (!index) return;
+
           var raw = input.value.trim();
           if (raw.length < 2) {
             render([], "");
