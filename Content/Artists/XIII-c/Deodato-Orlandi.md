@@ -346,7 +346,7 @@ Garrison (1951) attributed to Deodato a small panel of the Virgin and Child enth
 
 **The mosaic of Lucca cathedral.** A mosaic of the Virgin and Child at half length with two angels once filled the lunette over the portal of the north transept of Lucca cathedral. It was replaced by a relief in 1786. A drawing of the mosaic in the Opera del Duomo repeats the signature and part of the date. Garrison (1951) read the date as 1314 (Dizionario Biografico). The work is not reproduced here; no free reproduction is available.
 
-**A painter called Datus at the Campo Santo of Pisa.** In 1299 and 1300 the Pisans began to commission paintings for the Campo Santo. One of the painters was a certain Datus, whom many writers identified with Deodato Orlandi (Crowe and Cavalcaselle, after Förster and Ciampi).
+**A painter called Datus at the Campo Santo of Pisa.** In 1299 and 1300 the Pisans began to commission paintings for the Campo Santo. One of the painters was a certain Datus, whom many writers identified with Deodato Orlandi (Crowe and Cavalcaselle, after Förster and Ciampi). Tanfani Centofanti (1897) printed the payments more fully. On 30 May 1299 Datus was paid for painting eight brackets under the roof of the church of Santa Trinita in the Campo Santo. On 14 November 1299 he was paid for painting a piece of wood that held candles in the cathedral. In May 1301 he worked for six and a quarter days on the mosaic of the apse.
 
 **An image for the nuns of San Cerbone.** The story told by Padre Antonio da Brandeglio is given above, with the cross of 1288.
 
@@ -429,6 +429,8 @@ Sandberg-Vavalà, Evelyn, *La croce dipinta italiana e l'iconografia della Passi
 Sinibaldi, G., and Brunetti, G., *Pittura italiana del Duecento e Trecento. Catalogo della mostra giottesca di Firenze del 1937*, Florence, 1943, p. 31 (cited in ICCD record 0900215521).
 
 Sirén, Osvald, *Toskanische Maler im XIII. Jahrhundert*, Berlin, Paul Cassirer, 1922, pp. 121–132, notes 38–42 on pp. 136–137, list on p. 334, pls 34–40.
+
+Tanfani Centofanti, L., *Notizie di artisti tratte dai documenti pisani*, Pisa, Enrico Spoerri, 1897, pp. 134–135.
 
 Tartuferi, Angelo, *Deodato Orlandi. Dalla «maniera greca» al Trecento*, Florence, Polistampa, 2024, with an essay by Maria Teresa Filieri.
 

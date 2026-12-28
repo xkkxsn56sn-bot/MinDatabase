@@ -189,7 +189,7 @@ Pisani says that Vanni was the best paid of the masters at the tomb. Ciampi's li
 
 ### The contract of 1305
 
-The contract asked for figures of Peter, Ambrose, Matthew, Luke and Lawrence. The model was an altarpiece already in the church of the hospital, on the altar of Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>4</sup></a>. Pisani thinks that this was probably the polyptych commissioned from [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and [Nuccolo](/Content/Artists/XIII-c/Giovanni-di-Apparecchiato.html) in 1301.
+The contract asked for a panel for the altar of Saint Peter, with figures of Peter, Ambrose, Matthew, Luke and Lawrence. The model was an altarpiece already in the church of the hospital, on the altar of Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>4</sup></a>. Pisani thinks that this was probably the polyptych commissioned from [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and [Nuccolo](/Content/Artists/XIII-c/Giovanni-di-Apparecchiato.html) in 1301.
 
 [Silvia Marcheselli](/scholars.html#marcheselli-silvia) studied the document again in 2024. The panel was to have small columns, a predella and five compartments, with Peter probably in the centre. In her view, the altar of Saint Clare may be a separate altar or the high altar itself. Both altarpieces are lost.
 

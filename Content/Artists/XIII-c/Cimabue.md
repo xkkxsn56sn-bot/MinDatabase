@@ -103,6 +103,10 @@ scholars:
     url: "/scholars.html#boskovits-miklos"
   - title: "Brandi, Cesare"
     url: "/scholars.html#brandi-cesare"
+  - title: "Burresi, Mariagiulia"
+    url: "/scholars.html#burresi-mariagiulia"
+  - title: "Caleca, Antonino"
+    url: "/scholars.html#caleca-antonino"
   - title: "Cannon, Joanna"
     url: "/scholars.html#cannon-joanna"
   - title: "Carli, Enzo"
@@ -846,7 +850,7 @@ The mosaic in the apse of Pisa Cathedral shows Christ enthroned between the Virg
 
 The work was begun by a master Francesco. Cimabue replaced him in September 1301 and led a team of mosaicists. Among them were Turetto, who had already worked with Francesco, and Vanne of Florence. The glass was made by Baccio di Jovenchi, as Cimabue asked. The patrons were Uguccione Grunei and Jacopo Murci, and Burgundio di Tado was head of the cathedral works.
 
-On 19 February 1302 Cimabue received ten lire for the figure of Saint John, made next to the Christ in Majesty. This entry makes the figure his only surviving documented work. The Virgin on the other side was finished only about 1320 by Vincino da Pistoia.
+On 19 February 1302 Cimabue received ten lire for the figure of Saint John, made next to the Christ in Majesty. This entry makes the figure his only surviving documented work. The Virgin on the other side was finished only about 1320 by a painter called Vicinus, often identified with Vincino da Pistoia.
 
 John stands on the right in a blue tunic and a dark violet mantle. He bends his head towards Christ and holds a closed book. His place beside Christ is usually taken by John the Baptist. According to White only the upper half of the figure is well preserved. The mosaic was restored many times, among others after the fire of 1595 and in 1827–1828.
 
@@ -959,7 +963,7 @@ The contract of 1 November 1301 describes a work in detail. Cimabue and his part
 
 As <a href="/scholars.html#marcheselli-silvia">Silvia Marcheselli</a> (2024) stresses, this is the first document of a panel with a predella. White notes that Duccio's Maestà for the town hall of Siena, now lost, would follow a year later.
 
-Was the altarpiece ever made? Ragionieri thinks not, because no source speaks of it and the painter soon died. Boskovits believed that it was probably completed in 1302. White left the question open. Marcheselli adds a new clue. In 1305 the painter Vanni di Bindo promised a panel in the manner of the one on the altar of Santa Chiara. This may be the altarpiece of Cimabue and Nuccolo on the high altar, or a different painting on an altar of the saint. A new polyptych came to the high altar in 1402.
+Was the altarpiece ever made? Ragionieri thinks not, because no source speaks of it and the painter soon died. Boskovits believed that it was probably completed in 1302. White left the question open. [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) and [Antonino Caleca](/scholars.html#caleca-antonino) (2005) wrote that it was perhaps never made. Marcheselli adds a new clue. In 1305 the painter Vanni di Bindo promised a panel in the manner of the one on the altar of Santa Chiara. This may be the altarpiece of Cimabue and Nuccolo on the high altar, or a different painting on an altar of the saint. A new polyptych came to the high altar in 1402.
 
 ### The Rucellai Madonna
 
@@ -1042,6 +1046,8 @@ Boskovits, Miklós, "Cenni di Pepe (Pepo), detto Cimabue", *Dizionario Biografic
 Bourriot, Audrey, and Ravaud, Élisabeth, "La Dérision du Christ de Cimabue. Étude, restauration, comparaison", *Technè*, 58, 2025, pp. 62–77.
 
 Brandi, Cesare, *Duccio*, Florence, 1951 (cited by Boskovits).
+
+Burresi, Mariagiulia, and Caleca, Antonino, "Pittura a Pisa da Giunta a Giotto", in Mariagiulia Burresi and Antonino Caleca (eds), *Cimabue a Pisa. La pittura pisana del Duecento da Giunta a Giotto*, exhibition catalogue, Pacini, 2005, pp. 82–89 (the pages read).
 
 Chiodo, Sonia, "Tracce di spolvero nella Maestà di Santa Trinita. Un'opera che guarda al passato o anticipa il futuro?", *Technè*, 58, 2025, pp. 94–102.
 
