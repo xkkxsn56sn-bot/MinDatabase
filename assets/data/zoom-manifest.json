@@ -14332,6 +14332,118 @@
       "sha256": "fdc39ff04d74f35209c4368c973fa07f9c8b030b4f0f51380c04edf40f13ea27"
     },
     {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-43-zoom.jpg",
+      "width": 3000,
+      "height": 1842,
+      "bytes": 949451,
+      "sha256": "c239472ceaff3783620e6e9b164378aa756ab16b9c918f9c12711cceebbca726"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-44-zoom.jpg",
+      "width": 2304,
+      "height": 2304,
+      "bytes": 906873,
+      "sha256": "da1b07c00203a785ab8a53a59d1756ec346fa3939b4672c9c61545b90f1ae4d5"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-45-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1066486,
+      "sha256": "696fe5e9d04e69827415340e7197a0307158c4cdaae4ff497e48f147abed564a"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-46-zoom.jpg",
+      "width": 2156,
+      "height": 3000,
+      "bytes": 858386,
+      "sha256": "1c77fca5e97c041ac1cf699f16c7db0c2cb60b4c58acac0d4b9ad1f76811b9d8"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-49-zoom.jpg",
+      "width": 2696,
+      "height": 1129,
+      "bytes": 727324,
+      "sha256": "2b2d873bb7a71dedcde29d2eab3dffe209bbd365f86a8758d024a49458c7ded0"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-50-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1413121,
+      "sha256": "c67518e911f56c119315f364cbdc27a3df4f68bd39ae8402f4e75d6d35ff0bb0"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-54-zoom.jpg",
+      "width": 2924,
+      "height": 2048,
+      "bytes": 1194792,
+      "sha256": "e19a8c318e69103fa4f1947e092782f006042964d11c1367d5d793645610e854"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-55-zoom.jpg",
+      "width": 1647,
+      "height": 683,
+      "bytes": 263699,
+      "sha256": "c8b18eef26cff1da0ef464950052960e5e7a825f58d20de716b7cf5439788e9c"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-57-zoom.jpg",
+      "width": 2673,
+      "height": 806,
+      "bytes": 478255,
+      "sha256": "52e72044c20e039f49484ec73fe545578c34d4c6d91e491c6bd693f60afe08a3"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-59-zoom.jpg",
+      "width": 2535,
+      "height": 415,
+      "bytes": 213438,
+      "sha256": "aa2ad32b3aea4f97c90b337486738a75e6efd982f6dee5da0193f88650f3fbb7"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-60-zoom.jpg",
+      "width": 1876,
+      "height": 3000,
+      "bytes": 1328641,
+      "sha256": "84d0a3455a0a34c33b2013ce954848d771fe3fb3253d7f04a54dff5b8b1d989e"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-61-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1547849,
+      "sha256": "4005b87536fe07cb96b4832a6682b77cfb4259a0e2519a23a5490692b80cfb8a"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-64-zoom.jpg",
+      "width": 2339,
+      "height": 783,
+      "bytes": 559084,
+      "sha256": "d77f5d9557e6ea0220f5bbe899e5461fe0c8471e83638e600ed2f218342353d8"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-65-zoom.jpg",
+      "width": 691,
+      "height": 1659,
+      "bytes": 302172,
+      "sha256": "a67cbf389fb99f2ea67d424b63aaa48216e44b25f2f828a096bb499aa613d2c8"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-66-zoom.jpg",
+      "width": 2269,
+      "height": 1025,
+      "bytes": 554787,
+      "sha256": "0208858e245dd1dfe32a62aaabd48ed6ce90f480b77475aa8f36a68e94ebf834"
+    },
+    {
+      "path": "Images/Maestro-Aula-della-Curia/maestro-aula-della-curia-67-zoom.jpg",
+      "width": 2142,
+      "height": 852,
+      "bytes": 471395,
+      "sha256": "d78bd1289b1070ee3dd85397ce1c28cb02d92052f86f4567fa9a57a09aea9053"
+    },
+    {
       "path": "Images/Maestro-Bigallo/maestro-bigallo-08-zoom.jpg",
       "width": 1791,
       "height": 2576,
