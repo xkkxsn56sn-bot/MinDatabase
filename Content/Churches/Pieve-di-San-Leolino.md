@@ -576,7 +576,14 @@ The fresco measures 450 by 270 centimetres. Christ stands in the river while the
   <figcaption>Raffaellino del Garbo (attributed), Baptism of Christ, 1508–about 1524 (national catalogue). Fresco, 450 × 270 cm. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Panzano,_pieve_di_san_leolino,_interno,_fonte_battesimale_del_1510_ca.,_con_affresco_di_raffaellino_del_garbo_(molto_ridipinto)_03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The catalogue sees the scheme of the fresco in the Baptism of Christ by Verrocchio and Leonardo. It supports the attribution with a drawing of the same subject by Raffaellino in Berlin (KK 5044), in which Christ and the Baptist are the same and the angels and landscape differ. It adds that the heavy features of the angels may come from a restoration of the nineteenth century, probably made with the painted marble below. The drawing is not reproduced here; no free reproduction is available.
+The catalogue sees the scheme of the fresco in the Baptism of Christ by Verrocchio and Leonardo. It supports the attribution with a drawing of the same subject by Raffaellino in the Kupferstichkabinett in Berlin (KdZ 5044), in which Christ and the Baptist are the same and the angels and landscape differ. It adds that the heavy features of the angels may come from a restoration of the nineteenth century, probably made with the painted marble below.
+
+<figure>
+  <img src="/Images/Pieve-di-San-Leolino/pieve-di-san-leolino-60.jpg" data-zoom-src="/Images/Pieve-di-San-Leolino/pieve-di-san-leolino-60-zoom.jpg" alt="A drawing in brown ink with white highlights on a sheet with a rounded top. Christ, in a loincloth, stands with crossed hands and bowed head while Saint John the Baptist, at the right, holds a shallow bowl over him and a long staff. A group of angels kneels at the left before a rocky bank. Above, God the Father, bearded, raises one hand and holds an open book, with small angels around him and a dove below.">
+  <figcaption>Raffaellino del Garbo, Baptism of Christ with angels and God the Father, about 1500–1505 (Kupferstichkabinett). Pen and brush in brown ink, with wash and white heightening, on paper prepared in a brownish colour, 26.9 × 17.5 cm. Berlin, Staatliche Museen, Kupferstichkabinett, KdZ 5044. Photo: <a href="https://id.smb.museum/object/944952">Staatliche Museen zu Berlin, Kupferstichkabinett / Jörg P. Anders</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The drawing, which the museum dates to about 1500–1505, shows God the Father above the scene, with an open book that bears the letters alpha and omega.
 
 The font is of pietra serena, from the beginning of the sixteenth century. A row of small round arches runs under the rim of the large cup, with shallow lobes below, and the flaring foot is fluted. The national catalogue describes a smaller second basin, perhaps of the late seventeenth century, and wooden lids of the seventeenth century.
 
@@ -730,3 +737,5 @@ Tigler, Guido, "I resti di arredo liturgico altomedievale conservati nella pieve
 Catalogo generale dei beni culturali, records 0900042292–0900042301, 0900042305, 0900042316, 0900042328, 0900042365, 0900042379, 0900042391–0900042394, 0900042398, 0900042399 (1976, with later revisions) and 0900287732 (Museo Horne).
 
 Fondazione Federico Zeri, Università di Bologna, catalogue of the photographic archive, records 1233 (dossal), 3808 (Mariotto di Nardo) and 7744 (Panzano triptych).
+
+Staatliche Museen zu Berlin, Kupferstichkabinett, online collections, KdZ 5044 (drawing by Raffaellino del Garbo).
