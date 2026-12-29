@@ -115,8 +115,6 @@ scholars:
     url: "/scholars.html#caleca-antonino"
   - title: "Carli, Enzo"
     url: "/scholars.html#carli-enzo"
-  - title: "Chiappelli, Alessandro"
-    url: "/scholars.html#chiappelli-alessandro"
   - title: "Conti, Alessandro"
     url: "/scholars.html#conti-alessandro"
   - title: "De Benedictis, Cristina"
@@ -183,7 +181,7 @@ Third, and most strikingly, the documents establish Jacopo's role as a civic fig
 
 His public standing extended beyond the craft into the government of the city itself. According to [Magister](/scholars.html#magister-sara)'s reconstruction from the Milanesi documents, Jacopo was called to preside over the sittings of the communal Consiglio three times—in 1361, 1377, and 1379—and in 1362 he served as *ufficiale del Sale* (an official of the salt administration) for the *terzo* of Camollia, one of the three administrative districts of Siena. This is a level of civic engagement almost unmatched among Sienese painters of the century, and it corroborates the impression, given by the *Breve*, of a man near the summit of his profession's social prestige. A frequently repeated formulation in popular sources—that he was summoned "three times in twenty years to preside over the council"—compresses these facts accurately enough, though it is worth noting that the correct years are 1361, 1377, and 1379.
 
-Jacopo's reputation, moreover, reached beyond the walls of Siena. A Pistoiese document, datable to around 1347–1350 and first published by [Alessandro Chiappelli](/scholars.html#chiappelli-alessandro) in 1900, records a discussion about who was the finest artist "from Giotto onward"; in it Jacopo appears among the "maestri di Siena li quali ci sono dati per li migliori"—the Sienese masters given as the best. That a painter's name should surface in a Pistoiese debate about artistic excellence is compelling evidence that his fame was not merely local.
+Jacopo's reputation, moreover, reached beyond the walls of Siena. A Pistoiese document, datable to around 1347–1350 and first published by Alberto Chiappelli in 1900, records a discussion about who was the finest artist "from Giotto onward"; in it Jacopo appears among the "maestri di Siena li quali ci sono dati per li migliori"—the Sienese masters given as the best. That a painter's name should surface in a Pistoiese debate about artistic excellence is compelling evidence that his fame was not merely local.
 
 ## The Vanished Œuvre: What the Documents Commissioned and Time Destroyed
 
