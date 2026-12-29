@@ -105,7 +105,7 @@ The interest of the figure lies precisely in that position between two cities an
 
 What can be known about him depends on distinguishing at every stage between documentary fact, inscription, consensus attribution, contested attribution and hypothesis. Three scholars mark the decisive turns in the literature:
 
-- **<a href="/scholars.html#donati-pier-paolo">Pier Paolo Donati</a>**, whose article of 1972 in the *Bollettino d'Arte* provided the first comprehensive critical reconstruction of the painter;
+- **<a href="/scholars.html#donati-pier-paolo">Pier Paolo Donati</a>**, whose article of 1972 in the *Bollettino d'Arte* provided the first comprehensive critical reconstruction of the painter, and who later named the [Maestro del 1336](/Content/Artists/XIV-c/Maestro-del-1336-Pistoia.html) of Pistoia;
 - **<a href="/scholars.html#neri-lusanna-enrica">Enrica Neri Lusanna</a>**, whose work on the Pistoiese context and on the apse of Santa Maria a Ripalta has repeatedly reopened the question of Manfredino's beginnings;
 - **Clario Di Fabio**, whose studies of Genoese painting culminated in the 2011 publication that attributed to Manfredino the Carmelite cycle of Nostra Signora del Carmine and a lunette at San Bartolomeo dell'Olivella.
 

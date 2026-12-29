@@ -308,7 +308,7 @@ The sources used here cite no monograph on the painter and no article devoted to
 
 ## The Maestro del 1336 of Pistoia
 
-The name Maestro del 1336 has also been used for a different painter, active in Pistoia. The *Enciclopedia dell’Arte Medievale* calls him “Maestro del 1336, detto anche Maestro di Popiglio”, in its entry on Giovanni di Bartolomeo Cristiani (EAM 1995). In 2021 [Raffaele Marrone](/scholars.html#marrone-raffaele) proposed that the Maestro del 1310 is probably Lazzerino Castelli, and that the masters “del 1336” and “di Popiglio” may be two of his sons, Tommaso and Iacopo (Marrone 2021, abstract).
+The name Maestro del 1336 has also been used for a [different painter, active in Pistoia](/Content/Artists/XIV-c/Maestro-del-1336-Pistoia.html). The *Enciclopedia dell’Arte Medievale* calls him “Maestro del 1336, detto anche Maestro di Popiglio”, in its entry on Giovanni di Bartolomeo Cristiani (EAM 1995). In 2021 [Raffaele Marrone](/scholars.html#marrone-raffaele) proposed that the Maestro del 1310 is probably Lazzerino Castelli, and that the masters “del 1336” and “di Popiglio” may be two of his sons, Tommaso and Iacopo (Marrone 2021, abstract).
 
 The two painters have nothing in common but the name. The master of Bergamo is named after a date painted on his fresco in Santa Maria Maggiore, and all the works attributed to him are in that church.
 

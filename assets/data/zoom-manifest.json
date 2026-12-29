@@ -16670,6 +16670,433 @@
       "sha256": "bb66435411a4209bb8347a4fd5b64e3069ea43c35d35c75f4dcf6fad870b708d"
     },
     {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-01-zoom.jpg",
+      "width": 2035,
+      "height": 3000,
+      "bytes": 965021,
+      "sha256": "aa3b78c41a84f1201003d8d25a9b7d089c87f3fafba5bac880b7d8c628ccbc6c"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-02-zoom.jpg",
+      "width": 1838,
+      "height": 3000,
+      "bytes": 864563,
+      "sha256": "35b509b8ffb8fc55ddd5fe79245513e607fe167957a8b59c164f8a1c7edf0b5e"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-03-zoom.jpg",
+      "width": 1658,
+      "height": 3000,
+      "bytes": 848675,
+      "sha256": "421566c92f08da93998c47ad75818c6f376b045f7badbfa07d1eb43ab04eecd4"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-04-zoom.jpg",
+      "width": 2988,
+      "height": 1866,
+      "bytes": 1062115,
+      "sha256": "25de0082cffe957227c049173ec57ee43e9f19ab2454bbf09eb0ce9e97c7ab4d"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-05-zoom.jpg",
+      "width": 2797,
+      "height": 3000,
+      "bytes": 1078410,
+      "sha256": "94b2868f7f8aa02fd3f321bea14ec26cefd0a038b7fa852d446f199284be5e47"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-06-zoom.jpg",
+      "width": 3000,
+      "height": 1916,
+      "bytes": 1021902,
+      "sha256": "56a0b35e3789a9afc6f6dd6bad7658ce5712a480ffaf91a8ac1f3a3420f1f5b0"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-07-zoom.jpg",
+      "width": 3000,
+      "height": 1613,
+      "bytes": 942432,
+      "sha256": "36b08c03bb20c7afe6ff70bbe2ae565daf9385791303e2040da7971b2bb837bf"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-08-zoom.jpg",
+      "width": 3000,
+      "height": 1884,
+      "bytes": 1126500,
+      "sha256": "c1b5c92174a9cf8ac10165d12d1ac50e9b50403b3f6ad38f359028738747d1c7"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-09-zoom.jpg",
+      "width": 3000,
+      "height": 1848,
+      "bytes": 1097989,
+      "sha256": "b72c282d97268ca86ce2b31d035259f604bddb90bcae27704017a50f5e700db2"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-10-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1042677,
+      "sha256": "c92ceddd07b8adc469d3016f12f15db386b68b53ef3682436898112cd80894b5"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-11-zoom.jpg",
+      "width": 2500,
+      "height": 1509,
+      "bytes": 691056,
+      "sha256": "0b31bf940212a834d143efce3ba15abf4b7a65682a28a948537c2ef57cd190ee"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-12-zoom.jpg",
+      "width": 1688,
+      "height": 2640,
+      "bytes": 975375,
+      "sha256": "046a736a6fb0cd0d1b29a4394bb4665f4c33d4a89b35063fb7bf4bf8e6104119"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-13-zoom.jpg",
+      "width": 2265,
+      "height": 2046,
+      "bytes": 968882,
+      "sha256": "608822acf1e1da3e09f74e675c2c0e3d2767c6df3603d106c868b79b1b40d7d9"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-14-zoom.jpg",
+      "width": 1750,
+      "height": 3000,
+      "bytes": 993064,
+      "sha256": "ec7b7373ab80f050125c78817aca1725c8df2a8d5472151d7987731edc90e529"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-15-zoom.jpg",
+      "width": 1740,
+      "height": 3000,
+      "bytes": 1462739,
+      "sha256": "fa97384c7619e72ab449d161c94d6ed3fa22a8748dc8405cb89d8d221a051589"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-16-zoom.jpg",
+      "width": 1800,
+      "height": 2400,
+      "bytes": 1270658,
+      "sha256": "e4e85306b5cbec3c90fc1887921e1514a32559450d59e78ae28cc3e2ac87dbaf"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-17-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1506682,
+      "sha256": "4ce58c596658b5c2c87205ceb9f3747fe32bef30ffbd32ee419d26530a0ea953"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-18-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1529660,
+      "sha256": "3ebde425bcf6bc5469e1ad3a535db3e140e8c2944e5dc135a6069dea99292f94"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-19-zoom.jpg",
+      "width": 1436,
+      "height": 3000,
+      "bytes": 883776,
+      "sha256": "2503c9ae2f633b0161a416e649e6460b086d970bd62a5b98b4cae8b87645f8d4"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-20-zoom.jpg",
+      "width": 1469,
+      "height": 3000,
+      "bytes": 900893,
+      "sha256": "57cf82bbc9bc85dc598022a6a2341cbc41c1f85c7c3d48ba3867c345f8202207"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-21-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1954371,
+      "sha256": "2b98d1bc554f40c584b096b910025f63d5c0a9ef85e4112373e6db5d0fc6c8ba"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-22-zoom.jpg",
+      "width": 3000,
+      "height": 2985,
+      "bytes": 2033041,
+      "sha256": "02816d4d565723d95806058c9d563ad6fd357b79c6b2e0edb5c80204d09d52e0"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-23-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1522500,
+      "sha256": "bd7a161b2e6d3ba42b6f93ba1b6923fb1f33d9a94b8cdb5f65b5627081b7baac"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-24-zoom.jpg",
+      "width": 3000,
+      "height": 2166,
+      "bytes": 1592360,
+      "sha256": "f07b3971e79593eac42191ae04c6721173675167f2ca1ac6c9d3ff0583a7d6c9"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-25-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1430382,
+      "sha256": "59fe6fd068c4ddcd688f4aff55e94d4c43be9ad688286ce2e2681a75ffe6332a"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-26-zoom.jpg",
+      "width": 1333,
+      "height": 3000,
+      "bytes": 1063734,
+      "sha256": "f85ea6b8451e95843fc16f5c4cecb2f9ecb7a86e7868ae0e3a19fc3c12e6aa42"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-27-zoom.jpg",
+      "width": 1539,
+      "height": 3000,
+      "bytes": 1397759,
+      "sha256": "d7f3ab403abef63d2f5b5858c385201cc43f3e2afa97fa49708d116cec0de3fd"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-28-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2104858,
+      "sha256": "64dcb775f91370c17c895d7b1adadeff6492c86f850091a895d22edc82fdb30b"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-29-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1997609,
+      "sha256": "3ee79730896737a66d86be0d59f0b7a747021b7313c3138370e44a02772f82f6"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-30-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1800739,
+      "sha256": "c73de4ebdb41349bed8bece610a1f86f1fcdf3613a1bcb5f8bd67c00e003b12f"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-31-zoom.jpg",
+      "width": 1305,
+      "height": 3000,
+      "bytes": 1079245,
+      "sha256": "27e72b682b7bd78929c971eef4c8631fa018cc772fe4c19e6362e1a202fff396"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-32-zoom.jpg",
+      "width": 1518,
+      "height": 3000,
+      "bytes": 1246230,
+      "sha256": "7af453c9604d025d3dd009624370cf815c168eaf55441e177dafd31b2d8558ba"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-33-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1927061,
+      "sha256": "b4d12e5a6ea556da78a596a48ab058e9c2a06942327c93818049e9e9408a9ca3"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-34-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1695612,
+      "sha256": "4948b5eb934da5ee3a4214e9c542cb3bd65afd413348b4472f422904f30b57a3"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-35-zoom.jpg",
+      "width": 1443,
+      "height": 3000,
+      "bytes": 842166,
+      "sha256": "d8b9aedd60760865aa87ebc58e4c3b95321c3212d4efb9339bb6ec1adea9ddd3"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-36-zoom.jpg",
+      "width": 1467,
+      "height": 3000,
+      "bytes": 992352,
+      "sha256": "2f0436a13cefd8839934c6a15936fd9d1f5b1a1108294c7a87635adb75f2cdf5"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-37-zoom.jpg",
+      "width": 1830,
+      "height": 3000,
+      "bytes": 1448875,
+      "sha256": "d56e4d588af8db35647cb77766d5bfe99ca7274d64e4f5175a4ccbe099e1cb53"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-38-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1456397,
+      "sha256": "b8c9da9a0e08f483ab4bdab6ded268a5c58d94ecf1099484c9b00dd1a695ebcd"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-39-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1479412,
+      "sha256": "449483b78ef2d2b6bdd19d27822ebe8b9d589a070e01f53a8f22504d1df88272"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-40-zoom.jpg",
+      "width": 3000,
+      "height": 2136,
+      "bytes": 1201810,
+      "sha256": "8bbdc7ab6a57b102e5568c750d4d7fec27f4fa009370532096a744d640e0233d"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-41-zoom.jpg",
+      "width": 2171,
+      "height": 3000,
+      "bytes": 1438038,
+      "sha256": "d03dfbc4efe5933024395fa002203e89ca07b09388dbbbcdb29cd7effdf8c339"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-42-zoom.jpg",
+      "width": 2258,
+      "height": 3000,
+      "bytes": 1366915,
+      "sha256": "ab4f2a36478f7cd747b0f376c001268e9ed28497a86a8ddd9cad9e96c1503c40"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-43-zoom.jpg",
+      "width": 3000,
+      "height": 2565,
+      "bytes": 1630178,
+      "sha256": "bacbd2b0d7542d00549bd7e442c74690ebdac724e7c39a56f48439c859e7e8f8"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-44-zoom.jpg",
+      "width": 3000,
+      "height": 2941,
+      "bytes": 1530035,
+      "sha256": "30ed65667c839a3f2bf63ea9f59a48399a69d6bd476edba20cb4cbd1f4745ea8"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-45-zoom.jpg",
+      "width": 3000,
+      "height": 2515,
+      "bytes": 1604521,
+      "sha256": "ef46c954f5f5e64655bbf498b7233a8748c431f00e6461ed9043c218029b4dcc"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-46-zoom.jpg",
+      "width": 3000,
+      "height": 2839,
+      "bytes": 1276288,
+      "sha256": "1ee0b93fe65426ee39f3afe152940f25b9f25cf3a89891dd116de4dd7f9d1049"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-47-zoom.jpg",
+      "width": 3000,
+      "height": 2338,
+      "bytes": 1544606,
+      "sha256": "9782df83fa135eda61a24c0f15f2fda30b5b97ac864b37f7f79bef8329445965"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-48-zoom.jpg",
+      "width": 3000,
+      "height": 2474,
+      "bytes": 1418928,
+      "sha256": "1a1b1edfa27a125fd6c74e6fe71cca47914cd1004233a3f4d465c644b901631c"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-49-zoom.jpg",
+      "width": 3000,
+      "height": 2477,
+      "bytes": 1746199,
+      "sha256": "be90d23235eb2f451e23ec0c80e33b7baeecaf46ee1ccb6fa13470cbd27a8c9f"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-50-zoom.jpg",
+      "width": 3000,
+      "height": 2361,
+      "bytes": 1617205,
+      "sha256": "5cd3b64c6d2479402d4e5d969705005809668074fbacfcb69fbd2c206d94cc2e"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-51-zoom.jpg",
+      "width": 3000,
+      "height": 1620,
+      "bytes": 977111,
+      "sha256": "386f2e228ba90f5ea2dec2d5ffde127edd80596d581e9586b1806c01614e2d0f"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-52-zoom.jpg",
+      "width": 3000,
+      "height": 2428,
+      "bytes": 1134766,
+      "sha256": "a2f7bf03bceec3c87a69b14505e81031dba083857ee8b590882b0cf3021910e7"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-53-zoom.jpg",
+      "width": 3000,
+      "height": 2270,
+      "bytes": 1347639,
+      "sha256": "31b0f217a86194c19cb30394bc89eb8fa928c8ca9f71854a6784b66d911247d3"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-54-zoom.jpg",
+      "width": 1821,
+      "height": 3000,
+      "bytes": 1157510,
+      "sha256": "016f1a4fe19d681836ec9796e730c9a0c7bed91f6fca4e42836dd4f34fff561e"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-55-zoom.jpg",
+      "width": 1435,
+      "height": 3000,
+      "bytes": 1038755,
+      "sha256": "fb09ca82cf88dbdb69356bfe6307cad98041c3549ff00c1a3c8777845b9b8b76"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-56-zoom.jpg",
+      "width": 960,
+      "height": 3000,
+      "bytes": 930164,
+      "sha256": "154696c1d4d6b00279b06d4f4c08449b1dd4300f98ab1708224c744ac66cb378"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-57-zoom.jpg",
+      "width": 1844,
+      "height": 3000,
+      "bytes": 1250446,
+      "sha256": "fddee646923c125fffd4784b1963bd1c0ffa3c33da67b693c374ce4354e4709d"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-58-zoom.jpg",
+      "width": 2354,
+      "height": 3000,
+      "bytes": 1388072,
+      "sha256": "6c73492a7e321940b83265770fbfe23bd098c7492de5d656e9fddff34c163f31"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-59-zoom.jpg",
+      "width": 1756,
+      "height": 3000,
+      "bytes": 1073328,
+      "sha256": "8acc1e3328e44d4644e776593b84c2cf07faa6e965265a47887197fc95198505"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-60-zoom.jpg",
+      "width": 1929,
+      "height": 3000,
+      "bytes": 1228419,
+      "sha256": "de533659a2039d6c069f6e5b7a4920330e94392bc730e4bba8b885dc86fdf96e"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Pistoia/maestro-del-1336-pistoia-61-zoom.jpg",
+      "width": 1678,
+      "height": 3000,
+      "bytes": 1187161,
+      "sha256": "8bfc4de2a9c8cd626a47397857f3381f2ec845fd7c237b9236b98774a18140a7"
+    },
+    {
       "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-01-zoom.jpg",
       "width": 2759,
       "height": 3000,
