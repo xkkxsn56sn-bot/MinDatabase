@@ -324,7 +324,7 @@ The size of his corpus and his chronology remain open. The regional catalogue de
 
 ## Sources
 
-Albertini Ottolenghi, Maria Grazia, essay and cat. 6, in *Pittura a Bergamo dal Romanico al Neoclassicismo*, ed. Mina Gregori, Cinisello Balsamo, 1991, pp. 3–6 and 222, cited by Gregorini 2014.
+Albertini Ottolenghi, Maria Grazia, essay and cat. 6, in *Pittura a Bergamo dal Romanico al Neoclassicismo*, ed. Mina Gregori, Milan, 1991, pp. 3–6 and 222, cited by Gregorini 2014.
 
 Angelini, Luigi, *Affreschi trecenteschi in Bergamo*, Bergamo, Edizioni della Rotonda, 1953, pp. 48–66, cited by the regional catalogue and Gregorini 2014.
 
@@ -338,9 +338,9 @@ Fondazione MIA, “Basilica di Santa Maria Maggiore”, pages *Basilica* and *St
 
 Gregorini, Alessandra, *Il Lignum vitae di S. Maria Maggiore a Bergamo. Un’analisi iconografica e funzionale*, dissertation, Venice, Università Ca’ Foscari, 2013–2014, pp. 20–24, 29, 34 and 44–45 (Gregorini 2014).
 
-Gritti, “Affreschi dell’abside sud-occidentale”, in *Gli affreschi trecenteschi. Basilica di Santa Maria Maggiore in Bergamo*, Almenno San Bartolomeo, 2005, pp. 37–66, cited by Gregorini 2014.
+Gritti, “Affreschi dell’abside sud-occidentale”, in *Gli affreschi trecenteschi. Basilica di Santa Maria Maggiore in Bergamo*, Bergamo, MIA, 2005, pp. 37–66, cited by Gregorini 2014.
 
-Gualandris, “Affreschi transetto parete settentrionale”, in *Gli affreschi trecenteschi. Basilica di Santa Maria Maggiore in Bergamo*, Almenno San Bartolomeo, 2005, pp. 13–36, cited by Gregorini 2014.
+Gualandris, “Affreschi transetto parete settentrionale”, in *Gli affreschi trecenteschi. Basilica di Santa Maria Maggiore in Bergamo*, Bergamo, MIA, 2005, pp. 13–36, cited by Gregorini 2014.
 
 *I pittori bergamaschi dal XIII al XIX secolo. Le origini*, directed by Miklós Boskovits, Bergamo, Bolis, 1992, pp. 316–323, on the painter of the upper register, cited by the regional catalogue.
 
@@ -356,7 +356,7 @@ Pellati, Roberta, entries in *I pittori bergamaschi dal XIII al XIX secolo. Le o
 
 Pellati, Roberta, “Un pittore bergamasco del ’300: il Maestro dell’Albero della Vita”, *Arte cristiana*, LXXVII, 733, 1989, pp. 283–296, cited by Gregorini 2014.
 
-Rossi, “Affreschi strappati e posti in ubicazioni o siti diversi dall’originaria collocazione”, in *Gli affreschi trecenteschi. Basilica di Santa Maria Maggiore in Bergamo*, Almenno San Bartolomeo, 2005, pp. 77–97, cited by Gregorini 2014.
+Rossi, “Affreschi strappati e posti in ubicazioni o siti diversi dall’originaria collocazione”, in *Gli affreschi trecenteschi. Basilica di Santa Maria Maggiore in Bergamo*, Bergamo, MIA, 2005, pp. 77–97, cited by Gregorini 2014.
 
 SIRBeC, regional catalogue of Lombardy, LombardiaBeniCulturali, complete records w6010-00248 to w6010-00253, w6010-00257 and w6010-00258 (compiled by Tiziana Monaco and Alessandra Civai, 2010), w6010-00545, w6010-01004 to w6010-01006, w6010-01008 and w6010-01090 (compiled by Lisa Fracassetti and Alessandra Civai, 2011).
 

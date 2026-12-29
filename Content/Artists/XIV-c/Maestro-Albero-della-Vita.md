@@ -106,7 +106,7 @@ Saint Bonaventure kneels with a book and a scroll, and a red cardinal's hat lies
 
 The account treats the basilica and its fourteenth-century painting, Bonaventure's text and its images, the inscription and the question of the patron, the history of the fresco after the Middle Ages, and the style of the painter with the question of his other works. The catalogue then examines the fresco in its parts, the disputed Last Supper, and two Florentine trees for comparison.
 
-The fresco is illustrated by photographs published on Wikimedia Commons under free licences. The Last Supper is described in words only, because no image of it was available.
+The Tree of Life and the Last Supper are illustrated by photographs published on Wikimedia Commons, under free licences or in the public domain.
 
 ## Santa Maria Maggiore and Its Trecento Walls
 
@@ -394,11 +394,21 @@ The upper field was the part of the fresco most affected by the redecoration of 
 
 ### The Last Supper (disputed attribution)
 
+<figure>
+  <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-13.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-13-zoom.jpg" alt="A long table with a white cloth, seen from the front, with thirteen figures seated behind it and their bare feet below. Near the centre is Christ; beside him a young apostle in green and red leans over with bowed head, his arms on the table. To the left a man in yellow without a halo faces a bearded apostle, and Christ stretches his right arm across this apostle to hold a hand near the man's mouth. Dishes, jugs, glasses and round loaves cover the cloth. At the far left is a pale patch in the dark ground, and above the fresco runs a moulded cornice with a meander.">
+  <figcaption>Lombard painter (attributed to the Maestro dell'Albero della Vita by Roberta Pellati), The Last Supper, c. 1340–1360, fresco. Bergamo, Santa Maria Maggiore, end wall of the left transept. Image: <a href="https://commons.wikimedia.org/wiki/File:Ultima_Cena_(Maestro_dell%27Albero_della_Vita).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
 The Last Supper occupies the end wall of the left transept of Santa Maria Maggiore, opposite the Tree of Life. It is a fresco about 190 centimetres high and 700 wide, dated by the regional catalogue to about 1340–1360.
 
 The painting was found under whitewash in 1944, when Arturo Cividini restored the end wall of the transept and uncovered the fourteenth-century paintings hidden during the renovation of the late sixteenth century. Its condition was judged poor in 2010, with faded colours and the near-total loss of the secco finish.
 
 The fresco shows Christ and the apostles at a long table, with Judas, Saint Peter and Saint John among them. The table is laid with plates, jugs, glasses, slices of lemon, cherries, bread and fish. A cornice of painted corbels runs along the top, partly covered by later stucco, and a thin geometric border frames the top and left edges.
+
+<figure>
+  <img src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-14.jpg" data-zoom-src="/Images/Maestro-Albero-della-Vita/maestro-albero-della-vita-14-zoom.jpg" alt="The left end of the table. A bearded apostle with a dark halo, in white with a dark red mantle, reaches for a piece of bread. On the white cloth are a decorated jug, a glass, round loaves and a knife. Beside him, at the left edge, a worn area in the dark ground shows where another figure was.">
+  <figcaption>Lombard painter (attributed to the Maestro dell'Albero della Vita by Roberta Pellati), The Last Supper, detail of the left end, with a partly erased figure, c. 1340–1360, fresco. Bergamo, Santa Maria Maggiore, end wall of the left transept. Image: <a href="https://commons.wikimedia.org/wiki/File:Figura_cancellata_-_Ultima_Cena.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
 The attribution to the Maestro dell'Albero della Vita was proposed by Roberta Pellati in 1992. She considered him the author of most of the frescoes on the end wall of the left transept, including the Last Supper.
 
