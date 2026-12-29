@@ -156,6 +156,28 @@ The early writers do not agree on the year of the miracle. Dondori, Bracciolini 
   <figcaption>Marble inscription recording the apparition, with the year written CIƆ CCCIIL, 1348. Pistoia, Santa Maria delle Grazie. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pistoia,_santa_maria_delle_grazie,_interno,_lapide_sull%27apparizione_miracolosa_del_1333.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The Latin text of the slab is in three elegiac couplets. According to Pandolfo Arferuoli, as quoted by Beani, the marble was placed above the bed in 1596, with verses by Raffaello Cancellieri (Beani 1892, p. 31, n. 1). With the abbreviations expanded, it reads:
+
+> D(eo) O(ptimo) M(aximo)<br>
+> Hic quonda(m) hospitiu(m), hic caeli regina benignas<br>
+> aegrotae excepit pauperis alma preces.<br>
+> Stat viva effigies eius nulla arte, sed ipsa<br>
+> tam mirum in muro Virgo reliquit opus.<br>
+> Hinc terra effecta est caelu(m), sancta aurea tecta<br>
+> virginibus populus condidit inde sacris.<br>
+> Apparuit A(nno) D(omini) CIƆ CCCIIL.
+{: .quote-latin}
+
+> To God, the Best and Greatest.<br>
+> Here was once a hospital; here the gracious Queen of Heaven<br>
+> received the gentle prayers of a poor sick woman.<br>
+> Her living image stands here, made by no art: the Virgin herself<br>
+> left so wondrous a work on the wall.<br>
+> Hence earth became heaven, and the people then founded<br>
+> holy golden dwellings for the consecrated virgins.<br>
+> She appeared in the year of the Lord 1348.
+{: .quote-translation}
+
 Where, then, is the date? Donati is precise on this point. What can be certified in the sanctuary, he writes, is a bed, on whose headboard the Virgin and Child are painted together with a monk and a girl and the date 1336; beside it stands the fresco on a wall of the fourteenth-century oratory, which the chronicles say was built at once in memory of the event (Donati 1976). The date, in other words, stands on the painted headboard of a bed, and not on the mural.
 
 The two painted boards of the bed carry inscriptions, and both ask for prayers for a donor. Neither mentions the miracle. On the headboard Beani read “Pregate Dio per l’anima di Condoro Giovanni da Montecatini A. D. MCCCXXXVI”: pray to God for the soul of Condoro Giovanni of Montecatini, 1336. He described the Virgin and Child, Saint Lawrence with the gridiron, and a smaller figure in black (Beani 1892, p. 11). The state catalogue reads the same name and date, and sees a kneeling donor presented by a saint who is very probably Lawrence, the titular saint of the hospital (ICCD 0900040460-1). The board at the foot shows the Virgin and Child with a small kneeling figure, dressed in white according to Beani. Its inscription has been read in two ways. Beani gives the donor as “fra Duccio di Chele Meglioni” and the year as 1334; the state catalogue gives “ser Duccio di Chele Mogioni” and 1337 (Beani 1892, p. 11; ICCD 0900040460-2). The photograph reproduced here shows “fra Duccio di Chele Mogioni” and the year 1337.
