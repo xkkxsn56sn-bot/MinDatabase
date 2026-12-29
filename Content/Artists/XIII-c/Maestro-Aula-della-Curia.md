@@ -92,6 +92,8 @@ scholars:
     url: "/scholars.html#angelini-luigi"
   - title: "Angelini, Sandro"
     url: "/scholars.html#angelini-sandro"
+  - title: "Blume, Dieter"
+    url: "/scholars.html#blume-dieter"
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
   - title: "Castelnuovo, Enrico"
@@ -435,7 +437,7 @@ A *large red bird* with long legs stands below among vine scrolls. Polo d'Ambros
 
 The *Wheel of Fortune* is on the opposite spandrel, next to the Passion. The only free photographs show it from the side, at the edge of a view of the wall. Fortune, crowned and named by an inscription, stands at the centre and turns the wheel. Four small figures cling to it. The one at the top holds a branch and says REGNO, «I reign». The one falling says REGNAVI, «I have reigned». The one below, barefoot, says SUM SINE REGNO, «I am without a kingdom». The one rising says REGNABO, «I shall reign».
 
-Scirea notes that painted wheels of this kind seem to belong to places of justice. He names the great hall of the Rocca di Angera and a lost wheel of about 1340 in the Palazzo Vecchio in Florence. For Wartenberg the wheel warned the bishop, who had it before his eyes, and also the officials of the commune, who saw it as they went out. The prophet David is in a roundel beside it.
+Scirea notes that painted wheels of this kind seem to belong to places of justice. He names the great hall of the Rocca di Angera and a lost wheel of about 1340 in the Palazzo Vecchio in Florence. For Angera the link is open to doubt: [Dieter Blume](/scholars.html#blume-dieter) pointed out that no judicial use of that hall is documented, and Marco Rossi thinks that its name, Hall of Justice, is probably misleading. For Wartenberg the wheel warned the bishop, who had it before his eyes, and also the officials of the commune, who saw it as they went out. The prophet David is in a roundel beside it.
 
 ### The lute player and the peacocks
 
@@ -534,6 +536,8 @@ Angelini, Sandro, *Santa Maria Maggiore in Bergamo*, Bergamo, 1959, pp. 67–69 
 
 Bianchi, "Bergamo", *Enciclopedia dell'Arte Medievale*, Rome, 1992 (online edition, Treccani).
 
+Blume, Dieter, "Planetengötter und ein christlicher Friedensbringer als Legitimation eines Machtwechsels: Die Ausmalung der Rocca di Angera", in *Europäische Kunst um 1300*, Vienna, 1986, pp. 175–185 (cited by Rossi).
+
 "Bonghi, Roberto", *Dizionario Biografico degli Italiani*, XII, Rome, 1971 (online edition, Treccani).
 
 Boskovits, Miklós, "Pittura e miniatura a Milano: Duecento e primo Trecento", in *Il millennio ambrosiano. La nuova città dal Comune alla Signoria*, edited by Carlo Bertelli, Milan, 1989, p. 30 (cited by Scirea).
@@ -559,6 +563,8 @@ Polo d'Ambrosio, Laura, and Tagliabue, Anna, "Un ciclo bergamasco di primo Duece
 Polo d'Ambrosio, Laura, and Tagliabue, Anna, "Maestro dell'Aula della Curia", in *I pittori bergamaschi dal XIII al XIX secolo*, I, *Le origini*, Bergamo, 1992, pp. 78–98 (cited by Wartenberg).
 
 Romano, Giovanni, in *Valle di Susa. Arte e storia dall'XI al XVIII secolo*, Turin, 1977, pp. 205–206 (cited by Scirea).
+
+Rossi, Marco, "Il Maestro di Angera e la pittura fra XIII e XIV secolo", in *Storia dell'arte a Varese e nel suo territorio*, directed by Maria Luisa Gatti Perer, Varese, 2011, pp. 179–193.
 
 Scirea, Fabio, "I dipinti murali dell'Aula della Curia di Bergamo. Vicenda e temi iconografici", *Atti dell'Ateneo di Scienze, Lettere ed Arti di Bergamo*, LXVI, 2002–2003 (Bergamo, 2004), pp. 119–142. Note 7 places the Last Supper and the window, restored in 1979, on the south part of the east wall. They are north of the arch, as Scirea's own sequence, Wartenberg and the regional catalogue show.
 

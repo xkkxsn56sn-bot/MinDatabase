@@ -730,7 +730,7 @@ Lollini, Fabrizio, “Varese”, p. 85, and “Maestro di Angera”, p. 424 (cit
 
 Mainoni, Patrizia, and Tamborini, Marco, “Appunti e ricerche sul castello di Angera”, in *Fortilizi del bacino verbanese*, Intra, 1980, pp. 96 and 98 (cited by Rossi 2011).
 
-Matalon, Stella, *Affreschi lombardi del Trecento*, Milan, 1964, pp. 357–358 (cited by Pistilli 1991).
+Matalon, Stella, *Affreschi lombardi del Trecento*, Milan, 1964 (printed in 1963), pp. 357–358 (cited by Pistilli 1991).
 
 Matalon, Stella, “La pittura dal Duecento al Quattrocento”, in *La basilica di S. Eustorgio in Milano*, Milan, 1984, p. 134 (cited by Pistilli 1991).
 
