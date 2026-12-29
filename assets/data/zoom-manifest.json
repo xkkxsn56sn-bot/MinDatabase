@@ -28857,6 +28857,41 @@
       "sha256": "8521cabfb8f04a45df2dc7a22b7191cd656d5140dce7a07ce45767d23ec7f897"
     },
     {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-91-zoom.jpg",
+      "width": 2259,
+      "height": 3000,
+      "bytes": 1394895,
+      "sha256": "c094597e45ec32fbe3e8032324d9f2d4f1f17795dc58f9fca683d21801db3ec4"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-92-zoom.jpg",
+      "width": 2259,
+      "height": 3000,
+      "bytes": 1156288,
+      "sha256": "a6d70b35a8883e86c5c8fa986c87c406af87df0676e7ca37cb56aa7fe312b0c3"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-93-zoom.jpg",
+      "width": 2259,
+      "height": 3000,
+      "bytes": 1294623,
+      "sha256": "db196cd740098c8be8ff43be91648c616555548b4528f58341f97ba60bba0b25"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-94-zoom.jpg",
+      "width": 2259,
+      "height": 3000,
+      "bytes": 1553791,
+      "sha256": "bb6697346ac23c2943e33ce7488edfdd63e02f871dc861550833c2b796846fab"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-95-zoom.jpg",
+      "width": 3000,
+      "height": 1996,
+      "bytes": 1709472,
+      "sha256": "d1e8737bccb40809fe06c24fb58db3df3d58d5914342e938010e2c86535ad4b7"
+    },
+    {
       "path": "Images/Sant-Ambrogio/sant-ambrogio-01-zoom.jpg",
       "width": 2576,
       "height": 1932,

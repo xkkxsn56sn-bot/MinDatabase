@@ -263,6 +263,11 @@ Seen from outside, San Pietro is a compact building of small, squared local ston
 </figure>
 
 <figure>
+  <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-94.jpg" data-zoom-src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-94-zoom.jpg" alt="Dark curved passage with three double openings that throw light on the paving">
+  <figcaption>The semicircular gallery, with its double openings. Civate, San Pietro al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:Portico_Abbazia_di_San_Pietro_al_Monte_di_Civate_(LC).jpg">Drue 2010</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
   <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-17.jpg" data-zoom-src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-17-zoom.jpg" alt="Two arches on a slender column framing a lake and hills">
   <figcaption>Double opening of the gallery, looking towards the lake. Civate, San Pietro al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:Civate_-_Chiesa_di_San_Pietro_al_Monte_-_2023-09-15_15-30-16_001.JPG">Maurizio Moro5153</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
@@ -356,6 +361,11 @@ Its masterpiece is the ciborium, the canopy over the high altar. Four columns ca
 </figure>
 
 <figure>
+  <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-91.jpg" data-zoom-src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-91-zoom.jpg" alt="Tall stucco canopy on four columns over an altar, under an open timber roof">
+  <figcaption>The ciborium from below, with the Crucifixion on its eastern gable. Civate, San Pietro al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:Interno_Abbazia_di_San_Pietro_al_Monte_di_Civate_(LC).jpg">Drue 2010</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
   <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-32.jpg" alt="Old photograph of a four-gabled canopy on columns over an altar">
   <figcaption>The ciborium in a photograph published in 1917. Civate, San Pietro al Monte. Image: <a href="https://archive.org/details/gri_33125010342711">Porter 1917, IV</a> (Internet Archive, Getty Research Institute), public domain.</figcaption>
 </figure>
@@ -413,6 +423,16 @@ In the crypt itself the stucco turns solemn. Three high reliefs survive at the e
 <figure>
   <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-41.jpg" data-zoom-src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-41-zoom.jpg" alt="Vaulted crypt with a stucco Crucifixion under a lunette relief, framed by carved pilasters">
   <figcaption>The crypt, with the Crucifixion and the Dormition above the altar and a painted virgin on the right. Civate, San Pietro al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:Civate_-_Chiesa_di_San_Pietro_al_Monte_-_2025-09-17_20-25-33_003.jpg">Ysogo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-92.jpg" data-zoom-src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-92-zoom.jpg" alt="Stone block altar in front of stucco reliefs with a cross and a deathbed scene">
+  <figcaption>The altar of the crypt, with the Crucifixion and the Dormition of the Virgin. Civate, San Pietro al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cripta_Abbazia_di_San_Pietro_al_Monte_di_Civate_(LC).jpg">Drue 2010</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-93.jpg" data-zoom-src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-93-zoom.jpg" alt="Dark stone column with a carved capital, and a window with a narrow painted figure beside it">
+  <figcaption>The crypt, with a painted virgin beside the window. Civate, San Pietro al Monte. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cripta_Abbazia_di_San_Pietro_al_Monte_di_Civate_(LC)_(57737).jpg">Drue 2010</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
@@ -715,6 +735,11 @@ The small oratory below the steps of San Pietro is easily overlooked by visitors
 </figure>
 
 <figure>
+  <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-95.jpg" data-zoom-src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-95-zoom.jpg" alt="Small stone oratory with a gabled front on a meadow, a lake and hills behind">
+  <figcaption>San Benedetto, with the lake of Annone behind. Civate, San Benedetto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_di_San_Pietro_al_Monte.jpg">BeppeViews</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
   <img src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-85.jpg" data-zoom-src="/Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-85-zoom.jpg" alt="Small oratory seen through a large arch beside a double opening">
   <figcaption>San Benedetto from the porch of San Pietro. Civate, San Benedetto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Veduta_dell%27Oratorio_di_San_Lorenzo_dal_Portico_dell%27Abbazia_di_San_Pietro_al_Monte_di_Civate_(LC).jpg">Drue 2010</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
@@ -790,9 +815,9 @@ Barbieri, Alessandro, regional catalogue (Lombardia Beni Culturali), records of 
 
 Barelli, Vincenzo, "S. Pietro ai Monti di Civate", *Rivista archeologica della provincia e antica diocesi di Como*, 20, 1881, pp. 3–14, summarised by Dartein and cited by Guiglia Guidobaldi and Piva.
 
-Boczek, A., *Codex diplomaticus et epistolaris Moraviae*, I, 1836, nos. CCXCVII and CCXCVIII, pp. 273–275 ([Internet Archive](https://archive.org/details/codexdiplomaticu01morauoft)).
+Boczek, Antonín, *Codex diplomaticus et epistolaris Moraviae*, I, 1836, nos. CCXCVII and CCXCVIII, pp. 273–275 ([Internet Archive](https://archive.org/details/codexdiplomaticu01morauoft)).
 
-Bognetti, Gian Piero, and Marcora, C., *L'abbazia benedettina di Civate. Note di storia e di arte*, Civate, 1957; second edition, 1985, cited by Guiglia Guidobaldi.
+Bognetti, Gian Piero, and Marcora, Carlo, *L'abbazia benedettina di Civate. Note di storia e di arte*, Civate, 1957; second edition, 1985, cited by Guiglia Guidobaldi.
 
 Brown, Peter Scott, review of Elliott 2022, *The Medieval Review*, 24.01.07, 2024 ([online](https://scholarworks.iu.edu/journals/index.php/tmr/article/view/39320)).
 
@@ -832,7 +857,7 @@ Lombardia Beni Culturali, regional catalogue, online entry [LC120-00065](https:/
 
 Macchioro, R., *Translatio reliquiarum apostolorum Petri et Pauli (BHL 6687b)*, critical edition, Florence, 2013.
 
-Magistretti, M., "S. Pietro al Monte di Civate. Il corpo di S. Calocero", *Archivio storico lombardo*, third series, 23, 1896, pp. 321–344; "Appunti per la storia dell'abbazia di Civate", 25, 1898, pp. 80–120, cited by Guiglia Guidobaldi and Piva.
+Magistretti, Marco, "S. Pietro al Monte di Civate. Il corpo di S. Calocero", *Archivio storico lombardo*, third series, 23, 1896, pp. 321–344; "Appunti per la storia dell'abbazia di Civate", 25, 1898, pp. 80–120, cited by Guiglia Guidobaldi and Piva.
 
 Meiri-Dann, Naomi, "Ecclesiastical Politics as Reflected in the Mural Paintings of San Pietro al Monte at Civate", *Assaph. Studies in Art History*, 6, 2001, read in the published abstract.
 
@@ -842,11 +867,11 @@ Müller, Monika E., *Omnia in mensura et numero et pondere disposita. Die Wandma
 
 Muratori, Ludovico Antonio, *Antiquitates Italicae Medii Aevi*, V, Milan, 1741, cols 931–934, cited by the Casa del Cieco.
 
-Pergola, P., "S. Pietro al Monte di Civate: riscoperte della 'cripta altomedievale'", in *1983–1993: dieci anni di archeologia cristiana in Italia*, acts of the congress of Cassino, 1993, cited by Guiglia Guidobaldi; Piva cites a publication of 1998.
+Pergola, Philippe, "S. Pietro al Monte di Civate: riscoperte della 'cripta altomedievale'", in *1983–1993: dieci anni di archeologia cristiana in Italia*, acts of the congress of Cassino, 1993, cited by Guiglia Guidobaldi; Piva cites a publication of 1998.
 
-"Piemonte", by M. L. Gavazzoli Tomea, in *Enciclopedia dell'Arte Medievale*, Rome, 1998 (online edition, Treccani).
+"Piemonte", by Maria Laura Gavazzoli Tomea, in *Enciclopedia dell'Arte Medievale*, Rome, 1998 (online edition, Treccani).
 
-Piper, ed., *Libri confraternitatum Sancti Galli, Augiensis, Fabariensis*, Berlin, 1884, p. 384, cited by Guiglia Guidobaldi and Porter.
+Piper, Paul, ed., *Libri confraternitatum Sancti Galli, Augiensis, Fabariensis*, Berlin, 1884, p. 384, cited by Guiglia Guidobaldi and Porter.
 
 Piva, Paolo, text on the abbey of Civate, regional catalogue (Lombardia Beni Culturali), online entry [LMD80-00993](https://www.lombardiabeniculturali.it/architetture/schede/LMD80-00993/), 2013.
 
