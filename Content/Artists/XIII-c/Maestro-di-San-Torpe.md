@@ -488,7 +488,7 @@ In the seventh scene four figures in black habits sail past a tall red rock with
 
 The last scene is the burial. Monks lay the body, dressed in red, in a pale green tomb on a rock in the sea, next to a church.
 
-According to the legend, Benedictine monks took care of the body and buried it on the island of Gorgona. Corsi Masi observed that on this panel the monks are present from the beginning of the story, which is unusual (cited by Pisani).
+According to the legend, the monks of Gorgona took care of the body and buried it on their island. Corsi Masi called them Benedictines. She observed that on this panel the monks are present from the beginning of the story, which is unusual (cited by Pisani).
 
 ### Date and patron
 
