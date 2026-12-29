@@ -18112,6 +18112,440 @@
       "sha256": "00a00a49ebd27463feca902b2fcf03d9ca8295d43c76c5d58d86847a3cd2b4e6"
     },
     {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-01-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1602090,
+      "sha256": "577107adb5986dbcde9b79e3874ff2fd9ae595efa2f5c5821852fc054c3d89c0"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-02-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1498490,
+      "sha256": "2a4a3a35440137174cf23eb34a110a854db892a4d1c2d32ee4783aa2f3b8f6e6"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-03-zoom.jpg",
+      "width": 3000,
+      "height": 1451,
+      "bytes": 757190,
+      "sha256": "775260a13baf058e5418645204419fe6931b4cf94f24cbb172e5a6b8234c2960"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-04-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1955373,
+      "sha256": "a3acde27f750af4bbf5e5c0c817dacadb85c71e0699b69ea018009edff048267"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-05-zoom.jpg",
+      "width": 1712,
+      "height": 2560,
+      "bytes": 1132878,
+      "sha256": "7403572e39844ca422fac0ac45b77b2b011dc4ace45ecc020447f94b422c0972"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-06-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1312386,
+      "sha256": "42a7ad6920351dff717029b1ed979fd136497aab35ce1eff89a8f155ca81d734"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-07-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1222176,
+      "sha256": "6666d8b0f03a090ba0a42f17e383d3f832ff9d66c19c73b985aa38eefff4a730"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-09-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1347962,
+      "sha256": "b76642b11efeb336064095c19a74824382ac9765a17a79e6bb5b1f277b1f3338"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-10-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1058513,
+      "sha256": "cf95378c0e93b9b3aabb5fc9bbf1c886619c0199a36066a2e6ab4592af76ed75"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-11-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 939799,
+      "sha256": "7fbd1c61a2a2778c87352c9443cc033ff1061b9406ff48331e4397c5400bb4db"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-12-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1281162,
+      "sha256": "88abffff3b68825390deb9c01e914fedcc736ce1e4e8c29b7805e247a6757f3b"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-13-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1245800,
+      "sha256": "62ea230baed9364d5d1953e9116ee2575016226538ee3f7cf3d275f6860d1fe4"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-14-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1445571,
+      "sha256": "c9760265f842076be8b5f073a1200320097fb4718240a8997f0505079bcabfa5"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-17-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1450418,
+      "sha256": "6e70ac7aeb55d1d112ae4ddc05a751bc406747bf972e089d6cedea33abb7d3df"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-18-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1163269,
+      "sha256": "915b6c412df6f498cc4e86c95f6167df2da9dfc2a8304dd84b42eceafce299fd"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-19-zoom.jpg",
+      "width": 1712,
+      "height": 2560,
+      "bytes": 1138183,
+      "sha256": "cd54355c57279c2b1fb85ccc740d645ce0b48ff378cc9f2672d65c9132c934f9"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-20-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1141106,
+      "sha256": "82f3e730c8598106502a9000cf3b9b21013dbfb96b5c1719a5dc72c4b5f719d5"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-21-zoom.jpg",
+      "width": 1712,
+      "height": 2560,
+      "bytes": 1321692,
+      "sha256": "66e4e7e79ee4f8f9f91bb51dec0b0e4cd453fd1d4bf274c43fa160ff6fd05c2d"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-22-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1207849,
+      "sha256": "a31c04e6cc6eaab9b55f570bb20d7c3fd66a8979734b561fe869ec54538d9e1b"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-23-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1542833,
+      "sha256": "6c55cc191c97df059eb5ba8f9ce27850ac6bcce907a5e7c087125905cf0dd8a8"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-24-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1177186,
+      "sha256": "e129f8222e02d342c4e67351ac08b0725e64dd3f9d4c5081f6a7dde94f889040"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-25-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1552785,
+      "sha256": "fbc1cd37844e49fd26ec8c09e4643d1666fb905e9ae2a304bc83fc9a58f3ced0"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-26-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1179671,
+      "sha256": "7800514aa9387983628ead60abbddbf8f01b3063c1054b06bc35b9cc6f8f7042"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-27-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1392995,
+      "sha256": "ab1abc2b454710ecf499dc3cb410d552938b08f4e0e16ceaab398adcde8e4d5b"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-28-zoom.jpg",
+      "width": 1712,
+      "height": 2560,
+      "bytes": 1188549,
+      "sha256": "b63caa96f9e4c60e545cfd36268a0cfe347f5d6f72391e789554b5195b18df89"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-29-zoom.jpg",
+      "width": 1712,
+      "height": 2560,
+      "bytes": 1150696,
+      "sha256": "e32a493fab5434977100d4c52db61ebebbaf3a0e96032775011b0ca8e28ac032"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-30-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 1647297,
+      "sha256": "46650de1793570a85bb10462dd2cc06d984770d40feaf0b434652f04767d2041"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-31-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 2486854,
+      "sha256": "957feb61d70d8ae470cfe6201b1f8a49833a18f2ac6142335d571a78f5d51093"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-32-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1724518,
+      "sha256": "a3b22365644a4545a77453e70acc2521e50a3bb5e29b447830ef356977e67772"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-33-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1496645,
+      "sha256": "4471c4ff0448a4d9a0eb0fd994bd7ce40ef3c97286afc7ca377be98fe0ecc8e5"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-34-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1499361,
+      "sha256": "1bb3b0ca94392bfa7c9531a4cc2acc5c6b1020efde747d86aca1a743e3a39124"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-35-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1513721,
+      "sha256": "54483e12a9e04182d22be2ed75c9180ac74192d212363d6a2e15c59d246982aa"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-36-zoom.jpg",
+      "width": 1944,
+      "height": 2592,
+      "bytes": 891604,
+      "sha256": "f745d8f51916fc5da17fb96a0a0106a8f3727c2147286eab918a462467fb473c"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-37-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2363622,
+      "sha256": "759d1da961a46a7659711b3a6bab97ba949b318bb80eb9a572efef9dd4645431"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-38-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 1044112,
+      "sha256": "77f1b3ea7a42671d41ac0322353617614e896c082a5ae80456103b222b7d808d"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-40-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1182913,
+      "sha256": "e206a835256b369eb96da1940b41df6f4a81704ae970cb3a0487641b09cf0780"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-41-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2120751,
+      "sha256": "1a66cf5d1162d43d386e09147bbc729e3030573aeb94c10c7638b14e92e01fb1"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-42-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1388206,
+      "sha256": "8635df236de60ef27ac0853ed3c02cbfa76059376cc13345bfc505390d529d94"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-43-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1397874,
+      "sha256": "2195689ee77798d76aad79ee1f18208e179a42e85f48e99159e74bcda8999660"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-44-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1268126,
+      "sha256": "51b325f1fdbbeaa1019ad639a653d232381d71cf4532582c2ce40605d2fba699"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-46-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1265628,
+      "sha256": "3924ba4f5bb9badb15b6335abf3698018dc6b4138067bbc06c6190ce88e10810"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-47-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 777061,
+      "sha256": "57af13074c9c35fd710a20f8704d2b1fd4ba9cf6e2d2ae8ac0b737385fc5f1c3"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-48-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1476116,
+      "sha256": "4fd851da9b826f296c96e8d91635145550047d1e1b9b8b6b3238ee9cb5b70104"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-49-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1465076,
+      "sha256": "d7e88efab22cf1bf70d6e925ac23ff2529f5c8e381907365de28adc805694900"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-50-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1234929,
+      "sha256": "e740923bcef1d9f2ee9b13ce99694d1bc56d8afe5f38684b0aa912adc6f5bd3b"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-51-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 982335,
+      "sha256": "a58a6a6411670c91a62cad56316bb635fd5d28f282348f3acf90af14458d0c56"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-52-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2044080,
+      "sha256": "166bd00875aed760f4f2b4995bad9447b02a3aadcf8426e8b9aebf0a7490e986"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-53-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1308827,
+      "sha256": "c05e80feb5632e2314f1c72b287b1d243387d1fce954956c690a58ea5cd5001b"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-54-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1184119,
+      "sha256": "a32173671d9be0ec8fe63b803e3250bb27cb6de9f5dd5f767d5c6b9f813db7fd"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-55-zoom.jpg",
+      "width": 1712,
+      "height": 2560,
+      "bytes": 1107115,
+      "sha256": "76e5911b125f7bf4620f5ee6b8bdd762234b8f88003519456dcd6796394e3353"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-56-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1498246,
+      "sha256": "6a6b567b70df564ec178f3b8beb2873e79b74a567ffc12d78da7c8bd61b33694"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-57-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1258938,
+      "sha256": "6b6b1e2c28834a4c292d3ef52131872ec11dcee6c6b0e5c52cec197498571c18"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-58-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1098779,
+      "sha256": "80784ac12ae40980a79e57e28a86409f616dd4e88504c8471c77dd158d2a4964"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-59-zoom.jpg",
+      "width": 2560,
+      "height": 1712,
+      "bytes": 1373453,
+      "sha256": "4596e937430634992b7e240ec4128d660ebfaa1595028ed96d73fb2d08922c9d"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-60-zoom.jpg",
+      "width": 1712,
+      "height": 2560,
+      "bytes": 1256488,
+      "sha256": "b292f32de2092a5549e15adefc4c7c9ee9787c971032486acc133c1eec46a1c5"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-61-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1291790,
+      "sha256": "9c4c29716a32981a8ef7ff8acef4c74d1e8aaa0b77cbe02f7a3933f05c6e7d22"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-62-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1251260,
+      "sha256": "6ada87283c757e3cf6eb68ff8d43272dd6bd8396a459563ebeec953477ac50c1"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-63-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1223181,
+      "sha256": "f5bc555be9aef4015aff45e4e05cb1fba78128a737fe0e8b87f639b5c7609693"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-64-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1310183,
+      "sha256": "1c263e8b2e6f3455491272fbbb4d738bdf81472fe7dd30bf3ee6af24098ab581"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-65-zoom.jpg",
+      "width": 2244,
+      "height": 3000,
+      "bytes": 1276839,
+      "sha256": "c758dda51b1e79fef4db476a8655b3d3dafbae5209185e84c264f71118a6d9fd"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-66-zoom.jpg",
+      "width": 3000,
+      "height": 2244,
+      "bytes": 1496270,
+      "sha256": "688f7541dd11c93c506af8f616d8f5388e20c17528a8a8fa03401a5e3bacce96"
+    },
+    {
+      "path": "Images/Maestro-di-Angera/maestro-di-angera-67-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1220412,
+      "sha256": "f339e6535215f1be996efc2c0653b576f07290b866478ba7d64ba1de019cd2b9"
+    },
+    {
       "path": "Images/Maestro-di-Campodonico/maestro-di-campodonico-09-zoom.jpg",
       "width": 3000,
       "height": 1720,
