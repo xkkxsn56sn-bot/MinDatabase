@@ -453,7 +453,7 @@ The Master of the Life of Christ has his own chapter in the standard repertory o
 
 The absolute chronology of the nave cycle has moved over the years. Bianchi, in the *Enciclopedia dell’Arte Medievale*, placed the Stories of Christ at the turn from the first to the second quarter of the fourteenth century, in connection with a fragmentary Last Supper at Sant’Agostino in Bergamo (Bianchi 1992). The article on Lombardy in the same work associated the oldest part of the cycle with a current in Lombard painting of the first half of that century marked by powerful volume and clear spatial construction (“Lombardia” 1996, citing Boskovits 1989, 51). Recent accounts have moved the beginning back into the late thirteenth century and kept only the conclusion in the first or second decade of the fourteenth (Scirea 2014; Piazza 2016). The earlier datings may not be simply wrong. They describe the cycle through its latest scenes, whereas the later ones describe it through its first.
 
-The choice of patron influences the date, and the date influences the choice of patron. Two bishops have been proposed. Roberto de’ Bonghi lived in Rome until 1289 and governed the diocese from 1291 to 1294, which would explain the Roman flavour of the first scenes (Piazza 2016). Giovanni da Scanzo<a href="/endnotes.html#fn-giovanni-da-scanzo" class="footnote"><sup>2</sup></a>, his collaborator and successor from 1295 to 1309, had been a notary of the Roman Curia and in 1307 reformed the canonry of Almenno. He is also associated with the painted [Aula of the episcopal palace in Bergamo](/Content/Artists/XIII-c/Maestro-Aula-della-Curia.html), another cycle that runs from the Annunciation to the Last Judgement (Scirea 2014; Ribaudo 2013). The reform of 1307 is a valuable clue, since it shows the bishop acting directly in this territory.
+The choice of patron influences the date, and the date influences the choice of patron. Two bishops have been proposed. Roberto de’ Bonghi lived in Rome until 1289 and governed the diocese from 1291 to 1294, which would explain the Roman flavour of the first scenes (Piazza 2016). Other sources end his time in office earlier. Conrad Eubel has him appointed on 7 October 1289 and dead before 22 December 1291 (Eubel 1913, 395–396). The *Dizionario Biografico degli Italiani* places his death in December 1292 (“Bonghi” 1971). Giovanni da Scanzo<a href="/endnotes.html#fn-giovanni-da-scanzo" class="footnote"><sup>2</sup></a>, his collaborator and successor from 1295 to 1309, had been a notary of the Roman Curia and in 1307 reformed the canonry of Almenno. He is also associated with the painted [Aula of the episcopal palace in Bergamo](/Content/Artists/XIII-c/Maestro-Aula-della-Curia.html), another cycle that runs from the Annunciation to the Last Judgement (Scirea 2014; Ribaudo 2013). The reform of 1307 is a valuable clue, since it shows the bishop acting directly in this territory.
 
 It is still only a clue. No inscription, coat of arms or donor portrait at San Giorgio is reported that would connect either man with the paintings. Even at the Aula the identity of the kneeling bishop has been debated, and an alternative candidate, Guiscardo Suardi, bishop from 1272 to 1281, was considered in the older literature (Bianchi 1992). There is thus a risk of circularity. Roman features suggest a bishop with Roman experience, the bishop supplies a date, and the date then confirms the interpretation of the features. The hypothesis of episcopal patronage explains the ambition of the programme, but its strength lies in coherence and not in proof.
 
@@ -524,6 +524,8 @@ Bianchi, A., "Bergamo", in *Enciclopedia dell'Arte Medievale*, Rome, 1992.
 
 Bigoni, Federica, "Chiesetta di S. Giorgio al Cimitero", regional catalogue (Lombardia Beni Culturali), online entry BG020-00673, 2007, revised by Robert Ribaudo, 2013, and Nadia Marino, 2016.
 
+"Bonghi, Roberto", *Dizionario Biografico degli Italiani*, XII, Rome, 1971 (online edition, Treccani).
+
 Boskovits, Miklós, "Pittura e miniatura a Milano. Duecento e primo Trecento", in *Il millennio ambrosiano. La nuova città dal Comune alla Signoria*, Milan, 1989, pp. 51 and 68 n. 82, cited by Piazza, Balzarini and the article "Lombardia".
 
 Brolis, Maria Teresa, and Zonca, Andrea, "Atti di ultima volontà a Bergamo nella seconda metà del XII secolo", *Reti Medievali Rivista*, XI, 2010/1, pp. 351–405.
@@ -535,6 +537,8 @@ Cose di Bergamo, "La chiesa di San Giorgio in Lemine e la costola di drago", onl
 Dartein, Fernand de, *Étude sur l'architecture lombarde*, Paris, 1865–1882, p. 393.
 
 Diocesi di Bergamo, "Vangelo e bellezza", online page.
+
+Eubel, Conrad, *Hierarchia catholica medii aevi*, I, second edition, Münster, 1913, pp. 395–396.
 
 Feo, G., "Terra e potere nel medioevo. Frammentazione e ricomposizione del dominio nel territorio di Lemine (secoli XI–XIII)", *Archivio Storico Bergamasco*, 18–19, 1990, pp. 7–41.
 
