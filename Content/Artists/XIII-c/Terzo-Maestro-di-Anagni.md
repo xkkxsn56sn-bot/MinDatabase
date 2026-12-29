@@ -2,7 +2,7 @@
 layout: entry
 title: "Terzo Maestro di Anagni"
 subtitle: "Anonymous fresco painter, or group of painters, known from the vaults of Samuel and the four standing saints in the crypt of Anagni Cathedral"
-dates: "Crypt of Anagni, 1231–1255; the frescoes of Subiaco, 1228–1229, are disputed"
+dates: "Crypt of Anagni, usually dated 1231–1255; the frescoes of Subiaco, 1228–1229, are disputed"
 century: "XIII"
 
 meta:
@@ -15,7 +15,7 @@ meta:
       - label: "Birth and death"
         value: "Not recorded"
       - label: "Activity"
-        value: "Anagni, crypt of the cathedral, between 1231 and 1255; perhaps Subiaco, 1228–1229"
+        value: "Anagni, crypt of the cathedral, usually dated between 1231 and 1255; perhaps Subiaco, 1228–1229"
       - label: "Medium"
         value: "Fresco, finished in dry paint (Toesca); much of the crypt was painted a secco (Smith)"
       - label: "Eponymous works"
@@ -37,7 +37,7 @@ meta:
       - label: "1237–1257"
         value: "Bishop Pandolfo, under whom Toesca placed the frescoes of the crypt"
       - label: "1255"
-        value: "Alexander IV consecrates the two side altars of the crypt"
+        value: "Alexander IV consecrates the crypt (Toesca, Enciclopedia dell'Arte Medievale) or its two side altars (Hauknes)"
 
   - title: "KEY WORKS"
     list:
@@ -119,7 +119,7 @@ The bays and vaults have the numbers used by Toesca and Smith. "Left" and "right
 
 ## The crypt and its date
 
-An inscription in the crypt, printed by Smith, says that the altar of the martyr and bishop Magnus was moved by Master Cosmas on 20 April 1231, in the fifth year of Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>1</sup></a>. Toesca records that Bishop Alberto had the floor laid in the same year. In 1255 Pope Alexander IV<a href="/endnotes.html#fn-alexander-iv" class="footnote"><sup>2</sup></a> consecrated the two side altars.
+An inscription in the crypt, printed by Smith, says that the altar of the martyr and bishop Magnus was moved by Master Cosmas on 20 April 1231, in the fifth year of Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>1</sup></a>. Toesca records that Bishop Alberto had the floor laid in the same year. In 1255 Pope Alexander IV<a href="/endnotes.html#fn-alexander-iv" class="footnote"><sup>2</sup></a> consecrated the crypt or, according to Marius Hauknes, its two side altars.
 
 These dates do not settle when the walls were painted. Several answers have been given:
 
@@ -135,7 +135,7 @@ Smith thought that all three painters probably worked together. In bay II the fo
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-13.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-13-zoom.jpg" alt="View up and along a row of painted vaults. At the top are two rounded scenes of a vault on blue, with a messenger before a city and men carrying a golden chest. Beyond an arch painted with coloured blocks is a second vault with four scenes around a quatrefoil. In the distance, between columns, a bishop is enthroned between two female saints.">
-  <figcaption>Terzo Maestro di Anagni, vaults X (top) and IX (centre), 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_63.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, vaults X (top) and IX (centre), fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_63.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The photograph looks along the crypt from vault X, at the top, to vault IX beyond it. At the far end is a later fresco, a bishop enthroned between two female saints. Bianchi names him as the holy bishop Peter and gives the date 1324.
@@ -144,7 +144,7 @@ The photograph looks along the crypt from vault X, at the top, to vault IX beyon
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-10.jpg" alt="Four standing saints, each in front of a dark rectangular panel in a green frame. From the left: a bald, dark-bearded saint with an open book; a white-haired saint with keys hanging from his raised hand and a closed book; a bishop with mitre and pallium, blessing and holding a jewelled book; a young beardless saint with a scroll. A frieze of leaves and a damaged inscription run above them.">
-  <figcaption>Terzo Maestro di Anagni, Saints Paul, Peter, a bishop (perhaps Saint Magnus) and John the Evangelist, 1231–1255 (Fondazione Zeri), fresco. Anagni, Cathedral, crypt of San Magno, bay II. Image: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7478.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, Saints Paul, Peter, a bishop (perhaps Saint Magnus) and John the Evangelist, fresco. Anagni, Cathedral, crypt of San Magno, bay II. Image: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7478.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 Four saints stand side by side on the wall of bay II, below the figures of Hippocrates and Galen. Each has a dark rectangular panel behind him, set in a green frame. Smith took the panels for imitation marble.
@@ -155,7 +155,7 @@ Peter turns to Paul with his right hand open and raised. His keys hang by a cord
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-21.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-21-zoom.jpg" alt="The upper two thirds of the four saints, seen closer. The open book of the first saint has Latin words in capitals, and a round grey knob shows beside it. The scroll of the young saint at the right begins IN PRIN. A lamp stand covers part of the scroll.">
-  <figcaption>Terzo Maestro di Anagni, the four saints of bay II, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_029.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the four saints of bay II, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_029.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The bishop has no name beside him. Toesca and Hermanin left him unnamed. Smith called him "perhaps" Saint Magnus, and the Fondazione Zeri lists him as Magnus. The damaged inscription above the saints does not help. Toesca read it as "…ATVRIS MAGNIS DANT DOGMA SALVTIS". It belongs to the scene of Hippocrates and Galen above, and *magnis* there is an adjective, "great", not the name of the saint.
@@ -166,7 +166,7 @@ Smith admired Paul, Peter and John above all. He noted how they stand out from t
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-19.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-19-zoom.jpg" alt="A painted corner of the crypt. On the left face of a pilaster are a young saint in pink with a scroll and a naked saint covered by long pale hair. On the narrow side next to them stands a bishop with mitre, pallium, book and thin staff, in a purple patterned chasuble. To the right, on the wall, are three of the four standing saints.">
-  <figcaption>Terzo Maestro di Anagni, Saints John the Evangelist and Onuphrius and a bishop on the pilaster, with Paul, Peter and the bishop of bay II at the right, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cripta0.jpg">Rovalf</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, Saints John the Evangelist and Onuphrius and a bishop on the pilaster, with Paul, Peter and the bishop of bay II at the right, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cripta0.jpg">Rovalf</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The row continues on the pilaster at the left. On the side next to the four saints stands another bishop, in a patterned chasuble, with a book and a staff. On the front are John the Evangelist, with his gospel text once more, and Onuphrius.
@@ -175,7 +175,7 @@ Toesca gave these three figures to the same painter. The holy bishop on the oppo
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-20.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-20-zoom.jpg" alt="Two saints in front of dark blue panels within green frames. The first is young, in a blue tunic and pink mantle, with his right hand on his breast and a scroll in his left. The second is an old man, naked except for long wavy strands of pale hair, with both palms turned outwards.">
-  <figcaption>Terzo Maestro di Anagni, Saints John the Evangelist and Onuphrius, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno, front of the pilaster beside bay II. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_015.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, Saints John the Evangelist and Onuphrius, fresco. Anagni, Cathedral, crypt of San Magno, front of the pilaster beside bay II. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_015.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Onuphrius was a hermit of Egypt, "clothed only in his hair", as Smith put it. Long pale strands fall over his whole body, and he holds both palms outwards before his chest. John has his right hand on his breast, as in the group of four.
@@ -188,35 +188,35 @@ Three vaults tell how Israel returned to God under the prophet Samuel, defeated 
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-26.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-26-zoom.jpg" alt="A whole vault from below, divided by broad red and yellow bands of ornament into four scenes on dark grounds. In the centre is a quatrefoil with red leaves. The two upper scenes appear upside down.">
-  <figcaption>Terzo Maestro di Anagni, vault IX, stories of Samuel and the idols, 1231–1255 (Fondazione Zeri), fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, vault IX, stories of Samuel and the idols, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Broad bands of ornament divide the vault into four scenes, with a quatrefoil of red leaves in the centre. Toesca wrote that a more fitting division of the space could hardly be imagined.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-27.jpg" alt="A white-bearded prophet with a halo and the name SAMVEL holds up a long unrolled scroll. Two companions stand behind him. At the lower right a dense crowd looks up, and a slender flowering tree rises between them.">
-  <figcaption>Terzo Maestro di Anagni, Samuel tells the people to put away their idols, vault IX, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail; turned upright. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, Samuel tells the people to put away their idols, vault IX, fresco. Anagni, Cathedral, crypt of San Magno. Detail; turned upright. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the first scene Samuel unrolls a long scroll before a crowd. Two companions stand behind him. Toesca read the words as "AVFERTE DEOS ALIENOS DE MEDIO VESTRVM ET ASTAROT", "Put away the strange gods from among you, and Ashtaroth".
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-28.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-28-zoom.jpg" alt="Two small white nude statues topple from their supports beside the names ASTAROT and BAALI. At the right a man swings a pick, with a crowd behind him. At the left old men raise their hands towards a bust of Christ in the upper corner.">
-  <figcaption>Terzo Maestro di Anagni, the destruction of the idols, vault IX, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail; turned upright. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the destruction of the idols, vault IX, fresco. Anagni, Cathedral, crypt of San Magno. Detail; turned upright. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The people obey. A man swings a pick at the idols, which are small white nude figures labelled ASTAROT and BAALI. One falls from its column with a ball in its hand. Old men at the left raise their arms to a bust of Christ in the upper corner, with the letters IC XC. Smith thought the bust important. In the next two scenes only the Hand of God appears there, so that Christ here ties the Old Testament story to the New.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-29.jpg" alt="Samuel, with a halo and a white mantle, raises a long-handled sprinkler above a crowd that bends before him with open hands. A bucket is beside him, and older men stand behind. The Hand of God points from a circle with a star in the upper corner.">
-  <figcaption>Terzo Maestro di Anagni, Samuel purifies the people, vault IX, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, Samuel purifies the people, vault IX, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Samuel then purifies the people at Mizpah. He lifts a sprinkler over a crowd that bends before him, with a bucket beside him, and the Hand of God points from a circle with a star.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-30.jpg" alt="Samuel leans forward with a small white lamb on his covered hands, above an altar set with gems. A white-bearded man at the head of a crowd holds a long scroll. The Hand of God points down from a circle with a star. More faces look up at the lower left.">
-  <figcaption>Terzo Maestro di Anagni, Samuel offers the lamb, vault IX, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, Samuel offers the lamb, vault IX, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_011.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the last scene Samuel offers a lamb on veiled hands above a richly decorated altar. An old man behind the altar holds a scroll with the plea of the people, "NE CESSES CLAMARE P. NOBIS AD DOMINV", "Cease not to cry unto the Lord for us".
@@ -225,7 +225,7 @@ In the last scene Samuel offers a lamb on veiled hands above a richly decorated 
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-24.jpg" alt="A vault on a dark green ground with a large white and red rosette of leaves in the centre. Around it armed men in helmets fight with swords and spears. At the bottom a haloed man with a scroll bends to a red block of stone. To his right two small naked men sit on pink hills under a tree with arms hung on it.">
-  <figcaption>Terzo Maestro di Anagni (Toesca, Fondazione Zeri), or perhaps the master or a follower (Smith), the battle of Mizpah, vault VI, 1231–1255 (Fondazione Zeri), fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2025-09-29_16-51-02_002.jpeg">Gerolamondo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni (Toesca, Fondazione Zeri), or perhaps the master or a follower (Smith), the battle of Mizpah, vault VI, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2025-09-29_16-51-02_002.jpeg">Gerolamondo</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Here there are no dividing bands. The battle runs in a circle around a large rosette of leaves. Smith followed the story clockwise from a hill marked MASPHT, which is Mizpah. He counted about a dozen armed knights, with a larger number of dead Philistines beneath them.
@@ -234,7 +234,7 @@ At the bottom of the photograph Samuel sets a stone in place with his left hand.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-25.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-25-zoom.jpg" alt="A narrow strip of the edge of a vault. Soldiers in scale armour and helmets lie heaped on one another, some with their faces turned to the viewer.">
-  <figcaption>Terzo Maestro di Anagni (Toesca, Fondazione Zeri), or perhaps the master or a follower (Smith), fallen Philistines, vault VI, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_024.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni (Toesca, Fondazione Zeri), or perhaps the master or a follower (Smith), fallen Philistines, vault VI, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_024.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The strip of the vault above the wall of bay VI shows the fallen soldiers, heaped together in their armour. Toesca singled out a beaten man who shrinks to the ground and opens his hands as the enemy puts a dagger to his throat.
@@ -247,7 +247,7 @@ A cross of ornament divides the vault into four triangles. In the centre is a la
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-23.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-23-zoom.jpg" alt="A triangular scene between bands of leaf ornament. A white-bearded man with a halo, named SAMVEL, and a young man lean towards each other from either side of a tall red gate, each with a scroll. Other figures stand behind them.">
-  <figcaption>Terzo Maestro di Anagni, Samuel and Saul meet at the gate, vault V, 1231–1255 (Fondazione Zeri), fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_016.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, Samuel and Saul meet at the gate, vault V, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_016.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 One of the scenes can be seen above the wall of bay V. Samuel, with a halo, and Saul reach towards each other across a gate with tall red towers. Both hold scrolls. Smith connected the traces of writing with Saul's question, "Tell me where the seer's house is", and Samuel's reply, "I am the seer".
@@ -258,28 +258,28 @@ Toesca called the Christ another masterpiece of the painter. He set it beside th
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-31.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-31-zoom.jpg" alt="A whole vault from below. A yellow cross with curved sides and pointed ends, covered with leaf scrolls, divides four rounded scenes on bright blue. Its centre is a disc of overlapping red, yellow and blue scales. Red borders with white capitals frame the scenes; the two upper ones appear upside down.">
-  <figcaption>Terzo Maestro di Anagni, vault X, the return of the Ark, 1231–1255 (Fondazione Zeri), fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, vault X, the return of the Ark, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Philistines had captured the Ark of the Covenant and sent it back. Vault X tells what followed. A cross with curved sides and pointed ends divides the four scenes, and its centre is painted like a dome of overlapping scales. Smith counted this as the first of the four vaults by the Anagni Master, and praised the way in which the stories fill its odd spaces.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-32.jpg" alt="A city wall with many red towers curves around a golden chest set with gems, which rests on a tall stand. At the right five people huddle together, one of them bent over in a red garment. At the left one man stretches up to the chest and another holds a scroll.">
-  <figcaption>Terzo Maestro di Anagni, the Ark at Beth-shemesh, vault X, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the Ark at Beth-shemesh, vault X, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Ark first rests at Beth-shemesh, whose people are struck down because they looked into it. The city is labelled CIVITAS BETHANIENTIVM. Five sufferers huddle at the right. At the left one man reaches up to the Ark, and another holds a scroll that asks, "Who is able to stand before the Lord?"
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-33.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-33-zoom.jpg" alt="A young man leads a small group and holds out a scroll with the word ARCA, to which he points. Behind it rises a walled city with towers and an open gate. Older bearded men in long mantles stand on the other side; their faces are worn.">
-  <figcaption>Terzo Maestro di Anagni, the messengers at Kiriath-jearim, vault X, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail; turned upright. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the messengers at Kiriath-jearim, vault X, fresco. Anagni, Cathedral, crypt of San Magno. Detail; turned upright. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Messengers then go to Kiriath-jearim, here CIVITAS CARIATHERIM. A young man leads them and points to his scroll, "Ark of the Lord: come down, and bring it to you". A group of older, bearded men stands before the towers of the city.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-34.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-34-zoom.jpg" alt="Three young men in short tunics carry a golden chest on poles over their shoulders. A fourth figure lies at the lower edge. In front walk a young man in yellow and an old bearded man in a red mantle, who holds a scroll beginning REDVCAM.">
-  <figcaption>Terzo Maestro di Anagni, the Ark is carried to the house of Abinadab, vault X, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail; turned upright. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the Ark is carried to the house of Abinadab, vault X, fresco. Anagni, Cathedral, crypt of San Magno. Detail; turned upright. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Ark is carried to the house of Abinadab. An old man walks ahead with a young companion. His scroll reads "REDVCAM EA I DOMV", "Let us bring it back to the house", and ends with the name of Abinadab. Smith thought that the two might be Abinadab and his son Eleazar.
@@ -288,7 +288,7 @@ Toesca counted three bearers and Smith four. In the photograph three young men h
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-35.jpg" alt="The golden chest stands on legs under a canopy with twisted red columns and two hanging lamps. A veiled woman stands at the left with her hands held out, and a bearded man with a covered head bends in prayer at the lower right.">
-  <figcaption>Terzo Maestro di Anagni, the Ark in the house of Abinadab, vault X, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the Ark in the house of Abinadab, vault X, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_012.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the last scene the Ark stands in the house of Abinadab, under a canopy with twisted columns and two hanging lamps. A woman and a bearded man pray before it.
@@ -297,14 +297,14 @@ In the last scene the Ark stands in the house of Abinadab, under a canopy with t
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-18.jpg" alt="A wall of the crypt with two rows of scenes under arches. Between the two bays a pilaster has an apostle in red and a second figure hidden behind a lamp. Parts of the vaults show above. The lower scenes have lost most of their paint, and at the far right are saints on the next wall.">
-  <figcaption>Terzo Maestro di Anagni, the wall of bays VI (left) and V (right) with miracles of Saint Magnus, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_034.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the wall of bays VI (left) and V (right) with miracles of Saint Magnus, fresco. Anagni, Cathedral, crypt of San Magno. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_034.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Below vaults V and VI two rows of scenes show miracles of Saint Magnus. In the photograph bay VI is at the left and bay V at the right, with a pilaster between them. Toesca linked the scenes with the holy bishop Peter, who came to recognise the relics of Magnus through these miracles.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-36.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-36-zoom.jpg" alt="A lunette on dark blue. A bishop with a halo and a purple patterned chasuble leads a man in a red tunic by the wrist and points to an altar under a domed canopy with twisted columns. At the right the same man holds out his hand to a group of young men.">
-  <figcaption>Terzo Maestro di Anagni, the healing of the man with a crippled hand, 1231–1255 (Fondazione Zeri), fresco. Anagni, Cathedral, crypt of San Magno, bay V. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_016.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the healing of the man with a crippled hand, fresco. Anagni, Cathedral, crypt of San Magno, bay V. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_016.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the upper scene of bay V a bishop with a halo leads a man with a crippled hand to an altar under a canopy. At the right the man, now healed, shows his hand to his friends.
@@ -313,14 +313,14 @@ The lower scene is badly worn. Smith saw in it a woman who had drowned in a well
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-37.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-37-zoom.jpg" alt="A lunette on dark blue. At the left a man with a stick walks ahead of two men who carry a limp figure. In an elaborate building with twisted columns and a hanging curtain, a woman sits up in bed. A bishop with a halo stands at the right and holds her hand.">
-  <figcaption>Terzo Maestro di Anagni, the healing of a paralysed woman, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno, bay VI. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_024.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the healing of a paralysed woman, fresco. Anagni, Cathedral, crypt of San Magno, bay VI. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_024.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 In the upper scene of bay VI a paralysed woman is carried in from the left. A man at the far left leans on a stick. Inside the building she sits up in bed, and Magnus takes her by the hand. Smith gives her name as Lisa.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-38.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-38-zoom.jpg" alt="A damaged lunette. A haloed bishop lies in an open white tomb in front of a domed building. A priest at the right reads from a book, with a cross held up behind him, and groups of people stand on both sides. At the lower left a man in a short blue garment, with the name ANDREAS beside him, looks up. A large area of paint is lost in the centre.">
-  <figcaption>Terzo Maestro di Anagni, the healing of Andreas at the tomb of Saint Magnus, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno, bay VI. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_025.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, the healing of Andreas at the tomb of Saint Magnus, fresco. Anagni, Cathedral, crypt of San Magno, bay VI. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_025.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Below, the saint lies in his open tomb. A priest reads from a book, and a cross is held up behind him. At the lower left sits a crippled man in a short blue garment, whose name, Andreas, is written beside him. The rest of the scene has fallen from the wall. Hermanin thought this cripple perhaps the finest of all the painter's figures for naturalness and life.
@@ -331,7 +331,7 @@ The names are not the same everywhere. The photographs in the catalogue of the F
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-22.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-22-zoom.jpg" alt="Two standing saints in dark panels within green frames. The first has short white hair, a pale tunic and a red mantle, and holds a closed jewelled book. The second is covered by long pale strands of hair and crosses his hands on his breast. The lower part of the pilaster has lost its paint.">
-  <figcaption>Terzo Maestro di Anagni, Saints Peter and Onuphrius, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno, pilaster between bays V and VI. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_017.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Terzo Maestro di Anagni, Saints Peter and Onuphrius, fresco. Anagni, Cathedral, crypt of San Magno, pilaster between bays V and VI. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_017.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Peter and Onuphrius stand on the front of the pilaster between the two bays. Peter has a white tunic and a red mantle and holds a closed book. Onuphrius crosses his hands on his breast. Toesca and Smith record an apostle on the side of the pilaster at the right, in a white tunic and red mantle according to Toesca.
@@ -429,14 +429,14 @@ The paintings of the other two masters stand beside those of the Third Master in
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-16.jpg" alt="A lunette with two old bearded men in tall caps, seated on either side of two lecterns with open books. The man at the left is labelled GALIENVS; the man at the right sits on a tall wooden chair and raises his hand. Shelves with white jars are at the right. Inscriptions run around the arch and below the scene.">
-  <figcaption>Primo Maestro di Anagni (the Painter of the Translations), Hippocrates and Galen, 1231–1255, fresco. Anagni, Cathedral, crypt of San Magno, bay II. Photo: <a href="https://commons.wikimedia.org/wiki/File:Galenoghippokrates.jpg">Nina Aldin Thune</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Primo Maestro di Anagni (the Painter of the Translations), Hippocrates and Galen, fresco. Anagni, Cathedral, crypt of San Magno, bay II. Photo: <a href="https://commons.wikimedia.org/wiki/File:Galenoghippokrates.jpg">Nina Aldin Thune</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/">CC BY-SA 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Hippocrates and Galen, above the four saints, are by the Painter of the Translations, now the Primo Maestro.
 
 <figure>
   <img src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-14.jpg" data-zoom-src="/Images/Terzo-Maestro-di-Anagni/terzo-maestro-di-anagni-14-zoom.jpg" alt="A lunette with Christ seated in the centre, blessing and holding an open book with EGO SVM LVX MVNDI. At the left are a white-haired apostle and a dark-haired saint; at the right a tonsured saint and a young saint with a scroll. The lower part is lost. A marble slab with a long Latin inscription is set into the bare wall below.">
-  <figcaption>Secondo Maestro di Anagni (the Ornatista), Christ enthroned among saints, 1231–1255, fresco, with the inscription of 1231 below. Anagni, Cathedral, crypt of San Magno, bay IV. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_59.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Secondo Maestro di Anagni (the Ornatista), Christ enthroned among saints, fresco, with the inscription of 1231 below. Anagni, Cathedral, crypt of San Magno, bay IV. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_59.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Christ among four saints, on the wall of bay IV, is by the Ornatista, now the Secondo Maestro, for Toesca, Smith and the Fondazione Zeri. Hermanin gave it to the weaker painter of the nursing Virgin. The open book has the words "I am the light of the world". The marble slab below carries an inscription of 1231.

@@ -2,7 +2,7 @@
 layout: entry
 title: "Primo Maestro di Anagni"
 subtitle: "Anonymous painter of the crypt of San Magno in Anagni Cathedral, called by Pietro Toesca the Painter of the Translations, author of more than half of its frescoes and of two miniatures in a Sacramentary made for Anagni"
-dates: "Active in the second quarter of the thirteenth century (between 1231 and 1255); dated by Miklós Boskovits to the first decade of the twelfth century"
+dates: "Active in the thirteenth century, usually dated between 1231 and 1255; dated by Miklós Boskovits to the first decade of the twelfth century"
 century: "XIII"
 
 meta:
@@ -30,7 +30,7 @@ meta:
   - title: "CHRONOLOGY"
     pairs:
       - label: "Conventional dating"
-        value: "Between the Cosmatesque floor of 1231 and the consecration of the altars in 1255 (Toesca, Smith, Fondazione Zeri)"
+        value: "About 1250 (Toesca); about 1250–1255 (Smith); between the Cosmatesque floor of 1231 and the consecration of 1255 (Fondazione Zeri)"
       - label: "Boskovits (1979)"
         value: "First decade of the twelfth century, when Bishop Pietro (1062–1105) was completing the cathedral"
       - label: "Van Marle (1921)"
@@ -108,6 +108,7 @@ bibliography:
     - "De Sanctis, M. L., Bianchi, A., and Lauria, A., 'Anagni', *Enciclopedia dell'Arte Medievale*, I, Rome, 1991."
     - "Cappelletti, Lorenzo, *Gli affreschi della cripta anagnina. Iconologia*, Rome, 2002."
     - "Mengarelli, Chiara, 'La rappresentazione di un potere. Il vescovo di Anagni Pietro da Salerno († 1105)', *Incontri*, 28, 2, 2013."
+    - "Müller, Kathrin, 'Profane Knowledge, Sacred Insights: The Cosmological Diagrams in the Crypt of Anagni Cathedral', *Codex Aquilarensis*, 33, 2017, pp. 55–72."
     - "Hauknes, Marius B., 'Painting against Time: Spectatorship and Visual Entanglement in the Anagni Crypt', *The Art Bulletin*, 103, 1, 2021, pp. 7–36."
     - "Reali, 'La scrittura della scienza nella cattedrale di Anagni', *Giornale di storia*, 2023."
 ---
@@ -120,7 +121,7 @@ The *Primo Maestro di Anagni*, the First Master of Anagni, is the name given to 
 
 Smith believed that the Master of the Translations painted more than half of the crypt. His work includes the central apse, with the stories of Saint Magnus and the vision of the Lamb. It includes the left apse, with the stories of Saint Secondina and a great enthroned Virgin. It includes the scene of Hippocrates and Galen and the diagrams of the Zodiac and the Microcosm. It includes most of the vaults of the front aisle, with visions of the Apocalypse and figures from the Old Testament.
 
-The painter also worked on parchment. In 1955 [Edward B. Garrison](/scholars.html#garrison-edward) showed that two miniatures in a Sacramentary made for Anagni are by his hand. The manuscript is now in the Vatican Library. Its evidence has become central to a long debate about the date of the painter. Most scholars place him in the second quarter of the thirteenth century, but [Miklós Boskovits](/scholars.html#boskovits-miklos) placed him more than a century earlier.
+The painter also worked on parchment. In 1955 [Edward B. Garrison](/scholars.html#garrison-edward) showed that two miniatures in a Sacramentary made for Anagni are by his hand. The manuscript is now in the Vatican Library. Its evidence has become central to a long debate about the date of the painter. Most scholars place him in the thirteenth century, but [Miklós Boskovits](/scholars.html#boskovits-miklos) placed him more than a century earlier.
 
 The page that follows describes the cathedral and its crypt, the legends of the local saints and the division of the work among the three painters. It sets out the evidence of the Sacramentary and the debate about the date. It describes the painter's style, as Toesca and Smith saw it. It also recalls the scientific and apocalyptic subjects of the crypt. It ends with the frescoes at Tivoli that some scholars give to the same hand.
 
@@ -144,9 +145,9 @@ In English:
 
 The transcription follows the text printed by Smith, compared with a photograph of the stone. It differs from his in two abbreviations: *ipsius*, and *profunditus*, "deep down", which Barbier de Montault had also read.
 
-The crypt was consecrated in 1255 by Pope Alexander IV<a href="/endnotes.html#fn-alexander-iv" class="footnote"><sup>2</sup></a>, himself a native of Anagni. Between these two dates most scholars place the frescoes. The *Enciclopedia dell'Arte Medievale* calls them one of the greatest witnesses of medieval painting before Assisi. They cover more than five hundred square metres. They have survived almost complete.
+In 1255 Pope Alexander IV<a href="/endnotes.html#fn-alexander-iv" class="footnote"><sup>2</sup></a> performed a consecration in the crypt. Toesca, the *Enciclopedia dell'Arte Medievale* and Kathrin Müller speak of the consecration of the crypt itself. Marius Hauknes writes that the pope consecrated its two side altars. Most scholars place the frescoes between 1231 and 1255. The *Enciclopedia dell'Arte Medievale* calls them one of the greatest witnesses of medieval painting before Assisi. They cover more than five hundred square metres. They have survived almost complete.
 
-Anagni was a papal city. Four of the greatest popes of the thirteenth century came from it: Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>3</sup></a>, Gregory IX, Alexander IV and Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>4</sup></a>. Popes often resided there, and the city played a notable political role between the papal lands and the southern kingdom. The crypt belongs to this world of the papal court. Its learned programme reflects the culture of the clergy around the popes.
+Anagni was a papal city. Four of the greatest popes of the thirteenth century were linked with it: Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>3</sup></a>, Gregory IX, Alexander IV and Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>4</sup></a>. Popes often resided there, and the city played a notable political role between the papal lands and the southern kingdom. The crypt belongs to this world of the papal court. Its learned programme reflects the culture of the clergy around the popes.
 
 The programme combines very different subjects. It includes the stories of the local saints, the Apocalypse, the stories of the Ark of the Covenant and of Samuel, Old Testament figures and a rare representation of the structure of the world. The scientific images, with the Zodiac, the Microcosm and the physicians Hippocrates and Galen, stand near one of the entrances. Marius Hauknes has described the visitor's movement through this "labyrinthine" programme. The First Master painted the beginning and the end of the visitor's path, from the entrance to the main apse.
 
@@ -194,9 +195,9 @@ The manuscript is digitised by the Vatican Library, but its images are not free 
 
 ## The Problem of the Date
 
-Toesca dated the frescoes to the second quarter of the thirteenth century. He relied on the inscription of 1231, on the consecration of 1255 and on the link he saw between the Third Master and the frescoes of Subiaco of 1228. This dating was accepted by almost all later scholars. The Fondazione Zeri dates every scene of the crypt between 1231 and 1255. Smith agreed that the paintings were finished before the consecration of 1255.
+Toesca placed the frescoes about 1250, in the time of Bishop Pandolfo. Alessandro Bianchi later summed up his dating as the second quarter of the thirteenth century, on the evidence of the inscription of 1231, the consecration of 1255 and the frescoes of Subiaco of 1228. Most later scholars have kept a date in the thirteenth century, but they do not agree on the decade. Müller, for example, prefers the beginning of the century for the First Master. The Fondazione Zeri dates every scene of the crypt between 1231 and 1255. Smith agreed that the paintings were finished before the consecration of 1255.
 
-Two scholars proposed an earlier date for the First Master. [Raimond van Marle](/scholars.html#van-marle-raimond), in 1921, placed him in the time of Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>7</sup></a>, between 1159 and 1181. Boskovits, in 1979, went much further. He placed the painter in the first decade of the twelfth century. This was the time when Bishop Pietro was completing his cathedral.
+Other scholars have proposed a date in the twelfth century for the First Master. [Raimond van Marle](/scholars.html#van-marle-raimond), in 1921, placed him in the time of Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>7</sup></a>, between 1159 and 1181. Boskovits, in 1979, went much further. He placed the painter in the first decade of the twelfth century. This was the time when Bishop Pietro was completing his cathedral.
 
 Boskovits's argument rested on several observations. The *Enciclopedia dell'Arte Medievale* notes that critics had long found it difficult to fit the First Master into the thirteenth century. His closest stylistic parallels are works of the early twelfth century. His decorative repertory has an early Christian flavour. Garrison's judgement on the script of the Sacramentary pointed in the same direction.
 
@@ -232,32 +233,32 @@ Toesca and the *Enciclopedia dell'Arte Medievale* also stress the relation with 
 
 Geography supports the link. Tivoli lies in the valley of the Aniene, between Subiaco and Rome. Subiaco, where the Third Master's style appears, is less than twenty miles from Anagni. Smith concluded that the painters, like the Cosmati marble workers, came from Rome to work in Anagni. The crypt is thus a monument of Roman painting outside Rome.
 
-The First Master remains a painter between two centuries. His style looks back to the Roman painting of about 1100, while his frescoes sit in a crypt paved in 1231 and consecrated in 1255. His manuscript was made for Anagni and includes saints canonised after 1228, yet its script has been judged older. The debate is not closed. Whatever his date, he was the main narrator of the crypt of Anagni.
+The First Master remains a painter between two centuries. His style looks back to the Roman painting of about 1100, while his frescoes sit in a crypt where the floor was laid in 1231 and a consecration took place in 1255. His manuscript was made for Anagni and includes saints canonised after 1228, yet its script has been judged older. The debate is not closed. Whatever his date, he was the main narrator of the crypt of Anagni.
 
 ## Catalogue
 
 ### The Crypt of San Magno
 
 <figure>
-  <img src="/Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-10.jpg" alt="Interior of a low crypt with stout stone columns carrying small cross vaults, every surface of the vaults and arches painted with figures and ornament in red, blue, green and ochre; the floor is a pavement of inlaid marble circles and bands, and a marble altar stands in the middle distance.">
-  <figcaption>Crypt of San Magno, Anagni Cathedral, view across the aisles with the painted vaults and the Cosmatesque floor. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7186.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-24.jpg" data-zoom-src="/Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-24-zoom.jpg" alt="A dim crypt seen along an aisle: stone columns carry small painted vaults; in the nearest vault a crowned woman with raised hands fills a round medallion among towered cities; beyond it is a vault with a star on a blue ground, and then an altar against a bare wall; a floor of inlaid marble circles runs between the columns.">
+  <figcaption>Crypt of San Magno, Anagni Cathedral, view along the middle aisle with vaults XII and XIII and the Cosmatesque floor. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_60.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Crypt of San Magno* is seen here across its aisles. Stout columns of grey stone carry small cross vaults. Every vault and arch is covered with paintings. The floor is a pavement of inlaid marble, with large discs and interlacing bands. In the middle distance stands a marble altar.
+*The Crypt of San Magno* is seen here along its middle aisle. Stone columns with carved capitals carry small cross vaults. The vaults and arches are covered with paintings. The floor is a pavement of inlaid marble, with large discs and interlacing bands. At the far end an altar stands against a bare wall.
 
 The crypt lies beneath the presbytery of the cathedral of Anagni. It has three apses and three transverse aisles. Twenty-one vaults cover the space, and each is numbered by modern scholars. Vaults I and II stand near the entrance, while vaults XVIII to XXI are close to the main altar. The First Master painted at both ends of the crypt.
 
 The floor was laid in 1231 by Cosma di Jacopo and his sons Luca and Jacopo. An inscription of the same year names Master Cosmas, Pope Gregory IX and Bishop Alberto. The floor is one of the best preserved works of the Roman marble workers called Cosmati. Its patterns of discs and bands lead the visitor through the space. The frescoes above are usually dated after it.
 
-The photograph shows how closely the painting covers the building. There is almost no bare surface between the vaults, the arches and the walls. Frames of red, white and green divide the vaults into fields. Ornamental bands run along every arch. The effect is that of a single painted interior.
+The photograph shows how closely the painting covers the vaults and arches. Frames of red, white and green divide the vaults into fields. Ornamental bands run along every arch. The end of the aisle is bare, because the frescoes of bay XIV have not survived.
 
-The three painters of the crypt shared this framework. Smith noted that their frames have the same red borders and the same small dentil patterns. The scenes of different hands sometimes overlap at their edges. This led him to believe that the painters worked at the same time. The photograph shows vaults by more than one of them.
+The three painters of the crypt shared this framework. Smith noted that their frames have the same red borders and the same small dentil patterns. The scenes of different hands sometimes overlap at their edges. This led him to believe that the painters worked at the same time. The photograph shows two vaults by different hands. The nearest is vault XII, by the Second Master, with the Virgin in its central medallion. Beyond it is vault XIII, with the capture of the Ark, by the First Master.
 
 The scale of the crypt is small. The vaults are low, and the paintings can be seen from close by. This explains the care given to detail, in faces, garments and inscriptions. A visitor could read the long Latin verses that run along the borders. The paintings were meant for a learned public.
 
-The crypt was a place of pilgrimage. The relics of Saint Magnus lie under the main altar, and other relics lie under the side altars. Pilgrims moved around the altars and under the vaults. Marius Hauknes has studied this movement and the way the paintings guided it. The photograph gives an idea of the crowded painted space they saw.
+The crypt was a place of pilgrimage. The relics of Saint Magnus lie under the main altar, and other relics lie under the side altars. Pilgrims moved around the altars and under the vaults. Marius Hauknes has studied this movement and the way the paintings guided it. The photograph gives an idea of the painted space they saw.
 
-The photograph comes from the Atlante dell'arte italiana. It is an old view, taken with strong lighting. The light falls evenly on columns and vaults alike. The colours seen in the photograph are close to those described by Toesca. They have kept their brightness for almost eight centuries.
+The photograph was taken by Diego Baglieri. The light is low, and the lower part of the crypt is in shadow. The vaults are brighter, and their blue, red, green and yellow can be seen clearly. The lamp, the ropes and the panels belong to the modern museum. The zoom allows the scenes of the two vaults to be studied.
 
 ### The Central Apse
 
@@ -420,6 +421,23 @@ The colours of the vault are strong and few. The red of Christ's robe stands out
 
 The photograph shows one section of the vault from below. It comes from an old series of views of the crypt. Its size is small, and some details are hard to read. The ornamental border at the top is well preserved. The face of Christ, with his white beard and staring eyes, is clear.
 
+### Four Cherubim around the Monogram of Christ
+
+<figure>
+  <img src="/Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-23.jpg" alt="A cross vault seen from below, divided by two broad blue bands with flowers into four white fields sprinkled with red stars; a medallion with the monogram of Christ stands at the crossing, and four smaller medallions stand at the ends of the bands; in each field a cherub with a golden halo and long dark wings lies diagonally, with open hands beside the wings and bare feet beside a wheel in the corner; a thin dark line crosses the right side of the photograph.">
+  <figcaption>Primo Maestro di Anagni, Four cherubim around the monogram of Christ, vault XVII, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7490.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+*Four Cherubim around the Monogram of Christ* fill vault XVII. Smith placed the vault to the left of the Vision of the Almighty. Two broad blue bands cross at the centre and divide the vault into four fields. At the crossing is a medallion with the monogram of Christ and the letters alpha and omega. Four smaller medallions stand at the ends of the bands.
+
+Each field has a white ground sprinkled with red stars. A cherub lies across it, with the head towards the centre and the feet in the corner of the vault. The face is framed by a golden halo. Long dark wings cover the body, and small pale marks are scattered over the feathers. Two open hands appear beside the wings.
+
+The feet of each cherub stand beside a wheel. In the tenth chapter of Ezekiel wheels stand beside the cherubim and move with them. Dark marks can be seen on the palms of the hands. Müller described them as wounds that connect the cherubim with Christ.
+
+Toesca wrote that the painter imagined cherubim who hold up the monogram of Christ. He listed the vault among the images of the Apocalypse and gave it to the Painter of the Translations. The Fondazione Zeri also gives it to the First Master. Smith described it with the Defeat of the Rebel Angels, on the other side of the Vision of the Almighty.
+
+The photograph comes from the Atlante dell'arte italiana. It shows the whole vault from below. A thin dark line crosses the right side of the image; it is probably a wire in front of the vault. The resolution is modest, so there is no zoom.
+
 ### The Ascension of Elijah
 
 <figure>
@@ -475,7 +493,7 @@ The photograph comes from the Atlante dell'arte italiana. It shows the whole vau
 
 *The Defeat of the Rebel Angels* is painted on vault XIX. A small medallion with a jewelled cross stands at the centre. In each section of the vault an angel overpowers a demon. The angels have haloes, brown wings and pale garments. The demons are small, dark and winged.
 
-The subject has been read in more than one way. Smith called it the Defeat of the Rebel Angels. Toesca wrote that the angels strangle the demons, and that one of them shows the enemies their eternal condemnation. The title of the photograph speaks of angels who hold back the four demons, or winds, of destruction. This reading recalls the seventh chapter of Revelation.
+The subject has been read in more than one way. Smith called it the Defeat of the Rebel Angels. Toesca wrote that the angels strangle the demons, and that one of them shows the enemies their eternal condemnation. The title of the photograph speaks of angels who hold back the four demons, or winds, of destruction. This reading recalls the seventh chapter of Revelation, and Müller also sees here angels who hold the four winds.
 
 The vault stands beside the Vision of the Almighty. On the other side of that vault is vault XVII, with four cherubim around a monogram. Smith described the three vaults as one group, above and around the main altar. They form part of the cycle of the Apocalypse. The Fondazione Zeri gives all three to the First Master.
 

@@ -30,7 +30,7 @@ meta:
   - title: "CHRONOLOGY"
     pairs:
       - label: "Crypt of Anagni Cathedral"
-        value: "Christ enthroned among saints and donors, and a Virgin enthroned among saints, attributed by Bertelli; the crypt was painted between 1231 and 1255"
+        value: "Christ enthroned among saints and donors, and a Virgin enthroned among saints, attributed by Bertelli; the paintings of the crypt are usually dated between 1231 and 1255"
       - label: "San Pietro in Vineis"
         value: "Nuns' choir, after 1256: dated about 1255 (Bianchi), 1258–1261 (Boehm), before 1263 (Romano), after the mid-1260s (Zappasodi)"
       - label: "Grottaferrata"
@@ -360,7 +360,7 @@ A narrow field at the left, inside the same red frame, holds another bishop. He 
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-14.jpg" data-zoom-src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-14-zoom.jpg" alt="Interior of a dim crypt: a painted half-dome with figures and a central medallion above a small barred window; painted saints and scenes on the curved wall below; a stone altar in the foreground.">
-  <figcaption>First Master of Anagni (Master of the Translations), apse of the crypt of San Magno, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_57.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>First Master of Anagni (Master of the Translations), apse of the crypt of San Magno, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_57.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The crypt of San Magno* lies beneath Anagni Cathedral. The photograph shows one of its apses, with a painted half-dome above a small window. Figures fill the dome and the curved wall below. A stone altar stands in the foreground. The crypt is the setting in which the Maestro di San Pietro in Vineis was formed.
@@ -369,7 +369,7 @@ The crypt was begun together with the cathedral in the late eleventh century. It
 
 The paintings of the crypt are among the most important of the Middle Ages in Italy. They show cosmological scenes, stories of the Old Testament and of the Apocalypse, and images of angels and the four living creatures. Stories of Saint Secondina and Saint Magnus run along the walls and the apses. A famous scene shows the physicians Hippocrates and Galen. The programme joins theology, history and natural philosophy.
 
-The Italian national catalogue dates the paintings between 1231 and 1255. In 1231 the altar with the relics of Saint Magnus was removed and replaced by a new one, made by the Roman marble worker Cosma. In 1255 Pope Alexander IV consecrated a side altar of the crypt. The paintings fall between these two events. Most scholars accept this range for the work of the Second and Third Masters.
+The Italian national catalogue dates the paintings between 1231 and 1255. In 1231 the altar with the relics of Saint Magnus was removed and replaced by a new one, made by the Roman marble worker Cosma. In 1255 Pope Alexander IV performed a consecration in the crypt. The paintings fall between these two events. Most scholars accept this range for the work of the Second and Third Masters.
 
 Pietro Toesca, in 1902, distinguished three painters in the crypt. He called them the [Master of the Translations](/Content/Artists/XIII-c/Primo-Maestro-di-Anagni.html), the Ornamentalist and Frater Romanus. They are now known as the First, Second and Third Masters of Anagni. The Second Master is linked with the chapel of Saint Sylvester at Santi Quattro Coronati in Rome. The Third Master is linked with the frescoes of the Sacro Speco at Subiaco.
 
@@ -383,7 +383,7 @@ The Maestro di San Pietro in Vineis learned his art in this setting. His panel o
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-15.jpg" data-zoom-src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-15-zoom.jpg" alt="A dim crypt seen along an aisle: columns support small painted vaults covered with figures and ornament; a floor of coloured marble in geometric patterns runs between the columns.">
-  <figcaption>Masters of the crypt of Anagni, view of the crypt of San Magno with its painted vaults, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_60.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Masters of the crypt of Anagni, view of the crypt of San Magno with its painted vaults, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_60.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This view* of the crypt looks along one of its aisles. Columns carry small cross vaults, each painted with figures and ornament. The light is dim, and the colours glow in the darkness. A floor of coloured marble in geometric patterns runs between the columns. The photograph gives an idea of the space as a whole.
@@ -406,7 +406,7 @@ The crypt has been restored several times. Its paintings were studied by Toesca 
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-16.jpg" alt="Fresco on a curved vault: a golden chest set with gems stands on a wooden cart with spoked wheels, drawn by two cows; on the right a walled city with towers, faces at the battlements and men in the gateway, with the inscription AZOTVM; at upper left figures hold a tablet covered in signs; a golden rosette in a circle above.">
-  <figcaption>Second Master of Anagni (Ornamental Painter), The Ark of the Covenant on a cart, from the stories of the Ark, vault XI, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7477.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Second Master of Anagni (Ornamental Painter), The Ark of the Covenant on a cart, from the stories of the Ark, vault XI, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7477.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Ark of the Covenant* rides on a wooden cart in this vault of the crypt of Anagni. It is a golden chest with a gabled lid, set with coloured stones. Two cows draw the cart, which rolls on large spoked wheels. On the right rises a walled city, and the inscription beside it reads AZOTVM. This is the Latin name of Ashdod, the Philistine city where the Ark was first brought.
@@ -429,7 +429,7 @@ The Maestro di San Pietro in Vineis took from this repertory his crowded towns a
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-17.jpg" alt="Detail of a fresco: a walled city with towers and gabled roofs, many heads looking out over the battlements; below, three men stand in the gateway, one holding a club, between golden panels decorated with squares.">
-  <figcaption>Second Master of Anagni (Ornamental Painter), The Philistines in their city, from the stories of the Ark, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7481.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Second Master of Anagni (Ornamental Painter), The Philistines in their city, from the stories of the Ark, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7481.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Philistines* crowd behind the walls of their city in this detail of the stories of the Ark. Heads look out over the battlements and from the windows of the towers. Below, three men stand in the gateway. The bearded man in front holds a club on his shoulder. Golden panels decorated with squares flank the gate.
@@ -452,7 +452,7 @@ The scene also shows the narrative gifts of the crypt painters. In a small space
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-18.jpg" alt="Fresco on a curved surface: a fortified city with brick towers and a golden gate, a row of heads above the walls; in the gateway a man with a club and others behind him; the inscription MVTOZA runs along the lower border.">
-  <figcaption>Second Master of Anagni (Ornamental Painter), A city of the Philistines, from the stories of the Ark, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7485.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Second Master of Anagni (Ornamental Painter), A city of the Philistines, from the stories of the Ark, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7485.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *A city of the Philistines* fills this curved section of the vault. It is a fortress with brick towers, grey battlements and a golden gate. Heads look out over the walls in a long row. In the gateway stands a man with a club, with two companions behind him. An inscription along the lower border reads MVTOZA.
@@ -469,13 +469,13 @@ Below the city, a band of painted ornament runs along the lower edge. Its square
 
 The style shows the Second Master, the Ornamental Painter, at his most decorative. The forms are flat and linear, and the colours bright. The faces are small and repeated in rows. The architecture is a pattern rather than a structure. The Maestro di San Pietro in Vineis worked among such models and later hardened them.
 
-The crypt was painted between 1231 and 1255. In 1231 the relics of Saint Magnus were moved to a new altar made by the Roman marble worker Cosma. In 1255 Alexander IV consecrated a side altar in the crypt. Zappasodi accepts these dates for the work of the Second and Third Masters. The Maestro di San Pietro in Vineis began his career within this busy workshop world.
+The paintings of the crypt are usually dated between 1231 and 1255. In 1231 the relics of Saint Magnus were moved to a new altar made by the Roman marble worker Cosma. In 1255 Alexander IV performed a consecration in the crypt. Zappasodi accepts these dates for the work of the Second and Third Masters. The Maestro di San Pietro in Vineis began his career within this busy workshop world.
 
 ### The Philistine City of Ekron
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-19.jpg" alt="Fresco in a diamond-shaped vault section: a bearded man with an inscribed scroll above a walled city with towers; crowds of faces on the right and left; a man in a gateway below; the inscription ACCARON and a mask at the lower point; ornamental borders around.">
-  <figcaption>Second Master of Anagni (Ornamental Painter), The Philistine city of Ekron, from the stories of the Ark, vault XII, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_ekron.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Second Master of Anagni (Ornamental Painter), The Philistine city of Ekron, from the stories of the Ark, vault XII, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_ekron.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Philistine city of Ekron* fills a diamond-shaped section of a vault. Its name can be read on the lower border as ACCARON, the Latin form used in the Vulgate. A walled city with towers occupies the centre. Above it, a bearded man holds an unrolled scroll with an inscription. Crowds of faces fill the spaces on both sides.
@@ -498,7 +498,7 @@ This scene is the richest of the four from the stories of the Ark shown here. It
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-20.jpg" alt="Fresco of a row of bearded elders in long robes of red, green and white, each raising a golden chalice above his head with the right hand and holding a golden vessel at the waist with the left; above each chalice a small golden object against the blue ground.">
-  <figcaption>First Master of Anagni (Master of the Translations), The Elders of the Apocalypse, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7183.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>First Master of Anagni (Master of the Translations), The Elders of the Apocalypse, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7183.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Elders of the Apocalypse* stand in a long row in this part of the crypt. Each raises a golden chalice above his head with the right hand. With the left hand each holds a golden vessel at the waist. They wear long robes of red, green and white, with heavy folds. Their bearded faces turn upward and to the right.
@@ -521,7 +521,7 @@ The Maestro di San Pietro in Vineis also used rows of figures. In his Mission of
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-21.jpg" alt="Fresco on a blue-grey vault: a golden lamb with a halo stands before an inscribed book in a circular medallion at the centre, flanked by the four winged symbols of the evangelists; rows of elders raising chalices along the lower edge.">
-  <figcaption>First Master of Anagni (Master of the Translations), The Adoration of the Lamb, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Adoration_of_the_lamb.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>First Master of Anagni (Master of the Translations), The Adoration of the Lamb, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Adoration_of_the_lamb.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Adoration of the Lamb* fills a vault of the crypt. At its centre a golden lamb with a halo stands in a circular medallion. Beside it lies an open book with an inscription. Four winged creatures surround the medallion, the symbols of the evangelists. Along the lower edge, rows of elders raise their chalices toward the Lamb.
@@ -544,7 +544,7 @@ The Adoration of the Lamb crowns the eastern part of the crypt. It sums up the v
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-22.jpg" alt="Fresco on a curved vault section: four riders gallop across a blue sky above green hills and brown ground; at upper left a haloed rider on a white horse draws a bow; beside him a rider in green raises a sword; below, a winged rider on a dark horse and a rider in yellow on a white horse, with a pair of scales between them; an inscription runs along the lower border.">
-  <figcaption>First Master of Anagni (Master of the Translations), The Four Horsemen of the Apocalypse, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Four_Horsemen.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>First Master of Anagni (Master of the Translations), The Four Horsemen of the Apocalypse, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Four_Horsemen.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Four Horsemen* gallop across a section of a vault in the crypt. At the upper left, a rider with a halo draws his bow from a white horse. Beside him a rider in green raises a sword. Below, a winged rider on a dark horse and a rider in yellow on a white horse follow. A pair of scales hangs between them.
@@ -567,7 +567,7 @@ The Maestro di San Pietro in Vineis learned from such scenes how to show movemen
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-23.jpg" alt="Fresco on a vault: Christ seated on a rainbow in an almond-shaped glory, in a red robe, a sword issuing from his mouth, holding stars in one hand and a key in the other; haloed angels and candlesticks on both sides; small churches below; ornamental bands frame the scene.">
-  <figcaption>First Master of Anagni (Master of the Translations), Christ among the seven candlesticks, vault before the apse, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Volta_dinanzi_all%27abside._Cristo_in_mezzo_alle_sette_chiese.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>First Master of Anagni (Master of the Translations), Christ among the seven candlesticks, vault before the apse, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Volta_dinanzi_all%27abside._Cristo_in_mezzo_alle_sette_chiese.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Christ among the seven candlesticks* appears in the vault before an apse of the crypt. Christ sits on a rainbow in an almond-shaped glory. He wears a red robe, and a sword issues from his mouth. In one hand he holds a cluster of stars, in the other a key. Haloed angels and tall candlesticks stand on both sides.
@@ -590,7 +590,7 @@ The crypt shows Christ in many forms. He appears as the Lamb, as the lord among 
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-24.jpg" alt="Fresco on a vault: in a large white circle, a bearded prophet in green rides a cart with large wheels drawn by four galloping horses and waves his mantle; at upper left a haloed bearded figure reaches out; small leaf-shaped medallions with birds and plants surround the circle on an ochre ground with green scrolls.">
-  <figcaption>First Master of Anagni (Master of the Translations), The fiery chariot of Elijah, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Cattedrale_di_Santa_Maria_-_2023-09-14_23-56-30_001.JPG">Rita batacchi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>First Master of Anagni (Master of the Translations), The fiery chariot of Elijah, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Cattedrale_di_Santa_Maria_-_2023-09-14_23-56-30_001.JPG">Rita batacchi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The fiery chariot of Elijah* fills a vault of the crypt. In a large white circle, the prophet rides a cart with large wheels. Four horses, red and white, gallop to the right. Elijah, bearded and dressed in green, waves his mantle with one hand. Small leaf-shaped medallions with birds and plants surround the circle.
@@ -613,7 +613,7 @@ The scene shows the variety of subjects in the crypt. Next to the Apocalypse and
 
 <figure>
   <img src="/Images/Maestro-di-San-Pietro-in-Vineis/maestro-di-san-pietro-in-vineis-25.jpg" alt="Fresco on a vault: in a square field at the centre, a haloed priest in a red mantle raises a chalice, and an armoured man with a halo holds out a round loaf in a bowl; between them an altar under a striped canopy; inscriptions above name them; triangular fields with vases and birds and round medallions with peacocks surround the square.">
-  <figcaption>First Master of Anagni (Master of the Translations), The meeting of Abraham and Melchizedek, between 1231 and 1255, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Cattedrale_di_Santa_Maria_-_2023-09-14_23-57-15_001.JPG">Rita batacchi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>First Master of Anagni (Master of the Translations), The meeting of Abraham and Melchizedek, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Cattedrale_di_Santa_Maria_-_2023-09-14_23-57-15_001.JPG">Rita batacchi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The meeting of Abraham and Melchizedek* is painted in a square field at the centre of a vault. On the left, Melchizedek, with a halo and a red mantle, raises a chalice. On the right, Abraham, in mail armour, holds a bowl with bread. Between them stands an altar under a striped canopy. Inscriptions above the figures give their names.

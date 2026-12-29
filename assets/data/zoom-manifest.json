@@ -24545,6 +24545,13 @@
       "sha256": "3b59bfce679c296585e74ca63098b2ba3b19e3a6834d289e8f85f9864103049b"
     },
     {
+      "path": "Images/Primo-Maestro-di-Anagni/primo-maestro-di-anagni-24-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 997991,
+      "sha256": "6c2e555db5f71e9f9efe63eb8782b6fd29afd0ddf724075dfb5ce192d2ee59f9"
+    },
+    {
       "path": "Images/Puccio-Capanna/puccio-capanna-05-zoom.jpg",
       "width": 3000,
       "height": 2106,
@@ -29387,6 +29394,13 @@
       "height": 1993,
       "bytes": 1245226,
       "sha256": "b2553db4aa59ad12dd10a789612204cdad9f745e5bd1d2738bf4a999bea02913"
+    },
+    {
+      "path": "Images/Secondo-Maestro-di-Anagni/secondo-maestro-di-anagni-23-zoom.jpg",
+      "width": 3000,
+      "height": 1994,
+      "bytes": 2552998,
+      "sha256": "db27661337cbcb97689b255f4290c5ffc1eb29cf52d28a74b9d940e5c6ab607d"
     },
     {
       "path": "Images/Segna-di-Bonaventura/segna-di-bonaventura-01-zoom.jpg",
