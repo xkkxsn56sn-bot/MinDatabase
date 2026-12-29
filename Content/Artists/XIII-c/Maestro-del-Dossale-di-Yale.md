@@ -621,7 +621,7 @@ The dossal in the pieve of San Leolino at Panzano in Chianti, attributed to Meli
 
 The national catalogue gives its size as 93.5 by 153 centimetres; Palladino gives 95.3 by 154.9 centimetres and a date of about 1265–1270. Its format is therefore very close to that of the Yale dossal, 106 by 160 centimetres overall, and its structure is the same: a central enthroned Virgin, two standing saints and narrative scenes.
 
-The panel came to Panzano from Radda in Chianti about 1913, when it was restored by the painter Parrini. It was stolen in August 1979 and recovered in October 1980. It is kept in the pieve of San Leolino.
+The national catalogue places the panel in the commune of Radda in Chianti until about 1913. According to a note that it cites, a painter named Parrini restored it in 1913. It was stolen in August 1979 and recovered in October 1980. It is kept in the pieve of San Leolino.
 
 Its attribution has divided critics. George Martin Richter, in 1930, compared it with Meliore's signed dossal of 1271 and dated it about 1250–1255. Offner, Garrison and Carlo Ludovico Ragghianti accepted it as Meliore's; Sandberg-Vavalà, Roberto Longhi and Luisa Marcucci gave it to an older master close to him.
 

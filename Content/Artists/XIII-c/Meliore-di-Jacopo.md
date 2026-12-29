@@ -28,8 +28,8 @@ meta:
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "1250s"
-        value: "Earliest works proposed: the Panzano dossal (c. 1250–1255 for Richter), the Stoclet Madonna"
+      - label: "1250s–1260s"
+        value: "Earliest works proposed: the Panzano dossal (c. 1250–1255 for Richter; mid-1260s for Tartuferi; c. 1265–1270 for Kanter and Palladino), the Stoclet Madonna"
       - label: "September 1260"
         value: "A 'Migliore dipintore' in the Florentine army of Montaperti"
       - label: "1271"
@@ -85,12 +85,16 @@ scholars:
     url: "/scholars.html#ciatti-marco"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
+  - title: "Kanter, Laurence"
+    url: "/scholars.html#kanter-laurence"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
   - title: "Marcucci, Luisa"
     url: "/scholars.html#marcucci-luisa"
   - title: "Offner, Richard"
     url: "/scholars.html#offner-richard"
+  - title: "Palladino, Pia"
+    url: "/scholars.html#palladino-pia"
   - title: "Ragghianti, Carlo Ludovico"
     url: "/scholars.html#ragghianti-carlo-ludovico"
   - title: "Richter, George Martin"
@@ -141,7 +145,7 @@ The dossal was shown at the Mostra giottesca of 1937 and restored in 1935, 1993 
 
 The earliest work given to Meliore is the dossal in the pieve of San Leolino at Panzano in Chianti. The Virgin sits on a cushioned throne with the Child on her knee; Saints Peter and Paul stand on either side, nearly as tall as she is; four scenes in the corners tell the deliverance and crucifixion of Peter and the conversion and beheading of Paul.
 
-The national catalogue gives the panel's size as 93.5 by 153 centimetres and records that it came to Panzano from Radda in Chianti about 1913, when it was restored by the painter Parrini. The panel was stolen in August 1979 and recovered in October 1980.
+The national catalogue gives the panel's size as 93.5 by 153 centimetres and places it earlier in the commune of Radda in Chianti, until about 1913. It also cites a note by Father Pellegrino Conti, according to which a painter named Parrini restored the dossal in 1913. The panel was stolen in August 1979 and recovered in October 1980.
 
 Its attribution has divided the critics. George Martin Richter, in 1930, first compared it with the signed dossal, linked it to a Madonna in the Acton collection and dated it about 1250–1255, with a Lucchese formation. Offner, Garrison and Ragghianti accepted it as Meliore's. Evelyn Sandberg-Vavalà, Longhi and Luisa Marcucci gave it to an older master close to him.
 
@@ -153,7 +157,7 @@ A Madonna in the Art Institute of Chicago, from the Ryerson collection, is given
 
 The Madonna of the Oblate at Careggi, near Florence, is listed by the Zeri catalogue under the Maestro di Bagnano and dated 1280–1290. A Madonna in the Museo di Arte Sacra of Tavarnelle Val di Pesa, from the oratory of San Michele a Casaglia, has been placed in the circle of Meliore and Coppo and also excluded from his work; it is discussed in the catalogue.
 
-The sequence usually proposed runs from the Panzano dossal and the Stoclet Madonna in the 1250s to the dossal of 1271 and the Madonnas of Bagnano and Montefioralle in the early 1270s. The dates rest on style. Only the year 1271 is fixed, and the order of the other works depends on how the critic reads their distance from it.
+The sequence usually proposed runs from the Panzano dossal and the Stoclet Madonna in the 1250s to the dossal of 1271 and the Madonnas of Bagnano and Montefioralle in the early 1270s. [Angelo Tartuferi](/scholars.html#tartuferi-angelo) (1990) dates the Panzano dossal towards the middle of the 1260s, and [Laurence Kanter](/scholars.html#kanter-laurence) and [Pia Palladino](/scholars.html#palladino-pia) (2023) about 1265–1270. The dates rest on style. Only the year 1271 is fixed, and the order of the other works depends on how the critic reads their distance from it.
 
 ## The Maestro di Bagnano and the Montefioralle Madonna
 

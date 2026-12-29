@@ -1,7 +1,7 @@
 ---
 layout: entry
 title: "Maestro di Panzano"
-subtitle: "Anonymous Sienese painter of the later fourteenth century, named by Berenson after the triptych from San Pietro in Pesa now in the pieve of San Leolino at Panzano, and close to Luca di Tommè"
+subtitle: "Anonymous Sienese painter of the later fourteenth century, named by Berenson after the triptych in the pieve of San Leolino at Panzano, and close to Luca di Tommè"
 dates: "Active c. 1370–1400; dated panel at Montalcino, 1382"
 century: "XIV"
 
@@ -13,7 +13,7 @@ meta:
       - label: "Named by"
         value: "Bernard Berenson, «Quadri senza casa: il Trecento senese», Dedalo, 1930–1931"
       - label: "Namesake work"
-        value: "Triptych with the mystic marriage of Saint Catherine between Saints Paul and Peter, c. 1385, from San Pietro in Pesa; Panzano in Chianti, pieve di San Leolino"
+        value: "Triptych with the mystic marriage of Saint Catherine between Saints Paul and Peter, about 1340–1360 or about 1385; Panzano in Chianti, pieve di San Leolino"
       - label: "Dated work"
         value: "Virgin and Child with Saints Ansanus and Lawrence, 1382; Montalcino, Museo Civico e Diocesano d'Arte Sacra"
       - label: "School"
@@ -24,7 +24,7 @@ meta:
   - title: "IDENTITY AND LIMITS"
     list:
       - "No document, signature or name: the painter is a group of works assembled by connoisseurship"
-      - "The name refers to the place where the namesake triptych is now kept, not to the painter's origin; the triptych was painted for San Pietro in Pesa"
+      - "The name refers to the place where the namesake triptych is now kept, not to the painter's origin; the national catalogue places the triptych earlier in the commune of Radda in Chianti"
       - "Identification with Paolo di Buonaccorso di Pace, assistant of Luca di Tommè in 1374, proposed by Pia Palladino as a hypothesis"
       - "Not to be confused with the Maestro della Pietà or the Maestro del trittico Antinori, other anonymous Sienese painters of the same circle"
 
@@ -37,7 +37,7 @@ meta:
       - label: "1382"
         value: "Virgin and Child with Saints Ansanus and Lawrence, made for a patron of Montalcino"
       - label: "c. 1385"
-        value: "Triptych from San Pietro in Pesa, now at San Leolino, Panzano"
+        value: "Triptych now at San Leolino, Panzano (1340–1360 in the record of the triptych in the national catalogue)"
       - label: "c. 1385–1390"
         value: "Virgin of humility nursing the Child, with saints, prophets and evangelists; Siena, Monte dei Paschi"
       - label: "1930–1931"
@@ -53,7 +53,7 @@ meta:
 
   - title: "KEY WORKS"
     list:
-      - "Triptych with the mystic marriage of Saint Catherine, Saints Paul and Peter, c. 1385 - Panzano in Chianti, pieve di San Leolino (from San Pietro in Pesa)"
+      - "Triptych with the mystic marriage of Saint Catherine, Saints Paul and Peter, about 1340–1360 or about 1385 - Panzano in Chianti, pieve di San Leolino"
       - "Virgin and Child with Saints Ansanus and Lawrence, 1382 - Montalcino, Museo Civico e Diocesano d'Arte Sacra"
       - "Virgin nursing the Child, with saints, prophets, the Trinity and the evangelists - Siena, Monte dei Paschi collection"
       - "Portable triptych with the Virgin and Child and six saints - Baltimore, Walters Art Museum, 37.728"
@@ -81,7 +81,7 @@ meta:
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Country churches of the Sienese and Florentine territory, such as San Pietro in Pesa in the Chianti"
+      - "Churches of the Sienese and Florentine territory"
       - "A patron of Montalcino, for a panel with an exhortation to just judgment, said to come from the Palazzo comunale"
       - "Private devotion: folding triptychs for domestic use"
       - "Mendicant and Augustinian patrons, as in the triptych with Saint Nicholas of Tolentino"
@@ -116,7 +116,7 @@ The convention was created by Bernard Berenson in a series of articles published
 
 He named this painter after a triptych in the pieve of San Leolino at Panzano, in the Chianti, which shows the Virgin and Child with the mystic marriage of Saint Catherine between Saints Paul and Peter. The painter is therefore also called the Maestro del trittico di Panzano, the Master of the Panzano Triptych, the form used in the Zeri photo archive and in the American museums.
 
-The name is doubly misleading. It does not indicate where the painter was born or worked, and the triptych was not painted for San Leolino. It comes from the small church of San Pietro in Pesa, one of the churches dependent on the pieve, and was brought to San Leolino when its church lost its function. The two apostles at the sides of the Virgin are the patrons of that church.
+The name can mislead. It does not indicate where the painter was born or worked, and the triptych was not always at San Leolino. The national catalogue gives the commune of Radda in Chianti as its earlier place, without naming the church.
 
 Berenson's group included works scattered across collections in Italy, Europe and America. Among them was a triptych then in the Simon collection in Berlin, with the Annunciation and Saint Nicholas of Tolentino, which he published entire before it was dismantled. The panel of the Virgin and Child with Saints Ansanus and Lawrence at Montalcino, published by Frederick Mason Perkins in 1925 as the work of an unknown Sienese painter, provided a date.
 
@@ -130,7 +130,7 @@ The master is thus a typical creation of twentieth-century connoisseurship: a na
 
 The only dated work is the panel at Montalcino, the Virgin and Child enthroned between Saints Ansanus and Lawrence, with Christ blessing between two cherubim in the gable. An inscription on its base records that a man of Montalcino had the panel made, and ends with a date read as 1382. The scroll held by the Child carries an exhortation to judge justly, and the panel is said to have been made for a hall of justice in the Palazzo comunale.
 
-The triptych from San Pietro in Pesa is dated on stylistic grounds to about 1385. Close to it is a small panel in the collection of the Monte dei Paschi in Siena, formerly in the Chigi Saracini collection, with the Virgin nursing the Child among saints, prophets in roundels, the Trinity and the four evangelists, dated about 1385–1390.
+The Panzano triptych is dated on stylistic grounds. The record of the triptych in the national catalogue gives 1340–1360. The record of a predella in the Museo Horne in Florence, which cites Boucher de Lapparent, gives about 1385. Close to the triptych is a small panel in the collection of the Monte dei Paschi in Siena, formerly in the Chigi Saracini collection, with the Virgin nursing the Child among saints, prophets in roundels, the Trinity and the four evangelists, dated about 1385–1390.
 
 The triptych formerly in the Simon collection, 157 centimetres high and 152 wide, combined the Annunciation with Saint Nicholas of Tolentino and was dated by Zeri about 1380. After its dismemberment the Annunciation passed through a sale at Christie's in New York in 1989; the Saint Nicholas, 111.7 by 39 centimetres in an engaged frame with a gable showing an old monk saint, went to the Toledo Museum of Art and is now in the Middlebury College Museum of Art in Vermont (2014.036), acquired by exchange of gifts of Wilson Farnsworth, George Mead and Henry Sheldon.
 
@@ -174,7 +174,7 @@ The gold grounds are worked with care. Haloes are punched with rows of small cir
 
 His compositions follow the models of Simone Martini and the Lorenzetti: the Virgin enthroned or at half length among standing saints, the saints paired in the wings of small triptychs, the Crucifixion or the Annunciation in the gables. He simplifies these models, reducing the depth of space and giving the figures a heavier presence.
 
-In the small portable triptychs, such as those in Baltimore, the figures are crowded into narrow panels, overlapping one another, with a rich effect of colour and gold. In the larger panels, such as the triptych from San Pietro in Pesa and the Montalcino panel, the figures are monumental and isolated, each set against its own gold field.
+In the small portable triptychs, such as those in Baltimore, the figures are crowded into narrow panels, overlapping one another, with a rich effect of colour and gold. In the larger panels, such as the Panzano triptych and the Montalcino panel, the figures are monumental and isolated, each set against its own gold field.
 
 The Child is lively and natural. At Panzano he turns towards Catherine and takes her hand; at Montalcino he stands on his mother's knee and holds out a scroll; in the Monte dei Paschi panel he feeds at his mother's breast. These gestures continue the Sienese tradition of the tender exchange between mother and child.
 
@@ -182,25 +182,25 @@ The painter's manner changes little across the known works, which seem to fall b
 
 ## Catalogue Entry
 
-### The Triptych from San Pietro in Pesa: History
+### The Panzano Triptych: History
 
 The triptych is painted in tempera and gold on panel. The central panel shows the Virgin and Child with Saint Catherine of Alexandria, the left panel Saint Paul, the right panel Saint Peter; in the gables are Christ blessing, Saint Anthony Abbot and a bishop saint.
 
-It was painted for the church of San Pietro in Pesa, in the Chianti, one of the fourteen churches dependent on the pieve of San Leolino at Panzano. The dedication of the church to Saint Peter explains the presence of the two apostles, the founders of the Roman Church, at the sides of the Virgin.
+The church for which it was painted is not known. The national catalogue gives the commune of Radda in Chianti as its earlier place, without naming the church. The triptych was stolen on 17 August 1979 and recovered on 21 October 1980.
 
-When San Pietro in Pesa was annexed to the pieve, its triptych was brought to San Leolino, where it is now hung on the stone wall of the nave. The pieve also houses a thirteenth-century dossal attributed to [Meliore di Jacopo](/Content/Artists/XIII-c/Meliore-di-Jacopo.html) and Mariotto di Nardo's triptych of 1421, which reached it in the same way from other churches of its territory.
+The triptych now hangs on the stone wall of the nave of San Leolino. The pieve also houses a thirteenth-century dossal attributed to [Meliore di Jacopo](/Content/Artists/XIII-c/Meliore-di-Jacopo.html) and Mariotto di Nardo's triptych of 1421.
 
-Bernard Berenson took the name of the painter from this triptych in 1930–1931. The work is dated on stylistic grounds to about 1385, close to the dated panel at Montalcino.
+Bernard Berenson took the name of the painter from this triptych in 1930–1931. The date of about 1385 is close to that of the panel at Montalcino. In 1975 Gordon Moran proposed that the predella in the Museo Horne, inventory number 37, once completed the triptych; the national catalogue says that the proposal had no following.
 
 The panels are set in a frame painted brown, with crocketed gables and two tall pinnacles at the sides. The gold grounds of the panels, with their cusped arches and punched haloes, are well preserved.
 
-The subject of the central panel, the mystic marriage of Saint Catherine, was popular in Siena in the second half of the fourteenth century. It is joined here to the two apostles of the church for which the triptych was made, and to Saint Anthony Abbot, whose cult was widespread in the Tuscan countryside.
+The subject of the central panel, the mystic marriage of Saint Catherine, was popular in Siena in the second half of the fourteenth century. It is joined here to the two apostles and to Saint Anthony Abbot, whose cult was widespread in the Tuscan countryside.
 
-### The Triptych from San Pietro in Pesa
+### The Panzano Triptych
 
 <figure>
   <img src="/Images/Maestro-di-Panzano/maestro-di-panzano-01.jpg" data-zoom-src="/Images/Maestro-di-Panzano/maestro-di-panzano-01-zoom.jpg" alt="A triptych in a brown wooden frame with three pointed gables decorated with crockets and two tall pinnacles, hung against a wall of pale squared stone. In the centre, on a gold ground, the Virgin in a dark green mantle holds the Child in a tunic of gold brocade, who turns to a crowned young saint in pink at the right, holding a palm, and takes her hand. In the left panel Saint Paul, bald with a long dark beard, in an orange tunic and grey mantle, holds a sword and a green book; in the right panel Saint Peter, with grey hair and beard and a white cap, in a yellow mantle, holds large keys and a red book. In the gables, Christ blessing at the centre, a bearded monk saint at the left and a mitred saint at the right.">
-  <figcaption>Maestro di Panzano, triptych with the mystic marriage of Saint Catherine between Saint Paul and Saint Peter, c. 1385. Tempera and gold on panel. From San Pietro in Pesa; Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro di Panzano, triptych with the mystic marriage of Saint Catherine between Saint Paul and Saint Peter, about 1340–1360 or about 1385. Tempera and gold on panel. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The triptych has three arched panels under pointed gables. The central panel, wider and taller than the others, contains the Virgin and Child with Saint Catherine; the side panels contain the two apostles at half length; the gables contain Christ blessing and two saints, also at half length.
@@ -217,13 +217,13 @@ In the gables, Christ blesses at the centre with a red book in his hand; Saint A
 
 The gold grounds are punched around the haloes with rows of small circles and floral motifs, and the cusped arches of the panels are carved and gilded. The surface is in good condition, with the colours of the mantles still bright.
 
-The triptych is the master's most complete work in its original location in the Chianti. It shows the characteristics by which he is recognised: the long faces with close-set eyes, the bony hands, the strong colours and the careful gold.
+The triptych is the work from which the master takes his name. It shows the characteristics by which he is recognised: the long faces with close-set eyes, the bony hands, the strong colours and the careful gold.
 
-### The Triptych from San Pietro in Pesa: the Virgin, the Child and Saint Catherine
+### The Panzano Triptych: the Virgin, the Child and Saint Catherine
 
 <figure>
   <img src="/Images/Maestro-di-Panzano/maestro-di-panzano-02.jpg" data-zoom-src="/Images/Maestro-di-Panzano/maestro-di-panzano-02-zoom.jpg" alt="The central panel of a triptych under a crocketed gable. The Virgin at half length, in a dark green mantle with a gold border over a dark red dress, inclines her long pale face; she holds the Child, who wears a tunic of gold brocade and a grey cloth and has curly golden hair. He turns to the right and takes the hand of a young crowned saint with golden hair, in a green bodice and pink mantle, who holds a green palm. The Virgin's other hand, with a ring, rests at her waist. In the gable above, Christ blessing with a red book.">
-  <figcaption>Maestro di Panzano, the Virgin and Child with Saint Catherine, central panel of the triptych from San Pietro in Pesa. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+  <figcaption>Maestro di Panzano, the Virgin and Child with Saint Catherine, central panel of the Panzano triptych. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_05.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 The Virgin's face is long and pale, with a long straight nose, narrow eyes under curved brows and a small red mouth. Her golden hair is visible under the dark mantle, and her head inclines towards the Child with a gentle, melancholy expression.
@@ -236,11 +236,11 @@ The gesture of the Child taking Catherine's hand is the moment of the mystic mar
 
 The Virgin's hand at her waist wears a ring, and the gold ground behind the figures is punched with large haloes of concentric patterns. The contrast between the dark mantle and the bright colours of the Child and Catherine gives the group its strength.
 
-### The Triptych from San Pietro in Pesa: Saint Paul
+### The Panzano Triptych: Saint Paul
 
 <figure>
   <img src="/Images/Maestro-di-Panzano/maestro-di-panzano-03.jpg" data-zoom-src="/Images/Maestro-di-Panzano/maestro-di-panzano-03-zoom.jpg" alt="The left panel of a triptych under a crocketed gable. Saint Paul at half length on a gold ground, bald with a fringe of brown hair and a long, pointed brown beard, looks to the right with a frowning expression. He wears an orange tunic with a white band and a grey mantle; he holds a long sword diagonally across his body by its hilt, and a green book with red clasps under his arm. In the gable above, a bearded monk saint in a dark habit with a red book and a T-shaped staff.">
-  <figcaption>Maestro di Panzano, Saint Paul, with Saint Anthony Abbot in the gable, left panel of the triptych from San Pietro in Pesa. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_03_paolo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+  <figcaption>Maestro di Panzano, Saint Paul, with Saint Anthony Abbot in the gable, left panel of the Panzano triptych. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_03_paolo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 Saint Paul is shown at half length, turned towards the centre of the triptych. His bald head, with a fringe of hair above the ears, and his long, pointed beard follow the traditional type of the apostle, fixed in Byzantine art and adopted by Italian painters.
@@ -253,11 +253,11 @@ His orange tunic is crossed by a white band, and his grey mantle falls over his 
 
 His hand on the sword shows the long, bony fingers by which the master is recognised. The gold ground behind him is punched around the halo with an elaborate pattern of rosettes.
 
-### The Triptych from San Pietro in Pesa: Saint Peter
+### The Panzano Triptych: Saint Peter
 
 <figure>
   <img src="/Images/Maestro-di-Panzano/maestro-di-panzano-04.jpg" data-zoom-src="/Images/Maestro-di-Panzano/maestro-di-panzano-04-zoom.jpg" alt="The right panel of a triptych under a crocketed gable. Saint Peter at half length on a gold ground, with a white cap over short grey hair and a curly grey beard, looks to the left. He wears a green tunic and a large yellow mantle with pink lining; he holds two large dark keys against his breast with one hand and a red book with green clasps with the other. In the gable above, a bishop saint in a white mitre and red cope.">
-  <figcaption>Maestro di Panzano, Saint Peter, with a bishop saint in the gable, right panel of the triptych from San Pietro in Pesa. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_08_pietro.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+  <figcaption>Maestro di Panzano, Saint Peter, with a bishop saint in the gable, right panel of the Panzano triptych. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_08_pietro.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 Saint Peter, the patron of the church for which the triptych was made, stands in the right panel. His face is broad, with a short curly beard, a straight nose and close-set eyes turned towards the centre, and he wears a white cap over his short grey hair.
@@ -270,11 +270,11 @@ In the gable above him, a bishop saint in a white mitre and a red cope looks out
 
 Paul stands at the Virgin's right hand, the place of honour, and Peter at her left. The usual precedence of the two apostles is reversed, although Peter was the patron of the church for which the triptych was painted.
 
-### The Triptych from San Pietro in Pesa: Christ Blessing
+### The Panzano Triptych: Christ Blessing
 
 <figure>
   <img src="/Images/Maestro-di-Panzano/maestro-di-panzano-05.jpg" data-zoom-src="/Images/Maestro-di-Panzano/maestro-di-panzano-05-zoom.jpg" alt="A triangular gable of a triptych in a carved brown frame with crockets, against a stone wall. Inside, on a gold ground with a punched halo, Christ at half length with long auburn hair and a short beard, in a yellow tunic and a pink mantle, raises his right hand in blessing with two fingers extended and holds a red book with clasps in his left hand. Below, the carved arches of the frame.">
-  <figcaption>Maestro di Panzano, Christ blessing, central gable of the triptych from San Pietro in Pesa. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_06_ges%C3%B9_benedicente.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+  <figcaption>Maestro di Panzano, Christ blessing, central gable of the Panzano triptych. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_06_ges%C3%B9_benedicente.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 In the central gable Christ appears at half length, frontal, raising his right hand in blessing with two fingers extended. In his left hand he holds a red book with clasps, the Gospel.
@@ -287,11 +287,11 @@ The figure of Christ blessing in the central gable crowns the whole triptych. It
 
 The gable shows the quality of the master's small-scale painting: the face, the hands and the folds of the mantle are rendered with precision, and the colours remain fresh.
 
-### The Triptych from San Pietro in Pesa: Saint Anthony Abbot
+### The Panzano Triptych: Saint Anthony Abbot
 
 <figure>
   <img src="/Images/Maestro-di-Panzano/maestro-di-panzano-06.jpg" data-zoom-src="/Images/Maestro-di-Panzano/maestro-di-panzano-06-zoom.jpg" alt="A triangular gable of a triptych in a carved brown frame with crockets, against a stone wall. Inside, on a gold ground, an old monk saint with a bald head, white hair and a long white beard, in a dark grey habit with a hood, holds a red book with clasps in one hand and a T-shaped wooden staff, with a small bell hanging from a red cord, in the other. Below, the punched gold of a halo in the panel underneath.">
-  <figcaption>Maestro di Panzano, Saint Anthony Abbot, left gable of the triptych from San Pietro in Pesa. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_03_antonio_abate.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
+  <figcaption>Maestro di Panzano, Saint Anthony Abbot, left gable of the Panzano triptych. Panzano in Chianti, pieve di San Leolino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_panzano,_trittico_con_sposalizio_mistico_di_santa_caterina,_1385_ca.,_da_s._piero_in_pesa,_03_antonio_abate.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
 In the left gable, above Saint Paul, appears Saint Anthony Abbot, the Egyptian hermit regarded as the father of monasticism. He is old, bald, with white hair and a long white beard, and wears the dark habit and hood of a monk.
@@ -347,7 +347,7 @@ The panel is in the art collection of the Monte dei Paschi di Siena. It is paint
 
 It came from the collection of the Chigi Saracini family in Siena, and passed with the Palazzo Chigi Saracini collections to the Monte dei Paschi. It was published in the volume on the historic seat of the Monte dei Paschi edited by Francesco Gurrieri and others in 1988.
 
-Federico Zeri attributed the panel to the Maestro di Panzano in a note of 8 January 1978 on the back of a photograph, with a question mark after the name. The file name of the photograph reproduced here dates it to about 1385–1390.
+Federico Zeri attributed the panel to the Maestro di Panzano in a note of 8 January 1978 on the back of a photograph, with a question mark after the name.
 
 The panel is a small devotional altarpiece in the form of a triptych painted on a single panel. A central field with the Virgin and Child and four saints is flanked by two narrower fields with single saints, under three arches; prophets, the Trinity and the Annunciation occupy roundels above, and the evangelists and the Man of Sorrows occupy roundels below.
 
@@ -454,7 +454,7 @@ The image invites the viewer to share the grief of the Virgin and John before th
 
 ### Saints James, Anthony Abbot, Francis and Ansanus: History
 
-The two panels, each with a pair of saints, are in the San Diego Museum of Art in California. They are painted in tempera and gold on panel and are dated about 1385–1390, the period of the triptych from San Pietro in Pesa.
+The two panels, each with a pair of saints, are in the San Diego Museum of Art in California. They are painted in tempera and gold on panel and are dated about 1385–1390.
 
 The panels are the wings of a small altarpiece whose central panel is lost. Saint James and Saint Anthony Abbot occupy one wing, Saint Francis and Saint Ansanus the other; each pair stands under a cusped arch decorated with raised gilded ornament.
 
@@ -464,7 +464,7 @@ The catalogue of the Yale University Art Gallery refers to these panels as the S
 
 The choice of saints points to Siena. Saint Ansanus was the patron of the city, and his banner carries the black and white of the *balzana*, the arms of the commune; Saint Francis and Saint Anthony Abbot were among the most venerated saints of the Sienese countryside; Saint James was the patron of pilgrims, numerous on the roads of Siena.
 
-The panels show the master at the height of his activity, in the same years as the dated panel at Montalcino and the triptych from San Pietro in Pesa. Their format, with paired saints in narrow fields, recalls the wings of the portable triptychs in Baltimore.
+The panels show the master at the height of his activity, in the same years as the dated panel at Montalcino. Their format, with paired saints in narrow fields, recalls the wings of the portable triptychs in Baltimore.
 
 ### Saints James, Anthony Abbot, Francis and Ansanus
 
