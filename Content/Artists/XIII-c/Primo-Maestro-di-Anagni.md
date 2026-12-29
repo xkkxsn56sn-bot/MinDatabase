@@ -114,7 +114,7 @@ bibliography:
 
 ## The Painter of the Translations
 
-The *Primo Maestro di Anagni*, the First Master of Anagni, is the name given to the principal painter of the frescoes in the crypt of San Magno, beneath the cathedral of Anagni in southern Lazio. The crypt holds one of the most complete medieval painted interiors in Italy. Three painters worked there, side by side, and this one painted more than any other. No document names him. His name is a modern convention, and so is the older name of Painter of the Translations.
+The *Primo Maestro di Anagni*, the First Master of Anagni, is the name given to the principal painter of the frescoes in the [crypt of San Magno](/Content/Churches/Crypt-of-San-Magno-Anagni.html), beneath the cathedral of Anagni in southern Lazio. The crypt holds one of the most complete medieval painted interiors in Italy. Three painters worked there, side by side, and this one painted more than any other. No document names him. His name is a modern convention, and so is the older name of Painter of the Translations.
 
 [Pietro Toesca](/scholars.html#toesca-pietro) gave him that older name in 1902. He took it from the frescoes in which the painter told the transfer of the relics of the local saints, Magnus and Secondina, to Anagni. The British scholar Michael Q. Smith kept the name in 1965, calling him the Master of the Translations. The three hands are now commonly numbered, and this painter is the First Master.
 

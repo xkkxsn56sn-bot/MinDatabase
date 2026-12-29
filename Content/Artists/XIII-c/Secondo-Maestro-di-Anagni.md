@@ -125,7 +125,7 @@ bibliography:
 
 ## A Painter of the Crypt of San Magno
 
-The *Secondo Maestro di Anagni*, or Second Master of Anagni, is one of the three anonymous painters who decorated the crypt of Anagni Cathedral. The crypt lies under the presbytery and is dedicated to San Magno, the patron saint of the town. Its walls and its twenty-one small vaults are covered with more than 500 square metres of painting. No document names the painters, and no date is painted beside their work. Everything we know about this master comes from the frescoes themselves.
+The *Secondo Maestro di Anagni*, or Second Master of Anagni, is one of the three anonymous painters who decorated the [crypt of Anagni Cathedral](/Content/Churches/Crypt-of-San-Magno-Anagni.html). The crypt lies under the presbytery and is dedicated to San Magno, the patron saint of the town. Its walls and its twenty-one small vaults are covered with more than 500 square metres of painting. No document names the painters, and no date is painted beside their work. Everything we know about this master comes from the frescoes themselves.
 
 [Pietro Toesca](/scholars.html#toesca-pietro) was the first to separate the three hands of the crypt, in a long article of 1902. He called this painter the Pittore Ornatista, the Ornamental Painter. The name came from his ornament, above all from the yellow stems that he twisted into knots and filled with white lily cups. Toesca judged him a fine decorator but a poor story-teller. Later scholars have kept his name, his group of works and much of his judgement.
 

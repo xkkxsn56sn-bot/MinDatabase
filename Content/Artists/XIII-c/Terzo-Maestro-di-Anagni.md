@@ -105,7 +105,7 @@ scholars:
 
 ## Introduction
 
-*Terzo Maestro di Anagni*, or Third Master of Anagni, is the modern name for a painter of the crypt of Anagni Cathedral, south-east of Rome. No document names him, and none of his works is signed.
+*Terzo Maestro di Anagni*, or Third Master of Anagni, is the modern name for a painter of the [crypt of Anagni Cathedral](/Content/Churches/Crypt-of-San-Magno-Anagni.html), south-east of Rome. No document names him, and none of his works is signed.
 
 In 1902 [Pietro Toesca](/scholars.html#toesca-pietro) divided the paintings of the crypt among three painters. He held that they had worked there at the same time. He called them the Painter of the Translations, the Ornatista and Frater Romanus. The first two have their own pages here, as the [Primo Maestro di Anagni](/Content/Artists/XIII-c/Primo-Maestro-di-Anagni.html) and the [Secondo Maestro di Anagni](/Content/Artists/XIII-c/Secondo-Maestro-di-Anagni.html). Frater Romanus is the Third Master of this page. The numbers are those now in use. Toesca himself once called the Ornatista "the third master".
 
