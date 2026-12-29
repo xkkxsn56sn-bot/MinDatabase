@@ -28073,6 +28073,496 @@
       "sha256": "d48e2ebbd4fec8880e90da8338715b127e1e65f6828c3df0bc3438e8b60e95d9"
     },
     {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-02-zoom.jpg",
+      "width": 2112,
+      "height": 2816,
+      "bytes": 1585183,
+      "sha256": "5ccb9e6d03cfeb5fef0b0d6dd2943f8cfa519f2e26d1784f2e9ee0086845eca6"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-03-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2869348,
+      "sha256": "a712e43fefa837e3a8ceb8fbbcf12e9f04b932f0087eec0fa170b066d832fec4"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-04-zoom.jpg",
+      "width": 1999,
+      "height": 3000,
+      "bytes": 1723862,
+      "sha256": "7917af54c3b7caba3dc698c983c374ad733fe567402409759395c0ef97e56a99"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-05-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1675645,
+      "sha256": "bbd815c9df6c0bcb2bfd6e1366513108913870ddd82ecd800e845a1ca0329323"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-06-zoom.jpg",
+      "width": 3000,
+      "height": 2259,
+      "bytes": 1195613,
+      "sha256": "2297ad354815f723d33f3ea76345e958fd26b69f9fcbca81e405e8a69d26eecc"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-07-zoom.jpg",
+      "width": 853,
+      "height": 1711,
+      "bytes": 249705,
+      "sha256": "21c2e1079b43cf75b2b950625906f538e8191065a3b5a4b523efeee6432d0ad8"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-08-zoom.jpg",
+      "width": 3000,
+      "height": 1983,
+      "bytes": 1752937,
+      "sha256": "b64bce3b90935531c06360a4e10be99c4e4d6df667d580deaef58f262850b195"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-09-zoom.jpg",
+      "width": 3000,
+      "height": 2259,
+      "bytes": 1853865,
+      "sha256": "06b311e73e8a5440771a2b2625d1a2b592119c74df899720aa500b89bccc00fb"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-10-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2286536,
+      "sha256": "5cc904e43859159b71475dfb61eef05a095e708b217ab5955ef39021b1e84c4b"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-11-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1676762,
+      "sha256": "a6b027b1f17d85d1f36357fe1ba6cddf280949bf1fab4485865c6fb1e93664db"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-12-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2849493,
+      "sha256": "825ae54db58ae205188286761727d2bb28f79a3f51280bb2101417d70d5b4235"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-13-zoom.jpg",
+      "width": 2259,
+      "height": 3000,
+      "bytes": 2586156,
+      "sha256": "8c753cc7bdf011222c8fa8fbfdb7c860cee01c61a14d6212e36f52070065abca"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-14-zoom.jpg",
+      "width": 3000,
+      "height": 1999,
+      "bytes": 1610046,
+      "sha256": "5b541bfefbebd8e3af5a5ebf444a206d3c0786f9b8a4c18f39049be998a000da"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-15-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2874788,
+      "sha256": "db39752432d5fad3f2924129664b620cc9bf27130e48702e0ffdfa7c86f2a80e"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-16-zoom.jpg",
+      "width": 3000,
+      "height": 2098,
+      "bytes": 1539231,
+      "sha256": "fcdb1a30dc8ae9065cd5fb19a962c876b5b84f0387176d14117576511e3c82d9"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-17-zoom.jpg",
+      "width": 3000,
+      "height": 2561,
+      "bytes": 2264153,
+      "sha256": "d3a3f78e709a8ee2dfff853bdbbea20ee46b989618e0f55642dc99e6ad9f457f"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-18-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 803608,
+      "sha256": "76652b95fd7560293ccdf17e99df337f69d0c2e8a1fa05059bfc3c246297dff0"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-19-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1906315,
+      "sha256": "f1427a3d7554d8301ace1204cb7f5b3ee71db563857ac35f2244638638825cea"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-20-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2016997,
+      "sha256": "b0ba5d621630094caf2216accfcf64f3e43b5f34c08c9cc4045425edce26d53a"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-21-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1623547,
+      "sha256": "4155d6235952642b035ad754fc7d3c08ea3668b43ec6febb54dc7c1a4fb1d601"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-22-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 979363,
+      "sha256": "405e1c373b91d01163688a52c1f9c87f3485b51df794542ed9dd92f69a18fcd5"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-23-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1537099,
+      "sha256": "3145bf85623f5442d26d655a15e1ce7aad9aba59d0a10de4a056f06837217cbe"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-24-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2285833,
+      "sha256": "46b9cfb163a39e26e3c4445e2e3b4f5ecc67fe552742a9fab73ea5467b9d9e99"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-25-zoom.jpg",
+      "width": 2400,
+      "height": 1479,
+      "bytes": 289405,
+      "sha256": "87fa5fe5b54838bd469f10c92d25f894610375feb576fccd596494f3278a4e18"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-31-zoom.jpg",
+      "width": 1992,
+      "height": 3000,
+      "bytes": 892681,
+      "sha256": "d542ca6b0476bc91647284776556ff79821fad1028cfa0198806fe4d74b258c4"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-33-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 869971,
+      "sha256": "968599bce9a464c737de65db5705218fbc6f9cdbf022f92a1ebbc7cd91dd211c"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-34-zoom.jpg",
+      "width": 3000,
+      "height": 2138,
+      "bytes": 1270800,
+      "sha256": "091a3ea27da2ee752f704ea201744c86f28b02a3cbf56e64aaec7a72ba7dfeea"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-35-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 904615,
+      "sha256": "4638c5fbe40535bc44c3c3f696644b473f0e42c115c225054f8a22adf9ef3551"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-36-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 996442,
+      "sha256": "5c249659350077d371d5f61c2304d65558a27c427d2d5053f6a0287507e1d852"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-37-zoom.jpg",
+      "width": 1499,
+      "height": 2400,
+      "bytes": 480280,
+      "sha256": "6ed8d63a1c98bb4009e83e078c83964115e494c1d5f09734054185f534a2103e"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-38-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 892436,
+      "sha256": "c616bd10f501aaf886c6ea9f0914331ac523e8385352904f9225f4e192dc775b"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-40-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 801561,
+      "sha256": "ea55a839cbf493471442e2ec56ba085729de9d3ef35a05a9268500d15186c8ed"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-41-zoom.jpg",
+      "width": 3000,
+      "height": 1689,
+      "bytes": 1143610,
+      "sha256": "55d864bdc62b307bfb8cd0b0739d5086f1f5028c37e25b1541adc8573c602cbd"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-42-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 998129,
+      "sha256": "ef126e120fc7fa9ec63b26f6cc2fe8a3db85fb7d9a5e047029fbca879e4c2c7d"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-43-zoom.jpg",
+      "width": 1920,
+      "height": 1080,
+      "bytes": 534779,
+      "sha256": "ffea4f43537cd759a3f58e454b27ed8d2acc4de4dc508577f9c0330c260e53a5"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-44-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 964613,
+      "sha256": "19f5bbb643848905a7b77e41930d434d99f8df5a5e54a994fb0ef098c59f2cf3"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-45-zoom.jpg",
+      "width": 1992,
+      "height": 3000,
+      "bytes": 824736,
+      "sha256": "48c86f24c0af2c2da16dab976db9c6faa3b443e52b2e9d7fe289ae3259f93a0f"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-47-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 927442,
+      "sha256": "d97c3e2f3a0ea89fb8cd922b1785c7c70127e7098e77a742f9d3d4c7f942d143"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-48-zoom.jpg",
+      "width": 3000,
+      "height": 2078,
+      "bytes": 2343973,
+      "sha256": "12f4ed5a89fae6f4ef58512158f0ddcef774bde8fd2c970f1a40cfba0f95f0b0"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-49-zoom.jpg",
+      "width": 3000,
+      "height": 1909,
+      "bytes": 883269,
+      "sha256": "45ac57fcf5a9b25253000dfcdd6fa411715f89dc9c562c95235d79c27f0ade45"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-50-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1427485,
+      "sha256": "260c0a42bba73a4af4570d992e296716a1040cf642a24287b46a9d73f35654db"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-51-zoom.jpg",
+      "width": 2145,
+      "height": 2989,
+      "bytes": 948033,
+      "sha256": "0b6afe3df2e4d7a987fbac8adadbb9748c121046c272f9d31b7dfce12a31cf36"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-52-zoom.jpg",
+      "width": 3000,
+      "height": 1658,
+      "bytes": 1155806,
+      "sha256": "d73fe259f75554a8cc5a19db060d47261f3c804169f740fa00174616354b74c5"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-55-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1553073,
+      "sha256": "accf012a70040aaa7742b8e47c03da996ea268f6c43f900cb1eff09f3f95f42f"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-56-zoom.jpg",
+      "width": 2796,
+      "height": 2096,
+      "bytes": 2636123,
+      "sha256": "3a922881db56952cdeec32cdd4ed1c3278f759f54b0f76e89e0f14ec13b51c18"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-57-zoom.jpg",
+      "width": 3000,
+      "height": 2356,
+      "bytes": 1491664,
+      "sha256": "89a05dde56f9d201ba3a83505e2925fac06a719c09e78bd5ace9602a593658c2"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-58-zoom.jpg",
+      "width": 1992,
+      "height": 3000,
+      "bytes": 758349,
+      "sha256": "ebd4f210b53f769a27f10f27b8b5720e4ddb9d9ab263e13a88dd141a712a0962"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-59-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 1134934,
+      "sha256": "bdd308529f187ab2fd718f01aa2fb4a1f30033586fa89ea4419b914ed379c72d"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-60-zoom.jpg",
+      "width": 3000,
+      "height": 1689,
+      "bytes": 1770775,
+      "sha256": "711ced5aedc3c8fda7f7d58d4f7da878d5db644c93a2cd952bd4626b9693a08d"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-61-zoom.jpg",
+      "width": 3000,
+      "height": 1689,
+      "bytes": 1667882,
+      "sha256": "9264ef72b19863ecf184d8a122453b9523fe8f76d104a65ad635cd423f9a7a25"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-65-zoom.jpg",
+      "width": 1992,
+      "height": 3000,
+      "bytes": 989132,
+      "sha256": "cd41e574a9e3dde0ef64700daf45364b66cb5f283eafe109fb156f4191a43014"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-67-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 911363,
+      "sha256": "662d0f8feb356169bf57408a8bfe6a9efd7984f720a83ed431905225db2ddbd8"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-68-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 903102,
+      "sha256": "c3f721a16d2529a0e74d727dbe061115488f14a968394c06e1a85ff8d6b28505"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-70-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 1013383,
+      "sha256": "47a12e4b305ef69efb4305b56ad3d766eb1560ed351e7481367d0e5f0d14c025"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-73-zoom.jpg",
+      "width": 1992,
+      "height": 3000,
+      "bytes": 1161279,
+      "sha256": "8db9791508d7bb4c8e7912734393fac944af08db9e17b50d9b0c639833a29964"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-74-zoom.jpg",
+      "width": 2800,
+      "height": 2128,
+      "bytes": 1347015,
+      "sha256": "8f7f74b12065f646922cada9336c9f44e695614cb302241817efd50345659ff7"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-75-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 2262294,
+      "sha256": "ff72b95b1ce18c98eb84bac19489d600096da968e5478a59be574454830d1ecd"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-76-zoom.jpg",
+      "width": 3000,
+      "height": 1897,
+      "bytes": 1489420,
+      "sha256": "c38af53706c6c59673887ae53935056b0cdd07b9ae6cad4bbee76451f12e9d19"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-77-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2267758,
+      "sha256": "2abb8dc49160e66f509770effc9423dd831142d64a0b826a59764b0d40a015df"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-78-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2702550,
+      "sha256": "4445cc3955cc5bde7265ee1931f00bb3f2fa88a6eb9060e1baed16c59f984d47"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-79-zoom.jpg",
+      "width": 3000,
+      "height": 1960,
+      "bytes": 2444599,
+      "sha256": "600cda4dd3bac6de814083b4c2fda4c22a01cb86c3c5d0ce528ddd66303b9b41"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-80-zoom.jpg",
+      "width": 3000,
+      "height": 2285,
+      "bytes": 2021212,
+      "sha256": "772f503e7a43efad5fc350e0aadbe132fc5dd2bfebcfc8152845761ff3aff8e2"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-81-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2288517,
+      "sha256": "4d284d691f610952c0517e851374baa6ab3608c87e6d137b38d85fe112d1404b"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-82-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1502068,
+      "sha256": "8755e707825ecde54128afd67e91563802185729544f7c93b7d9040c20920960"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-83-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1459828,
+      "sha256": "594b62a2a9719af67fdfff7ebca4874197dfc1f9769eabf78392106cb404c711"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-84-zoom.jpg",
+      "width": 3000,
+      "height": 1842,
+      "bytes": 1841846,
+      "sha256": "d717bea969b2e11d3830008b516ace811557502a88adb4008df98537dafea62f"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-85-zoom.jpg",
+      "width": 3000,
+      "height": 2259,
+      "bytes": 1541189,
+      "sha256": "6ceb80872e9f6a9ac646f0ee5370c67380fcd4f6a69d0630d759305c1ecf1fc3"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-87-zoom.jpg",
+      "width": 1992,
+      "height": 3000,
+      "bytes": 747278,
+      "sha256": "58148ebcc6f183a8e50c7bbe6e287c083a701e23780f08bde49da2ff4b00ef8d"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-88-zoom.jpg",
+      "width": 3000,
+      "height": 1992,
+      "bytes": 866579,
+      "sha256": "528855056e29215bd2fa37745fd087805fcd268071950340c16e8fc37dfbf5f3"
+    },
+    {
+      "path": "Images/San-Pietro-al-Monte-Civate/san-pietro-al-monte-civate-89-zoom.jpg",
+      "width": 1948,
+      "height": 1407,
+      "bytes": 498093,
+      "sha256": "8521cabfb8f04a45df2dc7a22b7191cd656d5140dce7a07ce45767d23ec7f897"
+    },
+    {
       "path": "Images/Sant-Ambrogio/sant-ambrogio-01-zoom.jpg",
       "width": 2576,
       "height": 1932,
