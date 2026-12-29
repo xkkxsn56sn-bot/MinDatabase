@@ -22907,6 +22907,13 @@
       "sha256": "7a9a0f61fdccc0bd600be1f781d66d80e0b8a24032a6b408c9486c641faa80c0"
     },
     {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-04-zoom.jpg",
+      "width": 1157,
+      "height": 3000,
+      "bytes": 824164,
+      "sha256": "93e6a37f5805bdaf868a2be16eddc769a10b1a392df7e130ae40fe77fa8372a8"
+    },
+    {
       "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-05-zoom.jpg",
       "width": 2576,
       "height": 1662,
@@ -22926,6 +22933,370 @@
       "height": 2576,
       "bytes": 1163489,
       "sha256": "13e79f274860233f077e2f3baa2cfc333fd4200d96f6045e3b1656e613c64b76"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-08-zoom.jpg",
+      "width": 3000,
+      "height": 2097,
+      "bytes": 1336180,
+      "sha256": "8f5fe236c8d1dd127c4de51863e67e98d835682cfa9c9363eeaa6f80bcab8c5c"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-09-zoom.jpg",
+      "width": 1721,
+      "height": 3000,
+      "bytes": 1020136,
+      "sha256": "0e54a56766bedca186066b4e32af1e6459abcdf486b9c6bac72519e01155a431"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-10-zoom.jpg",
+      "width": 3000,
+      "height": 2204,
+      "bytes": 796809,
+      "sha256": "d55636f011c7bc24fce42daef430aac3c6d019bddcb7876add97faf0c439d021"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-11-zoom.jpg",
+      "width": 3000,
+      "height": 1993,
+      "bytes": 1891497,
+      "sha256": "60386b1bef11b88696e61665f9ddce9aaf5f384db8ca782bc29cb9e0b6fc8114"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-12-zoom.jpg",
+      "width": 3000,
+      "height": 2044,
+      "bytes": 1348557,
+      "sha256": "08856de5d70f59cbdd5874d5653057a3dababb34add311147dff7f0eb146bb98"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-13-zoom.jpg",
+      "width": 1777,
+      "height": 2673,
+      "bytes": 544857,
+      "sha256": "ef4090ca570651c3d6f1faaface04619fcb52bc90bcf9fb5e3c0f9bf610f41c3"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-14-zoom.jpg",
+      "width": 3000,
+      "height": 2169,
+      "bytes": 1202100,
+      "sha256": "7f93d2ea8202b3aa21053ecf3a7ebc16874e5e468d5985f05f997b46fa283130"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-15-zoom.jpg",
+      "width": 2856,
+      "height": 2922,
+      "bytes": 1639378,
+      "sha256": "b0c5978393827d100694e01e5e178b757c032343265537daa4ee1b879c81ee90"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-16-zoom.jpg",
+      "width": 3000,
+      "height": 419,
+      "bytes": 282687,
+      "sha256": "9c3ff8f93d4489cc9fd2e4be5a75ef09371d4753e075793a655b3ea49b71a0a6"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-17-zoom.jpg",
+      "width": 1439,
+      "height": 3000,
+      "bytes": 1023677,
+      "sha256": "8ae7df9971364c657568a47f8795b46c05a2f14166e808241e06fc87853de922"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-18-zoom.jpg",
+      "width": 1544,
+      "height": 3000,
+      "bytes": 1349521,
+      "sha256": "9d87cd66aa79d0b1bfd39b347da4ad9cbea8d0bc65e2f2e598f564b5a526e318"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-19-zoom.jpg",
+      "width": 1474,
+      "height": 3000,
+      "bytes": 1141198,
+      "sha256": "96c71d864137f40b6f71a6fa1f8a068227fe56cbd51800446b1060c90ccffac3"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-20-zoom.jpg",
+      "width": 1686,
+      "height": 3000,
+      "bytes": 1324666,
+      "sha256": "697c5378bcd40928c142d4b3496b62209f96f2b5afaee0feb34c0966be60a1e9"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-21-zoom.jpg",
+      "width": 1517,
+      "height": 3000,
+      "bytes": 1110576,
+      "sha256": "34a9dea104b28f69e6438dfb03ca723664166b9c60e5b4510e44d0c9f1cc03a6"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-22-zoom.jpg",
+      "width": 3000,
+      "height": 2709,
+      "bytes": 1998678,
+      "sha256": "3cd2079f02682d94401e20e96e647fb616f2cd63902e5a843b0c4dc35ee9a368"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-23-zoom.jpg",
+      "width": 3000,
+      "height": 2727,
+      "bytes": 1564002,
+      "sha256": "c1bd2f13db0f279cddb94d72944698eabf04563a40571fbdfaa04a318cd31e62"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-24-zoom.jpg",
+      "width": 3000,
+      "height": 2845,
+      "bytes": 1679640,
+      "sha256": "7a6d78dee7d84414d9f314655c309a7250062c96f01633118fa356840f673b89"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-25-zoom.jpg",
+      "width": 3000,
+      "height": 1636,
+      "bytes": 1271952,
+      "sha256": "c600e61428bf3c16c8f490ae5ec1b4e2c96349b80a470af60fe4bd1c3a349988"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-26-zoom.jpg",
+      "width": 3000,
+      "height": 1646,
+      "bytes": 1348117,
+      "sha256": "4d43e5eb4018c69f9287eb8720b2ac14b670199652dd047bd805e5e7956f1ca9"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-27-zoom.jpg",
+      "width": 3000,
+      "height": 1940,
+      "bytes": 1418177,
+      "sha256": "5fef26fd772084700af51c9171815887be5139b37eeb5af39e65e584d513b8b9"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-28-zoom.jpg",
+      "width": 2104,
+      "height": 3000,
+      "bytes": 1412414,
+      "sha256": "2cbac1b0dc1f61ae7f7726ed1566af57eff3c6c7407cc775c1c69dddacfe59e9"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-29-zoom.jpg",
+      "width": 2259,
+      "height": 3000,
+      "bytes": 1570659,
+      "sha256": "1211ecc87c551b9a161cc75b4452a0d2303229b05ed90dad66dee360da7c0b61"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-30-zoom.jpg",
+      "width": 2354,
+      "height": 3000,
+      "bytes": 1513851,
+      "sha256": "f40cc60a46a4cf23e6ec68970629bc81a4b17d1cad397eb06f02742da8e52cf2"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-31-zoom.jpg",
+      "width": 1608,
+      "height": 3000,
+      "bytes": 1325894,
+      "sha256": "dac398108bf020ac0d5a38064b08b6036057c09c2be6119db240812888608001"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-32-zoom.jpg",
+      "width": 3000,
+      "height": 1758,
+      "bytes": 1320104,
+      "sha256": "85f2a47e8a4de31fbf4ca2d88010401a2745040d6a91b8c26f4731b4aa6445c2"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-33-zoom.jpg",
+      "width": 1605,
+      "height": 3000,
+      "bytes": 1339880,
+      "sha256": "e3582846aee25b3d3ade64ac69aa69c1af52bf1dd6e47d7661c0759eed2fd45a"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-34-zoom.jpg",
+      "width": 2034,
+      "height": 3000,
+      "bytes": 1555633,
+      "sha256": "e688a4c7addbd7d7c496ac9e55c8a97ad69d4f57392b923f673a199efb05d42b"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-35-zoom.jpg",
+      "width": 2224,
+      "height": 3000,
+      "bytes": 1635140,
+      "sha256": "95976890dc4d9f2840ee8154fd85f039444cc21096d04b7577b74f3cc5b26057"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-36-zoom.jpg",
+      "width": 1916,
+      "height": 3000,
+      "bytes": 1704440,
+      "sha256": "0f5a66d749fbde60804f7e7415a0a01da248c4bc2a5f915c5d8f1ceddde4c4b1"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-37-zoom.jpg",
+      "width": 2160,
+      "height": 2456,
+      "bytes": 914893,
+      "sha256": "03d6ba38013bf87f5fd1c05b80a022240c771bb88425f9a24473804abf51e0e8"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-38-zoom.jpg",
+      "width": 2175,
+      "height": 3000,
+      "bytes": 1380682,
+      "sha256": "4c632cd9d002465c7ee8460d906e88871765913b3ba5778339d8fc381921be56"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-39-zoom.jpg",
+      "width": 2083,
+      "height": 3000,
+      "bytes": 1000161,
+      "sha256": "9f7e36268f5914565a9c50137d84feaeacf4d9fbe329cbb8fe65fdb6c896cfed"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-40-zoom.jpg",
+      "width": 2528,
+      "height": 2864,
+      "bytes": 1175981,
+      "sha256": "50b09428e44f66d05fd6e4e395296e0dfa51743a1b5bc45f62217034a43d05b3"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-41-zoom.jpg",
+      "width": 1425,
+      "height": 3000,
+      "bytes": 975962,
+      "sha256": "db0add792967172f5a899d6760dbdd7c24cc360ca70f68cf9b7dfaaded0e407c"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-42-zoom.jpg",
+      "width": 2183,
+      "height": 3000,
+      "bytes": 1242069,
+      "sha256": "4dae9c73d700e1eeb7406b399a82ec7510ed2023e5797fda450ae38e7a6f5b52"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-43-zoom.jpg",
+      "width": 3000,
+      "height": 1920,
+      "bytes": 1028236,
+      "sha256": "797e448b1dd23e49ec220da8d0ccb36faf98ebdafb7c90701557399ee62bcf37"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-44-zoom.jpg",
+      "width": 3000,
+      "height": 1860,
+      "bytes": 1026011,
+      "sha256": "22cba263184de7ae22beda2cae075f8fe3ff2a2438609412c4edd45f983d39f8"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-45-zoom.jpg",
+      "width": 1396,
+      "height": 3000,
+      "bytes": 1052717,
+      "sha256": "798d72d5e3b6494c56a4a8a3d374f3c314741c49662ea35e17a939f0e5c41a37"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-46-zoom.jpg",
+      "width": 2175,
+      "height": 3000,
+      "bytes": 1407791,
+      "sha256": "1229ba69e2b127851371d5776d8608ab6f7024daf652f70e3d6a10735d986767"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-47-zoom.jpg",
+      "width": 3000,
+      "height": 2776,
+      "bytes": 1457908,
+      "sha256": "e7951782302482e7215c50086727fb77f57565c6b58113d0c39c29d46388f9ab"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-48-zoom.jpg",
+      "width": 3000,
+      "height": 2154,
+      "bytes": 1326043,
+      "sha256": "68cfc76e27403c85d86550e4b8f38cc67f9a6e2876752ed22420e7e0768cb617"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-49-zoom.jpg",
+      "width": 2410,
+      "height": 3000,
+      "bytes": 1263410,
+      "sha256": "089f938238a95d8bafeef8174d49e9282c1abf8bc810633f3d4bd97b09e8d178"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-50-zoom.jpg",
+      "width": 2851,
+      "height": 3000,
+      "bytes": 1678632,
+      "sha256": "b4104b603b3b8e5d50925d69e5c8396a47f306363f8b5a27f6e2c314f151757a"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-51-zoom.jpg",
+      "width": 1985,
+      "height": 3000,
+      "bytes": 898021,
+      "sha256": "376fc1864c38096d3cf11f15a82276f436dbb2be46052e0318dd35529586fa67"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-52-zoom.jpg",
+      "width": 2670,
+      "height": 2634,
+      "bytes": 1184742,
+      "sha256": "d8d7c4cc268e5e1e54e5389532454cf7e40672097363ccf5720e9ecb76538ded"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-53-zoom.jpg",
+      "width": 2987,
+      "height": 1896,
+      "bytes": 986123,
+      "sha256": "e74a3e58c0c852a12f9b09b90b464d24b4951c38ecdfb628cde7d1bb19e5c01d"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-54-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1027380,
+      "sha256": "0beb355a67c968a517b86b18d8cff45ccf6cd40086fb4b33d7f51b6b024fcab2"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-55-zoom.jpg",
+      "width": 3000,
+      "height": 2181,
+      "bytes": 641943,
+      "sha256": "cd889a449b697b4fbd61a9c0a79108f96ffdb8d29df008518d122e67368127e4"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-56-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1023341,
+      "sha256": "a15e090ef58dceb66abe9b3f4415aca7b7d04152356fbbd6a09b20c75ea0b3df"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-57-zoom.jpg",
+      "width": 3000,
+      "height": 2076,
+      "bytes": 1726907,
+      "sha256": "6fd6cc610d3e095bfb6938227c42dead49adabdb81cdf5e1ce35fdf0d04ec6b2"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-58-zoom.jpg",
+      "width": 3000,
+      "height": 1866,
+      "bytes": 984918,
+      "sha256": "ebed694e159505f7b612e5e9c0e666ea54cc1a52dbb6118af6e72961411f46b6"
+    },
+    {
+      "path": "Images/Pieve-di-San-Leolino/pieve-di-san-leolino-59-zoom.jpg",
+      "width": 1988,
+      "height": 3000,
+      "bytes": 1166943,
+      "sha256": "3dde25dfcf0af64e50efd8498eda26d7bf0074662f600a73d514721e932a0d59"
     },
     {
       "path": "Images/Porta-dei-Pellegrini/porta-dei-pellegrini-10-zoom.jpg",
