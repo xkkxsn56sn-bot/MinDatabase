@@ -16278,6 +16278,104 @@
       "sha256": "0f9e9268a9cc24aecdf43646ee6552dd70f7d0dc35e28e2907d37421940a6802"
     },
     {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-01-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1852551,
+      "sha256": "49ca5bc1e7fd269525b1181e1bd71bf3a825a3deec843df3aeccb49b23c9582e"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-02-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1389044,
+      "sha256": "19059b24bc8d11d1f439c1219937b1761465b338585643bffb921a173e7c511c"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-03-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1599684,
+      "sha256": "319dfd7025e69682a46e5b083732d6364ae9e37ff1d6111f8d057ca39d25a101"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-04-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1529652,
+      "sha256": "71134ef13d23c6304a1e072672a5f6d23840677944ce8abb6752acf8138904eb"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-05-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1477119,
+      "sha256": "1ddc520665d6fce67d42b1cdef99605d6b7ba5e5f57a6c0ed6eaa5dc389b1f07"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-06-zoom.jpg",
+      "width": 1651,
+      "height": 858,
+      "bytes": 478372,
+      "sha256": "eb5401ec70d01ee49281280d5f2beaf6838ef844d285abef2032f98f1dbb301d"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-07-zoom.jpg",
+      "width": 2306,
+      "height": 2933,
+      "bytes": 1412294,
+      "sha256": "96cf7577044a9a3677b805705a011b78532a78f449c67da26e0f140ec1487481"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-08-zoom.jpg",
+      "width": 2803,
+      "height": 2447,
+      "bytes": 1329382,
+      "sha256": "89bc6c7b9d240d7867ef470edc8be57a6c6661db12513ea9eb291e3499691454"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-09-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 2735766,
+      "sha256": "9bf730e0f1f23c89aa9c309cd735c20ced359cf7081896d058034262b3d5b169"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-10-zoom.jpg",
+      "width": 2864,
+      "height": 2268,
+      "bytes": 2375614,
+      "sha256": "085fd12d84b90d02a4144b1feb6b4f98fe8b8eda94dc3d82de1b0a693ed98223"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-11-zoom.jpg",
+      "width": 3000,
+      "height": 2151,
+      "bytes": 1109502,
+      "sha256": "52590e8c82e8314f3af1457417ae0648aee43d389263c062aa6df57f4482a765"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-12-zoom.jpg",
+      "width": 3000,
+      "height": 1977,
+      "bytes": 1151416,
+      "sha256": "ee93069231c1414df271ad224f01494e88171f874bee8c90e718ec407afc84ca"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-14-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1224050,
+      "sha256": "4b69a820dc430ef7e3d12a5b542bfbdbab9d551b2ef4c8f94a3d79d1ba7b865f"
+    },
+    {
+      "path": "Images/Maestro-del-1336-Bergamo/maestro-del-1336-bergamo-15-zoom.jpg",
+      "width": 1890,
+      "height": 2020,
+      "bytes": 685088,
+      "sha256": "bb66435411a4209bb8347a4fd5b64e3069ea43c35d35c75f4dcf6fad870b708d"
+    },
+    {
       "path": "Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-01-zoom.jpg",
       "width": 2759,
       "height": 3000,
