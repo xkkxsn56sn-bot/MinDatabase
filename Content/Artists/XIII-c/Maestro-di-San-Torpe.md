@@ -419,7 +419,7 @@ Pisani counts it among the later works, because the ornament is made with punche
   <figcaption><em>Saint Julia and Eight Scenes from Her Story</em>, attributed to the Maestro di San Torpè. Panel, 165 × 105 cm. Livorno, Museum of the Archconfraternity of Santa Giulia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_torp%C3%A8_(attr.),_santa_giulia_e_storie_della_sua_vita,_1300-20_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel shows Saint Julia with eight scenes from her story. It belongs to the Archconfraternity of Santa Giulia in Livorno and is kept in its museum. The Zeri card gives the size as 165 × 105 cm.
+The panel shows [Saint Julia](/Content/Saints/Saint-Julia-of-Corsica.html) with eight scenes from her story. It belongs to the Archconfraternity of Santa Giulia in Livorno and is kept in its museum. The Zeri card gives the size as 165 × 105 cm.
 
 <figure>
   <img src="/Images/MaestroTorpe/maestrotorpe-20.jpg" data-zoom-src="/Images/MaestroTorpe/maestrotorpe-20-zoom.jpg" alt="The upper half of the panel. The saint, with a jewelled crown and reddish hair falling to the neck, holds a palm. Two small angels with joined hands fly towards her above the letters of her name.">
