@@ -530,14 +530,23 @@ The epitaph on the tablet below, a verse inscription in Gothic majuscule spoken 
 
 The whole transcription follows:
 
-> HIC · EGO · QUI · IACEO · HAYGUANIS · STIRPE · ORIOR (?)
-> STEPHANUS · IN · UTERO · GENUI · MEMBRA (?) · DUORUM (?)
-> IACOBE · SERENIS · MAIOR · EXTAT · MICHAEL · …
-> AT (?) · MINOR · BERNARDUS · AMBO · NOS · EX · FONTE (?) · DOCTOR(UM) (?)
-> HIC · PETRA · SIC · TEGIT · … · CENTUM (?) · ET · L · …
+> HIC · EGO · QUI · IACEO · HAYGUANIS · STIRPE · ORIOR (?)<br>
+> STEPHANUS · IN · UTERO · GENUI · MEMBRA (?) · DUORUM (?)<br>
+> IACOBE · SERENIS · MAIOR · EXTAT · MICHAEL · …<br>
+> AT (?) · MINOR · BERNARDUS · AMBO · NOS · EX · FONTE (?) · DOCTOR(UM) (?)<br>
+> HIC · PETRA · SIC · TEGIT · … · CENTUM (?) · ET · L · …<br>
 > (IL)LUSTRIS · TER · NOVEM · … · IN · FESTO · MAGORUM
+{: .quote-latin}
 
-"Here I lie, Stephanus, of the Ayguani line. In the womb of Iacoba Sereni I begot two sons: the elder is Michael, the younger Bernardus… This stone covers me…"
+> Here I lie, sprung (?) from the Ayguani line,<br>
+> Stephanus. In the womb of Iacoba Sereni<br>
+> I begot two (?) sons: the elder is Michael, …<br>
+> and (?) the younger Bernardus; both of us (?) from the source (?) of the learned (?).<br>
+> Here the stone thus covers … a hundred (?) and fifty …<br>
+> in three times nine lustra … on the feast of the Magi.
+{: .quote-translation}
+
+The question marks and dots stand where the letters are worn or the reading is uncertain. A *lustrum* is a period of five years.
 
 What survives of the painting is enough to show why Gnudi gave it to Vitale. The head hangs to Christ's right, the eyes closed, the long hair falling forward; the face is drawn with the gentle, elongated features of the late Madonnas, the grief of the subject expressed not by contortion but by the weight of the inclined head. The halo is large and richly worked, its cross-arms ornamented; behind it the brown beam of the cross runs across the field against a darker ground. The fragment's rough edges, cut from the plaster that held the rest of the Crucifixion, make it a relic in the literal sense, preserved for the sake of the face alone.
 

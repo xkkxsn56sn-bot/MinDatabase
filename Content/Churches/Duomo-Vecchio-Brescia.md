@@ -797,6 +797,14 @@ A wall tomb of pale marble stands in a niche of the ambulatory, near the steps t
   <figcaption>Tomb of Bishop Lambertini, the coats of arms and the inscription. Brescia, Old Cathedral, ambulatory. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_Bs_by_Stefano_Bolognini15.JPG">Stefano Bolognini</a>, <a href="https://commons.wikimedia.org/wiki/Template:Attribution">attribution licence</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The inscription has five lines. With its abbreviations written out, it reads:
+
+> Sepulcrum reverendi in Christo patris et domini domini Lambertini de Bononia olim bone memorie episcopi Brixie qui obiit die tercio septembris millesimo trecentesimo XL nono.
+{: .quote-latin}
+
+> The tomb of the reverend father and lord in Christ, the lord Lambertino of Bologna, of good memory, once bishop of Brescia, who died on the third day of September 1349.
+{: .quote-translation}
+
 The front shows the Virgin on a throne with the Child on her knee. The bishop kneels before them. Saint Lawrence stands behind him with his gridiron and presents him. Bishops and two men with swords and belts fill the two sides, and the last bishop on the right holds a scourge. The guide of 2009 names him as Saint Ambrose. Saints Peter and Paul look out from square blocks at the ends.
 
 On the lid the dead bishop lies under a curtain, which opens like a tent. At the top stands a small half-length Christ, dead and with crossed hands: the image known as the Christ of Pity. It is missing in the engraving by Giuseppe Barberis.

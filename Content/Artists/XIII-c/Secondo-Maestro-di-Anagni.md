@@ -430,6 +430,14 @@ The saints have the hard, regular faces of the master. Their foreheads are marke
 
 Below the painting a marble plaque with an inscription is set into the wall. Smith published an inscription on this wall that records the moving of the altar of San Magno on 20 April 1231. The photograph shows the painting with its lower part faded and the dark blue ground darkened. It has been cropped to the painting and the plaque. The zoom shows the open book and the faces of the saints.
 
+With its abbreviations written out, the Latin text of the plaque reads:
+
+> Anno Domini millesimo ducentesimo tricesimo primo, undecimo die exeunte Aprilis, pontificatus domini Gregorii noni pape anno eius quinto, venerabili Alberto episcopo residente in ecclesia Anagnina, per manus magistri Cosme civis Romani fuit amotum altare gloriosissimi martyris presulis Magni, infra quod fuit inventum in quodam pilo marmoreo rudi pretiosum corpus ipsius martyris. Quo kalendis Maii sequentibus toti populo publice ostenso, eodem die cum ympnis et laudibus in eodem pilo sub altari in hoc oratorio in ipsius honore condito profunditus est reconditum cum honore.
+{: .quote-latin}
+
+> In the year of the Lord 1231, on the eleventh day from the end of April [20 April], in the fifth year of the pontificate of the lord Pope Gregory IX, when the venerable Bishop Albert was resident in the church of Anagni, the altar of the most glorious martyr and bishop Magnus was moved by the hands of Master Cosmas, citizen of Rome. Beneath it, in a rough marble sarcophagus, was found the precious body of the same martyr. On the following first of May it was shown publicly to all the people. On the same day, with hymns and praises, it was laid to rest again with honour, deep down, in the same sarcophagus, under the altar in this oratory founded in his honour.
+{: .quote-translation}
+
 ### Vault VIII: Angels around the Monogram of Christ
 
 <figure>

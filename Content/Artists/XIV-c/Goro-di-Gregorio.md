@@ -390,13 +390,15 @@ The inscriptions themselves pose a problem. According to the *Dizionario Biograf
 
 > Anno Domini MCCCXXXIII indictione prima V mensis martii;
 
-on the front the epitaph,
+that is, "In the year of the Lord 1333, in the first indiction, on the fifth day of the month of March"; on the front the epitaph,
 
 > Presul Guidotus iacet hic XPI cola totus / hoc meruit vita qui moriretur ita,
 
 which may be rendered as "Here lies the prelate Guidotto, wholly a worshipper of Christ; by his life he deserved to die thus"; and on the right side the signature,
 
 > Magister Gregorius de Senis fecit.
+
+This means "Master Gregorio of Siena made it".
 
 The *Enciclopedia dell'Arte Medievale* gives the signature as *M(a)g(iste)r Gregor(ius) de Gregorio de Senis fecit* and the date without the day of the month. The two reference works therefore disagree on the wording of the signature and on the presence of the day. The date of 5 March 1333 for the archbishop's death, given in the most recent literature, is consistent with the reading of the *Dizionario Biografico*, and the same literature notes that the inscriptions are now in part lost. On either reading, however, the sculptor signs as *Gregorius*, the Latin form of his name, and on either reading the date is that of the archbishop's death and not of the carving.
 

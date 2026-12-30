@@ -498,7 +498,15 @@ The altar, the ciborium and the mosaic form a single ensemble around the tomb. T
 
 The pulpit of Sant'Ambrogio is the only medieval pulpit preserved in a church of Milan. The regional catalogue describes its unusual structure: the upper chest, made of smooth marble slabs joined by plain marble pilasters, does not stand on the ground but on a richly carved portico, carried by seven columns with decorated capitals.
 
-An inscription on one of the slabs, on the left side of the pulpit, records that the work was carried out by Guglielmo da Pomo: GUGLIELMUS DE POMO SUPERSTES HUP ECCLE HOC OPUS MULTAQUE ALIA FIERI FECIT. According to the regional catalogue, the earlier pulpit collapsed in 1196, and the new one was finished by 1201. The *Enciclopedia dell'Arte Medievale* says instead that the pulpit was recomposed and altered between 1202 and 1212.
+An inscription on one of the slabs, on the left side of the pulpit, records that the work was carried out by Guglielmo da Pomo. With its abbreviations written out, it reads:
+
+> Guilielmus de Pomo superstes huius ecclesie hoc opus multaque alia fieri fecit.
+{: .quote-latin}
+
+> Guglielmo da Pomo, overseer of this church, had this work and many others made.
+{: .quote-translation}
+
+According to the regional catalogue, the earlier pulpit collapsed in 1196, and the new one was finished by 1201. The *Enciclopedia dell'Arte Medievale* says instead that the pulpit was recomposed and altered between 1202 and 1212.
 
 The work of Guglielmo was not the carving of new sculpture but the recomposition of the old. The regional catalogue explains that the rebuilding reused materials from the damaged pulpit and, to complete its bold composition, marbles from the older basilica, of different types and subjects. The frieze of the portico, with its animals, interlace and figures, was recovered in this way.
 

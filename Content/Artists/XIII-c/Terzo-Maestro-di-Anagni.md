@@ -439,7 +439,13 @@ Hippocrates and Galen, above the four saints, are by the Painter of the Translat
   <figcaption>Secondo Maestro di Anagni (the Ornatista), Christ enthroned among saints, fresco, with the inscription of 1231 below. Anagni, Cathedral, crypt of San Magno, bay IV. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_59.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Christ among four saints, on the wall of bay IV, is by the Ornatista, now the Secondo Maestro, for Toesca, Smith and the Fondazione Zeri. Hermanin gave it to the weaker painter of the nursing Virgin. The open book has the words "I am the light of the world". The marble slab below carries an inscription of 1231.
+Christ among four saints, on the wall of bay IV, is by the Ornatista, now the Secondo Maestro, for Toesca, Smith and the Fondazione Zeri. Hermanin gave it to the weaker painter of the nursing Virgin. The open book has the words "I am the light of the world". The marble slab below carries an inscription of 1231. With its abbreviations written out, the Latin text reads:
+
+> Anno Domini millesimo ducentesimo tricesimo primo, undecimo die exeunte Aprilis, pontificatus domini Gregorii noni pape anno eius quinto, venerabili Alberto episcopo residente in ecclesia Anagnina, per manus magistri Cosme civis Romani fuit amotum altare gloriosissimi martyris presulis Magni, infra quod fuit inventum in quodam pilo marmoreo rudi pretiosum corpus ipsius martyris. Quo kalendis Maii sequentibus toti populo publice ostenso, eodem die cum ympnis et laudibus in eodem pilo sub altari in hoc oratorio in ipsius honore condito profunditus est reconditum cum honore.
+{: .quote-latin}
+
+> In the year of the Lord 1231, on the eleventh day from the end of April [20 April], in the fifth year of the pontificate of the lord Pope Gregory IX, when the venerable Bishop Albert was resident in the church of Anagni, the altar of the most glorious martyr and bishop Magnus was moved by the hands of Master Cosmas, citizen of Rome. Beneath it, in a rough marble sarcophagus, was found the precious body of the same martyr. On the following first of May it was shown publicly to all the people. On the same day, with hymns and praises, it was laid to rest again with honour, deep down, in the same sarcophagus, under the altar in this oratory founded in his honour.
+{: .quote-translation}
 
 Vault XI, also by the Ornatista, shows two cows drawing the Ark away from the Philistine city of Azotus, back towards Israel, before the story continues in vault X.
 

@@ -246,6 +246,14 @@ Another gate of the city, the Porta Tosa, had a mocking figure of a woman, now i
   <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo after 1196, above the sarcophagus called of Stilicho. Milan, Sant'Ambrogio. The relief of the Last Supper or Agape cannot be made out in this view. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_bazylika_Sant_Ambrogio_3.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The inscription on the upper part names the man who had the pulpit put together again. With its abbreviations written out, it reads:
+
+> Guilielmus de Pomo superstes huius ecclesie hoc opus multaque alia fieri fecit.
+{: .quote-latin}
+
+> Guglielmo da Pomo, overseer of this church, had this work and many others made.
+{: .quote-translation}
+
 On the pulpit is a relief known as the Last Supper or Agape. Natoli attributes it to Anselmus "albeit doubtfully". Her reasons are the will of 1166 and the likeness she sees to the return of the soldiers. For her it shows the *Prandium in festivitate sancti Satyri*, the meal that the abbot offered to the canons and other religious of the city on the feast of Saint Satyrus. It would have been added in a possible reworking of 1174, under Archbishop Galdino della Sala.
 
 The *Enciclopedia dell'Arte Medievale* dates the same relief much earlier, about 1110–1120, and calls it repetitive and archaising. The regional catalogue records that the old pulpit collapsed in 1196, and that Guglielmo da Pomo put the present one together from older parts. The work is not reproduced here; no free reproduction is available.

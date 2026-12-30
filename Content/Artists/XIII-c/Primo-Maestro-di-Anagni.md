@@ -138,10 +138,12 @@ An inscription in the crypt records works carried out in 1231. In that year Mast
 The slab is set in the wall of bay IV, below a painting of Christ enthroned among saints. With its abbreviations written out, the Latin text reads:
 
 > Anno Domini millesimo ducentesimo tricesimo primo, undecimo die exeunte Aprilis, pontificatus domini Gregorii noni pape anno eius quinto, venerabili Alberto episcopo residente in ecclesia Anagnina, per manus magistri Cosme civis Romani fuit amotum altare gloriosissimi martyris presulis Magni, infra quod fuit inventum in quodam pilo marmoreo rudi pretiosum corpus ipsius martyris. Quo kalendis Maii sequentibus toti populo publice ostenso, eodem die cum ympnis et laudibus in eodem pilo sub altari in hoc oratorio in ipsius honore condito profunditus est reconditum cum honore.
+{: .quote-latin}
 
 In English:
 
 > In the year of the Lord 1231, on the eleventh day from the end of April [20 April], in the fifth year of the pontificate of the lord Pope Gregory IX, when the venerable Bishop Albert was resident in the church of Anagni, the altar of the most glorious martyr and bishop Magnus was moved by the hands of Master Cosmas, citizen of Rome. Beneath it, in a rough marble sarcophagus, was found the precious body of the same martyr. On the following first of May it was shown publicly to all the people. On the same day, with hymns and praises, it was laid to rest again with honour, deep down, in the same sarcophagus, under the altar in this oratory founded in his honour.
+{: .quote-translation}
 
 The transcription follows the text printed by Smith, compared with a photograph of the stone. It differs from his in two abbreviations: *ipsius*, and *profunditus*, "deep down", which Barbier de Montault had also read.
 

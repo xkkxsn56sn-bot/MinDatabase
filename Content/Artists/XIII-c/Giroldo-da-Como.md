@@ -205,7 +205,15 @@ Giroldo's font entered this cathedral in 1267. The most detailed architectural s
   <figcaption>Giroldo di Jacopo da Como, baptismal font, signed and dated 1267. Travertine, with the marble tabernacle of 1447 above it. Massa Marittima, Cathedral of San Cerbone. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_di_massa_marittima,_interno,_vasca_battesimale_di_giroldo_da_como_(1267)_con_tabernacolo_del_1447_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The inscription is the font's key document. An 1897 transcription gives "Anno Domini MCCLXVII. Hoc opus sculptum est a Magistro Giroldo quondam Iacobi de Cumo." The state heritage catalogue gives the full text, cut along the upper cornice of the side facing the nave: "ANNO DOMINI MCCLXVII INDICTIONE XIV MAGISTRO FERRUCIO QUONDAM MAGISTRI MICTRINI DE TORNIELLA OPERAIO EXISTENTE HOC OPUS ESCULPTUM A MAGISTRO GIROLDO QUONDAM JACOBI DE CUMO AD HONOREM DEI ET BEATI IOHANNIS BAPTISTAE ET BEATISSIMI CERBONIS PATRONI NOSTRI ET ALIORUM SANCTORUM DEI." It names the cathedral's *operaio*, Master Ferruccio of Torniella, and places the work under the Baptist and the city's patron saint.
+The inscription is the font's key document. An 1897 transcription gives "Anno Domini MCCLXVII. Hoc opus sculptum est a Magistro Giroldo quondam Iacobi de Cumo." The state heritage catalogue gives the full text, cut along the upper cornice of the side facing the nave:
+
+> ANNO DOMINI MCCLXVII INDICTIONE XIV MAGISTRO FERRUCIO QUONDAM MAGISTRI MICTRINI DE TORNIELLA OPERAIO EXISTENTE HOC OPUS ESCULPTUM A MAGISTRO GIROLDO QUONDAM JACOBI DE CUMO AD HONOREM DEI ET BEATI IOHANNIS BAPTISTAE ET BEATISSIMI CERBONIS PATRONI NOSTRI ET ALIORUM SANCTORUM DEI.
+{: .quote-latin}
+
+> In the year of the Lord 1267, in the fourteenth indiction, when Master Ferruccio, son of the late Master Mictrino of Torniella, was *operaio*, this work was carved by Master Giroldo, son of the late Iacopo of Como, in honour of God and of the blessed John the Baptist, and of the most blessed Cerbone, our patron, and of the other saints of God.
+{: .quote-translation}
+
+It names the cathedral's *operaio*, Master Ferruccio of Torniella, and places the work under the Baptist and the city's patron saint.
 
 The programme unfolds on all four sides beneath a continuous arcade of trilobed arches carrying a classical entablature. One side presents Christ enthroned between the Virgin and the Baptist in supplication, a Deesis, together with the city's patron saints Cerbone and Regolo. Stories of these saints share the other sides with a Life of the Baptist centred on the Baptism of Christ. The choice is coherent. The Baptist is the patron of baptism. Cerbone, sixth-century bishop of Populonia, gave Massa its episcopal legitimacy. Regolo, the African bishop of the legend, binds the local cult to the diocese's origins.
 
@@ -229,7 +237,13 @@ The font stands at a hinge in the cathedral's history. It completed a church bui
   <figcaption>Giroldo di Jacopo da Como, Annunciation, slab from the pulpit of the pieve, now the cathedral, of San Miniato, 1274. Marble. San Miniato, Museo Diocesano d'Arte Sacra. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giroldo_da_Como,_Annunciazione,_presumibilmente_parte_dell%27antico_pulpito_del_duomo_di_San_Miniato,_1274_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Seven years after Massa, Giroldo signed his most refined surviving work. For the pieve of Santa Maria Assunta and San Genesio at San Miniato, now the cathedral, he carved a marble pulpit. Two slabs survive in the Museo Diocesano d'Arte Sacra: the larger bears an Annunciation, the smaller the patron's arms and a dedicatory inscription. As published by the diocese, it reads: "FACTUM EST HOC OPUS TEMPORE POTESTARIE NOBILIS VIRI DOMINI DEGI DE CANCELLARIIS DE PISTORIO DEI ET REGIA GRATIA POTESTATIS COMMUNIS SANCTI MINIATI PER MAGISTRUM GIROLDUM QUNDAM IACOBI DE CUMO SUB ANNO DOMINI MCCLXXIIII."
+Seven years after Massa, Giroldo signed his most refined surviving work. For the pieve of Santa Maria Assunta and San Genesio at San Miniato, now the cathedral, he carved a marble pulpit. Two slabs survive in the Museo Diocesano d'Arte Sacra: the larger bears an Annunciation, the smaller the patron's arms and a dedicatory inscription. As published by the diocese, it reads:
+
+> FACTUM EST HOC OPUS TEMPORE POTESTARIE NOBILIS VIRI DOMINI DEGI DE CANCELLARIIS DE PISTORIO DEI ET REGIA GRATIA POTESTATIS COMMUNIS SANCTI MINIATI PER MAGISTRUM GIROLDUM QUNDAM IACOBI DE CUMO SUB ANNO DOMINI MCCLXXIIII.
+{: .quote-latin}
+
+> This work was made during the term of office of the noble lord Dego de' Cancellieri of Pistoia, podestà of the commune of San Miniato by the grace of God and of the king, by Master Giroldo, son of the late Iacopo of Como, in the year of the Lord 1274.
+{: .quote-translation}
 
 <figure>
   <img src="/Images/Giroldo-da-Como/giroldo-da-como-08.jpg" data-zoom-src="/Images/Giroldo-da-Como/giroldo-da-como-08-zoom.jpg" alt="Slab with the Cancellieri arms and the dedicatory inscription of 1274">

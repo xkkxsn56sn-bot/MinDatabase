@@ -430,7 +430,7 @@ A ciborium is a stone canopy over an altar. This one stands on four ancient porp
 
 ### The date and the signature
 
-A plaque in the west gable carries the verse of the patron, Abbot Bartolomeo. It reads «Anno milleno centum bis et octuageno quinto», the year 1285. Romanini printed 1284 in 1969 and again in 1991, although she also writes 1285 in other passages of the book; Poeschke, Bottari and Caglioti give 1285. On the same side two small panels hold the signature, «Hoc opus fecit Arnolfus» on the left and «cum suo socio Petro» on the right. The basilica burned in 1823, and Poletti restored the ciborium afterwards.
+A plaque in the west gable carries the verse of the patron, Abbot Bartolomeo. It reads «Anno milleno centum bis et octuageno quinto», "in the year one thousand, twice a hundred and eighty-five", that is 1285. Romanini printed 1284 in 1969 and again in 1991, although she also writes 1285 in other passages of the book; Poeschke, Bottari and Caglioti give 1285. On the same side two small panels hold the signature, «Hoc opus fecit Arnolfus» on the left and «cum suo socio Petro» on the right: "Arnolfo made this work with his partner Petrus". The basilica burned in 1823, and Poletti restored the ciborium afterwards.
 
 ### The corner statues
 

@@ -149,16 +149,28 @@ The fresco therefore stands at the meeting point of a written meditation and a p
 Below Saint Bonaventure, at the centre of the lower field, is a painted plaque with fourteen lines of capitals. It reads:
 
 > VENERABILIS VIR D(OMI)N(U)S FRATER BONAVENTURA / DE BAIARIO ROMANUS DE ORDINE FRATRUM / MINOR(UM) ET GENERALIS MINISTER ET EGREGIUS / IN SACRA PAGINA DOCTOR MAXIMAE SANCTITATIS.
+{: .quote-latin}
+
+> The venerable man, the lord Brother Bonaventure of Baiario, a Roman, of the Order of Friars Minor, minister general and distinguished doctor of Holy Scripture, a man of the greatest holiness,
+{: .quote-translation}
 
 It continues:
 
 > QUI POSTEA FUIT EPISCOPUS ALBANENSIS SANCTAE / ROMANAE ECCLESIAE CARDINALIS INTER ALIA MIRABILIA / SUA OPERA COMPOSUIT LIBRUM DE BONO IESU IN / QUO PULCRE ET DEVOTE DECLARAVIT PRO AEDIFICATIONE / OMNIUM FIDELIUM HANC IMAGINARIAM SANCTAM / ET DECORAM ARBOREM VITAE IN SACRA SCRIPTURA / VETERIS TESTAMENTI PRAEFIGURATAM.
+{: .quote-latin}
+
+> who was afterwards bishop of Albano and cardinal of the Holy Roman Church, composed among his other admirable works the book *On the Good Jesus*. In it, for the edification of all the faithful, he explained beautifully and devoutly this holy and comely image of the Tree of Life, prefigured in the Sacred Scripture of the Old Testament.
+{: .quote-translation}
 
 And it ends:
 
 > QUAM / D(OMI)N(U)S GUIDIUS DE SUARDIS VIR NOB(ILI)S AC SING(ULAR)I PIETATE / ORNATUS SUA DEVOTIONE SUISQUE EXPENSIS HIC / DEPINGERE FECIT ANNO A NATIVITATE D(OMI)NI MCCCXLVII.
+{: .quote-latin}
 
-Guidino de' Suardi, a man noble and adorned with singular piety, had the tree painted here by his devotion and at his expense in the year 1347.
+> The lord Guidius de Suardis, a noble man adorned with singular piety, had it painted here, out of his devotion and at his own expense, in the year 1347 from the birth of the Lord.
+{: .quote-translation}
+
+The patron named here as *Guidius* is Guidino de' Suardi.
 
 The lettering is not that of the fourteenth century. It is a classicising capital of the early modern period, and the regional catalogue judges the plaque to be a seventeenth-century repainting of an older text. The repainting introduced errors: *de Baiario Romanus* for Bonaventure's birthplace, Bagnoregio, is one of them.
 
