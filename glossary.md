@@ -76,7 +76,7 @@ Claims are marked according to their evidential status:
 
 **Arca** — A monumental tomb-chest, especially one raised on columns and containing the relics of a saint. The type is established by the Arca di San Domenico at Bologna, designed in the workshop of [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html).
 
-**Atlas / telamon** (*telamone*, *atlante*) — A male figure serving as a support; the female equivalent is a caryatid. A crouching telamon carries one of the columns of the Pistoia pulpit by [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html).
+**Atlas / telamon** (*atlante*, *telamone*) — A male figure serving as a support; the female equivalent is a caryatid. A crouching telamon carries one of the columns of the Pistoia pulpit by [Giovanni Pisano](/Content/Artists/XIII-c/Giovanni-Pisano.html).
 
 **Capital types** — *Corinthian* (acanthus, classical derivation); *cubic* or *cushion* (*capitello cubico*, a cube intersected by a hemisphere, typical of eleventh-century Lombard and Ottonian building); *crocket* (*a crochet*, with bud-like volutes, Gothic); *historiated* (*istoriato*, carrying narrative figures).
 
@@ -122,7 +122,7 @@ Claims are marked according to their evidential status:
 
 **Maestà** — The Virgin and Child enthroned in majesty amid saints and angels, especially in the monumental panel and fresco tradition of Tuscany. See [Duccio di Buoninsegna](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) and [Cimabue](/Content/Artists/XIII-c/Cimabue.html).
 
-**Maestro di…, Master of…** — A conventional name, in German *Notname*, given by scholars to a painter or sculptor whose real name is unknown. It is usually taken from one work, its place or its subject. The name is a working hypothesis about a group of works, not a record of a person. **[C]** See the [Maestro di Sant'Emiliano](/Content/Artists/XIV-c/Maestro-di-Sant-Emiliano.html).
+**Maestro di…, Master of…** — A conventional name, or notname (from the German *Notname*), given by scholars to a painter or sculptor whose real name is unknown. It is usually taken from one work, its place or its subject. The name is a working hypothesis about a group of works, not a record of a person. **[C]** See the [Maestro di Sant'Emiliano](/Content/Artists/XIV-c/Maestro-di-Sant-Emiliano.html).
 
 **Maniera greca** — "Greek manner": the Italian painting of the thirteenth century that drew on Byzantine models. The term comes from Renaissance writers, who used it as a criticism, and it covers very different painters. **[?]** See [Margarito](/Content/Artists/XIII-c/Margarito.html).
 
