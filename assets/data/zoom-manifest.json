@@ -12043,6 +12043,188 @@
       "sha256": "db8c74e4718e0f57ff34811f573b31d37c5342d188682e99e9462f88c99b2977"
     },
     {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-12-zoom.jpg",
+      "width": 3000,
+      "height": 2019,
+      "bytes": 1603242,
+      "sha256": "c3e1079256aa014fa0e819711a2ba42a4b0262628b6b63802f83949e865fba03"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-13-zoom.jpg",
+      "width": 2272,
+      "height": 3000,
+      "bytes": 1625704,
+      "sha256": "6934bb466259e214bf936c683b3d19efa71a18a90744847285d4483a04576792"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-14-zoom.jpg",
+      "width": 1181,
+      "height": 3000,
+      "bytes": 719176,
+      "sha256": "4fe242a0b932e2c14e11cbe8602d0d44e3da11d31977b87988546593f514cb42"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-15-zoom.jpg",
+      "width": 1141,
+      "height": 3000,
+      "bytes": 726225,
+      "sha256": "b05c0cee3fb03c6d0bfcca50b651e4faa715e4c6cbcd3c055af3da27c82d09d1"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-16-zoom.jpg",
+      "width": 2505,
+      "height": 3000,
+      "bytes": 2582387,
+      "sha256": "de279c8fef988a28dd3bb210548c3117470c826a29734b64a53b086341978f95"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-19-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1330448,
+      "sha256": "4f5dcd53dc24a136be55777fe83690fd17cada0ef76f5bb87fa2057af059aab7"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-21-zoom.jpg",
+      "width": 3000,
+      "height": 2445,
+      "bytes": 1376067,
+      "sha256": "20f94758cdb4fe29769ae28cac954f8ecdc73d0a9988beb7c1eb0781690c07a2"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-22-zoom.jpg",
+      "width": 1614,
+      "height": 3000,
+      "bytes": 904530,
+      "sha256": "cf2f3db913249f5607ddc47aaabab45f412a3a903ef27b0108f979a180f4009d"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-23-zoom.jpg",
+      "width": 1422,
+      "height": 3000,
+      "bytes": 978928,
+      "sha256": "c07ff7bb6bf282497ad8cebc71b20ffb942256be37c1f7c0b45a51c2bb0deb36"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-24-zoom.jpg",
+      "width": 1468,
+      "height": 3000,
+      "bytes": 979798,
+      "sha256": "8f5e8f198319203d793c7a4a51114dfcd32009a4dba83b110804bb971a18329c"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-25-zoom.jpg",
+      "width": 1309,
+      "height": 3000,
+      "bytes": 901145,
+      "sha256": "bdccd3c37bbb61614d262ab41372c5a8ba0982e48dd3d262ed1e561d4a3ea9a4"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-27-zoom.jpg",
+      "width": 3000,
+      "height": 1899,
+      "bytes": 2120641,
+      "sha256": "e989a549e19a757fab5139fe02c68205dedadcc47f0674b190fb218feacef41d"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-28-zoom.jpg",
+      "width": 1208,
+      "height": 3000,
+      "bytes": 1144610,
+      "sha256": "fbcfbda521e0905b95eb435e705d06aae3081cb2d7bfef3ef9d6e4e3a04a0e80"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-29-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1335768,
+      "sha256": "29add3cefd946b6565db5e78c1d87859be84eba7492031140728d65689878cf4"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-30-zoom.jpg",
+      "width": 3000,
+      "height": 2410,
+      "bytes": 1253158,
+      "sha256": "8dbd7ee8a938c1686b2b284a6ef3012798620967e8a41728ae0f4dcc1429ad10"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-31-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1496942,
+      "sha256": "4a2c75f06a6fe959df094ba59c6610dd124618dca064ba7f8dd3942ad7435527"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-32-zoom.jpg",
+      "width": 3000,
+      "height": 2207,
+      "bytes": 1311604,
+      "sha256": "21be6f40efca1e132a89cf4822b55e0045d489aab970d67236a13e69ec913270"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-33-zoom.jpg",
+      "width": 2050,
+      "height": 3000,
+      "bytes": 1331436,
+      "sha256": "f791ed47ffa3ded622a0b1069740c41b27f262ef8605b4cb19dd3b917ddc89fa"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-34-zoom.jpg",
+      "width": 2521,
+      "height": 3000,
+      "bytes": 1623242,
+      "sha256": "d722467430f001f665d17a7d20889ea631eec9543a0db2147fe82df7883d404e"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-35-zoom.jpg",
+      "width": 2214,
+      "height": 3000,
+      "bytes": 1506446,
+      "sha256": "614672061c06d6577934c3298c5ff7e11a68882e77fa7b8d692fb83f645e0a3d"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-36-zoom.jpg",
+      "width": 1462,
+      "height": 3000,
+      "bytes": 989383,
+      "sha256": "47364b25fafc58cc6b462bd449f9cb80e318b491b7b30d15834c1296ff9c819c"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-37-zoom.jpg",
+      "width": 1204,
+      "height": 3000,
+      "bytes": 582412,
+      "sha256": "f68f56b41f543d772887fef6ff040db27f094b84128b79dcc0dbba54a61c3dce"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-39-zoom.jpg",
+      "width": 2132,
+      "height": 3000,
+      "bytes": 2138770,
+      "sha256": "f8f22557a1e2a494255c957b7bff06b4d378a0d44c73f2de3732702ca2dafe2e"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-40-zoom.jpg",
+      "width": 1670,
+      "height": 3000,
+      "bytes": 1616347,
+      "sha256": "d792cc32dafd62e56f0cc5ecda4efb690ee40a83084f23e400629856012fbfe7"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-41-zoom.jpg",
+      "width": 1657,
+      "height": 3000,
+      "bytes": 1580236,
+      "sha256": "feafd5f4e8a9822865bfe54b6155f54637a58ba4982f937de224e53f4e42388f"
+    },
+    {
+      "path": "Images/Grifo-di-Tancredi/grifo-di-tancredi-42-zoom.jpg",
+      "width": 1617,
+      "height": 2772,
+      "bytes": 1854171,
+      "sha256": "20cd358bdfbf4e476a1ecfcecb572b655ed1454f5cb71515d156895c58aff7d6"
+    },
+    {
       "path": "Images/Guariento-di-Arpo/guariento-di-arpo-10-zoom.jpg",
       "width": 3000,
       "height": 2499,
