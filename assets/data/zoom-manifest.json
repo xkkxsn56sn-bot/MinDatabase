@@ -16992,6 +16992,20 @@
       "sha256": "a902ddd0d0344ac6c4dde7f9f4d38da7ce3e2618654de1e8c99192a765091c61"
     },
     {
+      "path": "Images/Maestro-dei-Beati-Becchetti/maestro-dei-beati-becchetti-13-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1481167,
+      "sha256": "ba7ad7d42768f7828d7ccc2b1209b3c99aee557238e1a693c039d4719a36462b"
+    },
+    {
+      "path": "Images/Maestro-dei-Beati-Becchetti/maestro-dei-beati-becchetti-30-zoom.jpg",
+      "width": 1840,
+      "height": 2828,
+      "bytes": 855942,
+      "sha256": "f50091a57af2cdda768095661edf1043214d2018d0b77b1746b600688b5f8e2d"
+    },
+    {
       "path": "Images/Maestro-dei-Magi-di-Fabriano/maestro-dei-magi-di-fabriano-10-zoom.jpg",
       "width": 1128,
       "height": 2920,
