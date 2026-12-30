@@ -24202,13 +24202,6 @@
       "sha256": "7fc9959b58d6429f97aab146d6f0f2c1d9ecfcfbe321ea3ddc3769a2d87dc373"
     },
     {
-      "path": "Images/Paolo-Veneziano/paolo-veneziano-22-zoom.jpg",
-      "width": 1080,
-      "height": 1853,
-      "bytes": 442128,
-      "sha256": "62e0bf09d50208e4a7259bd1d64205ef356a809adf65e9519dc26bdeb1a57177"
-    },
-    {
       "path": "Images/Paolo-Veneziano/paolo-veneziano-23-zoom.jpg",
       "width": 2636,
       "height": 3000,
@@ -24249,6 +24242,328 @@
       "height": 2048,
       "bytes": 1042449,
       "sha256": "4b89db3db8188e4d8db038988561170e730b2aa43d55c6e37abcea1656cdd256"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-30-zoom.jpg",
+      "width": 2535,
+      "height": 594,
+      "bytes": 303956,
+      "sha256": "58121d6394a9cd204fffd1984417391c1907bd54d1a1edb487215bbfae2b6605"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-31-zoom.jpg",
+      "width": 3000,
+      "height": 1249,
+      "bytes": 873575,
+      "sha256": "c9511490250e215f3d5924a94e03d798910253927c75a6e8e9c7f9a3ad4b191c"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-32-zoom.jpg",
+      "width": 3000,
+      "height": 786,
+      "bytes": 453726,
+      "sha256": "6d5dd16499ee01c85247e665c97b6b5a1946d2edd2b8454d4cb5449330249f44"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-33-zoom.jpg",
+      "width": 2384,
+      "height": 2812,
+      "bytes": 1306402,
+      "sha256": "1e31a212ddd3321f85d161db534a7a12773e636290b067beacb11eb1063ac91e"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-34-zoom.jpg",
+      "width": 884,
+      "height": 1920,
+      "bytes": 419490,
+      "sha256": "da3f6a735b43d427b577edaa68707d064fd52360e52865c16b8fb740b3ad7c36"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-35-zoom.jpg",
+      "width": 2772,
+      "height": 1523,
+      "bytes": 939240,
+      "sha256": "264d497c1f37a95cee3ac0bce238961bd0e8a22826e12daaecb51540165004fa"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-36-zoom.jpg",
+      "width": 2673,
+      "height": 1835,
+      "bytes": 2206961,
+      "sha256": "92d7e0b7c8968901171df66448b2c001fc981411c898663b1cd9a7d6f686aa8d"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-37-zoom.jpg",
+      "width": 3000,
+      "height": 2837,
+      "bytes": 2288205,
+      "sha256": "bb8bf1d5e141b48fdebad7711f773a8e1fd0844559fe1574a462545cde58099f"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-38-zoom.jpg",
+      "width": 3000,
+      "height": 2289,
+      "bytes": 2175558,
+      "sha256": "e6410a2f20311e1be232cfd78fb376aea55f3019fb869bcbcaaece131ac179cd"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-39-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 2167271,
+      "sha256": "489b1ea3d048c8369090b7053869a0f8831a1885d58f7995ab6b3423e09e1694"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-40-zoom.jpg",
+      "width": 2548,
+      "height": 2270,
+      "bytes": 1486221,
+      "sha256": "27dc5970ec24e8636726024dc1b07d0ac385aec5771da0200bdab7d239e65443"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-41-zoom.jpg",
+      "width": 2717,
+      "height": 2304,
+      "bytes": 1459923,
+      "sha256": "8078c268f072b22ab6cf8479a4ec677a2a24a8d0a711c9e6995aec81db3d479e"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-42-zoom.jpg",
+      "width": 2460,
+      "height": 2112,
+      "bytes": 1492702,
+      "sha256": "4eca8c94a75e8edb79143822bd8e3b95134cdd9c92b6d41c5853f31d63c2c00b"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-43-zoom.jpg",
+      "width": 2620,
+      "height": 2124,
+      "bytes": 1420984,
+      "sha256": "50b24329319a1df038876b18526b675128ba693ab94326b577138df0a64089f8"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-44-zoom.jpg",
+      "width": 2284,
+      "height": 1992,
+      "bytes": 1221928,
+      "sha256": "d1e5ae5d55ccda914a89693de7ca71a62dd0251898b9828c0aa0edaa461683e2"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-47-zoom.jpg",
+      "width": 1748,
+      "height": 2856,
+      "bytes": 1108719,
+      "sha256": "2e2f519744bc10e163e266f2504c07d70a081ac10c82198e0d4dfe9f1480b912"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-48-zoom.jpg",
+      "width": 1836,
+      "height": 2904,
+      "bytes": 1490462,
+      "sha256": "3a7495545803f4d77d91c989ccbd71115b663135c4d0470713cd00cd234b9f68"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-49-zoom.jpg",
+      "width": 1793,
+      "height": 3000,
+      "bytes": 1170113,
+      "sha256": "36d446407890802b87308c4d21556d58ef7aa25a395c81b0f7ea796c289d9769"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-50-zoom.jpg",
+      "width": 2052,
+      "height": 2271,
+      "bytes": 999440,
+      "sha256": "eb19e706e9165f6005926d2e47586a8caba9c36969e6e239f95790e8726ce125"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-52-zoom.jpg",
+      "width": 2020,
+      "height": 2000,
+      "bytes": 1006922,
+      "sha256": "e1dca7488a98812aafc1387d75efb60b1f1bdb5819e124f0be51d5c6d488557b"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-55-zoom.jpg",
+      "width": 1767,
+      "height": 2100,
+      "bytes": 1376896,
+      "sha256": "7d4197aa8c1d6e12514fa9c766358443a1c129c81694443408e0a2f0ca6e5dcb"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-61-zoom.jpg",
+      "width": 1848,
+      "height": 2476,
+      "bytes": 1179802,
+      "sha256": "de2ab70cedfcb652492b255dc0f9bad79360aa512a75e8d42d02320ee2ce00ff"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-62-zoom.jpg",
+      "width": 2980,
+      "height": 2304,
+      "bytes": 2197753,
+      "sha256": "7319b0b9aaa6ec5a1437a2f4448761e58cd26a14817e2a9a39b0251522b72626"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-63-zoom.jpg",
+      "width": 1920,
+      "height": 2516,
+      "bytes": 1103076,
+      "sha256": "047fc4af90cfac9e2e5423ef68a52f8ee9c9bfa1b8d9130a17988a8fc883bc7d"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-64-zoom.jpg",
+      "width": 2960,
+      "height": 1920,
+      "bytes": 1243534,
+      "sha256": "615fcda2339f85987a8a5c137fa61137ab79a117da89c1027055d96b5ec4e340"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-65-zoom.jpg",
+      "width": 3000,
+      "height": 2109,
+      "bytes": 1820750,
+      "sha256": "c8bc1bfbc51f06c92ecaa218210a4e7052871e2fd108b9f106778a7a802c2615"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-66-zoom.jpg",
+      "width": 2636,
+      "height": 1575,
+      "bytes": 1129306,
+      "sha256": "d3d7315389b0b39a0518a1d2cbc9f9f513b4d7697f67148004d2d0baa09b5331"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-67-zoom.jpg",
+      "width": 2505,
+      "height": 1575,
+      "bytes": 1038314,
+      "sha256": "d4adbebc24e70981b82dba3aee55e33f042a62a298a15294a1ab3d2a12a84cf7"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-68-zoom.jpg",
+      "width": 1344,
+      "height": 1851,
+      "bytes": 625711,
+      "sha256": "d53d4add02d0f57e0331cfc619153cd40e2f0a633b56e00772288da7ddd093d5"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-70-zoom.jpg",
+      "width": 3000,
+      "height": 2896,
+      "bytes": 3362343,
+      "sha256": "87aba2fa47862fd18fd13cc47d1a18291ae9e34677b7773af29ba36a54caeefb"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-71-zoom.jpg",
+      "width": 3000,
+      "height": 2869,
+      "bytes": 3799322,
+      "sha256": "ea2f34f424c2fb07650ebcafad9b33e917ed39a42150da0aaa28ebe73ba025b7"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-72-zoom.jpg",
+      "width": 1830,
+      "height": 3000,
+      "bytes": 2127056,
+      "sha256": "ef8448a77c81e522d90038f35bb9ccd7f7672209fdcff0ecd9496352a66e0c37"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-73-zoom.jpg",
+      "width": 1823,
+      "height": 3000,
+      "bytes": 1523346,
+      "sha256": "d87311355161ed6ff6d56ab4a4eab04fecdf8ec6b9e6e370ccc321ccbf107ba9"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-74-zoom.jpg",
+      "width": 1859,
+      "height": 3000,
+      "bytes": 1413856,
+      "sha256": "769ef1eba81dcedf2a196547c28e2edbd3e63588be915a5ec399f1486cf3b592"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-75-zoom.jpg",
+      "width": 3000,
+      "height": 1604,
+      "bytes": 1030138,
+      "sha256": "1dc9d5a13fed7117da45ea33f0f8cac1aa75019b38ecb6cbdc38344c5b91ca87"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-76-zoom.jpg",
+      "width": 3000,
+      "height": 1659,
+      "bytes": 1094665,
+      "sha256": "f609956c3f119d1bda75adaa5d49561ae4c23621e8fc16cdbdb0d20afa6b3a15"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-77-zoom.jpg",
+      "width": 1550,
+      "height": 3000,
+      "bytes": 1447499,
+      "sha256": "bf482061166098b8f5c29fa3716c9246e674fbf56211dca1b96b55fcac1e1942"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-78-zoom.jpg",
+      "width": 1750,
+      "height": 3000,
+      "bytes": 1733548,
+      "sha256": "0877b70c864128f7a6fcfa13a77a3935ca449d8a808f4294c5a6bd3eb754c3b9"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-79-zoom.jpg",
+      "width": 1679,
+      "height": 3000,
+      "bytes": 1186838,
+      "sha256": "9a0a2c0a8cc576c1df9bb1daf0e0ed8f7372f1328d603d78be1572bb61988479"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-80-zoom.jpg",
+      "width": 1521,
+      "height": 3000,
+      "bytes": 1364940,
+      "sha256": "0252ec7f147703d2bd97a1a055549eb125ebd10dc242109382a3e470c2c3a584"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-82-zoom.jpg",
+      "width": 3000,
+      "height": 2159,
+      "bytes": 2470498,
+      "sha256": "68f38e52229600629eb22d0e94d8270eb04433930930337d9d4fa6fe74afaad9"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-83-zoom.jpg",
+      "width": 2136,
+      "height": 3000,
+      "bytes": 2674294,
+      "sha256": "c00c14636eb4ea68ce785bf89ae831475db16fd8bf7388bfb59a350be22dae2c"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-84-zoom.jpg",
+      "width": 1748,
+      "height": 2736,
+      "bytes": 1207926,
+      "sha256": "d42418445affda2ff6765b05ecf9d83915ef6aeace5710e2937b80f6b0546e64"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-85-zoom.jpg",
+      "width": 1558,
+      "height": 2128,
+      "bytes": 819394,
+      "sha256": "674f31c4d2b382ec8d9761d87af39147860fb9d7144b7920821b7ceaa95df22a"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-86-zoom.jpg",
+      "width": 2332,
+      "height": 3000,
+      "bytes": 1690462,
+      "sha256": "060c115c8be4bd37c62f5e114784b1fa1cf9a01337339eb37f9b50284d56f3e5"
+    },
+    {
+      "path": "Images/Paolo-Veneziano/paolo-veneziano-87-zoom.jpg",
+      "width": 1795,
+      "height": 3000,
+      "bytes": 1155343,
+      "sha256": "dee61ee33831f9a68ab39d9cdc9cddc254aef8f6f06ed2259322185b13a9165f"
     },
     {
       "path": "Images/Paolo-da-Siena/paolo-da-siena-01-zoom.jpg",

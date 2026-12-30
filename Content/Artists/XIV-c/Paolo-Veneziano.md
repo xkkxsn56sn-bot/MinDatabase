@@ -1,782 +1,1009 @@
 ---
 layout: entry
 title: "Paolo Veneziano"
-subtitle: "Venetian painter documented from 1333 to 1358, author of the Pala Feriale of San Marco, who joined Palaiologan tradition and Gothic ornament and shaped the Venetian polyptych"
-dates: "Active by 1333–1358; birth not documented; dead by 1362"
+subtitle: "Venetian painter documented from 1333 to 1358, author with his sons of the Pala Feriale of San Marco"
+dates: "Documented 1333–1358; dead by September 1362"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Paolo Veneziano; \"Paulus de Veneciis\" (1333, 1347); \"magister Paulus pictor\" (1339, 1345); \"magistro Polo pintori Veneti\" (1352)"
-      - label: "Primary role"
-        value: "Panel painter and head of a family workshop; polyptychs, portable triptychs, painted crosses"
+        value: "Paolo Veneziano; \"Paulus de Veneciis\" (1333, 1347); \"magister Paulus pictor\" (1339); \"magistro Polo pintori Veneti\" (1352)"
+      - label: "Role"
+        value: "Panel painter and head of a family workshop in Venice"
       - label: "Family"
-        value: "Son of the painter Martino; brother of the painter Marco; wife Caterina Baldoino; sons Luca, Giovanni (Giovannino) and Marco"
+        value: "Son of the painter Martino; brother of the painter Marco; husband of Caterina Baldoino; father of Luca, Giovanni and Marco"
       - label: "Birth"
-        value: "Not documented; the last years of the thirteenth century is an inference from the Pala Feriale of 1345"
+        value: "Not documented; about 1290 or about 1300 according to different scholars"
       - label: "Death"
-        value: "Not documented; dead by 1362, when his son Marco is named son of the late master Paolo"
-      - label: "Documentary status"
-        value: "Forzetta memorandum 1335; dowry act 1339; witness 1341; Pala Feriale payments 1343 and 1347; Dubrovnik wills 1348 and 1352; dispute of 1362"
+        value: "Before September 1362; place and day unknown"
+      - label: "Residence"
+        value: "Parish of San Luca, Venice (1339, 1341)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "A coherent artistic personality only since Sandberg Vavalà (1930); signed and dated works are few"
-      - "The Washington Coronation of 1324 is no longer his: Master of the Washington Coronation"
-      - "Not to be confused with Stefano, plebanus of Sant'Agnese, nor with Lorenzo Veneziano, who is not of his family"
-      - "The 1342 \"ser Paulus pinctor\" of the Festa delle Marie may be a homonymous decorator"
-      - "Place and day of death are not documented"
+      - "Signed and dated works: Vicenza 1333, Crespi Madonna 1340, Pala Feriale 1345, Cesena 1347, Frick Coronation 1358"
+      - "Dated but unsigned: Chioggia 1349, Louvre 1354, Piran 1355"
+      - "All other works are attributions, each with its own supporters"
+      - "The \"ser Paulus pinctor\" of 1342 may be another man (Lucco, Pedrocco)"
+      - "Not related by any document to Lorenzo Veneziano"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "1333"
-        value: "Polyptych of San Lorenzo, Vicenza, signed and dated; a lost Death of Saint Francis of the same year"
+        value: "Vicenza polyptych, signed; a lost Death of Saint Francis of the same year"
       - label: "1335"
-        value: "Forzetta records his drawings on paper of the Death of Saint Francis and the Dormition"
+        value: "Named with his brother Marco by Oliviero Forzetta"
       - label: "1339"
-        value: "Resident in the parish of San Luca; Dandolo lunette at the Frari"
+        value: "Sale of land from his wife's dowry; will of Doge Francesco Dandolo"
       - label: "1340"
-        value: "Crespi Madonna, signed and dated August 1340"
+        value: "Crespi Madonna, signed, August"
+      - label: "1341"
+        value: "Witness, resident at San Luca"
       - label: "1343–1345"
-        value: "Pala Feriale for San Marco, signed with Luca and Giovanni, 22 April 1345"
+        value: "Funds for the high altar of San Marco; Pala Feriale signed with Luca and Giovanni, 22 April 1345"
       - label: "1347"
-        value: "Madonna della Pera from Carpineta; payment for an altarpiece in the Doge's Palace"
+        value: "Payment for the lost altarpiece of San Nicolò in the Doge's Palace; Madonna della Pera"
       - label: "1348–1352"
-        value: "Dubrovnik: Rastić bequest for the Dominican crucifix (1348); Lukarić dossal (1352)"
+        value: "Dubrovnik wills of Šimun Rastić (no painter named) and Nikola Lukarić (Paolo named)"
       - label: "1349"
         value: "Chioggia polyptych"
       - label: "1354–1355"
-        value: "Louvre polyptych (1354, dated, unsigned); Piran polyptych (1355)"
+        value: "Louvre and Piran polyptychs"
       - label: "1358"
-        value: "Frick Coronation, signed with Giovannino"
+        value: "Frick Coronation, signed with Giovanni"
       - label: "1362"
-        value: "Recorded as dead"
+        value: "His son Marco is called son of the late Paolo"
+      - label: "1366"
+        value: "The painter Nicolò is recorded as his pupil for five years"
 
   - title: "KEY WORKS"
     list:
-      - "Polyptych of San Lorenzo, Vicenza, Musei Civici, 1333"
+      - "Dormition with Saints Francis and Anthony, Vicenza, Palazzo Chiericati, 1333"
+      - "Dandolo lunette, Venice, Frari"
+      - "Polyptych of Santa Chiara, Venice, Gallerie dell'Accademia"
       - "Pala Feriale, Venice, Museo di San Marco, 1345"
-      - "Polyptych of the Coronation from Santa Chiara, Venice, Gallerie dell'Accademia"
-      - "Madonna and Child Enthroned with Two Donors, Venice, Gallerie dell'Accademia"
       - "Madonna della Pera, Cesena, Museo Diocesano, 1347"
-      - "Polyptych of 1354, Paris, Louvre"
-      - "Coronation of the Virgin, New York, Frick Collection, 1358, with the lateral panels at San Severino Marche"
-      - "Painted crucifix, Dubrovnik, Dominican church"
+      - "Polyptych, Bologna, San Giacomo Maggiore"
+      - "Polyptych, Paris, Musée du Louvre, 1354"
+      - "Coronation of the Virgin, New York, Frick Collection, 1358"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Bembo dossal, Vodnjan, 1321: dated, unsigned; an early work or a predecessor"
-      - "Donor figures of the Saint Donatus relief, Murano, 1310"
-      - "Panels with Stories of the Virgin, Venice, San Pantalon: early work or Byzantine painter of his milieu"
-      - "Polyptych of Saint Lucy, Krk: Paolo, workshop or school; date c. 1333–1340"
-      - "Chioggia polyptych: central Madonna once given to Stefano plebanus; workshop participation at the Louvre and Piran"
-      - "Crucifixion, Athens, Byzantine and Christian Museum: Paolo or workshop"
-      - "Rejected: Coronation of 1324, Washington; Pentecost, Strasbourg, Musée des Beaux-Arts, now given to the Master of the Pesaro Crucifix"
+      - "Bembo dossal, Vodnjan, 1321: Paolo (Pallucchini, Flores d'Arcais) or Master of the Washington Coronation (Boskovits, Guarnieri)"
+      - "Stories of the Virgin, San Pantalon: young Paolo (Pedrocco) or a separate master (Guarnieri)"
+      - "Saint Lucy polyptych, Krk: from Paolo by 1330 (Boskovits) to a pupil about 1350 (Muraro)"
+      - "Santa Chiara polyptych: about 1330 (De Marchi) to after 1350 (Longhi)"
+      - "Tbilisi polyptych: Paolo (Lazarev, Pedrocco) or late workshop (Palladino)"
+      - "San Severino panels as wings of the Frick Coronation: accepted by Kiel and Rullo, opposed by Paciaroni"
+      - "Rejected: Coronation of 1324, Washington; Pentecost, Strasbourg; Augustus and the Sibyl, Stuttgart; polyptych of Piove di Sacco"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Formed in the Byzantine culture of San Marco; Palaiologan figure types and chrysography"
-      - "Gothic ornament, patterned textiles and mobile drapery from the 1330s"
-      - "An early \"continental\" phase under Giotto and the Riminese masters is debated"
-      - "Lightened palette and elongated figures in the late works"
-      - "Punchwork as chronology: a specific halo punch from the Chioggia polyptych of 1349"
+      - "Byzantine types joined to Gothic line (Flores d'Arcais)"
+      - "A Giottesque youth is accepted by Pallucchini and Longhi, denied by Lazarev and Muraro"
+      - "Stamped palmette pattern shared by several works (Cozzi)"
+      - "Three-dot punch in the haloes from 1349 (Salvador)"
+      - "Folding and reversible altarpieces (Guarnieri)"
 
   - title: "PATRONAGE AND SETTING"
     list:
       - "The Procurators of San Marco and Doge Andrea Dandolo"
-      - "Franciscan, Dominican, Augustinian and Poor Clare churches"
-      - "The Adriatic: Istria, Krk, Rab and Dubrovnik; the Romagna and the Marche"
-      - "Bologna: the polyptych of San Giacomo Maggiore"
-      - "Private devotion: portable triptychs and half-length Madonnas"
+      - "Franciscans, Poor Clares, Dominicans, Augustinians and Benedictines"
+      - "Venice, Vicenza, Chioggia, Bologna, the Romagna and the Marche"
+      - "Istria, Krk, Rab and Dubrovnik"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Founder of the Venetian school of panel painting"
-      - "His sons continued the workshop; Paolesque works across the Adriatic"
-      - "The Venetian polyptych passed to Lorenzo Veneziano, Catarino, Jacobello del Fiore and the Vivarini"
-      - "Reconstructed by Sandberg Vavalà (1930), Lazarev (1954), Pallucchini (1964), Muraro (1969) and Pedrocco (2003)"
-      - "Exhibitions at Zagreb (1967), Rimini (2002) and the Getty (2021)"
+      - "Four works known to Cavalcaselle; about thirty gathered by Sandberg Vavalà in 1930"
+      - "Monographs by Muraro (1969) and Pedrocco (2003)"
+      - "Exhibitions at Zagreb (1967), Rimini (2002) and Los Angeles (2021)"
+      - "Workshop continued by his sons; Marco documented until 1393"
 
 scholars:
-  - title: "Berenson, Bernard"
-    url: "/scholars.html#berenson-bernard"
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
+  - title: "Cavalcaselle, Giovanni Battista"
+    url: "/scholars.html#cavalcaselle-giovanni-battista"
+  - title: "De Marchi, Andrea"
+    url: "/scholars.html#de-marchi-andrea"
+  - title: "Flores d'Arcais, Francesca"
+    url: "/scholars.html#flores-d-arcais-francesca"
+  - title: "Goffen, Rona"
+    url: "/scholars.html#goffen-rona"
   - title: "Lazarev, Viktor Nikitich"
     url: "/scholars.html#lazarev-viktor-nikitich"
   - title: "Longhi, Roberto"
     url: "/scholars.html#longhi-roberto"
+  - title: "Palladino, Pia"
+    url: "/scholars.html#palladino-pia"
   - title: "Sandberg Vavalà, Evelyn"
     url: "/scholars.html#sandberg-vavala-evelyn"
   - title: "van Marle, Raimond"
     url: "/scholars.html#van-marle-raimond"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
 ---
 
-## Introduction: A Painter Between Two Worlds
+## Introduction
 
-Few figures in the history of medieval Italian painting occupy so foundational and so precarious a position as *Paolo Veneziano*. He is foundational because the Venetian school, which in later centuries would produce Giovanni Bellini, Titian and Tintoretto, can trace its first identifiable personality to him. He is precarious because the evidence on which his identity rests is unusually thin. There are a handful of signatures, a scatter of notarial and governmental records, and a large body of works grouped around them on stylistic grounds. Between these poles lies a vast and contested territory. Within it, generations of scholars have moved panels in and out of his catalogue, pushed his birth date backward and forward, and debated whether his art should be read as the last flowering of Byzantine icon painting on the lagoon or as the first chapter of a distinctly Venetian Gothic.
+*Paolo Veneziano* can be followed through signatures, dates and archival records from 1333 to 1358. His earliest signed work is the Vicenza polyptych of 1333, his last the *Coronation of the Virgin* of 1358 in the Frick Collection, New York. Between them stand the *Madonna* of August 1340 in the Crespi collection, the *Pala Feriale* of San Marco, finished on 22 April 1345, and the *Madonna* of 1347 from Carpineta, now at Cesena. Everything else is attribution.
 
-Knowledge of Paolo rests on three levels of certainty. The first is what is documented, meaning signatures, dated inscriptions and archival texts. The second is what rests on broadly accepted attribution. The third is what remains hypothesis or open debate. The distinction is not pedantry. In Paolo's case the boundaries between these levels have often been blurred, and a number of persistent errors, some of them in reputable reference works, have grown up in the gaps.
+The attributed works are of different kinds, and this page keeps them apart. Some carry a date but no signature: the polyptychs of Chioggia (1349), the Louvre (1354) and Piran (1355). Many more have been given to Paolo, to his workshop or to his circle on grounds of style, and here each opinion is reported under the name of the scholar who holds it. Two works once central to his catalogue, the *Coronation* of 1324 in Washington and the *Pentecost* in Strasbourg, are treated at the end among the rejected attributions.
 
-Three modern contributions frame the discussion. Michelangelo Muraro's monograph of 1969 assembled and published most of the documents on which Paolo's biography rests, and argued for a restricted, rigorously defined catalogue. Rodolfo Pallucchini's survey of Venetian Trecento painting of 1964 offered an expansive and influential reconstruction of Paolo's career, including an early, "continental" phase. Filippo Pedrocco's monograph of 2003 provides the fullest modern catalogue and the reference point for much recent discussion.
+“Left” and “right” are always those of the viewer. The translations from Latin and Italian are ours.
 
-## Historiography: The Slow Construction of a Painter
+## Documents and Family
 
-It is worth beginning with a fact that is easily forgotten: Paolo Veneziano, as a coherent artistic personality, is a modern invention in the strict sense, a construction of twentieth-century connoisseurship. The great nineteenth-century surveys of Italian painting knew the name from signed works but attributed to him only four paintings. Only in 1930, when <a href="/scholars.html#sandberg-vavala-evelyn">Evelyn Sandberg Vavalà</a> assembled around the signed works a corpus of roughly thirty paintings in an article in The Burlington Magazine, did Paolo emerge as a master with a recognisable development. In the same years the Russian Byzantinist <a href="/scholars.html#lazarev-viktor-nikitich">Viktor Lazarev</a> began publishing a series of studies that placed Venetian Trecento painting within the orbit of Palaeologan art. His article of 1954, "Maestro Paolo e la pittura veneziana del suo tempo", remained a landmark for decades.
+No document records Paolo's birth. Alessandra Rullo, in the Dizionario Biografico degli Italiani, reports a date of about 1290 as the view of one group of scholars. <a href="/scholars.html#flores-d-arcais-francesca">Francesca Flores d'Arcais</a> places his birth around 1300 or earlier, because the sons who signed the *Pala Feriale* with him in 1345 must have been at least twenty.
 
-From that point the historiography split into two broadly opposed tendencies, and the split still shapes the field. One tendency, represented above all by Pallucchini's 1964 synthesis, enlarged Paolo's catalogue considerably. It attributed to him paintings that more cautious critics regarded as products of his circle or school. It also proposed that the young Paolo had begun as a "continental" painter, steeped in the lessons of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html)'s work in Padua and of the Riminese masters who had translated Giotto's idiom into the more precious register of the Adriatic. The other tendency, represented by Lazarev and above all by Muraro's 1969 monograph, sought to restrict the catalogue to little more than the signed works and those indisputably close to them. It denied that Paolo had passed through a Giottesque apprenticeship. In this reading, he appeared on the Venetian scene already equipped with the balanced Gothic-Palaeologan idiom of the Vicenza polyptych of 1333. Pedrocco's monograph of 2003 broadly sided with the second group on the question of the beginnings, while assembling a large and richly documented catalogue.
+The first record is a memorandum of 1335 by Oliviero Forzetta, a notary of Treviso. It names two brothers, both painters, who lived near Santa Maria dei Frari in Venice. Marco, called “magister”, had made cloths “Theutonicos” for San Francesco at Treviso and for the Frari, and glass windows for the Frari. Paolo owned drawings on paper of the Death of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> and of the Dormition of the Virgin, which repeated the cloths at Treviso. Filippo Pedrocco understood “ad modo Theutonicum” as a German, that is Gothic, manner; Alessandro Marchi objected that the words may refer to technical recipes from the German lands.
 
-The modern construction of Paolo's oeuvre has been punctuated by exhibitions. Each of them, by bringing scattered panels together, sharpened or overturned attributions. Paolo featured in the post-war exhibition of five centuries of Venetian painting held in Venice in 1945, and in the 1950 Ancona exhibition of Venetian painting in the Marche. An exhibition devoted to "Paolo Veneziano and his circle" was mounted in Zagreb in 1967, bringing the Dalmatian and Istrian material to the centre of discussion. The 1974 Venice exhibition "Venezia e Bisanzio" placed his work within the long history of Venetian-Byzantine exchange. The Rimini exhibition of 2002, "Il Trecento adriatico: Paolo Veneziano e la pittura tra Oriente e Occidente", re-framed him as the central figure of an Adriatic koine. In 2004 a Zagreb exhibition on the Gothic century in the Adriatic again gathered the Croatian works. In 2005 a Trieste exhibition of restored Istrian works, "Histria", brought out of storage panels that had been taken from Istria to Italy in 1941. In the same year an exhibition at Tours, devoted to fragments of Venetian polyptychs around Lorenzo Veneziano, examined the generation that followed him.
+A deed of 25 February 1339 concerns land from the dowry of Paolo's wife, Caterina Baldoino. It calls him “magister Paulus pictor” and son of the late Martino, also a painter, and it places him in the parish of San Luca. On 30 March 1341 he signed as a witness, again as Paolo the painter of San Luca. No work by Martino is known.
 
-The most recent milestone is the first monographic exhibition devoted to Paolo in the United States. "Paolo Veneziano: Art and Devotion in 14th-Century Venice" was shown at the J. Paul Getty Museum from 13 July to 3 October 2021. It had been conceived in collaboration with the Frick Collection in New York, but the pandemic made touring impossible, and it was shown only at the Getty. Its accompanying catalogue was published by the Frick. The exhibition reflects a shift in the questions being asked. The emphasis has moved from the attributional debates that dominated the mid-twentieth century toward technical analysis, the reconstruction of dismembered ensembles, and the place of Paolo's paintings within the wider material culture of fourteenth-century Venice, including manuscripts, ivories, textiles and metalwork.
+On 16 September 1342 officials of the Republic engaged a “ser Paulus pinctor” to prepare the Feast of the Marys every year, with a salary. Mauro Lucco and Pedrocco doubted that this was our painter and thought of a decorator of the same name. Valentina Baradel, following Michelangelo Muraro and <a href="/scholars.html#goffen-rona">Rona Goffen</a>, takes the salary as a sign that Paolo was recognised as the official painter of the Venetian government. The two readings remain open.
 
-## The Documentary Evidence: What the Archives Say
+The procurators of San Marco set aside 400 gold ducats on 20 May 1343 for the high altar of the basilica, where the *Pala Feriale* was placed two years later. On 20 January 1347 Paolo received 20 gold ducats for a panel in the chapel of San Nicolò in the Doge's Palace. The document says 1346, because the Venetian year began on 1 March. The altarpiece was lost in the fire of 14 September 1483.
 
-Paolo's birth date is unknown, and no document records it. The dates commonly given, "about 1295", "c. 1300" or "before 1300", are inferences, not data. The chief basis for an early birth is the Pala Feriale of 1345, signed by Paolo together with his sons Luca and Giovanni. The sons had to be adults capable of professional collaboration by then. The critical literature has therefore concluded that they must have been at least about twenty, and that their father was born in the last years of the thirteenth century. This is a reasonable inference, not a documented fact.
+Two wills from Dubrovnik, the medieval Ragusa, belong to the same years. On 3 March 1348 Šimun Rastić left 80 perpers to the Dominicans<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>2</sup></a> for a painted crucifix and an ancona; no painter is named. On 18 April 1352 Nikola Lukarić ordered 150 perpers to be paid to “magistro Polo pintori Veneti” for a dossal in his family chapel in the same church. The dossal is lost.
 
-Paolo's father was named Martino and was also a painter. This is established by a document of 25 February 1339, an act concerning the sale of a piece of land that had formed part of the dowry of Paolo's wife, Caterina Baldoino. In it Paolo is described as "magister Paulus pictor, filius quondam Martini pictoris", that is, master Paolo the painter, son of the late Martino the painter. The same document shows that by 1339 Paolo was established in his own right in the parish of San Luca in Venice. Nothing is known of Martino's works. Some critics have suggested that the anonymous painter known as the Master of the Washington Coronation could have been Martino. This is pure hypothesis, and no document supports it.
+A dispute of September 1362 names Paolo's son Marco as the son of “the late master Paolo, painter”. Paolo had therefore died by then, but the place and day are unknown. A later record looks back at his workshop: in 1366 a painter named Nicolò was granted Venetian citizenship for twenty-five years, and the grant recalls that he had spent five years with master Paolo to learn the art. Laudedeo Testi identified him with Nicolò, son of the painter Cipriano of Zara (Zadar), who made his will on 16 August 1374; Cristina Guarnieri accepts the five years of training.
 
-The earliest document naming Paolo is a memorandum of 1335 drawn up by the Treviso notary and collector Oliviero Forzetta. Forzetta noted that two brother painters, Marco and Paolo, lived in Venice near Santa Maria dei Frari. He wrote that "magister Marcus pictor" had a brother named Paolo, also a painter. Marco had executed paintings on cloth "in the German manner" ("pannos Theutonicos") for San Francesco in Treviso and for the Frari, and had also made stained-glass windows ("fenestre vitree") for the Frari. Paolo, for his part, possessed drawings on paper of the Death of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> and the Dormition of the Virgin. These reproduced works painted "ad modo Theutonicum" on cloth for the Franciscans at Treviso. The document is precious for several reasons. It shows that Marco alone was given the title "magister", which has led to the inference that he was the elder brother and head of a workshop. It also shows that the brothers' activity extended to media other than panel painting. And it records the circulation of drawn models in the workshop. The meaning of the phrase "ad modo Theutonicum" has been debated. Pedrocco read it as evidence of a workshop specialising in a "German", that is Gothic, manner. Other scholarship has objected that it might refer instead to particular technical recipes imported from the German lands. The matter remains open.
+Paolo's family was a dynasty of painters: his father Martino, his brother Marco and his sons Luca, Giovanni and Marco. Luca and Giovanni signed with him in 1345, and Giovanni again in 1358. John Witty has raised the possibility of a fourth son, Gregorio; the Dizionario Biografico knows three. Neither Luca nor Giovanni has left a work signed alone. Marco is documented from 1362 to 1393 and signed a *Madonna of Humility* now in Kiev.
 
-On 30 March 1341 Paolo appears as a witness, signing himself "ego Paulus pictor Sancti Lucae testis subscripsi", confirming his residence in the contrada of San Luca. The residence in San Luca is therefore documented at least from 1339 and again in 1341. On 16 September 1342 a "ser Paulus pinctor" was appointed by officials of the Republic to prepare the apparatus for the Festa delle Marie each year, with salary and provision. Whether this is the same man is disputed. Both a 1986 survey of Venetian Trecento painting (p. 181) and Pedrocco's monograph (2003, p. 128 n. 25) have pointed out that it might refer to a homonymous decorator of furniture, and it should not be cited as a certain record of the painter.
+## Before 1333: the Disputed Beginnings
 
-The records connected with the Pala Feriale belong to a central phase of Paolo's career. On 20 May 1343 the procurators of San Marco allocated 400 gold ducats. This sum probably covered the restoration and remounting of the Pala d'Oro within a new Gothic goldsmith's frame, as well as the painted cover. The cover itself was completed and signed on 22 April 1345, as its inscription records. A further payment of 20 gold ducats for a panel for the chapel of San Nicolò in the Doge's Palace is recorded on 20 January 1347. That is the modern equivalent of 20 January 1346 *more veneto*, since the Venetian year began on 1 March. The difference explains why some reference works speak of a payment in 1346 and others of 1347. They describe the same document. The altarpiece perished in the fire that struck the palace on 14 September 1483. Pallucchini proposed connecting with it two small panels of the Stories of Saint Nicholas now in the Uffizi in Florence. Studies of 1992 and 2009 have instead dated these panels considerably earlier, to the mid-1320s, so the connection remains hypothetical.
+Scholars disagree about what Paolo painted before 1333. Giuseppe Fiocco, <a href="/scholars.html#longhi-roberto">Roberto Longhi</a>, Rodolfo Pallucchini, Flores d'Arcais and <a href="/scholars.html#boskovits-miklos">Miklós Boskovits</a> give him a “continental” youth, marked by the Paduan [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html) and by the painters of Rimini. <a href="/scholars.html#lazarev-viktor-nikitich">Viktor Lazarev</a>, Muraro and Pedrocco see him begin with the balance of Byzantine and Gothic forms found at Vicenza. Lucco has called the two positions the Pallucchini current and the Lazarev current.
 
-Two Dalmatian wills complete the documented record of Paolo's lifetime, and both concern Dubrovnik (Ragusa). On 3 March 1348 a certain Šimun Rastić (Simone Resti) left 80 perpers to the Dominican friars<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>2</sup></a> to have a crucifix painted near the high altar. He also asked them to buy an ancona representing the Maestà to be placed above the crucifix. The will does not name the painter. Its connection with Paolo depends on the attribution to him of the great crucifix still in the Dominican church. On 18 April 1352 Nikola Lukarić (Nicola Lucari) ordered in his will that "magistro Polo pintori Veneti" should be paid 150 perpers for a "supraaltare", an altar dossal, for the family chapel in San Domenico. This is the only document that names Paolo in connection with a Dalmatian commission. The dossal itself is lost.
+### The Murano Donors
 
-Paolo's last dated work is the *Coronation of the Virgin* in the Frick Collection, signed with his son Giovanni in 1358. The terminus ante quem for his death is provided by a document of 1362, described in the literature as a dispute or lawsuit ("controversia"). In it Paolo's son Marco is identified as son of "quondam magistri Pauli pictoris", the late master Paolo, painter. The document was published by Muraro, and the critical literature places Paolo's death by September 1362. The record does not say when or where Paolo died, only that he was dead by the time of the dispute, and statements that he died in Venice in September 1362 over-read the evidence. Paolo was active until at least 1358 and was already reported dead in 1362.
+In Santi Maria e Donato at Murano, a wooden relief of Saint Donatus dated 1310 is flanked by two painted donors, the podestà Memmo and his wife. Pallucchini opened Paolo's career with them. The National Gallery of Art in Washington calls the attribution plausible in its biography of the painter; Flores d'Arcais rejects it. Pedrocco thought of an older master, perhaps Paolo's father. The work is not reproduced here; no free reproduction is available.
 
-One further confusion deserves attention: the so-called "plebanus" question. Venetian Trecento painting includes a painter who signed himself "Stefanus plebanus Sanctae Agnetis", Stefano, parish priest of Sant'Agnese. His documented activity falls between about 1369 and the mid-1380s. The title "plebanus" belongs to Stefano and has nothing to do with Paolo. No source describes Paolo as a cleric. He is called "magister" and "pictor" and is documented as a married layman with a dowry-bringing wife and sons. The confusion may arise partly from old photographic captions of the Chioggia polyptych of 1349. Those captions ascribed its central Madonna to "Stefano Pievano di Sant'Agnese". Whatever the truth of that old attribution, it does not make Paolo a priest.
+### The Bembo Dossal
 
-## The Venetian-Byzantine Context
+The dossal with the stories of the Blessed Leone Bembo, in San Biagio at Vodnjan (Dignano), is dated 1321 and unsigned. It comes from the chapel of San Sebastiano in Venice, suppressed in 1810. <a href="/scholars.html#palladino-pia">Pia Palladino</a>, in the Yale catalogue, describes it as the front of a sarcophagus for relics and gives its size as 76 × 168 cm. Fiocco, Pallucchini, Flores d'Arcais and Giorgio Fossaluzza give it to Paolo; Lazarev and Pedrocco do not. Boskovits and Guarnieri assign it to the Master of the Washington Coronation, and Pedrocco suggested that its painter was Paolo's father Martino. The work is not reproduced here; no free reproduction is available.
 
-Paolo was formed in a city whose visual culture differed from that of any other Italian centre. In the early fourteenth century the dominant pictorial language in Venice was still anchored in Byzantine tradition. That meant both the courtly art of Constantinople and the provincial idioms of the Balkans, including Serbia and Macedonia, with which Venice had close commercial ties. The decisive monument was the basilica of San Marco itself. Its mosaic programme, accumulated over two centuries, offered a vast repertory of Byzantine figure types, narrative formulae and gold-ground luminosity. The basilica also housed the Pala d'Oro, a goldsmith's retable of Byzantine enamels set in a jewelled frame. It embodied in a single object the Republic's claim to be the heir of Byzantium.
+### The Pesaro Panels
 
-Under Doge Andrea Dandolo<a href="/endnotes.html#fn-doge-andrea-dandolo" class="footnote"><sup>3</sup></a>, who reigned from 1343 to 1354, this inherited Byzantinism acquired a programmatic character. Dandolo was a historian, a friend of Petrarch<a href="/endnotes.html#fn-petrarch" class="footnote"><sup>4</sup></a> and the architect of an official culture that cultivated Venice's political and spiritual descent from Byzantium. Recent scholarship has spoken of the doge's "dreams" of a Venetian state art modelled on Byzantine imperial practice. It was Dandolo who commissioned the Gothic remounting of the Pala d'Oro, completed in 1345. A Latin inscription on the Pala records that "in the forty-fifth year of the thirteen hundreds", when Andrea Dandolo was doge and Marco Loredan and Francesco Querini were procurators, the ancient panel, precious with gems, was renewed. The new goldsmith's work, with settings in a French-inflected Gothic taste, already shows how Byzantine heritage and modern Gothic luxury could be combined in a single object of state. Paolo's painted cover would do the same in paint.
-
-Venice, however, was not sealed off from the mainland. The same decades saw the rebuilding of the Doge's Palace from 1340, whose capitals are associated with the sculptor Filippo Calendario and display an advanced Gothic naturalism. They saw the arrival in Padua and the Veneto of the consequences of Giotto's Arena Chapel<a href="/endnotes.html#fn-arena-chapel" class="footnote"><sup>5</sup></a>. And they saw a lively traffic of Gothic forms from Bologna, from the Riminese school and from beyond the Alps. Forzetta's reference to work "in the German manner" by Paolo's brother is a reminder that "Gothic" in this context could mean northern European as much as Tuscan. The luxury trades of the city added a further dimension. These included silk weaving, the import of Asian and Islamic textiles, ivory carving, glass and goldsmith's work. The Getty-Frick exhibition of 2021 placed Paolo's work alongside manuscript illumination, ivories, textiles and metalwork. It thereby underlined that his paintings belong to a material culture in which the boundaries between "painting" and the sumptuary arts were fluid.
-
-The older literature sometimes proposed a journey by Paolo to Constantinople to account for the Palaeologan elements in his art. This hypothesis has been set aside by the critical literature. The Palaeologan components of his style can be explained by the ample presence of Byzantine works and craftsmen in Venice itself. The innovations of the Vicenza polyptych are better understood as the result of an effort to enrich the traditional formulae of the lagoon with elements derived from transalpine Gothic than as the fruit of direct contact with the Byzantine capital.
-
-## Beginnings: The Problem of the Early Works
-
-The problem of Paolo's beginnings is a much disputed area of his biography, and one in which errors circulate freely. The fixed point is the Vicenza polyptych of 1333. Before it lies a group of works whose attribution, dating and even authorship are a matter of debate.
-
-The first of these, and one frequently misreported, is the painted dossal with the Stories of the Blessed Leone Bembo, today in the parish church of San Biagio at Vodnjan (Dignano) in Istria. It is a painted cover for the saint's sarcophagus, divided into fields with the figure of the Blessed Leone at the centre and his miracles at the sides. It came from the small church of San Sebastiano adjoining San Lorenzo in Venice, suppressed in 1810, and reached Vodnjan after the Napoleonic suppressions. The catalogue of the Fondazione Giorgio Cini records an inscription painted in capitals at the bottom, "MCCCXXI FACTV FVIT HOC OPVS", along with dimensions of 66 by 166 centimetres and a commissioner, the nun Tommasina Vitturi. Two points must be stressed. First, the work is dated 1321, not 1333, as the date is sometimes misreported. Second, the inscription carries no signature. The attribution to Paolo rests entirely on style. Pallucchini and others who favour a "continental" beginning considered it an early work by Paolo. The 1967 Zagreb exhibition catalogue and Pedrocco's monograph assigned it instead to a predecessor of Paolo. Muraro is reported to have questioned even the reliability of the 1321 date. The Bembo dossal is therefore best described as a dated but unsigned Venetian work of 1321 whose attribution to Paolo is a minority, if respectable, opinion.
-
-A similar uncertainty attaches to the figures of donors, the podestà Andrea Memmo and his wife, painted beside the polychrome wooden relief of Saint Donatus in the church of Santi Maria e Donato at Murano. The relief is dated 1310. The systematic catalogue of the National Gallery of Art in Washington considers it plausible that the donor figures are by Paolo. That would make them his earliest surviving painting. Other authorities reject the attribution outright. Descriptions of Paolo as "documented from 1310" reflect this attribution, but the date belongs to the Murano relief, not to any document naming Paolo, and should not be read as the beginning of his documented career.
-
-The same early group includes several further works. There are five small panels of the Stories of the Virgin in the Musei Civici at Pesaro, whose compositions follow Giotto's Arena Chapel scenes almost literally. There are the lateral wings with saints of the Saint Clare triptych in Trieste, and a small Crucifix with saints on a red ground in Ravenna. There is a frontal with the Stories of Saint Ursula in a Florentine private collection. And there are the frescoes recently attributed to Paolo in the church of San Fermo in Verona, which the Washington catalogue would date as early as 1319–1320. All of these are attributions without documentary support. Their acceptance depends on whether one believes that the young Paolo passed through a Giottesque, mainland phase.
-
-The four small panels with Stories of the Virgin in the church of San Pantalon in Venice, sometimes described as the remains of a polyptych, have had a similar fortune. Pallucchini drew attention to them, and Pedrocco proposed them as youthful works of the later 1320s. Studies of 2002, 2007 and 2009 have been notably cautious, judging that their dominant Byzantine component shows none of the interest in modern Gothic forms that characterises Paolo's secure works.
-
-A major correction concerns the *Coronation of the Virgin* in the National Gallery of Art, Washington (Samuel H. Kress Collection). It is inscribed "MCCCXXIIII", that is 1324, on the base of the throne. It was purchased by the Kress Foundation in 1952 as a work by Paolo Veneziano and long held a central place in his early catalogue. The Gallery no longer attributes it to him. It now catalogues the painting under the name of an anonymous master, the "Master of the Washington Coronation". The critical literature, from Muraro onward, has generally assigned it to a painter of more Byzantinising culture than Paolo, possibly of the preceding generation. Descriptions of it as Paolo's work in some general reference works should now be regarded as outdated. The identity of the Master of the Washington Coronation remains unknown. Proposals that he was Paolo's father Martino, or his brother Marco, are pure conjecture.
-
-## The Signed and Dated Corpus
-
-The backbone of any discussion of Paolo is the small group of works that carry his signature, a date, or both. They should be considered one by one, distinguishing the signed from the merely dated.
-
-The earliest signed and dated work is the polyptych from the Franciscan church of San Lorenzo in Vicenza, now in the Musei Civici at Palazzo Chiericati. It bears the inscription "MCCCXXXIII PAULUS D[E] VENECIIS PI[N]XIT H[O]C OPUS". A seventeenth-century note describes the complete altarpiece. It showed the "most happy passing of Our Lady of Heaven", with Saint Michael the Archangel and nine other saints, male and female, on either side. Only three compartments survive, mounted as a triptych: the central *Dormitio Virginis* and the standing Saints Francis and Anthony of Padua. The two saints remain close to Palaeologan models in their tapering corporeality. The central scene follows traditional Byzantine iconography, but its handling is new. The figure of Christ in the mandorla is shifted slightly to the right, interrupting the rigid symmetry and giving the composition a gentle movement. The Virgin's mantle has a softly undulating hem, and she lies on an embroidered cloth of typically Venetian character. The angels' long wings set up a rapid ornamental rhythm. The work can fairly be called a manifesto of Paolo's first maturity, and its quality has persuaded many that by 1333 he was already an established master.
-
-A second signed work of the same year is known only from a written source. It was a *Death of Saint Francis* signed "PAULUS VENETUS FECIT HOC OPUS MCCCXXXIII", recorded in 1650 in the collection of Count Girolamo Gualdo in Vicenza. It is lost. Its subject, like that of the Vicenza Dormition, recalls the drawings Forzetta saw in Paolo's possession in 1335, though no direct connection can be proved.
-
-The next fixed point is a *Madonna and Child* in the Crespi collection in Milan, signed and dated August 1340: "PA[ULUS] MCCCXL M[ENSE] AG[USTI] HA[NC] PI[NXIT]". It is probably part of a larger ensemble. Here the Virgin sits solemnly on an architectural throne covered with sumptuous cloth. Two small angels like monochrome statuettes stand on the arms of the throne, and four further angels peer from behind the cloth of honour. The Gothic accent is stronger than at Vicenza, and the work served as a prototype for a series of Madonnas repeated with few variations.
-
-The Pala Feriale of 1345, discussed in its own section below, is the only work signed by Paolo together with two sons. It is followed by the *Madonna and Child with Eight Angels*, also known as the *Madonna della Pera*, from the parish church of Santa Maria at Carpineta near Cesena, now in the Museo Diocesano di Arte Sacra at Cesena. Its inscription reads "PAULUS DE VENECIIS PI[N]XIT MCCCXLVII". The photographic archive of the Fondazione Zeri records that the panel has been transferred to canvas and measures 122.5 by 74 centimetres; the museum gives 122 by 77. The wooden throne shows a pronounced search for spatial volume. The Virgin's proportions are elongated, her clothes and jewels sumptuous, and the flesh tones lightened.
-
-The polyptych formerly in the church of San Martino at Chioggia, now in the Museo Diocesano d'Arte Sacra there, is dated 1349. It shows the Virgin and Child enthroned with saints and stories of Saint Martin. Its attribution to Paolo was first made by Sandberg Vavalà in 1930 and is generally accepted. Some local and older sources, however, speak more cautiously of "Paolo Veneziano and assistants" or even of "a follower of master Paolo". As already mentioned, old photographic captions attributed its central Madonna to Stefano, plebanus of Sant'Agnese. Whether the central panel is a later substitution remains unresolved. Technically the Chioggia polyptych is important because it marks the first use of a specific punch in the decoration of the haloes.
-
-A polyptych from the collection of the Marchese Campana, now in the Louvre, is dated 1354. It shows the Virgin and Child enthroned between Saints Francis, John the Baptist, John the Evangelist and Anthony of Padua. The central panel (inv. MI 396) carries the inscription "MCCCLIIII.M.D.T." on the throne. It measures 1 metre by 0.605 metres and is painted on poplar. Its original frame survives, though partly remade. The inscription is a date, not a signature. The work is therefore dated but not signed, and its attribution to Paolo, first proposed by Sandberg Vavalà in 1930, rests on style. The Treccani Enciclopedia dell'Arte Medievale (1998) groups it with the Piran polyptych of 1355 as "molto legati al linguaggio del maestro, ma con alcune durezze che postulano quanto meno la presenza della scuola": very close to the master's idiom, but with a certain hardness that implies at least the participation of the workshop. The panels came to the French state with the Campana collection, acquired from the papal government in 1861 and entering the Louvre in 1863. One of the lateral panels was deposited at the Musée des Augustins in Toulouse from 1863 to 1956. Some secondary sources misdate the Louvre Madonna to 1358, apparently by confusion with the Frick *Coronation*. The date on the panel is 1354.
-
-The polyptych from the collegiate church of San Giorgio at Piran (Pirano) in Istria, now in Slovenia, is dated 1355. It shows the Virgin and Child enthroned with angels and eight saints, among them Mary Magdalene, Nicholas, Mark, John the Baptist, John the Evangelist, Blaise, Anthony Abbot and Catherine of Alexandria. The Zeri archive records its dimensions as 82.5 by 247 centimetres. It was formerly ascribed to an anonymous "Master of the Piran Polyptych" before being identified with Paolo. Like the Louvre polyptych, it is considered by part of the literature to show workshop participation. It left Istria for Italy in 1941 and was long kept in storage at the Museo Nazionale del Palazzo di Venezia in Rome. It is now in the Civico Museo Sartorio in Trieste, on deposit from Palazzo Venezia. Recent scholarship has associated with it a *Crucifixion*, also from Piran and also in Trieste, as a possible upper element. Recent technical study has examined the possibility that the altarpiece was mounted on a rotating device connected with the ritual unveiling of relics, a practice documented on the Istrian and Dalmatian coast. Both proposals remain hypotheses.
-
-The series closes with the *Coronation of the Virgin* in the Frick Collection. It is the last dated work and, after the Pala Feriale, the only one signed jointly with a son. The inscription reads "MCCCLVIII PAULUS CUM IOHANINUS EIU[S] FILIU[S] PI[N]SERU[N]T HOC OP[US]", "1358. Paolo with his son Giovannino painted this work". Along the base of the throne the first two lines of the antiphon *Regina coeli* appear. A choir of angels plays a range of instruments, while three angels at the centre sing with open mouths. The style is marked by greater sobriety, a rose-coloured architectural throne, simplified garments wrapping slender bodies, and a lightened palette.
-
-The Frick panel raises a provenance question. Its recorded history describes it as "probably from a chapel near Ravenna", then with Count Bacinetti and on the Munich art market in 1867. It was bought in 1873 by the painter Franz Reichardt and sold in 1873 or 1874 to the Prince of Hohenzollern-Sigmaringen, from whose collection it was dispersed around 1928, before entering the Frick through Knoedler. Since 1977, however, the literature has linked the panel with the lateral saints now in the Pinacoteca comunale of San Severino Marche, which came from the high altar of the Dominican church there, Santa Maria del Mercato. The museum presents this connection as probable rather than certain. The two accounts are not irreconcilable, since a panel may travel far after leaving its church. But the "Ravenna" provenance and the San Severino reconstruction deserve to be held in tension until a documentary link is found.
-
-## The Pala Feriale of San Marco
-
-The Pala Feriale, now in the Museo di San Marco, sums up Paolo's position in Venetian culture. It was the painted cover that concealed the Pala d'Oro on ordinary weekdays, the *giorni feriali*, and it was commissioned within Andrea Dandolo's remounting of the goldsmith's retable, for which the procurators allocated funds on 20 May 1343. Its inscription records that on 22 April 1345 master Paolo with his sons Luca and Giovanni painted the work.
-
-Its fourteen panels, in two registers of seven, join a row of half-length holy figures on the model of the Byzantine iconostasis, with the *Imago Pietatis* at the centre, to seven scenes from the life and posthumous history of Saint Mark. The combination is hybrid in a precise sense: Byzantine in the type of the upper register and in its dark-toned faces, Gothic in the turn of the bodies, the slender hands and the sickle-shaped folds of the mantles, and close to Trecento narrative naturalism in the Mark stories. The scene of the *apparitio*, which shows the relics present in the basilica above the altar where the panel hung, made the cover a painted account of the saint whose body lay beneath. Whether these commissions made Paolo the Republic's "official painter" is a matter of interpretation: the phrase is common in the literature and is supported by the Dandolo commissions, but no document confers such a title on him.
-
-A further work of state patronage is generally associated with Paolo. This is the lunette above the tomb of Doge Francesco Dandolo, who died in 1339, in the chapter house of Santa Maria Gloriosa dei Frari. It shows the doge and his wife Elisabetta Contarini presented to the Virgin and Child by Saints Francis and Elizabeth of Hungary. The attribution, proposed in 1930, is generally accepted. The painting has been connected with the doge's will of 26 October 1339, in which he chose burial at the Frari. On this reading, Muraro saw the commission as a kind of consecration of the master by the state. Pedrocco proposed instead that it was commissioned by the Franciscans. Neither view can be proved from documents, but the work's date around 1339 is generally accepted.
-
-## The Great Polyptychs and the Structure of the Venetian Altarpiece
-
-Paolo is credited with a decisive role in developing the large carpentered polyptych in Venice. This was a multi-tiered altarpiece with gilded, carved framing and numerous painted compartments, which would become the standard Venetian altarpiece form until the late fifteenth century.
-
-The polyptych of the Coronation of the Virgin from the Poor Clares'<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>6</sup></a> convent of Santa Chiara in Venice, now in the Gallerie dell'Accademia (cat. 21), measures 168 by 279 centimetres overall. At its centre is the Coronation of the Virgin, set within an elaborate throne against a starry sky, with Christ and Mary wrapped in sumptuous silk cloths and a choir of music-making angels. The lateral compartments contain eight scenes from the life of Christ. These run from the Nativity and Adoration of the Magi through the Baptism, the Last Supper, the Agony in the Garden and Arrest, the Way to Calvary and the Crucifixion, to the Resurrection and the *Noli me tangere*. The upper tier shows four episodes from the life of Saint Francis, together with Pentecost and the Last Judgement. Recent scholarship has observed that the carved frame of the Santa Chiara polyptych offers the oldest surviving example of the scallop-shell motif in Venetian carpentry, a feature that would recur throughout later Venetian altarpieces. The work's history shows how fragile such ensembles were. The central panel was sent to the Brera in Milan in 1808. The rest of the polyptych came to the Accademia after the Napoleonic suppressions in 1812, and the central panel was reunited with it only in 1950. The original church was destroyed by fire in 1574, so the polyptych's original position is unknown.
-
-The dating of the Santa Chiara polyptych illustrates how far opinions about Paolo's chronology have moved. <a href="/scholars.html#van-marle-raimond">Raimond van Marle</a> first connected it with Paolo's early production in 1924. <a href="/scholars.html#longhi-roberto">Roberto Longhi</a>, in 1946, saw it instead as a nostalgic Byzantine "revival" undertaken by the master after the middle of the century, a judgement that conditioned later studies. Pallucchini accepted this view, reading it as a return to more Byzantinising formulae. Others, Muraro among them, regarded it as a workshop product less open to Gothic novelty. More recent scholarship, followed by the Gallerie dell'Accademia, places it instead between the Vicenza polyptych of 1333 and the Pala Feriale of 1345, with a museum dating of about 1335–1340. A technical argument supports this earlier dating. A study of the punchwork by Roberta Salvador (2006–2007) has shown that from the Chioggia polyptych of 1349 onward Paolo used a specific punch for the three dots crowning the decorative tendrils of the haloes. In earlier works the motif was executed freehand. The punch is absent from the Santa Chiara polyptych, which therefore probably precedes 1349. A dissenting strand of scholarship still sets the work in the early 1350s, and the matter should be regarded as not fully settled. Nevertheless the technical evidence, together with the museum's own dating, now weighs toward the earlier date.
-
-The great polyptych on the high altar of the Augustinian<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>7</sup></a> church of San Giacomo Maggiore in Bologna is equally monumental, though its central panel is missing. It has three tiers of figures within a monumental architectural frame, with saints of elongated proportions in softly falling robes. In the cusps a Saint Raphael and a Saint George on a horse of almost classical beauty have struck critics by their "Hellenic" flavour. The polyptych is associated in the literature with a relic of the Holy Cross and with scenes of the life of Saint Nicholas of Tolentino. Its attribution to Paolo goes back to the 1930s and is generally accepted, and Pedrocco devoted a separate study to it in 2000. Its date, however, varies considerably in the sources. Some place it before the consecration of the church in 1344. Others give it around 1345. Some encyclopaedic entries prefer the beginning of the 1350s. This range of more than a decade should be acknowledged rather than concealed. The Bologna polyptych is in any case firm evidence of Paolo's activity for an important mainland religious order outside the Veneto. It also documents the presence of his art in the city that was then a leading centre of Gothic painting in the Po valley. It should be distinguished carefully from Bolognese works with which it is sometimes confused. The *Madonna dei Denti* in Bologna, for example, is a work by the Bolognese painter [Vitale da Bologna](/Content/Artists/XIV-c/Vitale-da-Bologna.html) and has nothing to do with Paolo.
-
-The polyptych from the high altar of Santa Maria del Mercato, the Dominican church of San Severino Marche, now in the town's Pinacoteca civica, is the third great ensemble. Its lateral panels have been connected since 1977 with the Frick *Coronation* as their centre. They comprise eight standing saints in the main register, Catherine of Alexandria, Michael the Archangel, John the Baptist, Peter, Paul, Philip, Dominic and Ursula, and six half-length saints in the pinnacles, fourteen figures in all. The San Severino panels were not lent to the 2021 exhibition. Their figures, with flexible, elegant silhouettes and a chromatic richness of distinctly "flowering Gothic" character, show that Paolo's late art pointed toward the International Gothic.
-
-Alongside these monumental ensembles, the critical literature attaches to Paolo or his workshop a considerable body of further works. These include the crucifix from San Samuele, now in Santo Stefano in Venice, generally dated around 1340. It is a work of intense lyricism that brought to the lagoon a type of painted cross updated on mainland models. Other works in the group are the *Madonna and Child with Two Donors* in the Gallerie dell'Accademia, the Madonna from Sant'Alvise, and a dispersed polyptych with saints in Brescia's Pinacoteca Tosio Martinengo, dated by some critics close to the Piran polyptych of 1355. Panels in Venice's Museo Correr come from the church of San Donà di Piave. Others are scattered across museums in Cambridge (Massachusetts), Chicago, Hartford, London, Los Angeles, Melbourne and New Haven. The *Lion of Saint Mark* in the Museo Correr has been reinterpreted by recent scholarship as a fragment of a lost painted cross. All of these are attributions. They command varying degrees of consensus.
-
-## The Workshop and the Family Enterprise
-
-The signatures of 1345 and 1358 are direct documentary proof that Paolo's production was a family enterprise. In a period when signatures were rare, Paolo chose twice to name his sons beside himself. The phrasing of the Pala Feriale inscription, "master Paolo with Luca and Giovanni his sons painted this work", and that of the Frick *Coronation*, "Paolo with his son Giovannino painted this work", present the work as collective while preserving the father's precedence. The diminutive "Iohaninus" in 1358 is intriguing. It may simply be an affectionate or customary form of address, and it should not be pressed as evidence of the son's age.
-
-The family extended in both directions. Above Paolo stood his father Martino, documented as a painter but without any known works. Beside him stood his brother Marco, whom the 1335 memorandum calls "magister" and credits with paintings on cloth and stained glass for Franciscan churches in Treviso and Venice. Below him came at least three sons, Luca, Giovanni and Marco. The younger Marco must be carefully distinguished from his uncle of the same name. It is this second Marco who appears in the 1362 dispute as son of the late master Paolo. The Metropolitan Museum of Art catalogues a *Madonna and Child Enthroned with Saints* under the name of "Marco di Paolo Veneziano", whom it describes as active from 1362 to 1390 and working in Padua and Treviso. Recent scholarship has made further proposals for his oeuvre. Yet no signed work by the younger Marco is known, and his catalogue rests on attribution.
-
-For Luca and Giovanni the documentary record is thinner still. Apart from the two joint signatures with their father, no document concerning either is known after 1358, and no surviving work is signed by either son alone. The Washington catalogue notes that the three sons "continued to disseminate his style after the master's death". This is a reasonable inference from the abundance of Paolesque works in Venice, Istria and Dalmatia in the second half of the century, but individual hands cannot at present be securely distinguished. Dates of activity for Giovanni beginning in 1333, found in some catalogues, rest on no work bearing his name. To speak of Paolo's sons as independent masters with distinct catalogues would therefore go beyond the evidence.
-
-The organisation of the workshop can be inferred mainly from the works themselves. Repeated Madonna types, derived from prototypes such as the Crespi Madonna of 1340, suggest the systematic reuse of models. So does the "formulaic" quality that critics detect in some figures of the Louvre, Piran and Brescia polyptychs, combined with the master's evident hand in the finer passages. Forzetta's note of 1335 that Paolo kept drawings on paper of whole compositions is the only direct documentary evidence for this practice, and it is important. It confirms that compositional models circulated on paper within the family shop. Punchwork offers a further, more technical tool for tracking workshop practice. The identification of a specific halo punch in use from 1349 shows how standardised tools can act as a kind of signature of a workshop phase.
-
-An original product of Paolo's shop was the small portable triptych for private devotion. It was self-supporting, had closable shutters, and combined a central Virgin and Child or Crucifixion with standing saints and narrative scenes. It has been argued that the type was invented in Paolo's workshop. The triptych in the Galleria Nazionale at Parma survives intact. The 2021 exhibition also proposed, on the basis of scientific examination and visual analysis by Getty conservation scientists and curators, a reconstruction of a second triptych. Its panels are divided between the Getty Museum, the National Gallery of Art in Washington, which holds a *Crucifixion* of about 1340–1345, and the Worcester Art Museum in Massachusetts, which holds the wings with saints. The exhibition catalogue also concluded that a Virgin and Child in the Musée du Petit Palais at Avignon was too large to have been the centre of this triptych. The catalogue argued that the Avignon panel probably belonged to a similar but somewhat larger, perhaps later, ensemble, while the Worcester triptych would have had a different central Virgin. The two museums date their panels differently, the Washington *Crucifixion* to about 1340–1345 and the Getty *Annunciation* to about 1348–1350, a discrepancy that the reconstruction leaves unresolved. The reconstruction is a hypothesis grounded in technical evidence rather than documents, but a well-founded one.
-
-## Adriatic Diffusion: Istria, Dalmatia, Emilia and the Marche
-
-The geography of Paolo's patrons is a distinctive feature of his career. Besides Venice and the Venetian Terraferma, represented by Vicenza and Padua, his works and those of his workshop reached Bologna and the Romagna, with Carpineta near Cesena. They reached the Marche, with San Severino, and the eastern Adriatic coast. They also reached Chioggia, within the Venetian dogado, and Piran in Istria.
-
-In Istria, the Bembo dossal at Vodnjan is of disputed attribution, and it arrived there only after the Napoleonic suppressions. Its presence in Istria does not testify to a fourteenth-century Istrian commission. The Piran polyptych of 1355, by contrast, was made for the collegiate church of San Giorgio. It is dated evidence of the workshop's activity for Istrian patrons, even though the polyptych is now in Trieste rather than in Slovenia.
-
-The island of Krk (Veglia) preserves the polyptych of Saint Lucy, with the saint flanked by scenes of her legend. It was made for the church of Saint Lucy at Jurandvor near Baška, a sanctuary renewed in the fourteenth century. It is now in the collection of the Diocese of Krk, after a turbulent modern history that included a period in Trieste until 1945. Its attribution and date are much disputed. Croatian sources generally attribute it to Paolo and his workshop, giving dates around 1340 or even 1333. One authoritative encyclopaedic entry assigns it instead to Paolo's school, while another lists it among the works of the hypothetical early, "continental" phase. The polyptych underwent primary conservation in 2018 by the Croatian Conservation Institute, and later investigations revealed a thick layer of wax over the entire surface. Any final judgement on its quality and authorship will depend on the results of that campaign.
-
-On the island of Rab (Arbe), the literature records a polyptych of the Crucifixion formerly in the church of San Giovanni Evangelista and now in the cathedral museum, generally dated to the 1350s. Some encyclopaedic entries also speak of a polyptych from the convent of Sant'Eufemia at Rab, which they consider among the works probably by Paolo's own hand. Whether these references describe the same object under different provenances is unclear.
-
-Dubrovnik provides the richest combination of document and object. The great painted crucifix on the triumphal arch of the Dominican church is more than five metres high, with the Virgin and Saint John in separate lateral panels. It was first attributed to Paolo in a 1965 article in Arte veneta, and the Rastić will was published by Muraro (1969, p. 88). The crucifix was presumably painted in Venice and shipped to Dubrovnik. Its connection with Šimun Rastić's will of 3 March 1348 is a strong hypothesis, though the will does not name the painter. A local eighteenth-century chronicle reports that the plague ceased in Dubrovnik in February 1358 after the image was displayed in the church, which would imply completion by that date. This is late testimony and should be treated as such. The dossal commissioned by Nikola Lukarić in 1352 is documented but lost. Pedrocco (2003) has also proposed that Paolo painted another crucifix for the Franciscans of Dubrovnik. It was removed after the earthquake of 1667 and is known only from a seventeenth-century drawing. The documents do not settle whether Paolo himself travelled to Dalmatia, a hypothesis long discussed in the literature. The 1352 will names him as the recipient of payment, but that does not prove his presence. The hypothesis of a stay in Dalmatia with his workshop is still debated.
-
-Croatian scholarship has also attributed to Paolo or his circle works in Zadar, Trogir and Split. They include a polyptych in the Galerija umjetnina at Split, assigned to Paolo and his workshop, and an embroidered antependium at Dobrinj on Krk whose design has been connected with him. They illustrate the breadth of the "Paolesque" phenomenon on the eastern Adriatic, but they should be treated as belonging to the circle rather than to the master until a fuller critical consensus is documented.
-
-On the western shore, the Carpineta Madonna of 1347 and the San Severino polyptych show that Paolo's art reached the Romagna and the Marche. The Bologna polyptych places it at the heart of Emilian Gothic. This last fact matters for the history of style. Bolognese painting of the mid-century, and above all that of Vitale da Bologna, was one of the sources from which the next generation of Venetian painters drew the Gothic vivacity that distinguishes them from Paolo. The Adriatic was thus not merely a market for Paolo's exports but a space of reciprocal exchange.
-
-## Style and Technique
-
-Paolo's style has been described as a delicate balance between Byzantine tradition and Gothic elegance. The tension is real and can be traced through his dated works. In the Vicenza polyptych of 1333 the figures remain broadly Palaeologan, but the composition is enlivened by asymmetry and ornamental rhythm. In the Crespi Madonna of 1340 and in the Madonnas the critics place in the 1330s, the Gothic component grows stronger. It shows in the modulated hem of the Virgin's mantle, the slight rotation of her body, and the profusion of patterned textiles and jewels. In the Carpineta Madonna of 1347 and the Chioggia polyptych of 1349 the palette lightens and the line becomes more restless, a development critics read as a prelude to elements of International Gothic. The San Severino saints and the Frick *Coronation* bring a late phase of elongated, flexible figures in pale, luminous colour. In these Paolo's art comes closest to the courtly Gothic of the second half of the century.
-
-The materials of this art were costly and deliberately displayed. Paolo's panels are painted in egg tempera on gold grounds over wooden supports. Where the wood has been identified, as at the Louvre, it is poplar, the usual timber for north Italian panel painting. The gold is enriched with punched and incised decoration, especially in the haloes. As already noted, the tools used for this punchwork have become an instrument of chronology. Paolo's blues, at least in the most important commissions, are ultramarine made from lapis lazuli imported from Afghanistan. It was used for the mantles of Christ and the Virgin in the 1358 *Coronation*. Chrysography, the hatching of draperies with fine lines of gold in the Byzantine manner, is a constant feature of his holy figures. It is a clear sign of his debt to icon painting. The cloth of honour in the Frick *Coronation* was executed in sgraffito, in which paint laid over gold is scratched away to reveal the gold beneath. It reproduces a pattern of phoenix-like creatures derived from Asian silks. Recent scholarship has noted that the same technique was used for the cloth of honour in the *Coronation* of 1372 in the Querini Stampalia, signed by Donato and Catarino, a sign of the workshop practices Paolo passed on.
-
-Textiles deserve special emphasis. In painting after painting Paolo lavishes attention on cloths of honour and garments of patterned silk, on embroidered borders and jewelled hems. The Accademia's *Madonna with Two Donors* is celebrated for the beauty of its large-flowered fabric. The Dandolo lunette sets the Virgin against an orange cloth with large coloured flowers. These textiles are not mere decoration. They link the sacred image to the luxury goods that passed through Venice's markets, and they translate into paint the city's role as an emporium between East and West. They also explain why Paolo's Madonnas could serve as models both for mainland painters such as [Guariento](/Content/Artists/XIV-c/Guariento-di-Arpo.html) and, according to one strand of the literature, for the "Beautiful Madonnas" of Bohemia and Austria.
-
-Technical examination has also revealed aspects of workshop practice. On the central panel of the Louvre polyptych, a technical study published in 1998 identified a palette of colours painted on the white preparation in an area hidden by the frame. It is a rare trace of the painter testing his colours directly on the panel. Such evidence, together with the X-radiography and reconstructed panel dimensions used in the 2021 reconstruction of the Worcester triptych, shows the extent to which technical study now drives the study of Paolo's oeuvre.
-
-The development of the altarpiece format is the other great technical theme. Paolo did not invent the polyptych, but the Santa Chiara and Bologna ensembles show him working within monumental gilded and carved frames of several tiers. These combine a central image, rows of standing saints, narrative compartments and pinnacles. The Chioggia polyptych, partly sculpted and partly painted, served according to recent scholarship as a model for a later polyptych by Jacobello del Fiore at Omišalj on Krk. That is a measure of how long Paolo's structural solutions remained authoritative in the Adriatic.
-
-## Iconography: Coronations, Madonnas, Narratives and Donors
-
-Paolo's iconographic repertory is broad. One theme recurs so prominently that it has become almost his signature: the *Coronation of the Virgin*. This is a Western subject, not a Byzantine one, and it enjoyed great success in Venice throughout the fourteenth century. Paolo treated it in the centre of the Santa Chiara polyptych and in the Frick panel of 1358. It also appears in the Washington panel of 1324, which is not by him but belongs to the tradition from which he emerged. In Paolo's hands the Coronation becomes a celestial court ceremony. Christ and the Virgin sit on a single wide throne, wrapped in luxurious cloths, surrounded by choirs of musician angels and set against starry skies or architectural canopies. In the Frick panel, the inscription of the *Regina coeli* on the throne turns the image into a sung liturgy, and the sun and moon beneath the feet of Christ and the Virgin give the scene a cosmic dimension.
-
-The Madonna is the other great subject, and here Paolo's dialogue with Byzantine prototypes is explicit. The *Madonna with Two Donors* in the Gallerie dell'Accademia fuses the Eastern type of the *Platytera*, the Virgin holding a clipeus with the image of the Child, with the Western theme of the Madonna of Mercy, who shelters the faithful under her mantle. Its date is disputed: an early placement before 1333 is considered plausible, while other critics place it in the 1330s. The Crespi Madonna of 1340 and the Carpineta Madonna of 1347 represent the enthroned Virgin of Western type, enriched with angels and textiles. A series of half-length Madonnas repeats these models with variations for private devotion.
-
-Narrative is the third mode. The Pala Feriale gives Venice its first extensive narrative cycle on panel devoted to its patron saint. The Santa Chiara polyptych adds Christological and Franciscan cycles. The Chioggia polyptych narrates the life of Saint Martin. The Bologna polyptych includes the life of a recently deceased Augustinian, Nicholas of Tolentino. The Krk polyptych and the Bembo dossal, whatever their authorship, show the same taste for hagiographic stories told in small compartments. The Saint Nicholas panels from the lost Ducal Palace altarpiece, if Pallucchini's association is correct, show interiors with typically Venetian features such as the roof-top altana. In them figures in fashionable contemporary dress are rendered with lively, chronicle-like attention.
-
-Finally, Paolo's donor images reflect the social world of his patrons. The doge and dogaressa in the Dandolo lunette, the couple in the Accademia Madonna, and the donors of the Murano relief, if they are his, all present the patron within the sacred image itself. This became a habit of Venetian painting. Lorenzo Veneziano's Lion polyptych of 1357 would push it further by giving the donor Domenico Lion a prominent place at the Virgin's feet.
-
-## Legacy and the Transition to Lorenzo Veneziano
-
-Paolo's legacy is visible on two levels. The first is the direct continuation of his workshop by his sons and the diffusion of Paolesque formulae across the Adriatic. The second is his role as the point of departure for the next generation of Venetian painters, above all Lorenzo Veneziano.
-
-Lorenzo must be clearly distinguished from Paolo's family. The shared epithet "Veneziano" means only "the Venetian" and implies no kinship. Lorenzo's signed and dated works run from 1356 to 1372, beginning with a lost small panel of 1356 and, among surviving works, with the Lion polyptych. That polyptych was painted for the high altar of Sant'Antonio di Castello and is now in the Gallerie dell'Accademia. Its inscription names the patron Domenico Lion and records 1357 as the year the work was begun. Since no documents firmly establish Lorenzo's identity, the authoritative biographical dictionary is cautious. It tentatively links him to another Venetian family of painters, that of a Nicolò, a painter, who in 1365 named as his heir a son Lorenzo, "pictor sanctorum". No document connects Lorenzo with Paolo's family by blood or marriage, and the frequent description of him as Paolo's pupil remains an assumption. It has rarely been doubted, but recent scholarship has questioned whether his training was exclusively in Paolo's shop.
-
-The stylistic relationship is nonetheless clear. Lorenzo inherited from Paolo the large polyptych, the Coronation and Madonna types, and the taste for gold and textiles. But he moved decisively away from Paolo's residual Byzantinism. His faces and draperies are more individualised, his line more lively, and his palette more delicately nuanced. These are qualities the critical literature links with Tomaso da Modena, Vitale da Bologna and the Paduan painting of Guariento and the young Altichiero. The Lion polyptych dates from 1357, the year before Paolo's own last dated work. The two artists thus overlapped. The overlap allows us to see two distinct conceptions of painting side by side in mid-century Venice. That of the older master remained balanced between East and West. That of the younger was already decisively Gothic.
-
-After Lorenzo, Venetian painting of the later Trecento continued along paths Paolo had opened. These included the "plebanus" Stefano of Sant'Agnese, Catarino and Donato, and Niccolò di Pietro at the turn of the century, and in the next century Jacobello del Fiore, Michele Giambono and the Vivarini. The large Venetian polyptych, with its carved and gilded frame and its tiers of saints, persisted into the age of Antonio Vivarini, and Jacobello's Omišalj polyptych drew directly on Paolo's Chioggia structure. Even the great Renaissance altarpieces of the Bellini family can be seen as a remote transformation of the Venetian polyptych that Paolo helped to define. In a broader sense, Paolo's art established a Venetian conception of the sacred image in which colour, light, precious materials and the memory of Byzantium count for as much as narrative or spatial construction. A long tradition of criticism has seen this as a constant of Venetian painting.
-
-## Critical Fortune and the Current State of the Question
-
-Paolo's critical fortune can be summarised as a passage from obscurity to centrality, accompanied by persistent instability at the edges of his catalogue. In the nineteenth century he was one name among many "primitives". The connoisseurship of the 1930s turned him into a personality, and the debates of the 1950s and 1960s gave him a career. Pallucchini's expansive reading made him a painter who began under Giotto's spell and passed through phases of Gothic experiment and Byzantine "return". The more austere reconstructions of Muraro and others made him a master whose identity lay in a consistent dialogue between Palaeologan form and Gothic ornament. Pedrocco's monograph of 2003 consolidated the catalogue and the documents and proposed new dates and attributions. In 2009 a two-part reassessment of his career by <a href="/scholars.html#boskovits-miklos">Miklós Boskovits</a>, together with the Washington systematic catalogue of 2016, brought the debate on the early works back into focus. The exhibitions of Rimini (2002) and Los Angeles (2021) placed him respectively in an Adriatic perspective and in that of the material and devotional culture of fourteenth-century Venice.
-
-Several conclusions can now be stated with reasonable confidence. The documented frame of Paolo's career, from the Vicenza polyptych of 1333 to the Frick *Coronation* of 1358 with death by 1362, is secure. The Washington *Coronation* of 1324 is no longer considered his. The Santa Chiara polyptych probably belongs to the 1330s or early 1340s rather than to a late "Byzantine revival". The small portable triptych was a speciality, perhaps an invention, of his workshop. Paolo's works and those of his shop reached an unusually wide Adriatic clientele. Several other questions remain open. They include the existence and character of an early "continental" phase, and the attribution of the Bembo dossal, the Murano donors, the San Pantalon panels and the Krk polyptych. They also include the precise extent of workshop participation in the Louvre and Piran polyptychs, the authorship of the Chioggia Madonna, the date of the Bologna polyptych, and the provenance of the Frick *Coronation*. The individual personalities of Luca, Giovanni and the younger Marco remain undefined as well.
-
-Paolo Veneziano is thus a securely documented Venetian painter of the first half of the Trecento whose oeuvre still demands constant critical vigilance. Calling him the founder of Venetian panel painting is not a rhetorical flourish. It describes his historical role precisely. Before him, painting in Venice can only be described in terms of anonymous masters and traditions. After him, it has a history of named artists, signed works and recognisable workshops. That history begins with the inscriptions of Vicenza, San Marco and the Frick, and with the family of painters who signed them.
-
-## Catalogue Entry
-
-### Madonna and Child Enthroned with Two Donors (Venice, Gallerie dell'Accademia)
+Five small panels with stories of the Virgin are in the Musei Civici at Pesaro. Flores d'Arcais notes that they copy scenes of the Arena Chapel<a href="/endnotes.html#fn-arena-chapel" class="footnote"><sup>3</sup></a>, and Enrica Cozzi calls them a youthful work of about 1320. Christopher Platts also holds that Paolo copied Giotto's frescoes directly.
 
 <figure>
-  <img src="/Images/Paolo-Veneziano/paolo-veneziano-13.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-13-zoom.jpg" alt="Tall rectangular panel in a painted frame of small blocks in red, blue and gold. The Virgin, seated and filling almost the whole field, wears a dark blue mantle scattered with gold rosettes over a red gown; her head, inclined slightly to her right, is framed by a large tooled gold halo. Against her breast she holds an oval blue medallion edged in gold and streaked with gold rays, within which the Christ Child in a golden robe raises his right hand in blessing. Behind her two angels in green and blue, flying in from the upper corners, spread a red cloth of honour patterned with dark flowers. At the lower left, very small in scale, a woman in red with a white veil and a man in a dark robe kneel with joined hands under the edge of the Virgin's mantle, which she lifts over them with her right hand.">
-  <figcaption>Paolo Veneziano, <em>Madonna and Child Enthroned with Two Donors</em>, c. 1320–1330. Tempera and gold on panel, 142 × 90 cm. Venice, Gallerie dell'Accademia, cat. 786; acquired from the dealer Antonio Salvadori, 1913. Photo: <a href="https://commons.wikimedia.org/wiki/File:Accademia_-_Madonna_col_Bambino_e_due_committenti_di_Paolo_Veneziano.jpg">Didier Descouens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-30.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-30-zoom.jpg" alt="Five small panels in a row in one dark wooden frame, each under a three-lobed arch with a gold ground. From left to right: an old man in a violet mantle turned away by a priest beside an altar; the couple embracing before a red city gate; the birth of the Virgin in a bed with white curtains, with women holding the child; the small Virgin climbing steps towards a priest under a canopy; and a priest joining the hands of a couple among standing figures.">
+  <figcaption>Attributed to the young Paolo Veneziano by Cozzi, <em>Five Stories of the Virgin</em>, about 1320. Tempera on panel. Pesaro, Musei Civici. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_storie_della_vergine,_1300-1350.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel, 142 by 90 centimetres, entered the Gallerie dell'Accademia in 1913, when it was bought from the Venetian dealer Antonio Salvadori. Its earlier location is not known. It keeps its original frame, a flat moulding painted with small alternating blocks in red, blue and gold that imitate a dentilled cornice. The frame confirms that the image was conceived as an autonomous devotional panel, not as the centre of a polyptych.
+### The Red-Ground Cross at Ravenna
 
-The Virgin occupies almost the whole height of the field. She is seated, but the throne is hidden by her body and by the drapery behind her, so that the figure itself becomes the structure of the image. Her dark blue mantle, sown with gold rosettes, opens over a red gown and falls in broad folds to the lower edge. The head, long and slightly inclined, with narrow almond-shaped eyes and a thin straight nose, follows the Byzantine type of the Hodegetria faces of the Palaiologan period.
-
-Two angels fly in from the upper corners and spread behind her a red cloth of honour patterned with dark stylised flowers. The motif derives from Byzantine imperial ceremony, in which a precious textile marked the place of the sovereign. Here it closes the space behind the Virgin and lends her the dignity of a queen, while the gold ground remains visible only at the edges.
-
-The Child does not sit on his mother's lap. He appears within an oval medallion, a clipeus of deep blue edged in gold and crossed by gold rays, which the Virgin holds before her breast. Dressed in a golden robe, he raises his right hand in blessing. The formula is that of the Platytera, the Virgin who bears the Logos within her familiar from Byzantine apses and icons and uncommon in Venetian panel painting. The medallion turns the Child into a sign of the Incarnation rather than an infant held in the arms.
-
-At the lower left, on a much smaller scale, two donors kneel with joined hands: a woman in red with a white veil, and behind her a man in a dark robe. The Virgin lowers her right hand and draws the edge of her mantle over them. The gesture belongs to the Madonna della Misericordia, the protecting Virgin who shelters the faithful under her cloak, a theme that was spreading in Italy through the confraternities in the same decades. The fusion of the two types, Platytera and Misericordia, in a single figure is an unusual solution.
-
-The donors are probably a married couple. The combination of the Child shown as if within the Virgin's body with a couple placed under her protection has suggested a votive meaning, perhaps linked to an awaited birth. The hypothesis cannot be confirmed in the absence of an inscription or a coat of arms, but it accounts for the choice of an iconography so closely tied to the mystery of the maternity of Mary.
-
-The attribution to Paolo was first proposed by Evelyn Sandberg Vavalà and has not been questioned since. The work is generally placed in the second or third decade of the fourteenth century, before the polyptych of San Lorenzo signed in 1333; one proposal sets it in the later 1320s, shortly after the Bembo dossal of 1321 at Vodnjan (Dignano). Several features support an early date: the strong dependence on Byzantine models in the face of the Virgin, the flat decorative treatment of the mantle, and the absence of the more elaborate punchwork of Paolo's later production. The panel would thus be one of the first known works of the painter.
-
-The panel was restored in 1952 and is now undergoing a new restoration. The glazes of the flesh tones, part of the colour of the Virgin's mantle and an inscription along the lower edge have been lost. The two-coloured dentilled frame and the old cruciform battens on the back are original. The reds of the gown and of the cloth of honour, the greens of the angels and the gold of the medallion read clearly.
-
-### Polyptych of San Lorenzo: the Dormition of the Virgin with Saints Francis and Anthony of Padua, signed and dated 1333 (Vicenza, Musei Civici, Palazzo Chiericati)
+A *Crucifixion* with saints on a red ground, in the Museo Nazionale at Ravenna, was connected with Paolo by Sergio Bettini in 1940. Flores d'Arcais lists it among the possible works of his youth.
 
 <figure>
-  <img src="/Images/Paolo-Veneziano/paolo-veneziano-09.jpg" alt="Three panels. In the wide central panel the Virgin lies on a bier covered with a red and gold cloth, wrapped in a dark blue mantle, surrounded by the apostles, among them Peter at her head and Paul at her feet, and by rows of angels with gold haloes. Behind the bier Christ stands in a pointed mandorla of light, holding the small swaddled soul of the Virgin in his arms; two red seraphim spread their wings above the mandorla. At the top, in a blue roundel with angels, Christ receives the Virgin. Along the bottom runs an inscription in white letters. In the narrow lateral panels Saint Francis, in a brown habit, shows an open book, and Saint Anthony of Padua, also in a brown habit, holds a red book; both are named in red letters above their heads.">
-  <figcaption>Paolo Veneziano, <em>The Dormition of the Virgin</em> with <em>Saint Francis</em> and <em>Saint Anthony of Padua</em>, signed and dated 1333, surviving panels of the polyptych from San Lorenzo, Vicenza. Tempera and gold on panel. Vicenza, Musei Civici, Pinacoteca di Palazzo Chiericati. Image: <a href="https://commons.wikimedia.org/wiki/File:Trittico_Dormitio_Viginis_by_Paolo_Veneziano.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-31.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-31-zoom.jpg" alt="Wide panel with a bright red ground. Christ hangs dead at the centre, his skin greenish and his loincloth white. At the left stand a crowned female saint in pink and dark blue, a bearded saint with a small scroll and the Virgin in black. At the right stand Saint John with his hand to his cheek, James with shells on his dark mantle and his name written beside him, and a female saint in a white veil holding a small red cross. All have broad gold haloes. The upper edge has been cut through the figures of two angels.">
+  <figcaption>Connected with Paolo Veneziano by Bettini, 1940; listed among his possible early works by Flores d'Arcais, <em>Crucifixion with the Mourners and Four Saints</em>. Tempera on panel. Ravenna, Museo Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_adriatico_dell%27ambito_di_paolo_veneziano,_crocifissione_coi_dolenti_quattro_altri_santi,_1300-20_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The three panels are the surviving parts of the polyptych painted for the Franciscan church of San Lorenzo in Vicenza, now in the Pinacoteca of Palazzo Chiericati. The central panel carries Paolo's earliest signature and date, 1333, in an inscription along its lower edge. Of the original lateral compartments, only the standing Saints Francis and Anthony of Padua remain, now mounted at the sides of the central scene.
+### The Trieste Triptych of Saint Clare
 
-The central panel shows the Dormition of the Virgin according to the Byzantine scheme of the *Koimesis*: the Virgin's falling asleep in death, from which, according to tradition, she was taken up into heaven body and soul. She lies on a bier covered with a red and gold cloth, wrapped in a dark blue mantle, her hands crossed on her breast.
+The triptych with stories of Saint Clare in the Civico Museo Sartorio, Trieste, comes from the convent of San Cipriano. Only the shutters, with figures of saints, enter the discussion about Paolo. Palladino dates them about 1328–1330; Pedrocco gave them to the predecessor who, in his view, also painted the Bembo dossal and the Krk polyptych. The work is not reproduced here; no free reproduction is available.
 
-The apostles gather around the bier. Peter, with white hair, bends over her head; Paul, bald and bearded, leans over her feet; the others crowd behind, their haloes forming rows of gold. Above and around them rows of angels with gold haloes fill the upper part of the composition, and two red seraphim spread their wings above the scene.
+### San Giusto at Trieste
 
-Behind the bier Christ stands in a pointed mandorla of pale light, holding in his arms the soul of his mother, represented as a small swaddled child. The soul, reborn into eternity through death, is shown as an infant held against Christ's breast, as in the Byzantine icons of the subject.
+A long panel with the *Crucifixion* and six apostles and saints, 57 × 236 cm, belongs to the cathedral of San Giusto at Trieste. Guarnieri dates it to the 1330s and finds in it the style of the Master of the Washington Coronation, perhaps Paolo's father or brother. The saints are Bartholomew, Nicholas, Peter, Andrew, James and Thomas.
 
-At the top of the panel, in a blue roundel filled with angels, a second image shows Christ receiving the Virgin into heaven, the conclusion of the episode below. The two images, one above the other, join the death of the Virgin to her glorification.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-32.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-32-zoom.jpg" alt="Long low panel with seven arches on twisted columns against a gold ground. The Crucifixion with the Virgin and Saint John fills the wider central arch. Three standing saints fill the arches on each side: Bartholomew in red, Nicholas as a bishop and Peter with keys at the left; Andrew with wild hair, James and the young Thomas at the right. Small half-length saints appear between the arches, and two winged angels flank the centre.">
+  <figcaption>Attributed to the Master of the Washington Coronation by Guarnieri, <em>Crucifixion with Six Saints</em>, 1330s, 57 × 236 cm. Tempera and gold on panel. Trieste, cathedral of San Giusto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano_(ambito),_crocifissione_e_santi,_1325-50_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-In the lateral panel at the left, Saint Francis, in a brown habit girded with a cord, shows an open book. At the right, Saint Anthony of Padua, younger and beardless, holds a red book. Both are named in red letters above their heads, *S. Franciscus* and *S. Antonius*, and both stand against gold under pointed arches.
+The *Crucifixion* takes place in front of a crenellated wall. Two half-length angels with orbs fill the corners of the arch above it.
 
-The two Franciscan saints reflect the destination of the altarpiece for a church of the order. Francis, bearded, displays his book frontally to the viewer, while Anthony holds his closed against his body; the difference in gesture distinguishes the founder, who teaches, from the follower, who preaches his word.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-33.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-33-zoom.jpg" alt="Christ hangs dead on a dark red cross between the Virgin, in blue over red with her hands raised, and Saint John, in a red mantle with his head on his hand. Two small angels grieve above the arms of the cross. The foot of the cross stands on red rock with a skull, and a grey crenellated wall runs behind. Twisted gilded columns carry the arch, and two half-length angels with orbs fill the corners above it.">
+  <figcaption>Attributed to the Master of the Washington Coronation by Guarnieri, <em>Crucifixion</em>, centre of the panel with six saints, 1330s. Trieste, cathedral of San Giusto. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano_(ambito),_crocifissione_e_santi,_1325-50_ca._06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The panels show losses and wear. The gold of the lateral panels is worn, particularly around the gables, and the upper part of the central panel is abraded.
+### The Yale Saints
 
-### Four Scenes from the Life of the Virgin (Venice, San Pantalon, Chapel of the Sacred Nail)
+Two panels at Yale show Mary Magdalene (58.7 × 23.8 cm) and John the Baptist (59.5 × 23.3 cm). Palladino dates both about 1325–1330. She gives the Baptist to Paolo himself and the Magdalene to Paolo with assistants, and suggests that they come from an altarpiece that could be folded.
+
+Earlier opinions differ widely. Charles Seymour proposed about 1335, Pallucchini the years around 1340, and Muraro a workshop product of the middle of the century. <a href="/scholars.html#zeri-federico">Federico Zeri</a> and Elizabeth Gardner thought the panels came from the same polyptych as the *Madonna* in the Metropolitan Museum; Palladino rejects the link.
+
+The image shows the Magdalene, with her loose hair and jar of ointment. The Baptist is not reproduced here; no free reproduction is available.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-34.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-34-zoom.jpg" alt="Tall narrow panel with a rounded top on a black background. Mary Magdalene stands on a green strip of ground against worn gold. She has long loose hair under a red mantle that covers her head, and a blue-grey dress. Her right hand lies across her breast, and in her left she lifts a tall blue-grey ointment jar with a pointed lid. A few red letters remain beside her head.">
+  <figcaption>Attributed to Paolo Veneziano and workshop, according to Palladino, <em>Saint Mary Magdalene</em>, about 1325–1330, 58.7 × 23.8 cm. Tempera and gold on panel. New Haven, Yale University Art Gallery, 1959.15.4a. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Saints_Mary_Magdalene_and_John_the_Baptist_-_1959.15.4a-b_-_Yale_University_Art_Gallery.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+### San Pantalon
+
+The Chapel of the Sacred Nail in San Pantalon, Venice, keeps a half-length *Madonna and Child* and four stories: the *Annunciation*, the *Nativity*, the *Presentation in the Temple* and the *Dormition of the Virgin*. In the church the stories hang on either side of the *Madonna*, two on each side. Guarnieri treats all five as parts of one polyptych.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-35.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-35-zoom.jpg" alt="Three gold-ground panels hang on a pale chapel wall, seen from below and from the left. The panel nearest the viewer shows the Annunciation above the Nativity. In the middle, larger, is the half-length Virgin in a dark mantle with the Child in red reaching for a poppy. The farthest panel shows the Presentation in the Temple above the Dormition of the Virgin.">
+  <figcaption>Attributed to the Master of the San Pantalon Polyptych by Guarnieri and to the young Paolo Veneziano by Pedrocco, <em>Madonna and Child with Four Stories of the Virgin</em>. Tempera and gold on panel. Venice, San Pantalon, Chapel of the Sacred Nail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_madonna_col_bambino_tra_quattro_storie_della_vergine,_1330_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Pallucchini drew attention to the work, and Pedrocco dated it to the late 1320s as a youthful work of Paolo. Flores d'Arcais, Guarnieri and Boskovits have been cautious. Guarnieri gives the whole to a separate painter, the Master of the San Pantalon Polyptych, whom she tentatively identifies with Marco di Martino, Paolo's brother. She adds to him a panel at Selva di Volpago and, with some doubt, a *Madonna* at Monsampietrangeli. Cozzi, however, still counts the San Pantalon panels among the works of Paolo and his workshop.
+
+The *Madonna* is known as the Madonna of the Poppy. The Child wears a short red tunic and reaches for the poppy that his mother holds by the stem.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-16.jpg" alt="Half-length Virgin and Child on a gold ground under a rounded arch, photographed before cleaning with the bare edges of the panel visible. The Virgin, in a dark blue mantle scattered with small gold stars and a veil edged in gold, inclines her head and looks out at the viewer; in her right hand she holds a red poppy by its stem. The Child, seated on her left arm, wears a short red tunic with an embroidered gold panel on the chest and white undersleeves, looks up at his mother and reaches for the flower. In the spandrels above the arch carved and gilded acanthus leaves on a red ground frame two roundels, each with a small half-length figure on gold.">
+  <figcaption>Attributed to the Master of the San Pantalon Polyptych by Guarnieri, <em>Madonna and Child (Madonna of the Poppy)</em>. Tempera and gold on panel, 98 × 74 cm. Venice, church of San Pantalon, Chapel of the Sacred Nail. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_con_Bambino_(Veneziano).jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+In the *Annunciation* Gabriel kneels on bare rock while the Virgin sits inside a small building. The *Nativity* opens a cave in sharply cut stone, and the Child lies in a manger shaped like a stone chest.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-17.jpg" alt="Small horizontal panel of the Annunciation on a worn gold ground. At the left the archangel Gabriel, with large wings of brown, gold and green feathers, kneels on a strip of rocky ground in a green tunic and a red mantle, raising his right hand in salutation; beside him a faint inscription begins AVE MARIA. At the right the Virgin, in a dark mantle, sits within a small building with red-capitalled columns and a gabled roof, raising one hand. From the upper edge a ray descends towards her, carrying the dove of the Holy Spirit. Between the two figures stands a low pedestal decorated with painted scrolls.">
-  <figcaption>Attributed to Paolo Veneziano, <em>The Annunciation</em>, c. 1330. Tempera and gold on panel. Venice, church of San Pantalon, Chapel of the Sacred Nail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Annunciazione_Paolo_Veneziano.jpg">Chiesa di San Pantalon</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Attributed to the Master of the San Pantalon Polyptych by Guarnieri and to the young Paolo Veneziano by Pedrocco, <em>The Annunciation</em>. Tempera and gold on panel. Venice, church of San Pantalon, Chapel of the Sacred Nail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Annunciazione_Paolo_Veneziano.jpg">Chiesa di San Pantalon</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-18.jpg" alt="Small horizontal panel of the Nativity. A mountain of pale, sharply faceted rocks opens at the centre into a dark cave, where the Christ Child, swaddled and haloed, lies in a manger shaped like a stone chest decorated with arches; the ox and the ass bend their heads over him. The Virgin, in a dark mantle, kneels at the right with her hands extended towards the Child. At the left Saint Joseph, named by an inscription, sits with his hands raised, and behind him a shepherd looks up towards an angel. Angels with long dark wings appear above the rocks on both sides, and a star with radiating points shines above the cave.">
-  <figcaption>Attributed to Paolo Veneziano, <em>The Nativity</em>, c. 1330. Tempera and gold on panel. Venice, church of San Pantalon, Chapel of the Sacred Nail. Image: <a href="https://commons.wikimedia.org/wiki/File:Nativita%27.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Attributed to the Master of the San Pantalon Polyptych by Guarnieri and to the young Paolo Veneziano by Pedrocco, <em>The Nativity</em>. Tempera and gold on panel. Venice, church of San Pantalon, Chapel of the Sacred Nail. Image: <a href="https://commons.wikimedia.org/wiki/File:Nativita%27.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
+
+The *Presentation* sets the altar under a ciborium with a starry vault. In the *Dormition* Christ stands behind the bier in a pointed mandorla and holds his mother's soul as a swaddled child, the same motif that Paolo painted at Vicenza.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-19.jpg" alt="Small horizontal panel of the Presentation in the Temple. At the centre an altar covered with a red cloth embroidered with a gold cross stands under a ciborium with a starry blue vault. At the left Saint Joseph, in a blue tunic and red mantle, holds two doves, and the Virgin, in a dark mantle, stretches out her hands. At the right the aged Simeon, with long grey hair and beard, holds the Child, who reaches back towards his mother. At the far right the prophetess Anna, in a red mantle over a green dress, raises one hand and holds an unfurled scroll.">
-  <figcaption>Attributed to Paolo Veneziano, <em>The Presentation in the Temple</em>, c. 1330. Tempera and gold on panel. Venice, church of San Pantalon, Chapel of the Sacred Nail. Image: <a href="https://commons.wikimedia.org/wiki/File:Presentazione_al_Tempio.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Attributed to the Master of the San Pantalon Polyptych by Guarnieri and to the young Paolo Veneziano by Pedrocco, <em>The Presentation in the Temple</em>. Tempera and gold on panel. Venice, church of San Pantalon, Chapel of the Sacred Nail. Image: <a href="https://commons.wikimedia.org/wiki/File:Presentazione_al_Tempio.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-20.jpg" alt="Small horizontal panel of the Dormition of the Virgin. The Virgin lies on a long bier covered with a red cloth patterned in gold, wrapped in a dark mantle. Behind her Christ stands in a pointed mandorla of blue-green light, holding her soul as a small swaddled child. Apostles with gold haloes crowd on either side: at the left an apostle in a dark green mantle bends over the foot of the bier, at the right Peter, in a yellow mantle, holds a censer. Angels fill the upper part of the panel, one of them holding a globe, and a white architectural form closes the scene at the upper right.">
-  <figcaption>Attributed to Paolo Veneziano, <em>The Dormition of the Virgin</em>, c. 1330. Tempera and gold on panel. Venice, church of San Pantalon, Chapel of the Sacred Nail. Image: <a href="https://commons.wikimedia.org/wiki/File:Dormizione_della_Vergine.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Attributed to the Master of the San Pantalon Polyptych by Guarnieri and to the young Paolo Veneziano by Pedrocco, <em>The Dormition of the Virgin</em>. Tempera and gold on panel. Venice, church of San Pantalon, Chapel of the Sacred Nail. Image: <a href="https://commons.wikimedia.org/wiki/File:Dormizione_della_Vergine.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The four small panels are kept in the Chapel of the Sacred Nail, to the left of the high altar of San Pantalon in Venice, together with the *Madonna of the Poppy*. They narrate four episodes of the life of the Virgin: the Annunciation, the Nativity, the Presentation in the Temple and the Dormition. Their original setting is not documented. Their horizontal format and their uniform size suggest that they formed part of a larger ensemble, perhaps a dossal or the lateral compartments of a polyptych dedicated to the Virgin, of which other scenes may have been lost.
+### Other Early Attributions
 
-In the *Annunciation* Gabriel kneels on a narrow strip of rock at the left, his great wings still spread from flight, and raises his hand in salutation; the opening words of his greeting are written beside him. The Virgin sits within a small open building, a schematic house with columns and a gabled roof, and answers with a gesture of the hand. The ray of light that crosses the panel from the upper edge brings the dove of the Holy Spirit towards her head. A low pedestal, decorated with painted scrolls, separates the two figures and marks the threshold between the space of the angel and that of the Virgin.
+Several further works are given to the young Paolo by single scholars. <a href="/scholars.html#de-marchi-andrea">Andrea De Marchi</a> dates the frescoes attributed to him in San Fermo, Verona, to the early 1320s, and the National Gallery of Art to 1319–1320. A frontal with stories of Saint Ursula, formerly in the Queiroy collection in Paris and then in the Volterra collection in Florence, was included by Pallucchini. Flores d'Arcais considers it a work of the school. The works are not reproduced here; no free reproductions are available.
 
-The *Nativity* follows the Byzantine scheme of the cave opening into a rocky mountain, with the ox and the ass bending over the Child, angels on the summits and Joseph seated apart, absorbed in thought. One element departs from that scheme: the Virgin does not lie on a mattress beside the manger, as in the icons, but kneels before the Child in adoration, a Western formula diffused in Italy in the fourteenth century. The manger, rendered as a stone chest with blind arches, alludes to the altar and to the tomb, and thus to the sacrificial meaning of the Incarnation.
+## Vicenza, 1333
 
-The *Presentation in the Temple* is arranged symmetrically around the altar, under a ciborium whose dark vault is studded with stars. Joseph, carrying the two doves of the offering, and the Virgin stand at the left; Simeon, holding the Child, and the prophetess Anna, with her scroll, stand at the right. The Child turns back from Simeon towards his mother and stretches out his arms, a motif of Byzantine origin that introduces a note of tenderness into the ceremonial scene.
+The polyptych from the Franciscan church of San Lorenzo is Paolo's first signed and dated work. The inscription along the lower edge of the centre reads “MCCCXXXIII PAULUS D[E] VENECIIS PI[N]XIT H[O]C OPUS”: “1333. Paolo of Venice painted this work”. A seventeenth-century note describes the altarpiece when it was larger, with the archangel Michael and nine other saints beside the Virgin. Three compartments survive in Palazzo Chiericati: the *Dormition* and the saints Francis and Anthony of Padua.
 
-The *Dormition* repeats the scheme of the central panel of the Vicenza polyptych of 1333 in reduced form: the bier set parallel to the picture plane, the apostles gathered at its ends, Christ standing behind in a mandorla with the soul of the Virgin in his arms. Peter, at the right, swings the censer of the funeral rite, and an apostle at the left bends towards the foot of the bier. The close relationship with the signed panel of 1333 is compatible with a date around 1330, close to the placement of the panels in the later 1320s proposed by Pedrocco, although dates around 1350 have also been suggested.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-09.jpg" alt="Three panels. In the wide central panel the Virgin lies on a bier covered with a red and gold cloth, wrapped in a dark blue mantle, surrounded by the apostles, among them Peter at her head and Paul at her feet, and by rows of angels with gold haloes. Behind the bier Christ stands in a pointed mandorla of light, holding the small swaddled soul of the Virgin in his arms; two red seraphim spread their wings above the mandorla. At the top, in a segment of dark blue sky with angels, cut by the edge of the panel, Christ appears again and lifts the small white child with both hands. Along the bottom runs an inscription in white letters. In the narrow lateral panels Saint Francis, in a brown habit, shows an open book, and Saint Anthony of Padua, also in a brown habit, holds a red book; both are named in red letters above their heads.">
+  <figcaption>Paolo Veneziano, <em>The Dormition of the Virgin</em> with <em>Saint Francis</em> and <em>Saint Anthony of Padua</em>, signed and dated 1333, surviving panels of the polyptych from San Lorenzo, Vicenza. Tempera and gold on panel. Vicenza, Musei Civici, Pinacoteca di Palazzo Chiericati. Image: <a href="https://commons.wikimedia.org/wiki/File:Trittico_Dormitio_Viginis_by_Paolo_Veneziano.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The four scenes share a palette of deep reds, olive greens and dark blues against grounds that were originally gilded. The faces, with long noses, heavy-lidded eyes and strong shadows, and the drapery articulated by fine gold highlights in the Virgin's mantle, belong to the Palaiologan idiom that Paolo practised in the first phase of his career. The rocky landscape of the Nativity, with its sharp terraces lit from above, is close to the landscapes of the narrative scenes of the Santa Chiara polyptych.
+The Virgin lies on a bier covered with red and gold cloth, among the apostles and rows of angels. Christ stands behind her in a mandorla and holds her soul, a small child wrapped in white. The scene continues above, where a segment of dark blue sky is cut by the edge of the panel. There Christ appears a second time, among angels, and lifts the child with both hands.
 
-The attribution to Paolo is not unanimous, and the arguments for and against it turn on the weight given to the Byzantine component of the panels. The kneeling Virgin of the Nativity and the Child turning back to his mother in the Presentation, both Western or humanising elements within a Byzantine scheme, are among the features that favour a connection with Paolo's early work.
+Flores d'Arcais calls the work a manifesto of Paolo's art. Testi, who saw it in 1909, found the composition faithful to Byzantine models and the heads of the apostles and angels very fine. For the National Gallery of Art its novelties come from northern Gothic art rather than from a journey to Byzantium. The older idea that Paolo had visited Constantinople, put forward by Fiocco, has been abandoned.
 
-The state of the panels is uneven. The gold grounds are largely worn, so that the red bole beneath shows through in the Annunciation and the Presentation, and there are losses of paint, warping and worm damage. Small losses are visible in the lower left of the Nativity and at the foot of the bier in the Dormition.
+A *Death of Saint Francis* signed by Paolo in the same year, 1333, was in the collection of Girolamo Gualdo at Vicenza in 1650. Gualdo praised the gestures of grief among the friars. The painting is lost. Its subject and that of the surviving *Dormition* are the two that Forzetta recorded among Paolo's drawings in 1335.
 
-### Polyptych of the Coronation of the Virgin, from Santa Chiara (Venice, Gallerie dell'Accademia)
+## Around 1333–1345
+
+### Madonna and Child with Two Donors, Gallerie dell'Accademia
+
+This panel, 142 × 90 cm, was bought by the Gallerie dell'Accademia in 1913 from the dealer Antonio Salvadori. The Virgin holds an oval medallion with the Child in front of her breast, an image that the museum relates to the Byzantine Virgin Platytera. With her right hand she draws her mantle over two small donors, as in images of the Madonna of Mercy.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-13.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-13-zoom.jpg" alt="Tall rectangular panel in a painted frame of small blocks in red, blue and gold. The Virgin, seated and filling almost the whole field, wears a dark blue mantle scattered with gold rosettes over a red gown; her head, inclined slightly to her right, is framed by a large tooled gold halo. Against her breast she holds an oval blue medallion edged in gold and streaked with gold rays, within which the Christ Child in a golden robe raises his right hand in blessing. Behind her two angels in green and blue, flying in from the upper corners, spread a red cloth of honour patterned with dark flowers. At the lower left, very small in scale, a man in a dark robe kneels with joined hands, and behind him, at the far left, a woman in red with a white veil; her hands are scarcely visible. The Virgin lifts the edge of her mantle over them with her right hand. At the right a red cushion and the end of the seat are visible.">
+  <figcaption>Attributed to Paolo Veneziano by Sandberg Vavalà, <em>Madonna and Child Enthroned with Two Donors</em>, c. 1320–1330 according to the museum, after 1333 according to Flores d'Arcais. Tempera and gold on panel, 142 × 90 cm. Venice, Gallerie dell'Accademia, cat. 786; acquired from the dealer Antonio Salvadori, 1913. Photo: <a href="https://commons.wikimedia.org/wiki/File:Accademia_-_Madonna_col_Bambino_e_due_committenti_di_Paolo_Veneziano.jpg">Didier Descouens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The man in a dark robe kneels in front with joined hands. Behind him, at the far left, is a woman in red with a white veil, whose hands are scarcely visible. Part of the throne appears at the right, with a cushion and a greenish end to the bench.
+
+The attribution goes back to <a href="/scholars.html#sandberg-vavala-evelyn">Evelyn Sandberg Vavalà</a>, and the museum states that it has not been questioned since. The date is another matter. The museum gives about 1320–1330, Flores d'Arcais places the panel after the Vicenza polyptych, and Rullo lists it among the works between 1333 and 1340. The museum also suggests that the couple may have offered it while awaiting a child; no document confirms this.
+
+### The Dandolo Lunette
+
+The lunette stands above the tomb of Doge Francesco Dandolo, who died in 1339, in the chapter house of Santa Maria Gloriosa dei Frari. Saint Francis presents the doge to the Virgin and Child, and Saint Elizabeth of Hungary presents the dogaressa Elisabetta Contarini.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-36.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-36-zoom.jpg" alt="Lunette with a gold ground. The Virgin sits at the centre in a blue mantle covered with gold leaves, before an orange cloth held up by four small angels, with the Child in yellow on her lap. At the left Saint Francis, in a brown habit, presents the kneeling doge, dressed in red with a cape of white fur, and the Child reaches out towards him. At the right Saint Elizabeth, in a white veil and a grey mantle, presents the kneeling dogaressa in black with a white veil. The names of the two saints are written beside them.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Virgin and Child with Doge Francesco Dandolo and Elisabetta Contarini</em>, about 1339. Tempera and gold on panel. Venice, Santa Maria Gloriosa dei Frari, chapter house. Photo: <a href="https://commons.wikimedia.org/wiki/File:Frari_(Venice)_-_Chapter_Room_-_Monument_to_Doge_Francesco_Dandolo_-_Doge_Francesco_Dandolo_and_his_Wife_Presented_to_the_Madonna_by_Paolo_Veneziano.jpg">Didier Descouens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-37.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-37-zoom.jpg" alt="A wall tomb under a pointed arch of dark carved stone. The painted lunette with the Virgin, two saints and two kneeling donors fills the arch. Below it is a marble sarcophagus carved with the Dormition of the Virgin among the apostles, resting on two brackets above an inscribed slab. The wall around is partly white plaster and partly bare brick.">
+  <figcaption><em>Tomb of Doge Francesco Dandolo</em>, with the lunette by Paolo Veneziano. Venice, Santa Maria Gloriosa dei Frari, chapter house. Photo: <a href="https://commons.wikimedia.org/wiki/File:Frari_(Venice)_-_Chapter_Room_-_Monument_to_Doge_Francesco_Dandolo.jpg">Didier Descouens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Sandberg Vavalà gave the painting to Paolo in 1930. It has been connected with the doge's will of 26 October 1339, in which he chose the Frari for his burial. Muraro saw in it Paolo's first official commission; Pedrocco thought that the Franciscans of the church had ordered it.
+
+### The Polyptych of Santa Chiara
+
+The polyptych from the convent church of the Poor Clares<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>4</sup></a> in Venice is now in the Gallerie dell'Accademia. The church burned in 1574, so the original setting is lost. In 1808 the central panel was sent to the Brera in Milan, and the rest came to the Accademia in 1812. The parts were reunited in 1950. Save Venice reports a restoration from 2019 to 2024.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-12.jpg" alt="Large polyptych in an elaborately carved and gilded frame with pinnacles, crockets and a central lunette filled with a carved shell. At the centre, under an arch, Christ crowns the Virgin, both seated on a broad throne in mantles of gold-patterned silk against a starry blue sky, surrounded by a choir of angels with gold haloes playing instruments. At each side, in two rows of two arched compartments, eight scenes from the life of Christ on gold grounds: at the left the Nativity and Adoration of the Magi, the Baptism, the Last Supper, and the Agony in the Garden with the Arrest; at the right the Way to Calvary, the Crucifixion, the Resurrection with the Noli me tangere, and the Ascension. Along the top, under gables, smaller scenes alternate with standing saints, and two tall pinnacles beside the shell hold prophets.">
-  <figcaption>Paolo Veneziano, <em>Polyptych of the Coronation of the Virgin</em>, from the convent of Santa Chiara, Venice, c. 1335–1340. Tempera and gold on panel, 168 × 279 cm overall. Venice, Gallerie dell'Accademia, cat. 21. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Polyptych_-_WGA17007.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Attributed to Paolo Veneziano, <em>Polyptych of the Coronation of the Virgin</em>, from the convent of Santa Chiara, Venice, c. 1335–1340 according to the museum. Tempera and gold on panel, 168 × 279 cm according to the museum. Venice, Gallerie dell'Accademia, cat. 21. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Polyptych_-_WGA17007.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The polyptych, 168 by 279 centimetres overall, comes from the convent of the Poor Clares of Santa Chiara in Venice. It is a multi-tiered altarpiece in which narrative scenes are arranged around a central episode within a carved and gilded frame, the type that Paolo established for the Venetian altarpiece.
-
-The central panel shows the Coronation of the Virgin, a subject of Western origin that enjoyed great popularity in Venice throughout the fourteenth century. Christ and the Virgin sit side by side on a broad throne against a sky of deep blue scattered with stars, wrapped in mantles of gold-patterned silk. Christ places the crown on the head of his mother, who bows towards him with her hands crossed on her breast.
-
-Above and around the throne a choir of angels with gold haloes plays instruments and sings, filling the upper part of the arch, while smaller angels kneel at the foot of the throne. The precious silks of the mantles, the starry sky and the angels turn the central panel into a celestial stage, described with a decorative richness that recalls the goldsmith's work of San Marco.
-
-At the left of the central panel, in two rows of two arched compartments, are four scenes from the Infancy and Passion of Christ: the Nativity with the Adoration of the Magi, the Baptism in the Jordan, the Last Supper and the Agony in the Garden with the Arrest. The scenes are set against gold grounds, with rocky landscapes and simple architecture, and the figures are grouped in compact, rhythmic arrangements.
-
-At the right, in the same arrangement, are four scenes of the Passion and Resurrection: the Way to Calvary, the Crucifixion, the Resurrection with the *Noli me tangere*, and the Ascension. The eight scenes form a cycle of the life of Christ that surrounds the Coronation, the culmination of the story of the Virgin.
-
-Along the upper tier, under pointed gables, smaller scenes alternate with standing saints. At the left are Pentecost and scenes from the life of Saint Francis and Saint Clare, among them Clare receiving the veil and Francis renouncing his possessions; at the right are Francis receiving the stigmata, a further Franciscan scene and the Last Judgement. The Franciscan subjects reflect the destination of the polyptych for a convent of the Second Order founded by Clare.
-
-The carved frame, with its twisted colonnettes, foliate mouldings, crocketed gables and pinnacles, is among the earliest surviving examples of Venetian Gothic carpentry. In the lunette above the central panel a large carved shell spreads its ribs, painted dark blue between gilded ridges. Two tall pinnacles beside the lunette carry standing prophets, identified as Elijah and Daniel.
-
-The ensemble keeps its original structure. The gilding of the frame has been renewed in places, and the paint surface of the narrative scenes shows wear, particularly in the darker areas; the central panel, separated from the rest between 1808 and 1950, matches the lateral parts in its state of preservation.
-
-### Virgin and Child (Avignon, Musée du Petit Palais, on deposit from the Louvre)
+Christ crowns the Virgin at the centre before a starry sky and a choir of angels with musical instruments. Eight compartments at the sides tell the life of Christ. On the left are the Nativity with the Adoration of the Magi, the Baptism, the Last Supper, and the Agony in the Garden with the Arrest. On the right follow the Way to Calvary, the Crucifixion, the Resurrection with the *Noli me tangere*, and the Ascension.
 
 <figure>
-  <img src="/Images/Paolo-Veneziano/paolo-veneziano-23.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-23-zoom.jpg" alt="Panel in a carved gilded frame with a pointed arch, cusped and scalloped, carried on twisted colonnettes, with rosettes in the spandrels. Against a gold ground, the Virgin is shown at half length in a deep blue mantle with a gold-embroidered border and a star on the shoulder, over a white veil and an orange-red dress. She inclines her head to the right and holds the Child with both hands. The Child, almost naked except for a white loincloth and a pale cloth beneath him, stretches his right arm round her neck and holds a small object in his left hand, looking out at the viewer. Both haloes are decorated with punched rosettes.">
-  <figcaption>Paolo Veneziano, <em>Virgin and Child</em>, c. 1340. Tempera and gold on poplar panel, 44 × 40 cm. Paris, Musée du Louvre, INV 20194 (Campana 315), on deposit at the Musée du Petit Palais, Avignon (D. 228). Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_madonna_col_bambino,_1325-50_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-38.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-38-zoom.jpg" alt="Christ, bearded and crowned, stretches out his right hand to touch the crown on the head of the Virgin, who bows towards him with one hand on her breast. Both wear dark blue mantles covered with gold flowers, before an orange and gold cloth. Behind them curves a band of dark blue sky with gold stars. Two small angels with portative organs look up from the lower corners.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Coronation of the Virgin</em>, central panel of the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._08.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panel belongs to the Louvre, which received it with the Campana collection, and is on deposit at the Musée du Petit Palais in Avignon. It measures 44 by 40 centimetres and is painted on poplar. Once inventoried as a work of Ottaviano da Faenza, it is now catalogued under Paolo Veneziano's name.
-
-The Virgin is shown at half length against a gold ground, within a carved frame with a pointed arch, cusped and scalloped, resting on twisted colonnettes, with rosettes in the spandrels. The frame, with its Gothic profile and its classical twisted columns, gives the image the appearance of a small window or shrine.
-
-She wears a deep blue mantle, lined in green and edged with a gold-embroidered border with pseudo-inscriptions, with a small star on her right shoulder. Beneath it are a white veil with a scalloped edge and an orange-red dress patterned with gold. Her face is long and pale, with a long thin nose, almond eyes and strongly marked rose cheeks, and she inclines her head towards the Child with a melancholy expression.
-
-She holds the Child with both hands, her long, slender fingers spread against his body. The Child, almost naked except for a white loincloth and a pale cloth beneath him, stretches his right arm round her neck and draws her towards him, while turning his head to look out at the viewer. In his left hand he holds a small object with a sprig.
-
-The type, with the Child embracing his mother and pressing close to her face, derives from the Byzantine *Glykophilousa*, the Virgin of tenderness. Paolo transforms it through the softness of the modelling, the Gothic elegance of the hands and the naturalism of the Child's body, solid and fleshy, which recalls the painting of the mainland.
-
-The haloes of the Virgin and the Child are decorated with punched rosettes and small dots arranged in patterns, and incised rays spread from the Child's halo across the gold. The ornament of the borders and the haloes shows the precision of a workshop accustomed to the luxury techniques of Venetian painting.
-
-The colour is built on a few strong contrasts: the saturated blue of the mantle against the gold, the green lining and the orange-red dress at the edges, and the pale flesh of the two figures at the centre. The strong pink of the Virgin's cheeks, laid over pale flesh, is characteristic of Paolo's Madonnas and of the Venetian taste for clear, enamel-like colour.
-
-The panel is in good condition. The blue of the mantle is well preserved, and the gold ground is worn in places. The cloth beneath the Child is crossed by a network of cracks, and there are small losses at the edges. The carved frame shows small losses of gilding.
-
-### The Crucifixion, from a portable triptych (Washington, National Gallery of Art)
+The sun and the moon lie at the feet of the two figures. The sun has a human face, and Christ's toes rest on it.
 
 <figure>
-  <img src="/Images/Paolo-Veneziano/paolo-veneziano-07.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-07-zoom.jpg" alt="Small horizontal panel with a round-arched top on a gold ground. At the centre Christ hangs dead on a tall wooden cross under a tablet inscribed I.N.R.I.; blood flows from his hands and side. Four angels in dark blue with dark wings fly around the cross, two catching the blood from his hands in cups and one from his side, while the fourth covers his face in grief. Behind the figures runs a low green crenellated wall, the wall of Jerusalem. At the left the fainting Virgin, in a dark blue mantle, is supported by holy women in yellow and black. At the foot of the cross the Magdalen, in a pale mantle, kneels and embraces the cross; beneath it, in a cleft of red rock, lies the skull of Adam. At the right Saint John, in a red mantle over blue, gazes up with clasped hands, and beside him soldiers in blue armour and helmets, one in a red cloak pointing to the cross.">
-  <figcaption>Paolo Veneziano, <em>The Crucifixion</em>, c. 1340–1345, probably the upper centre of a portable triptych; the upper corners are later additions. Tempera on panel, painted surface 31 × 38 cm; overall 33.85 × 41.1 cm. Washington, National Gallery of Art, Samuel H. Kress Collection, 1939.1.143. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano,_The_Crucifixion,_c._1340-1345,_NGA_284.jpg">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-39.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-39-zoom.jpg" alt="The lower edges of two dark blue mantles woven with gold flowers and leaves, over orange and gold robes. Borders of gold letter-like signs run along the hems. On the step below lie a pale gold crescent moon and a round golden sun with a human face, on which the toes of two bare feet rest.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Coronation of the Virgin</em>, hems, moon and sun, central panel of the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._09.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The small panel, 31 by 38 centimetres in its painted surface, originally had an arched top. Its contour can still be traced in the different appearance of the gilding: the upper corners were added much later to turn the panel into a rectangle. Its shape and size suggest that it stood at the top centre of a portable triptych. The composition is built on the vertical of the cross, which divides the scene into two groups: the mourners at the left and Saint John with the soldiers at the right.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-40.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-40-zoom.jpg" alt="Under a carved gilded arch, the Child lies on a green stone manger in a dark cave, with the ox and the ass behind him and rays falling from a star. The Virgin kneels in a blue mantle streaked with gold, and Joseph stands at the left in pink. At the right three kings kneel, the oldest with his crown on the ground, and a camel looks over the rocks. Angels and a shepherd appear above the orange mountain.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Nativity with the Adoration of the Magi</em>, from the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-At the centre Christ hangs dead on a tall wooden cross under a white tablet inscribed *I.N.R.I.* His body, thin and pale, is modelled with soft transitions, his head falls on his right shoulder, and a light, transparent loincloth is wrapped around his hips. Blood flows from the wounds of his hands and side.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-41.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-41-zoom.jpg" alt="Under a carved gilded arch, Christ stands in a tall column of dark green water that shows his body through its ripples, and raises his hand in blessing. John the Baptist steps forward on red rocks at the left and lays his hand on Christ's head. The dove descends from a dark blue segment of sky. Three angels wait at the right, holding a cloth.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Baptism of Christ</em>, from the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._05.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Four angels in dark blue, with dark wings, fly around the cross against the gold. Three hold cups to catch the blood from the hands and the side, a motif that alludes to the Eucharist; the fourth covers his face with his hands in grief. The dark colour of the angels, unusual in Paolo's work, gives them a mournful, almost nocturnal presence.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-42.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-42-zoom.jpg" alt="Two scenes share one arched field. Above, Christ kneels on a rocky hill before a small cup in the sky. Below, Judas in a pink mantle embraces Christ, who wears gold-streaked blue, in the middle of a crowd of soldiers with blue helmets and lances. Peter stands at the far left in orange and blue, and two apostles look back over the rocks at the right.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Agony in the Garden and the Arrest of Christ</em>, from the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._06.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Behind the figures runs a low green wall with crenellations, the wall of Jerusalem, outside which the Crucifixion took place. The wall, the angels collecting the blood and the skull of Adam beneath Golgotha all derive from Byzantine representations of the Crucifixion, while the swooning Virgin and the kneeling Magdalen come from Western Gothic painting.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-43.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-43-zoom.jpg" alt="Under a carved gilded arch, Christ steps from his tomb at the left with a red banner, above sleeping soldiers in blue and gold armour. At the right he appears a second time, in a blue mantle streaked with gold, and bends towards Mary Magdalene, who kneels in red with outstretched hands. A small tree with dark leaves stands between the two scenes.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Resurrection and the Noli me tangere</em>, from the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._12.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-At the left the fainting Virgin, in a dark blue mantle, collapses into the arms of the holy women, one in yellow and one in black, behind whom other heads appear. Her lowered eyes and limp arm express the swoon.
+The Ascension closes the cycle. Christ rises in a mandorla above the Virgin and the apostles.
 
-At the foot of the cross the Magdalen, in a pale mantle with long fair hair, kneels and embraces the wood, pressing her face against Christ's feet. Beneath her, in a cleft of red rock at the base of the cross, lies the skull of Adam, on which the blood of Christ falls, the sign that the Crucifixion redeems the sin of the first man.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-44.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-44-zoom.jpg" alt="Christ in gold robes sits in a blue oval of stars and rays carried by angels. Below, the Virgin in a gold-streaked blue mantle and the apostles look upwards, and one shades his eyes with his hand. Two angels in white, with red and blue crossed bands, stand in the middle and speak to them.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Ascension of Christ</em>, from the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._13.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-At the right Saint John, in a red mantle over a blue tunic, gazes up at Christ with clasped hands. Beside him stand soldiers in blue armour and helmets, one with a lance, another, in a red cloak and a blue tunic, pointing up at the cross, perhaps the centurion who recognised Christ as the Son of God. The rich costumes and the lively gestures show the Gothic narrative taste of Paolo's mature work.
+The upper tier adds six smaller scenes. Witty identifies them as Pentecost, the clothing of Saint Clare, Saint Francis renouncing his father's goods, the stigmatisation of Saint Francis, the death of Saint Francis and the Last Judgement. Small standing saints appear between the scenes, and two prophets occupy the tall pinnacles. Save Venice names the prophets as Isaiah and Daniel. The older one, on the right, holds a scroll on which the words “Ecce virgo” can be made out, from Isaiah's prophecy of the virgin birth.
 
-The panel is in fair condition. The gold ground is worn and abraded, particularly in the later corners and around the arch, where the red bole shows through. The colours of the figures are well preserved, and the surface has a fine network of cracks.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-45.jpg" alt="Left half of the polyptych in its gilded frame, on a black background. In the upper tier, under gables, are the Pentecost, the clothing of Saint Clare and Saint Francis renouncing his father's goods, with standing saints between them. A young man in a cap with a scroll stands in the tall pinnacle at the right. Below are the Nativity, the Baptism, the Last Supper and the Arrest of Christ.">
+  <figcaption>Attributed to Paolo Veneziano, left side of the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Polyptych_(detail)_-_WGA17008.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-### The Annunciation, gables of a portable triptych (Los Angeles, J. Paul Getty Museum)
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-46.jpg" alt="Right half of the polyptych in its gilded frame, on a black background. A bearded prophet in red with an open scroll stands in the tall pinnacle at the left. In the upper tier follow the stigmatisation of Saint Francis, his death and the Last Judgement, with standing saints between them. Below are the Way to Calvary, the Crucifixion, the Resurrection with the Noli me tangere and the Ascension.">
+  <figcaption>Attributed to Paolo Veneziano, right side of the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Polyptych_(detail)_-_WGA17009.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+In the stigmatisation Francis kneels before a red mountain, and rays run from the seraph to his hands, feet and side. In the last scene Christ appears in a mandorla of stars, with the dead rising from a tomb on the left and a river of fire on the right.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-47.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-47-zoom.jpg" alt="Under a carved gable with leafy crockets, Saint Francis kneels in a brown habit before a dark cave in a red mountain. He looks up at a small winged figure in a dark blue corner of sky, and thin gold rays run from it to his hands, feet and side. Lines of Latin words are written on the dark rock beside him.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Stigmatisation of Saint Francis</em>, from the upper tier of the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._10.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-48.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-48-zoom.jpg" alt="Under a carved gable, Christ sits in a dark blue oval of stars surrounded by angels. At the lower left a group of small pale figures rises from a stone tomb among dark bushes. At the lower right a broad river of red fire flows down from the oval. At the right one angel unrolls a strip of starry sky.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Last Judgement</em>, from the upper tier of the <em>Polyptych of the Coronation of the Virgin</em>, from Santa Chiara, Venice. Venice, Gallerie dell'Accademia, cat. 21. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_polittico,_1333-58_ca._11.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The sources do not agree on the size: 168 × 279 cm according to the museum, 187 × 285 cm according to Save Venice, and 167 × 285 cm according to Mariam Gvelesiani. They may not all measure the same parts of the frame.
+
+Nor do they agree on the date. <a href="/scholars.html#van-marle-raimond">Raimond van Marle</a>, who first linked the work with Paolo in 1924, thought it early. Longhi moved it past the middle of the century, and Pallucchini saw in it a return to Byzantine formulas. Flores d'Arcais also placed it late and thought the small scenes perhaps by the workshop. Sandberg Vavalà and Muraro gave the whole to the workshop.
+
+Pedrocco, Boskovits and Cozzi return to the 1330s, the museum gives about 1335–1340, and De Marchi about 1330. Roberta Salvador observed that the punch with three dots, used in Paolo's haloes from the Chioggia polyptych of 1349 onwards, is absent here. She therefore dates the polyptych before 1349.
+
+### The Crespi Madonna, 1340
+
+The *Madonna and Child* in the Crespi collection, Milan, is signed and dated August 1340: “PA[ULUS] MCCCXL M[ENSE] AG[USTI] HA[NC] PI[NXIT]”. Flores d'Arcais describes two small angels on the arms of the throne, painted like pale statuettes, and four more behind the cloth of honour. Rullo thinks that it formed part of a larger ensemble. The work is not reproduced here; no free reproduction is available.
+
+### The Cross from San Samuele
+
+The painted cross from San Samuele, now in Santo Stefano, Venice, is unanimously given to Paolo and dated about 1340. Flores d'Arcais admires the slender body and the transparent loincloth, and sees the cross as the arrival in Venice of a type developed on the mainland. The work is not reproduced here; no free reproduction is available.
+
+### Other Madonnas, about 1330–1350
+
+A *Madonna* from Sant'Alvise in Venice carries a damaged date, of which only the letters “MC[…]XXX[…]” can be read. Rullo places it in the Gallerie dell'Accademia; in 1998 Flores d'Arcais recorded it with the Canossian Sisters, with a date between 1335 and 1340. A second *Madonna*, in the diocesan museum at Padua, belongs to the same group for both scholars. A third, at Maderno on Lake Garda, is dated about 1340 by Cozzi, who gives it to Paolo and his workshop. It was stolen in 1975 and found in Turin in 2003. The works are not reproduced here; no free reproductions are available.
+
+The enthroned *Madonna* in the Norton Simon Museum, Pasadena, was once on deposit at the National Gallery, London. Pallucchini gave it to Paolo, with a date of about 1346, Muraro to the workshop after 1340, and Pedrocco to Paolo and the workshop.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-49.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-49-zoom.jpg" alt="Gabled panel in a carved gilded frame, hung on a dark wall. The Virgin sits on a pale green throne before an orange cloth, in a blue mantle covered with gold leaves. The Child stands on her knee, wrapped in a transparent brown cloth, and looks up at her while she lowers her eyes towards the viewer.">
+  <figcaption>Attributed to Paolo Veneziano by Pallucchini and to his workshop by Muraro, <em>Madonna and Child Enthroned</em>, 1340s, 110.8 × 61.9 cm. Tempera and gold on panel. Pasadena, Norton Simon Museum. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_by_Paolo_Veneziano,_c._1340,_tempera_and_gold_leaf_on_panel_-_Norton_Simon_Museum_-_Pasadena,_CA_-_DSC03313.jpg">Daderot</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-50.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-50-zoom.jpg" alt="The heads and hands of the Virgin and Child. She wears a small crown of jewels over a white veil, and a round gold brooch closes her blue mantle. She holds a small brown and red bird, and the Child reaches towards it while he grips a thin dark stick. His brown cloth is streaked with gold.">
+  <figcaption>Attributed to Paolo Veneziano by Pallucchini and to his workshop by Muraro, <em>Madonna and Child Enthroned</em>. Pasadena, Norton Simon Museum. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_by_Paolo_Veneziano,_c._1340,_tempera_and_gold_leaf_on_panel_-_Norton_Simon_Museum_-_Pasadena,_CA_-_DSC03313.jpg">Daderot</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+A *Madonna* in the National Museum, Belgrade, was published by Grgo Gamulin as a work by Paolo. Cozzi gives it to the Master of the Washington Coronation.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-51.jpg" alt="The Virgin sits on a stepped golden throne with red cushions, in a dark mantle covered with fine gold lines over a red dress. The Child, in a red robe with jewelled bands, stands on her knee and gives her his hand, and she points towards him. The upper corners of the panel are bare.">
+  <figcaption>Attributed to Paolo Veneziano by Gamulin and to the Master of the Washington Coronation by Cozzi, <em>Madonna and Child Enthroned</em>. Tempera and gold on panel. Belgrade, National Museum. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna-and-child-giotto.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+### The Parma Triptych
+
+The small folding triptych in the Galleria Nazionale, Parma, is complete. It combines the *Crucifixion*, the *Annunciation*, the *Madonna and Child* and saints. Flores d'Arcais sees it as a youthful work, De Marchi dates it about 1330–1335, and the Getty checklist of 2021 about 1340. Rullo places it between 1333 and 1340.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-52.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-52-zoom.jpg" alt="Small open triptych with a gabled centre and two half-gabled wings. The Crucifixion fills the upper part of the centre and a half-length Madonna and Child the lower part. The left wing shows the angel Gabriel above, then Saint George and John the Baptist, and a young warrior saint with Saint Francis. The right wing shows the Virgin of the Annunciation, Mary Magdalene covered by her long hair and lifted by angels, and Saint Catherine with Anthony Abbot.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Triptych with the Crucifixion, the Annunciation, the Madonna and Child and Saints</em>, 1330s. Tempera and gold on panel. Parma, Galleria Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_altarolo_con_crocifissione,_annunciazione,_madonna_col_bambinoe_santi,_1330-40_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-53.jpg" alt="Two arched scenes in a carved frame. Above, Christ hangs dead before a grey wall; the Virgin faints among the women at the left, the Magdalene embraces the foot of the cross, and John and a soldier stand at the right. Below, the Virgin in a dark mantle holds the Child, wrapped in an orange cloth, who stretches a hand towards her neck.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Crucifixion</em> and <em>Madonna and Child</em>, centre of the triptych, 1330s. Parma, Galleria Nazionale. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_altarolo_con_crocifissione,_annunciazione,_madonna_col_bambinoe_santi,_1330-40_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### A Triptych Divided Between Washington, Worcester and Los Angeles
+
+Four fragments of a second folding triptych are in three American museums. The *Crucifixion* in Washington would have stood above the central image. The wings with saints are at Worcester, and the *Annunciation* from their gables is in the J. Paul Getty Museum, Los Angeles.
+
+Sandberg Vavalà wrote about the reconstruction in 1939, in a text printed in 1969. The exhibition at the Getty in 2021 tested it by technical means. The National Gallery of Art dates the *Crucifixion* about 1340–1345, and the Getty checklist gave the same date to the *Annunciation*. The Getty's own caption still reads about 1348–1350.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-07.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-07-zoom.jpg" alt="Small horizontal panel with a round-arched top on a gold ground. At the centre Christ hangs dead on a tall wooden cross under a tablet inscribed I.N.R.I.; blood flows from his hands and side. Four angels in dark blue with dark wings fly around the cross, two catching the blood from his hands in cups and one from his side, while the fourth raises his hands to his face in grief. Behind the figures runs a low green crenellated wall, the wall of Jerusalem. At the left the fainting Virgin, in a dark blue mantle, is supported by holy women in yellow and black. At the foot of the cross the Magdalen, in a pale mantle, kneels and embraces the cross; beneath it, in a cleft of red rock, lies the skull of Adam. At the right Saint John, in a red mantle over blue, gazes up with clasped hands, and beside him soldiers in blue armour and helmets, one of them, in a red cloak and with a halo, pointing to the cross.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Crucifixion</em>, c. 1340–1345 according to the National Gallery of Art, probably the upper centre of a portable triptych; the upper corners are later additions. Tempera on panel, painted surface 31 × 38 cm; overall 33.85 × 41.1 cm. Washington, National Gallery of Art, Samuel H. Kress Collection, 1939.1.143. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano,_The_Crucifixion,_c._1340-1345,_NGA_284.jpg">National Gallery of Art, Washington</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ hangs between four angels. Two catch the blood from his hands and one the blood from his side, while the fourth raises its hands to its face. The Virgin faints at the left, the Magdalene embraces the cross, and on the right a soldier in a red cloak points towards Christ. This soldier has a halo; the National Gallery of Art identifies him as the centurion.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-08.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-08-zoom.jpg" alt="Two small panels shaped as half-gables, joined by two small iron hinges, in their original gilded frames. In the left panel the angel Gabriel, in a pink robe with blue and gold wings and a blue ribbon in his curly hair, kneels in profile on a rocky ground and holds a slender staff; beside him red letters read AVE GRATIA PLENA DOMINUS TECUM. In the right panel the Virgin, in a blue dress patterned with gold scrolls and a white veil, sits on a yellow throne with a red cushion before a gold-patterned cloth of honour; she raises her right hand and holds a book in her left, while a small white dove descends towards her. At the left of her panel a white stone parapet with a plant growing from it stands on the ground.">
-  <figcaption>Paolo Veneziano, <em>The Annunciation</em>, c. 1348–1350, gables of the wings of a portable triptych. Tempera and gold leaf on panel, 16.7 × 20.3 cm (both panels). Los Angeles, J. Paul Getty Museum, 87.PB.117. Image: <a href="https://www.getty.edu/art/collection/object/103RJ7">J. Paul Getty Museum, Los Angeles</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
+  <figcaption>Attributed to Paolo Veneziano, <em>The Annunciation</em>, c. 1348–1350 according to the museum's record, c. 1340–1345 in the exhibition checklist of 2021, gables of the wings of a portable triptych. Tempera and gold leaf on panel, 16.7 × 20.3 cm (both panels). Los Angeles, J. Paul Getty Museum, 87.PB.117. Image: <a href="https://www.getty.edu/art/collection/object/103RJ7">J. Paul Getty Museum, Los Angeles</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
-The two small panels, each shaped as half a gable, are joined by two small iron hinges and keep their original gilded frames. Together they measure 16.7 by 20.3 centimetres. They formed the upper parts of the wings of a portable triptych: when the triptych was closed, the angel and the Virgin met at the centre, and when it was open, they framed the central image from either side. The museum dates them to about 1348–1350.
+Gabriel kneels on rocky ground, and the words of his greeting are written in red beside him. The Virgin sits in the other gable on a yellow throne and holds a book. The Worcester wings show George, John the Baptist, Michael, Francis, Barbara and Anthony Abbot, with Christopher and Blaise on the outside. The Worcester wings are not reproduced here; no free reproduction is available.
 
-In the left panel the angel Gabriel kneels in profile on a patch of rocky ground. He wears a pink robe, and his large wings, painted in bands of blue, white and gold, rise against the gold ground and fill the sloping edge of the panel. A blue ribbon is tied in his curly hair, and he holds a slender staff, the sign of the messenger, in his left hand.
+### The Avignon Madonna
 
-Beside the angel, in red letters against the gold, the words of the angelic salutation are written: *Ave gratia plena Dominus tecum*, "Hail, full of grace, the Lord is with thee". The words appear to issue from the angel's mouth towards the Virgin in the opposite panel.
+Michel Laclotte proposed in 1956 that this *Virgin and Child*, a deposit of the Louvre in the Petit Palais at Avignon, was the centre of the divided triptych. Boskovits accepted the idea in 2016. The exhibition of 2021 rejected it, and De Marchi agrees that the panel does not belong. The Getty checklist dates it 1340–1350.
 
-In the right panel the Virgin sits on a yellow throne with a red cushion, before a cloth of honour of gold and red brocade with a green lining. She wears a blue dress densely patterned with gold scrolls and a white veil over her fair hair. With her right hand raised before her breast she expresses surprise and acceptance, and in her left she holds a closed book.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-23.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-23-zoom.jpg" alt="Panel in a carved gilded frame with a pointed arch, cusped and scalloped, carried on twisted colonnettes, with rosettes in the spandrels. Against a gold ground, the Virgin is shown at half length in a deep blue mantle with a gold-embroidered border and a star on the shoulder, over a white veil and an orange-red dress. She inclines her head to the right and holds the Child with both hands. The Child, almost naked except for a white loincloth and a pale cloth beneath him, stretches his right arm round her neck and holds a small object in his left hand, looking out at the viewer. Both haloes are decorated with punched rosettes.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Virgin and Child</em>, c. 1340–1350 in the Getty checklist of 2021. Tempera and gold on poplar panel, 44 × 40 cm. Paris, Musée du Louvre, INV 20194 (Campana 315), on deposit at the Musée du Petit Palais, Avignon (D. 228). Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_madonna_col_bambino,_1325-50_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-A small white dove, the Holy Spirit, descends towards her from the upper left, along a gold ray. At the left of her panel stands a white stone parapet, drawn in perspective, from which a plant grows; a smaller plant grows in front of the angel. The two plants may allude to the flowering of the Virgin's purity.
+### Berkeley and Los Angeles
 
-The two halves of the scene are designed for the moment when the triptych was closed: the angel, kneeling at the left, and the Virgin, seated at the right, face each other across the hinge, and the salutation crosses from one panel to the other. The scale of the figures, their gestures and the gold ground make the small panels an intimate image for private devotion.
+A small *Capture of Christ* in the Berkeley Art Museum was identified by Platts. De Marchi considers it Paolo's own work of about 1345.
 
-The figures are painted with great delicacy: the angel's face in pure profile, the fine gold patterns on the Virgin's dress, the cracks of the stone parapet and the leaves of the plants are rendered at a minute scale. The Gothic elegance of the poses and the bright colour belong to Paolo's work of the late 1340s.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-54.jpg" alt="Christ stands calmly at the centre in a dark mantle covered with gold lines while Judas, in red and green, embraces him. Soldiers in blue helmets crowd behind them with torches, axes and lances against a gold ground. A man in a pink hood with letters on his cloak takes hold of Christ, and Peter stands at the far left with a gold halo.">
+  <figcaption>Attributed to Paolo Veneziano, according to De Marchi, <em>The Capture of Christ</em>, about 1345. Tempera and gold on panel. Berkeley, Berkeley Art Museum. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano--Capture_of_Christ_BAM.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The panels are in good condition. The gold ground is crossed by fine cracks and worn in places, the pink robe of the angel has a network of craquelure, and the frames show losses of gilding at the edges. The two panels are still joined by their iron hinges.
+A fragment with the head of Saint John the Baptist, in the Los Angeles County Museum of Art, is among the works that Rullo lists as agreed attributions to Paolo and his workshop.
 
-### The Pala Feriale, signed with Luca and Giovanni and dated 1345 (Venice, Museo di San Marco)
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-55.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-55-zoom.jpg" alt="Head and shoulders of John the Baptist against worn gold. He has a lean face, a short beard and long wavy brown hair that falls in curls over his shoulders. He looks to the right, and an orange-yellow mantle is tied at his neck with a blue-grey knot.">
+  <figcaption>Attributed to Paolo Veneziano and workshop, according to Rullo, <em>Saint John the Baptist</em>, fragment. Tempera and gold on panel. Los Angeles, Los Angeles County Museum of Art, 47.11.2. Image: <a href="https://commons.wikimedia.org/wiki/File:St._John_the_Baptist_(fragment)_LACMA_47.11.2.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+## The Pala Feriale, 1345, and the Works of 1346–1349
+
+### The Pala Feriale
+
+The *Pala Feriale* hid the Pala d'Oro, the enamelled altarpiece of San Marco, from the faithful on ordinary days. Doge Andrea Dandolo<a href="/endnotes.html#fn-doge-andrea-dandolo" class="footnote"><sup>5</sup></a>, a friend of Petrarch<a href="/endnotes.html#fn-petrarch" class="footnote"><sup>6</sup></a>, had the older work remounted in a Gothic setting in the same years. The painted cover is signed: “MCCCXLV M[EN]S[IS] AP[RI]LIS DIE XXII MAG[ISTE]R PAULUS CU[M] LUCA ET IOH[ANN]E[S] FILIIS SUIS PINXERU[N]T HOC OPUS”. On 22 April 1345, then, master Paolo finished it with his sons Luca and Giovanni.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-10.jpg" alt="Two long horizontal panels, one above the other, each divided into seven compartments with gold grounds. In the upper row, half-length figures: from left to right Saint George with a lance and shield, Saint Mark with a book, the mourning Virgin in dark blue, the dead Christ standing upright before the cross with crossed hands, Saint John the Evangelist in blue and red, Saint Peter with the keys, and Saint Nicholas in a bishop's vestments with crosses. In the lower row, seven narrative scenes set in architecture and landscape: a consecration of a bishop, Saint Mark with a cobbler before a city with a tall tower, a prison with two haloed figures at a window and soldiers below, a scene of violence under a canopy, a ship with a large patterned sail in a storm beside red rocks, a crowd with clergy and a doge inside a church, and a scene with soldiers and a man on the ground before a building.">
   <figcaption>Paolo Veneziano with his sons Luca and Giovanni, <em>Pala Feriale</em>, signed and dated 22 April 1345, the weekday cover of the Pala d'Oro of San Marco. Tempera and gold on panel, two panels, each c. 59 × 325 cm. Venice, Museo di San Marco. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Altarpiece_-_WGA16996.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The Pala Feriale belongs to the history of the Pala d'Oro, the gold and enamel retable of the high altar of San Marco, which it was made to cover. The Pala d'Oro itself was the product of several campaigns. Commissioned in Constantinople under Doge Pietro I Orseolo at the end of the tenth century, it was remade and enlarged in 1105 under Doge Ordelaffo Falier, and enriched in 1209 with enamels brought from Constantinople after the Fourth Crusade. By the fourteenth century it was the most precious object in the possession of the Venetian state, a sum of Byzantine goldsmith's work and Venetian appropriation.
+The dead Christ stands at the centre of the upper row between the mourning Virgin and John the Evangelist, with George, Mark, Peter and Nicholas at the sides. Fiocco called the first saint Theodore instead of George. Guarnieri has shown that the two long panels, each about 58 × 322 cm, could be folded upwards by winches to uncover the gold altarpiece.
 
-The decisive campaign for the Pala Feriale came in the 1340s. Andrea Dandolo, procurator of San Marco and from January 1343 doge, ordered in 1342 the enlargement and remounting of the Pala d'Oro, carried out by the Venetian goldsmith Giovanni Paolo Boninsegna, who gave it the Gothic form it still has. The procurators allocated funds in May 1343, and the painted cover was completed on 22 April 1345, the date inscribed on it. The two works, the goldsmith's retable and its painted cover, belong to a single programme of renewal of the high altar.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-58.jpg" alt="The dead Christ is shown to the waist before a dark cross on gold. His head falls on his shoulder with closed eyes and long brown hair, and his wounded hands are crossed in front of him. Blood marks his side and his hands.">
+  <figcaption>Paolo Veneziano with Luca and Giovanni, <em>The Dead Christ</em>, from the <em>Pala Feriale</em>, 1345. Venice, Museo di San Marco. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Pala_feriale_Cristo_passo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The function of the cover follows from the liturgy of San Marco. The Pala d'Oro was shown only on the great feasts of the church year; on ordinary days, the *giorni feriali*, it was turned or closed, and the faithful saw a painted image in its place. A *pala feriale* was therefore not a lesser substitute but a second face of the high altar, seen far more often than the gold retable it concealed. Its imagery had to speak to the daily congregation of the ducal church.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-56.jpg" alt="Six compartments in two rows on gold. Above are a young warrior saint with a lance and shield, Mark with an open red book and the mourning Virgin in dark blue. Below, a figure in papal robes consecrates Mark as bishop beside cardinals in red; Mark sits before the wounded cobbler in front of a tall dark tower; and Christ visits Mark behind a barred window in a red prison, with guards seated below.">
+  <figcaption>Paolo Veneziano with Luca and Giovanni, left part of the <em>Pala Feriale</em>, 1345. Venice, Museo di San Marco. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Altarpiece_(detail)_-_WGA16997.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The commission carried high prestige for a painter in fourteenth-century Venice. San Marco was not the cathedral of Venice, which stood at San Pietro di Castello, but the chapel of the doge and the shrine of the city's patron saint, administered by the procurators on behalf of the state. To paint the cover of its high altar was to work at the centre of the Republic's religious and political image.
+The lower row tells the story of Mark. Peter consecrates him as bishop, and he heals the hand of the cobbler Anianus. Christ visits him in prison, and he is dragged from the altar to his martyrdom. His body is carried to Venice by sea, his relics are found again in San Marco before the doge, and the sick gather at his tomb.
 
-The inscription, *MCCCXLV mensis aprilis die XXII magister Paulus cum Luca et Iohanne filiis suis pinxerunt hoc opus*, presents the work as the product of a family workshop under the authority of its master. The precision of the date, to the day, is rare in Venetian painting of the period and matches the solemnity of the commission. The signature also records, for the first time, the names of two of Paolo's sons as painters.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-57.jpg" alt="Six compartments in two rows on gold. Above are John the Evangelist, bald and bearded, Peter with the keys and Nicholas in bishop's vestments with crosses. Below, a ship under full sail passes red cliffs; the doge, clergy and people kneel before an opened pillar in San Marco; and sick people gather around a tomb under a canopy.">
+  <figcaption>Paolo Veneziano with Luca and Giovanni, right part of the <em>Pala Feriale</em>, 1345. Venice, Museo di San Marco. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Altarpiece_(detail)_-_WGA16998.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The two registers combine two traditions of image. The upper row of half-length figures, with the dead Christ at the centre between the Virgin and John and four saints at the sides, takes up the Byzantine *Deesis* and the row of icons on the templon screen. The lower row of seven narrative scenes belongs to the Western tradition of the hagiographic cycle, told in sequence like the predella of a Gothic altarpiece.
+The ship carries the signature along the lower edge of the scene. Mark appears at the stern in a red glow, and red rocks rise beside the bow.
 
-The central image of the upper row, the dead Christ standing upright before the cross, is the *Imago Pietatis*, the Man of Sorrows. The type originated in Byzantium, where it was associated with the liturgy of Holy Week, and spread rapidly in the West in the late thirteenth and fourteenth centuries as an image of private and Eucharistic devotion. Set above the altar, it presented the body of Christ directly over the place where the Mass was celebrated.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-59.jpg" alt="A ship with a large white sail marked with dark crosses drives through black waves towards steep red cliffs. Saint Mark appears in a red glow at the stern, and frightened sailors raise their arms on the deck. The painters' signature in Latin runs along the dark water at the bottom.">
+  <figcaption>Paolo Veneziano with Luca and Giovanni, <em>The Ship with the Body of Saint Mark</em>, from the <em>Pala Feriale</em>, 1345. Venice, Museo di San Marco. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_A_Scene_from_the_Life_of_St_Mark_-_WGA16999.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The choice of the saints in the upper row reflects the cults of San Marco and of the state. Mark, the patron of Venice, whose body lay in the church, appears beside the Virgin. Peter, the prince of the apostles, recalls the bond between the apostle and his disciple Mark. Nicholas, the patron of sailors, whose relics the Venetians claimed to possess at San Nicolò del Lido, and the warrior saint, generally identified as George, complete a group of protectors of a maritime republic.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-60.jpg" alt="Inside a church with red and white arches, a pillar has opened high up and shows the haloed head of Saint Mark. The doge, in a red robe and white fur cape, and other laymen kneel at the left. Bishops in mitres and clergy kneel at the right with joined hands.">
+  <figcaption>Paolo Veneziano with Luca and Giovanni, <em>The Rediscovery of the Relics of Saint Mark</em>, from the <em>Pala Feriale</em>, 1345. Venice, Museo di San Marco. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Rediscovery_of_the_Relics_of_St_Mark_-_WGA17000.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The lower row tells the story of Mark from his mission in Alexandria to the presence of his relics in Venice. The legend joined the evangelist's life, preaching and martyrdom in Egypt, known from early Christian tradition, to the Venetian account of the theft of his body from Alexandria in 828 by two merchants, Buono da Malamocco and Rustico da Torcello, its transport by sea, and its arrival in the city. The cycle thus joins the universal history of the Church to the foundation legend of Venice.
+Flores d'Arcais notes that the upper figures remain close to Byzantine models in their dark faces, while the stories below are told against spacious buildings in brilliant colours. Several scholars have tried to divide the work between father and sons. Cozzi thinks this unwise, since no independent work by Luca or Giovanni is known.
 
-The last scenes refer to the miraculous rediscovery of the body. During the rebuilding of the church in the eleventh century the location of the relics was lost, and according to Venetian tradition it was revealed in 1094, when, after prayers and fasting by the doge and the people, the body showed itself in a pier of the basilica. This *apparitio* was celebrated every year on 25 June and was a central episode in the civic identity of Venice.
+### Two Stories of Saint Nicholas
 
-The Mark stories had a long history in San Marco before Paolo. The mosaics of the chapels and of the façade, among them the thirteenth-century mosaic over the Porta di Sant'Alipio showing the body carried into the basilica, had already established a Venetian iconography of the saint. Paolo transferred this monumental tradition to the small scale of panel painting, with a new narrative vivacity.
+Two panels in the Uffizi, each 74.5 × 54.5 cm, show the birth of Saint Nicholas and his gift to three poor girls. Pallucchini connected them with the altarpiece of San Nicolò in the Doge's Palace, paid for in 1347. Guarnieri objects that they are too large for a work that cost 20 ducats. She dates them about 1340 and suggests the church of San Nicolò di Lido.
 
-The narrative scenes show how Paolo assimilated the spatial language of mainland painting. The architecture, opened like a stage, the ships with their sails and rigging, the crowds in the church and the soldiers in armour are rendered with an attention to circumstance that recalls the painting of Giotto's followers in Padua and Bologna. At the same time the gold grounds and the dark, burnished faces of the upper row keep the Byzantine character expected of an image for the high altar of San Marco.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-61.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-61-zoom.jpg" alt="A mother in blue sits up in a wide bed with white sheets and a blue and yellow zigzag cover, under a wooden ceiling. Two women bring her food. In front of the bed the newborn saint, with a halo, stands in a blue tub while one woman sits beside him and another pours water. The scene has a carved gilded frame with a round arch.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Birth of Saint Nicholas</em>, about 1340 according to Guarnieri, 74.5 × 54.5 cm. Tempera and gold on panel. Florence, Gallerie degli Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_nativit%C3%A0_di_san_nicola,_1346_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Pala Feriale remained in use for about a century. In the fifteenth century it was replaced by another painted cover, and Paolo's panels were removed from the altar. Their survival, unlike that of many medieval altarpieces of Venice dismantled or destroyed in later centuries, is due to their connection with the treasury and the museum of the basilica.
+The infant saint stands upright in his bath with joined hands, while a servant pours water from a jug.
 
-The panels, now displayed in the Museo di San Marco in the former Sala dei Banchetti, were restored in 1995 by Luigi Savio under the direction of Ettore Merkel of the Soprintendenza of Venice, with funding through Save Venice; a protective case was made at the same time. Each register is made up of seven compartments, now mounted as two long horizontal panels; the vertical bands between the compartments mark the divisions of the original structure, which was designed to be seen above the altar at a distance.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-62.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-62-zoom.jpg" alt="The haloed infant stands in a round blue tub and joins his hands in prayer, with the letters of his name in red above him. A seated woman in blue and white watches him, and a girl in pink pours water from a dark jug. Behind them the zigzag cover of the bed falls in blue, yellow and red.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Birth of Saint Nicholas</em>. Florence, Gallerie degli Uffizi. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_nativit%C3%A0_di_san_nicola,_1346_ca._02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Pala Feriale is often described as the beginning of Venetian narrative painting on panel. It is closely bound to the Venetian state, made for the high altar of the doge's church and signed by three members of his family. It shows the painter at the point where the Byzantine heritage of Venice and the Gothic narrative of the mainland were joined in a single work.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-63.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-63-zoom.jpg" alt="Saint Nicholas, in a pink mantle and with a gold halo, stands outside a house at the left and raises one hand to the wall. Inside, three crowned girls stand close together, and an old man in a red robe and cap sits facing them. A small red building and a cypress appear above the roof against gold.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Gift of Saint Nicholas to Three Poor Girls</em>, about 1340 according to Guarnieri, 74.5 × 54.5 cm. Tempera and gold on panel. Florence, Gallerie degli Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_elemosina_di_san_nicola,_1346_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-**Upper register.** *Saint George.* At the left a young warrior saint, with curly fair hair, wears a gold and dark garment over armour and holds a lance on his shoulder and a round shield. He is generally identified as Saint George; a strand of the literature has read him as Theodore, the earlier patron of Venice.
+Flores d'Arcais proposed in 1998 a date still within the 1330s. According to Rullo, she and Boskovits have also considered the middle of the 1320s. The Getty checklist prefers the 1340s.
 
-*Saint Mark.* The evangelist, with dark hair and beard, wears a red tunic and a dark mantle, raises his right hand in blessing and holds an open book, his Gospel. He stands next to the Virgin, on the left of the central group, as patron of the church.
+### The Choir of Angels
 
-*The Virgin.* The mourning Virgin, in a dark blue mantle drawn over her head, inclines towards Christ and holds out her right hand towards him. Her face, long and pale, expresses a restrained grief.
+The *Choir of Angels* in the Museo Nazionale del Palazzo di Venezia, Rome, measures 37 × 59.3 cm. Stefano Petrocchi explains it as the top of a larger panel, probably a *Coronation of the Virgin*. Red letters above the musicians read “REGINA CELI LETARE”, the beginning of the Easter hymn to the Virgin.
 
-*The dead Christ.* At the centre Christ stands upright before the dark cross, naked to the waist, his head fallen on his shoulder, his eyes closed and his hands crossed before him, with the wounds visible. His body, modelled in pale ochre against the gold, is the focus of the whole cover.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-64.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-64-zoom.jpg" alt="Ten angels with gold haloes crowd above a dark arc of starry sky. They play a tambourine, a pipe, a lute, a fiddle, psalteries and other strings, and one at each side holds a small organ. Red letters above them spell out the opening of a hymn. The corners of the panel outside the curved gold field are dark.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Choir of Angels</em>, about 1345 according to Petrocchi, 37 × 59.3 cm. Tempera and gold on panel. Rome, Museo Nazionale del Palazzo di Venezia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_coro_d%27angeli,_1350_circa_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-*Saint John the Evangelist.* At the right of Christ the Evangelist, old and white-bearded, in a blue tunic and a red mantle, raises his right hand towards Christ in a gesture of lament and testimony.
+Mary Berenson attributed the fragment to Lorenzo Veneziano in 1900, and Sandberg Vavalà to Paolo. Petrocchi dates it about 1345, because its angels closely resemble those of the Cesena *Madonna*. Muraro proposed 1347 and Pedrocco 1358.
 
-*Saint Peter.* Peter, with short grey curly hair and beard, wears a blue tunic and a yellow mantle and holds his keys. His massive head and direct gaze give him a strong individual presence.
+### The Madonna della Pera, Cesena, 1347
 
-*Saint Nicholas.* At the right end Nicholas, bishop of Myra, bald and white-bearded, wears a red chasuble and a white omophorion marked with black crosses, in the Byzantine manner, and holds a red book.
-
-**Lower register.** *A consecration.* In the first scene a haloed bishop in a red chasuble, holding a book, stands before a church with a domed façade, while kneeling and standing figures in red attend him. The scene is identified as Mark's appointment as bishop of Alexandria.
-
-*Mark and the cobbler Anianus.* Before a city with a tall tower, perhaps the lighthouse of Alexandria, and a ship at its quay, Mark, haloed, sits between two figures. The scene is identified with the healing of the cobbler Anianus, who wounded his hand while mending Mark's sandal and became his first convert in Alexandria.
-
-*Christ appears to Mark in prison.* A tall red building with arcades and a central window frames two haloed figures, Christ and Mark, seen inside the prison, while soldiers and guards stand and crouch outside, one beside a round shield.
-
-*A scene of violence under a canopy.* Beneath a classical canopy, executioners raise their arms against a figure lying on the ground, while others flee at the right. The scene is related to Mark's martyrdom in Alexandria or to the miracle of the slave whom the saint protected from torture; the identification of this and the last panel varies in the literature.
-
-*The ship in the storm.* A ship with a large white sail marked with black crosses rides on a dark sea beside red rocks, its crew gesturing in alarm. The scene shows the transport of Mark's body from Alexandria to Venice and the saint's intervention to calm the storm. An inscription runs along the bottom.
-
-*The apparitio.* In a church with arches and columns, a crowd of clergy in mitres and laymen, among them the doge, gathers before a pier of the basilica, in which the body of the saint is revealed. The scene records the presence of the relics in San Marco, above whose altar the panel hung.
-
-*The final scene.* Before a building with an arched portico, soldiers and figures stand around a man on the ground, at the right. The scene, damaged and of uncertain reading, is usually connected with the miracle of the slave or with the posthumous miracles of the saint.
-
-### Madonna and Child with Eight Angels (Madonna della Pera), signed and dated 1347 (Cesena, Museo Diocesano di Arte Sacra)
+The *Madonna and Child with Eight Angels* comes from Santa Maria at Carpineta, near Cesena, and is signed and dated “PAULUS DE VENECIIS PI[N]XIT MCCCXLVII”. The Virgin holds out a small yellow pear, and the Child reaches for it. Flores d'Arcais points to the spatial construction of the wooden throne, the long proportions of the Virgin and the lighter flesh tones.
 
 <figure data-no-download>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-29.jpg" alt="A tall panel with a gold ground under a rounded top, its edges worn and pale with losses. The Virgin sits on a light wooden throne drawn in perspective, with tall pinnacles at either side. She wears a gold crown and a dark blue mantle covering her head, patterned with gold floral motifs, over a gold-and-red brocade dress, with a round jewelled brooch at her breast. In her right hand she holds a small yellow pear, and with her left hand she supports the Child, who stands on her lap, naked under a transparent gold cloth, reaching towards the pear and looking up at her. Behind the throne, three angels' heads appear on each side around her halo, and lower down two angels in light blue with red wings stand at the arms of the throne, one on each side. On the pale base of the throne, dark letters read “+PAVLVS DE VENECIIS PI(N)XIT” and, below, “MCCCXLVII”.">
   <figcaption>Paolo Veneziano, <em>Madonna and Child with Eight Angels (Madonna della Pera)</em>, 1347. Tempera on panel transferred to canvas. Cesena, Museo Diocesano di Arte Sacra. Image: Cesena, Museo Diocesano di Arte Sacra, reproduced with permission of the Diocesi di Cesena-Sarsina.</figcaption>
 </figure>
 
-The panel comes from the parish church of Santa Maria at Carpineta, in the hills near Cesena, and is now in the Museo Diocesano. The signature and date are written in dark capitals, in two lines, on the pale base of the throne. Its popular name, *Madonna della Pera*, comes from the pear that the Virgin offers to the Child. It documents Paolo's work for a patron in the Romagna.
+### Bologna, San Giacomo Maggiore
 
-The Virgin sits on a tall wooden throne with Gothic pinnacles and finials at its sides. The throne is drawn in perspective, with its sides receding and its base projecting towards the viewer, and it occupies most of the panel. The pinnacles rise into the gold ground on either side of the Virgin and the Child.
+The great polyptych in the Augustinian<a href="/endnotes.html#fn-augustinian-order" class="footnote"><sup>7</sup></a> church of San Giacomo Maggiore measures 142 × 281 cm. Its central panel is lost and has been replaced by a relic of the Cross. Sandberg Vavalà first gave it to Paolo. Flores d'Arcais places it perhaps at the beginning of the 1350s, and Pallucchini not later than the *Pala Feriale*. Guarnieri dates it about 1344. In the upper tier Flores d'Arcais singles out Saint Raphael and Saint George with his horse for their Hellenic air.
 
-She wears a crown over a dark blue mantle patterned with gold floral motifs, which covers her head, with a thin white veil at the edge of her face, and falls over her knees to the base of the throne. Beneath it a gold-and-red brocade dress is visible at the breast and sleeves. Her face is long and pale, with a thin nose and small mouth, and she inclines her head towards the Child.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-65.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-65-zoom.jpg" alt="Large gilded polyptych. In place of the lost centre is a panel with a cross-shaped opening and an inscription about the wood of the Cross, under a carved shell. Three standing saints fill the arches on each side, with a bishop at the far left and a pope at the far right. Six small scenes and half-length figures form the upper tier, and the base shows small half-length saints and three scenes.">
+  <figcaption>Attributed to Paolo Veneziano by Sandberg Vavalà, <em>Polyptych with Saints</em>, 142 × 281 cm. Tempera and gold on panel. Bologna, San Giacomo Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano,_polittico_con_santi,_tavola_centrale_rimpiazzata_con_una_reliquia_della_croce.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-In her right hand she holds out a pear to the Child. The fruit, a common attribute of the Virgin and Child in fourteenth-century painting, alludes to the Incarnation and to the sweetness of the Redemption, as the apple recalls the fall from which Christ redeems mankind.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-66.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-66-zoom.jpg" alt="Three small gold compartments below carved shells and gables. At the left Saint Martin, on a white horse, cuts his red cloak for a beggar. In the middle an old monk with a long grey beard holds a small plant-like cross. At the right the archangel Michael in red bends to spear a green dragon.">
+  <figcaption>Attributed to Paolo Veneziano by Sandberg Vavalà, upper left tier of the <em>Polyptych with Saints</em>. Bologna, San Giacomo Maggiore. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano,_polittico_con_santi,_tavola_centrale_rimpiazzata_con_una_reliquia_della_croce.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Child stands on his mother's lap, supported by her left hand, naked beneath a transparent gold cloth that leaves his legs bare. He reaches with his right hand towards the pear and looks up at his mother. The standing pose and the naturalistic movement of the Child depart from the frontal formulas of Byzantine icons.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-67.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-67-zoom.jpg" alt="Three small gold compartments below carved shells and gables. At the left the archangel Raphael, in red with dark wings, turns his head. In the middle is a bearded saint in blue and violet with a scroll. At the right Saint George on a rearing brown horse fights a dark green dragon.">
+  <figcaption>Attributed to Paolo Veneziano by Sandberg Vavalà, upper right tier of the <em>Polyptych with Saints</em>. Bologna, San Giacomo Maggiore. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano,_polittico_con_santi,_tavola_centrale_rimpiazzata_con_una_reliquia_della_croce.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Eight small angels attend the Virgin, four on each side: three heads appear behind the throne around her halo, and a fourth angel, in light blue with red wings, stands at the arm of the throne below. Their figures, set among the pinnacles of the throne, form a heavenly court that frames the central group.
+### Chioggia, 1349
 
-The crowned Virgin, the elaborate throne and the angels repeat the type of the Madonna signed in 1340, adapted to a larger panel for a church outside Venice. The motif of the fruit, absent from the earlier model, adds a gesture of exchange between mother and Child.
+The polyptych from San Martino at Chioggia, now in the diocesan museum there, is dated 1349 but not signed. It shows the Virgin and Child between saints, with stories of Saint Martin above and a carved figure of the saint. Testi, in 1909, thought it a weak product of one or more followers. Sandberg Vavalà gave it to Paolo, and Flores d'Arcais admired the restless line of its contours. Guarnieri considers that the present structure may combine parts of two polyptychs, and with a question mark gives the stories of Saint Martin to Paolo's son Marco. She assigns the *Madonna* and four saints to his brother Giovanni. The work is not reproduced here; no free reproduction is available.
 
-The panel has been transferred from its original wooden support to canvas, and its surface shows losses, particularly at the edges and in the upper part of the gold ground. The blue of the mantle and its gold pattern are well preserved.
+### The Melbourne Crucifixion
 
-### Crucifix with the Virgin and Saint John (Dubrovnik, Dominican Church)
+The *Crucifixion* in the National Gallery of Victoria, Melbourne, measures 96.8 × 67.7 cm. The museum dates it about 1349 and thinks that it may have been the centre of a triptych.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-68.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-68-zoom.jpg" alt="Christ hangs dead on a tall cross against gold, with six small angels in white flying around him. The Virgin faints among the women at the left, and the Magdalene kneels in red with her arms around the cross. John in a pale pink mantle and soldiers stand at the right. A green crenellated wall crosses the background.">
+  <figcaption>Attributed to Paolo Veneziano, <em>The Crucifixion</em>, about 1349, 96.8 × 67.7 cm. Tempera and gold on panel. Melbourne, National Gallery of Victoria, 1966-4. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_crocifissione,_1349_circa.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## The Adriatic
+
+Paolo's works crossed the Adriatic, but no document shows that the painter did. Rullo leaves open a stay in Dalmatia. Flores d'Arcais gives many of the panels in Istria and Dalmatia to followers who took little notice of his Gothic forms.
+
+### Dubrovnik
+
+The great cross hangs under the triumphal arch of the Dominican church, with the mourning Virgin and Saint John on separate panels. Gamulin attributed it to Paolo in 1965. Its connection with the will of Šimun Rastić is probable, but the will names no painter. A local chronicle of the eighteenth century says that the plague ended in February 1358 after the image had been shown in the church.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-14.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-14-zoom.jpg" alt="A large painted cross hangs within the pointed stone arch of a church apse, set in a later surround of gilded openwork foliage that spreads around the arms and shaft. Christ hangs with his head inclined to his right and his body curving gently to the side, arms stretched almost horizontally, wearing a thin loincloth. Above his head a small darkened panel shows a haloed figure, and two carved gilded angels in flight flank the upper arm. The four terminals hold quatrefoil medallions with the symbols of the Evangelists: the eagle at the top, the winged lion at the left, the angel with a book at the right, the winged ox at the foot. Below, at either side, two separate narrow panels in gilded pinnacled frames show the mourning Virgin in a blue mantle, one hand raised to her face, at the left and Saint John the Evangelist in a pink mantle over blue at the right, both standing on gold grounds.">
-  <figcaption>Paolo Veneziano, <em>Crucifix with the mourning Virgin and Saint John the Evangelist</em>, c. 1350. Tempera and gold on panel. Dubrovnik, Dominican church (Sveti Dominik), triumphal arch. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_crocifissione_coi_dolenti,_1350_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Attributed to Paolo Veneziano by Gamulin and to his school by Flores d'Arcais, <em>Crucifix with the mourning Virgin and Saint John the Evangelist</em>, c. 1350. Tempera and gold on panel. Dubrovnik, Dominican church (Sveti Dominik), triumphal arch. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_crocifissione_coi_dolenti,_1350_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The crucifix hangs in the opening of the triumphal arch of the Dominican church of Dubrovnik, in the position for which painted crosses were made in the Mendicant churches of the fourteenth century: high above the entrance to the choir, facing the nave and the lay congregation. More than five metres high, it is the most substantial evidence of Paolo's work for Dalmatian patrons.
+Flores d'Arcais praised the quality of the cross but left it to Paolo's school. Platts compares it with the carved Crucifixion groups of Germany. Pedrocco believed that Paolo also made a cross for the Franciscans, removed after the earthquake of 1667 and known from a drawing.
 
-The cross is a separate shaped panel, and the two mourners are painted on independent narrow panels set at either side, a solution that differs from the Tuscan type in which the Virgin and Saint John occupy the ends of the crossbar. The arrangement recalls the triumphal-arch groups of the Byzantine and Venetian tradition, where the cross and the mourners were displayed on the iconostasis beam as distinct images.
+### The Saint Lucy Polyptych, Krk
 
-The figure of Christ is shown dead, with closed eyes and the head fallen on the right shoulder. The body bends in a moderate curve, and the ribs and abdominal muscles are rendered through soft gradations rather than through the linear schematism of earlier Venetian crosses. The thin loincloth, through which the legs show, follows models that had reached Venice from the Giottesque crucifixes of Padua and Rimini, combined with the elongated proportions and the restrained pathos of Paolo's Byzantine training.
-
-The four terminals carry quatrefoil medallions with the symbols of the Evangelists: the eagle of John at the top, the lion of Mark at the left, the angel of Matthew at the right, the ox of Luke at the foot. Above the head of Christ a small panel, now darkened, holds a haloed figure in place of the titulus. The two angels in flight beside the upper arm are carved and gilded in the round and belong to the later surround. The scheme presents the Crucifixion as the centre of the Gospel witness, and in the church of the Order of Preachers it accords with the Dominican emphasis on the preaching of the Gospel.
-
-The Virgin, wrapped in a blue maphorion, raises one hand to her face in the gesture of grief of Byzantine lament, and Saint John, in a pink mantle over a blue tunic, turns his head upwards towards the cross. Both stand on gold grounds within narrow arched fields. Their elongated, slightly swaying silhouettes and the soft falls of the drapery correspond to the figures of the mid-century polyptychs, and in particular to the standing saints of the Louvre polyptych of 1354.
-
-The gilded openwork foliage that surrounds the cross and the pinnacled frames of the lateral panels are later additions, probably of the seventeenth or eighteenth century. They alter the original silhouette of the cross, which in the fourteenth century would have appeared against the stone of the arch with only its painted and gilded terminals.
-
-The attribution rests on the stylistic comparison with Paolo's signed works and on its probable connection with the bequest of Šimun Rastić of 1348. A date around 1350 is consistent with both. The scale of the work and the quality of the head of Christ suggest the direct involvement of the master, although the extensive surfaces of the cross and of the lateral panels make the participation of the workshop likely.
-
-Seen from the nave at a considerable height, the crucifix is difficult to study in detail. In its present state the painted surface reads clearly in the figure of Christ, in the medallions and in the two mourners, and the gold grounds of the lateral panels retain much of their original brilliance.
-
-### Four Saints from a Dismembered Polyptych (Brescia, Pinacoteca Tosio Martinengo)
+The polyptych comes from the Benedictine abbey church of Saint Lucy at Jurandvor, near Baška. The titular saint stands at the centre under a *Crucifixion* and an *Annunciation*, and eight stories of her life fill the sides. Four half-length saints complete the upper tier: Quirinus and John the Baptist at the left, Andrew and Gaudentius at the right.
 
 <figure>
-  <img src="/Images/Paolo-Veneziano/paolo-veneziano-15.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-15-zoom.jpg" alt="Four tall narrow panels shown side by side against a black background, each with a standing saint on a gold ground and a plain upper section where the original arched tops have been lost. At the far left Saint John the Baptist, with long dark hair and beard, wears a camel-hair garment under a brownish mantle fastened with a blue jewel; he points with his right hand and holds an unfurled scroll inscribed ECCE AGNUS DEI. In the two central panels two bishop saints in mitres raise their right hands in blessing and hold croziers in their left: the first wears a green chasuble with a red orphrey, the second a red chasuble patterned with gold motifs and a dark blue orphrey decorated with interlace, both over blue and white vestments. At the far right Saint Paul, bearded and balding, wears a red mantle over a blue tunic and holds a sword and a closed book with clasps. All four stand on a strip of green ground.">
-  <figcaption>Paolo Veneziano, <em>Saint John the Baptist, two Bishop Saints and Saint Paul</em>, from a dismembered polyptych, c. 1350–1355. Tempera and gold on panel, each c. 75 × 23.5 cm. Brescia, Pinacoteca Tosio Martinengo, invv. 112, 1974–1976; on deposit from the Congregazione di Carità since 1866. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:2017-03_Brescia_Mattes_Pana_(123).JPG">Mattes</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-69.jpg" alt="A framed colour reproduction hangs on a wall of pale stone. The polyptych has a standing Saint Lucy at the centre in a dark blue patterned dress and a red mantle, holding a palm and a small dark vessel. Above her are the Crucifixion and the Annunciation. Eight stories of her life fill the sides in two rows, and four half-length saints stand under the gables.">
+  <figcaption>Workshop of Paolo Veneziano, according to Guarnieri, <em>Polyptych of Saint Lucy</em>. Krk, Bishop's Palace. The photograph shows a framed reproduction of the polyptych in the church at Jurandvor. Photo: <a href="https://commons.wikimedia.org/wiki/File:Poliptih_sv_Lucije_Jurandvor_Paolo_Veneziano_14092012_2_roberta_f.jpg">Roberta F.</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The four panels, each about 75 by 23.5 centimetres, are the lateral elements of a polyptych whose central image is lost. They came to the municipal collections of Brescia in 1866 on deposit from the Congregazione di Carità, the body that administered the property of suppressed pious institutions, and their original church is not documented. The Italian title under which the series is sometimes cited connects it with the church of Santi Cosma e Damiano in Brescia, but no early source confirms this provenance.
+The stories begin with Lucy at the tomb of Saint Agatha and end with pilgrims at her own tomb. Between them she gives away her goods, appears before the consul Paschasius, resists being dragged to a brothel, survives the fire, is stabbed, and receives communion. Ana Munk, cited by Baradel, noticed that the last scene is unusual and relates it to Venice, where Lucy's relics were kept.
 
-All four panels have lost their original tops. The plain upper sections are later insertions, and the outlines still visible in the gold ground, where the surface changes in tone above the heads, show that each saint stood under a pointed or trilobed arch, as in the lateral compartments of the Louvre polyptych of 1354. The present sequence, with the Baptist and Paul at the ends and the two bishops at the centre, is the arrangement of the museum display and need not reflect the original order.
+The polyptych left the island in 1913 for Vienna. It went to Trieste in 1919, to Capodistria in the mid-1930s and to Friuli during the war, and came back to Krk at the end of 1944.
 
-Saint John the Baptist, emaciated, with dishevelled hair, wears the camel-hair tunic that shows at the chest and the legs under a brownish mantle fastened by a blue jewel. He points with his right hand towards the place where the central image would have stood and holds a long scroll with the words of his witness, *Ecce Agnus Dei*. The gesture confirms that his panel was placed to the left of the centre, facing it.
+Its date has moved over more than thirty years. Boskovits considered it largely by Paolo and finished by 1330. Pallucchini first placed it before 1333 and later in the second half of the 1330s, the date also given by Lazarev. Muraro thought of a pupil around 1350, and Igor Fisković of about 1350. Pedrocco gave it to a master older than Paolo, and Flores d'Arcais to the workshop or a close follower. Guarnieri places it in the workshop between the 1330s and 1340s. Cozzi dates it to the second half of the 1330s and sees Paolo at work with his sons Luca and Giovanni.
 
-The two bishops, mitred and blessing, carry the richest ornament of the group. The first wears a green chasuble with a red orphrey, the second a red chasuble patterned in gold with a dark blue orphrey worked with interlace. Paolo renders the precious textiles with the same care given to the vestments of the saints in the Pala Feriale and in the Louvre polyptych, with gold patterns laid over the colour of the fabric.
+### Three Embroidered Altar Frontals
 
-The identity of the bishops is uncertain. They have been read as Ambrose and Augustine, the two Latin doctors, or as Filastrius and Apollonius, bishops of Brescia venerated in the city. The second reading would point to a commission for a Brescian church and would make the polyptych one of the few works sent by Paolo to Lombardy. Neither identification is supported by inscriptions or distinctive attributes.
+Three embroidered silk frontals from churches on Krk and at Zadar have been linked with designs from Paolo's workshop. The largest comes from the cathedral of Krk, once called Veglia, and is now in the Victoria and Albert Museum, London. It measures 107 × 277 cm and shows the *Coronation of the Virgin* between Quirinus, Peter, John the Evangelist, John the Baptist, Paul and Gaudentius, with a kneeling bishop.
 
-Saint Paul, with the sword of his martyrdom and the book of the Epistles, closes the group at the right. The red mantle, drawn across the body in a broad sweep and turned back to show a green lining, is a fluent passage of drawing. The modelling of the face, with soft transitions from shadow to light, is close to the heads of the standing saints of the Louvre polyptych and of the Piran polyptych.
+Donald King thought the drawing worthy of Paolo's own hand and dated it about 1330; he identified the bishop as Boniohannes, in office from 1326 to 1330. The museum gives the design to Paolo or his workshop. Danijel Ciković has proposed Bishop Giovanni II, who held the see from 1358 to 1387, and a date after the mid-1350s.
 
-The attribution to Paolo was put forward by Giuseppe Fiocco in 1930–1931 and accepted by <a href="/scholars.html#berenson-bernard">Bernard Berenson</a>, Michelangelo Muraro and Filippo Pedrocco. Proposals for the date range from the fifth decade to the third quarter of the century. The proportions of the figures, the ample drapery and the richness of the textiles favour a date close to the Louvre polyptych, around 1350–1355.
+The frontal at Dobrinj, 89 × 125 cm, shows the *Coronation* between Saints James and Stephen. Gamulin compared it with the Santa Chiara polyptych; Pedrocco and Cozzi date it to the 1330s. Guarnieri instead sees a follower touched by Lorenzo Veneziano, in the 1370s. The third frontal, with the Virgin and Child, a donor and the two Saints John, belongs to the Benedictine nuns of Zadar. The works are not reproduced here; no free reproductions are available.
 
-The panels were restored by Mauro Pelliccioli in 1951. The figures are well preserved, with the green ground strips, the vestments and the faces intact, while the gold grounds show abrasion along the edges and around the lost arches.
+### Trogir and Split
 
-### Madonna of the Poppy (Venice, San Pantalon, Chapel of the Sacred Nail)
+A red-ground panel with Saint Andrew between Luke, Peter, Matthew and Bartholomew is in the cathedral collection at Trogir (Traù). It comes from the church of Saint Andrew on the nearby island of Čiovo. Pallucchini gave it to Paolo, about 1330. Pedrocco preferred the workshop around the middle of the century, and mentioned the name of Nicolò di Cipriano. A small polyptych at Split was assigned by Gamulin to Paolo's workshop, about 1340. Guarnieri gives a small altarpiece in the gallery at Split to Marco di Paolo; its *Stigmatisation* repeats, in reverse, the scene from the Santa Chiara polyptych. The works are not reproduced here; no free reproductions are available.
 
-<figure>
-  <img src="/Images/Paolo-Veneziano/paolo-veneziano-16.jpg" alt="Half-length Virgin and Child on a gold ground under a rounded arch, photographed before cleaning with the bare edges of the panel visible. The Virgin, in a dark blue mantle scattered with small gold stars and a veil edged in gold, inclines her head and looks out at the viewer; in her right hand she holds a red poppy by its stem. The Child, seated on her left arm, wears a short red tunic with an embroidered gold panel on the chest and white undersleeves, looks up at his mother and reaches for the flower. In the spandrels above the arch carved and gilded acanthus leaves on a red ground frame two roundels, each with a small half-length figure on gold.">
-  <figcaption>Paolo Veneziano, <em>Madonna and Child (Madonna of the Poppy)</em>, c. 1350. Tempera and gold on panel, 98 × 74 cm. Venice, church of San Pantalon, Chapel of the Sacred Nail. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_con_Bambino_(Veneziano).jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
+### Rab
 
-The panel, 98 by 74 centimetres, hangs in the Chapel of the Sacred Nail in San Pantalon, beside the four scenes from the life of the Virgin. The Virgin is shown at half length under a rounded arch, holding the Child on her left arm. An old photograph, taken with the panel out of its frame, shows its bare edges, the nail holes and the losses along the borders.
+The polyptych of the *Crucifixion* at Rab (Arbe), 70 × 200 cm in its present cut state, is dated by Guarnieri to 1350–1360. Inscriptions name its saints: Stratonicus, Hermolaus, Matthew, Christopher, Thecla and Abundius. The sources give three accounts of its origin. Flores d'Arcais speaks of the convent of Sant'Eufemia, Rullo and Muraro of the church of San Giovanni Evangelista, and Guarnieri of the cathedral. It is now kept in the Museum of Saint Justina. The work is not reproduced here; no free reproduction is available.
 
-The Virgin wears a dark blue mantle sown with small gold stars, drawn over her head and edged with a gold band that frames the face. Her head inclines towards the Child, but her gaze is turned to the viewer, in the manner of the Byzantine Hodegetria, who points the faithful towards her Son. The face, oval and smooth, with a long straight nose and a small mouth, is modelled with softer transitions than those of Paolo's early Madonnas.
+### Piran, 1355
 
-In her right hand the Virgin holds a red poppy by its stem. The poppy, a flower associated with sleep and death and with the blood of the Passion, announces the sacrifice of Christ, and the Child, who reaches out to touch it, accepts his destiny. The motif belongs to the repertory of the devotional Madonnas of the fourteenth century, in which a flower or a fruit offered to the Child carries a symbolic charge.
+The polyptych from San Giorgio at Piran (Pirano) is dated 1355 and unsigned. It shows the Virgin and Child between Mary Magdalene, Nicholas, Mark and John the Baptist on the left, and John the Evangelist, Blaise, Anthony Abbot and Catherine on the right. Flores d'Arcais sees at least the presence of the workshop.
 
-The Child is not swaddled in the Byzantine manner but dressed in a short red tunic, with white undersleeves and an embroidered panel of gold on a dark ground at the chest, and his legs are bare. He sits on a dark cloth over his mother's arm, turns his head upwards to look at her and extends his hand towards the flower. The pose, natural and lively, reflects the knowledge of mainland models that Paolo assimilated in the middle years of his career.
+Guarnieri explains it as a reversible altarpiece. Its back carried eight saints in relief and Saint George, so that either face could be turned towards the church. Morozzi connected with it a *Crucifixion* also from Piran. The polyptych was taken to Friuli in 1940 and to Rome after the war, and is now in the Civico Museo Sartorio, Trieste. The work is not reproduced here; no free reproduction is available.
 
-Above the arch, the spandrels are filled with carved and gilded acanthus leaves on a red ground, framing two roundels with small half-length figures on gold, probably angels. The carving is in relief and may belong to a later reframing of the panel; its relation to the original structure has not been established.
+### Tbilisi
 
-The pairing of a hieratic, frontal gaze with the affectionate exchange between mother and Child places the panel among the works in which Paolo reconciled the Byzantine icon with the Western devotional image. The palette, reduced to the dark blue of the mantle, the red of the tunic and the flower, and the gold of the ground, concentrates attention on the two figures and on the symbolic object between them.
+A polyptych in the Georgian National Museum, Tbilisi, measures 123 × 241 cm. Eight saints stand beside a relief of the Virgin that was added in the fifteenth century: Catherine, Anthony, Francis and John the Baptist on one side; Bartholomew, Louis, Clare and Agnes on the other. Four of the eight belong to the Franciscan order. The work was in the Venetian villa of Tamar Chavchavadze and was bought in 1927 from Elizabeth Orbeliani.
 
-The panel is generally dated around 1350. The fuller modelling of the Child and the softness of the Virgin's face support a date in Paolo's maturity, close to the Madonnas of the later 1340s and the 1350s.
+Lazarev published it as a work by Paolo from the late 1330s or early 1340s, and Pedrocco also gave it to him. Palladino considers it a ruined and much later product of the workshop. The work is not reproduced here; no free reproduction is available.
 
-The panel shows lifting and losses of paint, worm damage and cracks, especially along the edges and in the gold ground, where the bole shows through in several places. The figures themselves are relatively well preserved.
+## The Last Decade
 
-### The Crucifixion (Athens, Byzantine and Christian Museum)
+### The Louvre Polyptych, 1354
 
-<figure>
-  <img src="/Images/Paolo-Veneziano/paolo-veneziano-22.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-22-zoom.jpg" alt="Tall panel with a rounded top edged by a dark band of night sky with small stars. On a gold ground Christ hangs dead on a tall dark cross beneath a white tablet inscribed I.N.R.I., his head fallen on his shoulder and blood flowing from his hands and side. Small angels in white and pale green fly around the cross in attitudes of grief, two of them catching his blood in chalices. Behind the cross runs the crenellated dark red wall of Jerusalem, decorated with gold scrolls. On both sides mounted soldiers with spears and helmets crowd the scene; at the right a haloed horseman points upwards towards Christ, and a red banner rises above the soldiers. At the lower left the Virgin, in a dark mantle, faints into the arms of the holy women and Saint John, while Mary Magdalene, with long loose hair, kneels and embraces the foot of the cross. At the lower right a dense crowd of figures includes a soldier with a round shield marked with a star, a group dividing Christ's garment, and two old men talking together. At the foot of the cross blood runs into a cleft in the rock.">
-  <figcaption>Paolo Veneziano (attributed) or workshop, <em>The Crucifixion</em>, mid-fourteenth century. Tempera and gold on panel, 109 × 60.5 cm. Athens, Byzantine and Christian Museum, BXM 01097. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Crucifixion_by_Paolo_Veneziano_(Byzantine_museum).jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
-
-The panel, 109 by 60.5 centimetres, with a rounded top, is preserved in the Byzantine and Christian Museum in Athens. Its earlier history and original destination are not known. The format, tall and arched, suggests an independent devotional image or the central element of a small altarpiece rather than a narrative compartment, and the size places it between the portable triptychs and the large polyptychs of Paolo's workshop.
-
-The composition follows the type of the crowded Crucifixion, the *Crucifixion with many figures* that became widespread in Italian painting during the fourteenth century. The cross rises at the centre to the top of the panel, against a gold ground closed above by a band of dark sky with stars. Behind it runs the crenellated wall of Jerusalem, painted in dark red with gold scrolls, which divides the heavenly zone of the angels from the earthly zone of the crowd.
-
-Christ hangs dead, his head fallen on his right shoulder, his body long and pale, the loincloth transparent over the thighs. Small angels circle the cross, some covering their faces, some raising their arms in lament, and two collect in chalices the blood flowing from his hands. The motif of the angels gathering the blood, of Western origin, gives the scene a Eucharistic meaning.
-
-At the lower left the Virgin, in a dark mantle bordered with gold, swoons and is supported by the holy women and by Saint John, in a pale yellow mantle. Mary Magdalene, with her red mantle and long golden hair loose on her shoulders, kneels at the foot of the cross and embraces it. The fainting Virgin and the Magdalene at the cross, prominent in Franciscan devotional literature and in Tuscan painting, are here among the emotional centres of the image.
-
-The upper part of both sides is filled with soldiers on horseback, their helmets and spears forming a dense mass against the wall. At the right a mounted figure with a halo points towards Christ: the centurion who recognised him as the Son of God, sometimes identified with Longinus. Below him, the crowd of the right side includes a soldier with a round shield, a group of men dividing Christ's garment, and at the edge two old men in conversation, a motif drawn from Byzantine representations of the scene.
-
-The image thus combines two traditions. The gold ground, the type of Christ and the conversing elders derive from Byzantine painting, while the crowded composition, the horsemen, the fainting Virgin and the Magdalene at the cross belong to Western Gothic art. This fusion is characteristic of Paolo's production around the middle of the century and of the works destined for clients who expected both languages.
-
-The attribution oscillates between Paolo himself and his workshop. The quality of the head of Christ and of the group of the holy women is high, while some heads in the crowd at the right are more summary. The repetition of types familiar from Paolo's narrative scenes points to the use of workshop models, and the panel offers an example of how such models were combined in a larger composition. A date around the middle of the century is consistent with both readings.
-
-The panel is in fair condition. The gold ground is well preserved, with some abrasion around the edges, while the dark band of sky at the top and parts of the lower edge have suffered losses. The colours of the mantles, especially the reds and the dark blue of the Virgin, remain intense.
-
-### Polyptych of the Virgin and Child Enthroned with Saints Francis, John the Baptist, John the Evangelist and Anthony of Padua (Paris, Musée du Louvre)
+The polyptych from the Campana collection is dated 1354 on the base of the Virgin's throne and is not signed. The crowned Virgin sits before a red and gold cloth, and the Child reaches for her hand. At the sides stand two Franciscans and the two Saints John.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-24.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-24-zoom.jpg" alt="Polyptych of three panels in carved gilded frames with round arches, twisted colonnettes and a foliate base. In the taller central panel the crowned Virgin sits on a pink and white architectural throne with green cushions, before a red cloth of honour, in a dark blue mantle patterned with gold over a red dress; the Child, in a white shirt and an olive-green cloak, sits on her knee and reaches towards her hand. Each lateral panel contains two standing saints under arches: at the left Saint Francis in a brown habit with a book and a cross, and Saint John the Baptist in a green mantle with a scroll; at the right Saint John the Evangelist in blue and red with an open book, and Saint Anthony of Padua in a brown habit with a red book. Their names are inscribed in red beside their heads.">
-  <figcaption>Paolo Veneziano and workshop, <em>Polyptych of the Virgin and Child Enthroned with Saints Francis, John the Baptist, John the Evangelist and Anthony of Padua</em>, dated 1354. Tempera and gold on poplar; central panel 100 × 60.5 cm, lateral panels c. 83.4 × 52.5 cm. Paris, Musée du Louvre, MI 396, MI 396 bis and MI 396 ter (Campana 314). Detail. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant,_Saints_Fran%C3%A7ois_d%27Assise,_Jean_Baptiste,_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Attributed to Paolo Veneziano by Sandberg Vavalà and to Paolo with his workshop by Flores d'Arcais, <em>Polyptych of the Virgin and Child Enthroned with Saints Francis, John the Baptist, John the Evangelist and Anthony of Padua</em>, dated 1354. Tempera and gold on poplar; central panel 100 × 60.5 cm, lateral panels c. 83.4 × 52.5 cm. Paris, Musée du Louvre, MI 396, MI 396 bis and MI 396 ter (Campana 314). Detail. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant,_Saints_Fran%C3%A7ois_d%27Assise,_Jean_Baptiste,_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
-
-The polyptych consists of a taller central panel with the Virgin and Child enthroned and two lateral panels, each with two standing saints under paired arches. It is dated 1354 by an inscription on the base of the throne. The three panels keep their carved frames, with round arches, twisted colonnettes and a base decorated with foliage, which give a clear idea of the appearance of a mid-fourteenth-century Venetian altarpiece of moderate size.
-
-The structure follows the type that Paolo developed for the Venetian altarpiece: a central image of the Virgin flanked by single standing saints, each framed as a separate compartment within a continuous architectural frame. Here the lateral saints are grouped in pairs on single planks, which reduces the number of separate panels and simplifies the carpentry.
-
-The four saints reflect a Franciscan context. At the left stand Saint Francis, in a brown habit, holding a red book and a small cross, and Saint John the Baptist, in a green mantle over his camel-hair garment, holding a scroll. At the right stand Saint John the Evangelist, white-bearded, in a blue tunic and a red mantle, reading an open book, and Saint Anthony of Padua, young, in a brown habit, holding a red book. Their names are inscribed in red against the gold beside their heads.
-
-The two Franciscan saints are placed at the outer ends, the two Johns next to the Virgin. The symmetry is reinforced by colour: the brown habits of the friars frame the composition, while the green of the Baptist and the red and blue of the Evangelist introduce brighter tones near the centre.
-
-The saints stand on a dark ground, frontal or slightly turned towards the centre, with long, narrow bodies and heads tilted gently forward. Their faces, with long noses, heavy-lidded eyes and dark shadows, keep the Byzantine character of Paolo's figures, while the soft fall of the drapery and the slight turn of the bodies show the Gothic elements of his style.
-
-The relation between the central panel and the laterals is one of scale and colour. The Virgin, larger and set on a throne that projects towards the viewer, dominates the ensemble, while the saints, smaller and placed on a flat ground, form a frieze around her. The red cloth of honour behind the Virgin and the dark blue of her mantle are echoed in the garments of the Evangelist.
-
-The polyptych shows how Paolo's shop adapted the large carpentered altarpiece to a more modest scale, with five figures instead of the many compartments of the great polyptychs, while keeping the same structure of a dominant central image and a frieze of saints.
-
-The polyptych is in good condition. The gold grounds are worn and scratched in places, particularly in the lateral panels, and the surface has a fine network of cracks. The colours of the garments are well preserved. The frames show small losses of gilding.
-
-### Polyptych of 1354: the Virgin and Child Enthroned (Paris, Musée du Louvre)
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-25.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-25-zoom.jpg" alt="Central panel of a polyptych in a carved gilded frame with a round arch and twisted colonnettes. The crowned Virgin sits on a pink and white marble throne with two green cushions, before a cloth of honour of red and gold brocade patterned with small dark crosses. She wears a white veil, a round gold brooch and a dark blue mantle densely patterned with gold palmettes, over a red dress patterned in gold, and holds out her right hand. The Child, in a white shirt and an olive-green cloak, sits on her left knee, reaches out to her hand and looks down. On the base of the throne an inscription in small capitals gives the date.">
-  <figcaption>Paolo Veneziano and workshop, <em>Virgin and Child Enthroned</em>, central panel of the polyptych dated 1354. Tempera and gold on poplar, 100 × 60.5 cm. Paris, Musée du Louvre, MI 396. Detail. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant,_Saints_Fran%C3%A7ois_d%27Assise,_Jean_Baptiste,_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Attributed to Paolo Veneziano and workshop, <em>Virgin and Child Enthroned</em>, central panel of the polyptych dated 1354. Tempera and gold on poplar, 100 × 60.5 cm. Paris, Musée du Louvre, MI 396. Detail. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant,_Saints_Fran%C3%A7ois_d%27Assise,_Jean_Baptiste,_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The central panel shows the Virgin enthroned with the Child, under a round arch carried on twisted colonnettes. On the front of the throne's base runs the inscription with the date, *MCCCLIIII M D T*, in small capitals. The inscription gives only the year and a group of initials; it carries no name.
-
-The Virgin sits on a throne of pink and white marble, seen slightly from above, with a projecting step and two green cushions at the sides. Behind her hangs a cloth of honour of red and gold brocade patterned with small dark crosses, which fills the upper part of the panel and frames her head and shoulders against the gold.
-
-She wears a crown set with stones over a white veil, and a dark blue mantle densely patterned with gold palmettes, which covers her from head to feet and falls over the step in a long, curving hem. Beneath it is a red dress patterned in gold, and at her breast a round gold brooch. The patterned mantle, which almost conceals the body beneath it, is a characteristic feature of Venetian painting, derived from Byzantine and Eastern textiles.
-
-Her face, under the crown, is long and pale, with a thin nose, almond eyes and rose cheeks, and her head is gently inclined. She holds out her right hand, towards the Child, while her left hand supports him at the waist.
-
-The Child sits on her left knee, in a white shirt and an olive-green cloak with a gold border, his right arm stretched towards his mother's hand and his gaze lowered. His halo is incised with rays. The gesture, the exchange between the hands of mother and child, gives the solemn, frontal image a moment of intimacy.
-
-The throne, with its pink frame, its white seat and its stepped base, is constructed with an attempt at depth: its sides recede, and the step projects towards the viewer. This spatial construction, combined with the flat, ornamental surface of the mantle and the cloth of honour, is typical of Paolo's mature works, in which Gothic space and Byzantine ornament coexist.
-
-The type derives from the *Madonna* signed in 1340 now in the Crespi collection, with the Virgin enthroned before a cloth of honour, which the workshop repeated with variations. Here the crown, the dense pattern of the mantle and the large scale of the figure in relation to the throne give the image a particularly regal character.
-
-The panel is in good condition. The gold ground is crossed by scratches and small losses, particularly at the upper right, and the surface has a fine network of cracks. The blue and gold of the mantle and the brocade of the cloth of honour are well preserved.
-
-### Polyptych of 1354: Saints Francis and John the Baptist (Paris, Musée du Louvre)
+Sandberg Vavalà attributed the work to Paolo in 1930. Flores d'Arcais finds it very close to his language, but with a hardness that suggests the workshop at least.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-26.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-26-zoom.jpg" alt="Lateral panel of a polyptych with two arches in a carved gilded frame and twisted colonnettes. At the left Saint Francis, in a brown habit with a cord, stands frontally, holding a red book with clasps and a small gold cross; his name is inscribed in red beside his head. At the right Saint John the Baptist, gaunt, with long hair and beard, wears a green mantle over a dark camel-hair garment, points with his right hand and holds an unrolled scroll inscribed ECCE AGNUS DEI ECCE QUI TOLLIS PECCATA; his name is inscribed beside his head. Both stand barefoot on a dark ground.">
-  <figcaption>Paolo Veneziano and workshop, <em>Saints Francis and John the Baptist</em>, left lateral panel of the polyptych dated 1354. Tempera and gold on poplar. Paris, Musée du Louvre, MI 396 bis. Detail. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant,_Saints_Fran%C3%A7ois_d%27Assise,_Jean_Baptiste,_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Attributed to Paolo Veneziano and workshop, <em>Saints Francis and John the Baptist</em>, left lateral panel of the polyptych dated 1354. Tempera and gold on poplar. Paris, Musée du Louvre, MI 396 bis. Detail. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant,_Saints_Fran%C3%A7ois_d%27Assise,_Jean_Baptiste,_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The left panel of the polyptych contains two standing saints, each under his own round arch, separated by a twisted colonnette. The arches, with their cusped and foliated intrados, and the base decorated with a running leaf pattern belong to the original carved frame. The panel shows at a larger scale the figures that, in the whole altarpiece, frame the Virgin.
-
-Saint Francis stands frontally in a brown habit, girded with a knotted cord, his hood thrown back. He holds a red book with metal clasps against his body and, in his right hand, a small gold cross. His face, with a short beard, a tonsure and dark, deep-set eyes, is grave and still. His name, *S. Franciscus*, is inscribed in red capitals beside his head.
-
-Saint John the Baptist stands beside him, gaunt, with long dark hair and a beard, in a green mantle thrown over a dark camel-hair garment, which shows at his chest and legs. With his right hand he points towards the centre of the altarpiece, where the Child sat on his mother's lap.
-
-In his left hand the Baptist holds a long unrolled scroll inscribed *Ecce agnus Dei, ecce qui tollis peccata*, an adaptation of the words with which he pointed out Christ in the Gospel of John. The scroll, curving down beside his body, links his gesture to the figure of the Child in the central panel. His name, *Iohes Bap[tista]*, is inscribed beside his head.
-
-The two figures contrast in colour and pose: Francis, in his plain brown habit, stands still and compact, while the Baptist, in green, is thin and elongated, his body slightly turned and his feet set apart. The difference expresses the two types of sanctity, the recent Franciscan saint and the prophet of the desert.
-
-Both figures stand barefoot on a dark ground, against a gold ground that is incised with the outlines of their haloes. The drapery is modelled with soft transitions and few, long folds, and the faces keep the dark shadows and strong contours of Paolo's Byzantine heritage.
-
-The faces and the repetitive treatment of the drapery, close to those of the right panel, show the workshop practice of reusing figure types. Francis, in particular, closely resembles Anthony of Padua on the opposite panel, so that the two Franciscan friars mirror each other at the ends of the altarpiece.
-
-The panel is in fair condition. The gold ground is crossed by numerous scratches, especially around the figure of Francis, and the surface has a network of cracks. The colours of the garments and the inscription on the scroll are well preserved, and the carved frame shows small losses.
-
-### Polyptych of 1354: Saints John the Evangelist and Anthony of Padua (Paris, Musée du Louvre)
+The Baptist's scroll announces the Lamb of God. In the right wing John the Evangelist, old and bald, bends over the opening words of his Gospel, while Anthony faces the viewer.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-27.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-27-zoom.jpg" alt="Lateral panel of a polyptych with two arches in a carved gilded frame and twisted colonnettes. At the left Saint John the Evangelist, old, bald and with a curly white beard, wears a blue tunic and a large red mantle lined in green; he bends his head over an open book inscribed IN PRINCIPIO, which he holds in both hands. At the right Saint Anthony of Padua, young and tonsured, in a brown Franciscan habit, stands frontally holding a red book with clasps. Their names are inscribed in red beside their heads. Both stand barefoot on a dark ground against gold.">
-  <figcaption>Paolo Veneziano and workshop, <em>Saints John the Evangelist and Anthony of Padua</em>, right lateral panel of the polyptych dated 1354. Tempera and gold on poplar, 83.4 × 52.5 cm. Paris, Musée du Louvre, MI 396 ter. Detail. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant,_Saints_Fran%C3%A7ois_d%27Assise,_Jean_Baptiste,_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Attributed to Paolo Veneziano and workshop, <em>Saints John the Evangelist and Anthony of Padua</em>, right lateral panel of the polyptych dated 1354. Tempera and gold on poplar, 83.4 × 52.5 cm. Paris, Musée du Louvre, MI 396 ter. Detail. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant,_Saints_Fran%C3%A7ois_d%27Assise,_Jean_Baptiste,_Jean_l%27Evang%C3%A9liste_et_Antoine_de_Padoue_-_Paolo_Veneziano_-_Mus%C3%A9e_du_Louvre_Peintures_MI_396.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The right panel of the polyptych measures 83.4 by 52.5 centimetres and contains Saint John the Evangelist, nearest the Virgin, and Saint Anthony of Padua at the outer edge. The museum record, which dates it to the third quarter of the fourteenth century, catalogues it as the right lateral of the altarpiece whose central panel bears the date 1354.
+### Brescia
 
-Saint John the Evangelist is represented, according to the Byzantine tradition, as an old man, bald, with a high forehead and a curly white beard. He bends his head over an open book which he holds in both hands, absorbed in reading. The book shows the opening words of his Gospel, *In principio*, "In the beginning was the Word".
+Four panels in the Pinacoteca Tosio Martinengo, Brescia, show John the Baptist, two bishops and Paul. Rullo names the bishops as Augustine and Ambrose. She includes the panels among the agreed works of Paolo and his workshop, and Flores d'Arcais thinks them probably by his own hand.
 
-He wears a blue tunic with a gold border at the neck and a large red mantle lined in green, which is drawn over his left shoulder and falls in long, angular folds to his feet. The slight forward bend of his body, the inclination of his head and the movement of the mantle give the figure a sense of inner concentration that distinguishes it from the frontal, motionless friar beside him.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-15.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-15-zoom.jpg" alt="Four tall narrow panels shown side by side against a black background, each with a standing saint on a gold ground and a plain upper section where the original arched tops have been lost. At the far left Saint John the Baptist, with long dark hair and beard, wears a camel-hair garment under a brownish mantle fastened with a blue jewel; he points with his right hand and holds an unfurled scroll inscribed ECCE AGNUS DEI. In the two central panels two bishop saints in mitres raise their right hands in blessing and hold croziers in their left: the first wears a green chasuble with a red orphrey, the second a red chasuble patterned with gold motifs and a dark blue orphrey decorated with interlace, both over blue and white vestments. At the far right Saint Paul, bearded and balding, wears a red mantle over a blue tunic and holds a sword and a closed book with clasps. All four stand on a strip of green ground.">
+  <figcaption>Attributed to Paolo Veneziano and his workshop by Rullo, <em>Saint John the Baptist, two Bishop Saints and Saint Paul</em>, from a dismembered polyptych, c. 1350–1355. Tempera and gold on panel, each c. 75 × 23.5 cm. Brescia, Pinacoteca Tosio Martinengo, invv. 112, 1974–1976; on deposit from the Congregazione di Carità since 1866. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:2017-03_Brescia_Mattes_Pana_(123).JPG">Mattes</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Saint Anthony of Padua, the Franciscan preacher who died in 1231, is shown young, tonsured, with a short beard, in a brown habit with a hood and a knotted cord. He stands frontally and holds against his body a red book with clasps, the sign of his learning and preaching. His face, with large dark eyes and a small mouth, looks straight out at the viewer.
+### The Museo Correr Saints
 
-The names of the two saints are inscribed in red capitals beside their heads, *Iohes Evg* and *S. Antonius*. Like the scroll of the Baptist on the left panel, the inscriptions help the viewer to identify the saints at a distance and give the polyptych a legible, almost didactic character.
+Six saints in the Museo Correr, Venice, came from the church of San Donà di Piave at Grisolera: Augustine, Peter and John the Baptist; John the Evangelist, Paul and George. Rullo lists them as works of Paolo and his workshop.
 
-The two figures show two contrasting modes of Paolo's art. The Evangelist, with his expressive head and his elaborate drapery, belongs to the Byzantine tradition of the apostle portrait, enlivened by Gothic movement. The friar, with his simple silhouette and his plain brown habit, follows the more recent type of the mendicant saint, rendered with solemn frontality.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-70.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-70-zoom.jpg" alt="Three gabled gold compartments with twisted columns. Augustine, in a mitre and a red vestment with a black patterned band, raises his hand. Peter, in blue and yellow, holds two keys. John the Baptist, in a dark hair shirt and green mantle, points and carries a long scroll. Their names are written in red letters.">
+  <figcaption>Attributed to Paolo Veneziano and workshop, according to Rullo, <em>Saints Augustine, Peter and John the Baptist</em>, from Grisolera. Tempera and gold on panel. Venice, Museo Correr. Photo: <a href="https://commons.wikimedia.org/wiki/File:(Venice)_S._Agostino,_S._Pietro,_S._Giovanni_Battista_by_Paolo_Veneziano_-_Museo_correr.jpg">Didier Descouens</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
 
-The Evangelist's book is painted with care: the gilded edges of the pages, the clasps of the binding and the lettering in red and black are rendered at a minute scale. The open book, turned partly towards the viewer, makes the words of the Gospel legible to those who stood before the altar.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-71.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-71-zoom.jpg" alt="Three gabled gold compartments with twisted columns. John the Evangelist, old and bearded, holds a book and wears blue and orange. Paul, in dark blue and red with large losses of paint, holds an upright sword. George, young and curly-haired, stands with crossed legs in gold armour, a black cloak and a red skirt, holding a lance.">
+  <figcaption>Attributed to Paolo Veneziano and workshop, according to Rullo, <em>Saints John the Evangelist, Paul and George</em>, from Grisolera. Tempera and gold on panel. Venice, Museo Correr. Photo: <a href="https://commons.wikimedia.org/wiki/File:(Venice)_S._Giovanni_Evangelista,_S._Paolo,_S._Giorgio_by_Paolo_Veneziano_-_Museo_correr.jpg">Didier Descouens</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
 
-The panel is in fair condition. The gold ground is crossed by numerous fine scratches, particularly around the figure of Anthony, and the surface has a network of cracks. The colours of the garments, the red and blue of the Evangelist and the brown of the friar, are well preserved, and the carved frame shows small losses.
+The same museum owns a damaged *Saint John the Baptist*. Guarnieri calls it one of Paolo's noblest works in spite of its poor condition.
 
-### The Coronation of the Virgin, signed with Giovannino and dated 1358 (New York, The Frick Collection)
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-72.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-72-zoom.jpg" alt="John the Baptist is shown to the knees with a broad gold halo, long brown hair and a gaunt face. He wears a dark shaggy garment tied with a white cloth and an orange-red mantle knotted at the neck, and he raises one hand. The background is black, and at the right strips of patterned red and gold and bare wood are visible. A torn scroll begins with the word ECCE.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Saint John the Baptist</em>. Tempera and gold on panel. Venice, Museo Correr. Photo: <a href="https://commons.wikimedia.org/wiki/File:(Venice)_San_Giovanni_Battista_by_Paolo_Veneziano_584_-_Museo_correr.jpg">Didier Descouens</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+The *Winged Lion of Saint Mark* in the Correr is also on Rullo's list. Guarnieri has argued that it is the terminal of a lost painted cross. The Lion is not reproduced here; no free reproduction is available.
+
+### Chicago
+
+Two panels in the Art Institute of Chicago show Augustine with Peter (77.4 × 49.5 cm) and John the Baptist with Catherine of Alexandria (77 × 49.7 cm). The museum gives both to Paolo, about 1350. Rullo considers them parts of one dismembered work of the 1350s. In 1930 they were sold from the Roerich Museum, New York, as works by Lorenzo Veneziano.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-73.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-73-zoom.jpg" alt="Two saints stand under scalloped arches in a carved gilded frame with a rosette. Augustine, dark-bearded, wears a mitre and a red vestment covered with gold leaves and holds a crozier. Peter wears blue and yellow and lets his keys hang from his hand. Their names are written in red.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Saints Augustine and Peter</em>, about 1350, 77.4 × 49.5 cm. Tempera and gold on panel. Chicago, Art Institute of Chicago, 1958.304. Image: <a href="https://commons.wikimedia.org/wiki/File:Workshop_of_Paolo_Veneziano_-_Saints_Augustine_and_Peter_-_1958.304_-_Art_Institute_of_Chicago.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-74.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-74-zoom.jpg" alt="Two saints stand under scalloped arches in a carved gilded frame with a rosette. John the Baptist, thin and barefoot in brown, points to a small disc with a lamb and holds a scroll. Catherine, crowned, wears a blue dress covered with gold flowers and a yellow mantle, and holds a palm and her spiked wheel.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Saints John the Baptist and Catherine of Alexandria</em>, about 1350, 77 × 49.7 cm. Tempera and gold on panel. Chicago, Art Institute of Chicago, 1947.116. Image: <a href="https://commons.wikimedia.org/wiki/File:Workshop_of_Paolo_Veneziano_-_Saints_John_the_Baptist_and_Catherine_of_Alexandria_-_1947.116_-_Art_Institute_of_Chicago.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+### Athens
+
+The *Crucifixion* in the Byzantine and Christian Museum, Athens, crowds riders and mourners below the cross. Flores d'Arcais praises a *Crucifixion* at Athens as a work of high quality from Paolo's school, but places it in the Benaki Museum.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-87.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-87-zoom.jpg" alt="Tall panel with a pointed, curving top in a gilded moulded frame. On a gold ground Christ hangs dead on a dark red cross beneath a white tablet inscribed I.N.R.I. Small angels in pale robes fly around him, and some hold cups for his blood. A band of dark blue night sky with stars closes the top. Behind the cross runs a dark red crenellated wall with gold scrolls. Mounted soldiers crowd both sides, and at the right a haloed horseman points up towards Christ. At the lower left the Virgin faints in a dark blue mantle among the women and Saint John, and Mary Magdalene, with long loose hair, embraces the foot of the cross. At the lower right men divide Christ's garment below a dense crowd.">
+  <figcaption>Attributed to Paolo Veneziano or his workshop, <em>The Crucifixion</em>, mid-fourteenth century. Tempera and gold on panel, 109 × 60.5 cm. Athens, Byzantine and Christian Museum, BXM 01097. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano_(cerchia),_crocifissione,_1350_ca.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### The Frick Coronation and San Severino, 1358
+
+The *Coronation of the Virgin* in the Frick Collection, New York, is Paolo's last dated work. He signed it with his son Giovanni, here called Giovannino: “MCCCLVIII PAULUS CUM IOHANINUS EIU[S] FILIU[S] PI[N]SERU[N]T HOC OP[US]”. Flores d'Arcais notes the greater sobriety of this late style, with a rose-coloured throne, simple robes, slender bodies and light colours.
 
 <figure>
   <img src="/Images/Paolo-Veneziano/paolo-veneziano-28.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-28-zoom.jpg" alt="Upright panel without its frame. On a gold ground, Christ and the Virgin sit side by side on a large pink and red architectural throne with two pointed gables, each with a blue roundel. Christ, at the right, in a gold tunic and a deep blue mantle, holds a slender cross-staff and stretches his right arm to place a crown on the Virgin's head. The Virgin, at the left, in a deep blue mantle over a gold dress, bows her head and crosses her hands on her breast. Between them hangs a gold cloth of honour patterned with small motifs. Above and around the throne angels with red and gold wings play instruments, among them fiddles, lutes, psalteries, trumpets, a tambourine and two portative organs at the sides. At their feet are a dark disc with a face, the sun, and a pale face, the moon. Along the base of the throne run inscriptions in gold letters on red and green.">
   <figcaption>Paolo Veneziano and his son Giovanni (Giovannino), <em>The Coronation of the Virgin</em>, signed and dated 1358. Tempera on panel, 109.9 × 68.6 cm. New York, The Frick Collection, purchased 1930, 1930.1.124. Image: <a href="https://commons.wikimedia.org/wiki/File:Paolo_Veneziano_-_Coronation_of_Mary_-_The_Frick_Collection.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The panel, 109.9 by 68.6 centimetres, was probably the central panel of a large altarpiece. The composition is built on a strict symmetry, broken only by the gesture of Christ, whose arm crosses from one half of the panel to the other.
-
-Christ and the Virgin sit side by side on a broad throne of pink and red architecture, with a high back crowned by two pointed gables, each set with a blue roundel. The architecture, with its arches, pilasters and Gothic gables, is drawn with lively colour and gives the composition a monumental frame. Between the two figures hangs a cloth of honour of gold with a delicate pattern, which fills the space between their haloes and the seat.
-
-At the right Christ, with long reddish hair and beard, wears a gold tunic and a deep blue mantle with a gold border, and holds in his left hand a slender cross-staff. With his right arm he reaches across to place a jewelled crown on the head of his mother, its gold merging with the gold of her halo, punched with a fine pattern. His gaze, directed towards her, and the long diagonal of his arm unite the two halves of the composition.
-
-At the left the Virgin, in a deep blue mantle over a gold dress, inclines her head to receive the crown and crosses her hands on her breast in a gesture of humility. Her pale face, with rose cheeks and lowered eyes, has the delicate, melancholy expression of Paolo's Madonnas. The two blue mantles, almost identical in colour and border, make mother and son a matched pair.
-
-Above and around the throne a choir of angels with red and gold wings plays instruments: fiddles, lutes, a psaltery, trumpets and a tambourine, while two angels at the sides of the throne hold portative organs. The variety of instruments, each painted with its strings, sound-holes and pipes, makes the panel a document of fourteenth-century music.
-
-At the feet of the two figures lie a dark disc with a face surrounded by rays and a pale face with curly hair, the sun and the moon, signs of the cosmic dimension of the Virgin's coronation as Queen of Heaven. The inscriptions on the steps of the throne, in gold letters on red and green bands, form part of the painted architecture.
-
-The throne, with its twin gables, its marbled panels and its pink and red colouring, has no counterpart in real architecture; it is a painted fantasy that frames the figures like a double portal. The angels, crowded above and beside it, are each given individual poses and instruments, while the faces repeat a single type. The share of Giovanni in the execution cannot be distinguished from his father's hand.
-
-The panel is in good condition. The gold ground is worn and scratched in places, particularly at the top, and there are small losses in the faces of some angels. The blue mantles, the gold cloth of honour and the inscriptions are well preserved.
-
-### Lateral Panels of the Polyptych from Santa Maria del Mercato (San Severino Marche, Pinacoteca civica "Pietro Tacchi Venturi")
+Kiel proposed in 1977 that the panel was the centre of the polyptych from the Dominican church at San Severino Marche. Rullo accepts this, and De Marchi finds it convincing but points out that no technical examination has confirmed it. Paciaroni objected in 2018 that the San Severino panels flanked a reliquary shrine.
 
 <figure>
-  <img src="/Images/Paolo-Veneziano/paolo-veneziano-21.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-21-zoom.jpg" alt="The two wings of a dismembered polyptych, reassembled side by side against a red wall, with the place of the lost central panel closed up. The lower register is a continuous row of eight arched compartments with twisted colonnettes, each with a standing saint on a gold ground: Catherine of Alexandria, crowned, with her wheel; the archangel Michael in armour, holding a globe and spearing a dragon; John the Baptist in a green mantle with a scroll; Peter in a yellow mantle with the keys and a scroll; Paul with sword and book; a young apostle in a pink mantle with a scroll; Dominic in the black and white habit with a lily and a red book; and Ursula, crowned, in a yellow ermine-lined mantle, with two companions. Above runs a band of shell-shaped lunettes, and over the outer compartments rise two groups of three gabled pinnacles with half-length saints: a bishop in a blue starred chasuble, a young saint with a red banner and the model of a walled town, Peter Martyr with a palm, Thomas Aquinas with an open book and a church, and two apostles with scrolls.">
-  <figcaption>Paolo and Giovannino Veneziano, <em>lateral panels of the polyptych from Santa Maria del Mercato</em>, c. 1358. Tempera and gold on panel. San Severino Marche, Pinacoteca civica "Pietro Tacchi Venturi". Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_e_giovannino_veneziano,_polittico_da_s.m._del_mercato_a_s._severino,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-21.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-21-zoom.jpg" alt="The two wings of a dismembered polyptych, reassembled side by side against a red wall, with the place of the lost central panel closed up. The lower register is a continuous row of eight arched compartments with twisted colonnettes, each with a standing saint on a gold ground: Catherine of Alexandria, crowned, with her wheel; the archangel Michael in armour, holding a globe and spearing a dragon; John the Baptist in a green mantle with a scroll; Peter in a yellow mantle with the keys and a scroll; Paul with sword and book; the young apostle Philip in a pink mantle with a scroll; Dominic in the black and white habit with a lily and a red book; and Ursula, crowned, in a yellow ermine-lined mantle, with two companions. Above runs a band of shell-shaped lunettes, and over the outer compartments rise two groups of three gabled pinnacles with half-length saints: Severinus as a bishop in a blue starred chasuble, the young Venantius with a red banner and a model of a brick building, Peter Martyr with a palm, Thomas Aquinas with an open book and a church, and the apostles Thomas and Bartholomew with scrolls.">
+  <figcaption>Attributed to Paolo and Giovanni Veneziano, <em>Side Panels of a Polyptych</em>, from Santa Maria del Mercato, San Severino Marche, c. 1358. Tempera and gold on panel. San Severino Marche, Pinacoteca civica "Pietro Tacchi Venturi". Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_e_giovannino_veneziano,_polittico_da_s.m._del_mercato_a_s._severino,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The panels come from the high altar of Santa Maria del Mercato, the Dominican church of San Severino Marche, and are now in the town's Pinacoteca civica. They form the two wings of a polyptych whose central panel left the Marche long ago. In the present display the wings are set side by side, so that the eight saints of the main register form a continuous row and the gap left by the lost centre is closed.
+Eight saints stand in the main row: Catherine, Michael, John the Baptist, Peter, Paul, Philip, Dominic and Ursula with her companions. Rullo names the young apostle as Philip, and the inscription “S. PHILIPVS” beside him confirms it. The half-length saints above are also named in red letters: Severinus, Venantius and Peter Martyr on the left, Thomas Aquinas<a href="/endnotes.html#fn-thomas-aquinas" class="footnote"><sup>8</sup></a>, Thomas the apostle and Bartholomew on the right. Venantius carries a model of a brick building with a tower, and Thomas Aquinas a model of a church. Guarnieri gives the size of the whole as 268 × 170 cm. Flores d'Arcais sees in Catherine and Ursula a line and a richness of colour that already belong to the late Gothic.
 
-The main register presents eight standing saints under round arches carried by twisted colonnettes. From left to right they are Catherine of Alexandria, Michael the Archangel, John the Baptist, Peter, Paul, an apostle identified by inscription as Philip, Dominic and Ursula. The order follows a clear hierarchy: the apostles Peter and Paul stood nearest to the centre, flanked by the Baptist and the young apostle, while the two virgin martyrs closed the ends of the altarpiece.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-75.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-75-zoom.jpg" alt="Three half-length saints under gilded gables on a red wall. Severinus, in a white mitre and a dark blue vestment with gold stars, blesses and holds a crozier. Venantius, young and in pink, carries a red banner with a white cross and a model of a brick building. Peter Martyr, tonsured in black and white, holds a palm and a red book. Their names are written in red.">
+  <figcaption>Attributed to Paolo and Giovanni Veneziano, <em>Saints Severinus, Venantius and Peter Martyr</em>, polyptych from San Severino, about 1358. San Severino Marche, Pinacoteca civica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_e_giovannino_veneziano,_polittico_da_s.m._del_mercato_a_s._severino,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Above the main register runs a band of carved shell-shaped lunettes, and above the outer compartments rise two groups of three gabled pinnacles, each with a half-length saint. At the left are a bishop in a blue chasuble sown with gold stars, a young saint holding a red banner and the model of a walled town, perhaps Severinus, patron of the city, and [Peter Martyr](/Content/Saints/Saint-Peter-of-Verona.html), with the palm of his martyrdom. At the right are Thomas Aquinas<a href="/endnotes.html#fn-thomas-aquinas" class="footnote"><sup>8</sup></a>, with rays issuing from his breast, an open book and the model of a church, and two apostles with scrolls, one of them named as Thomas. The six half-length figures of the upper tier and the eight saints of the main register make fourteen saints in all.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-76.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-76-zoom.jpg" alt="Three half-length saints under gilded gables on a red wall. Thomas Aquinas, in black and white, holds an open book and a red model of a church, with rays between them. The apostle Thomas, in blue and red, holds a rolled scroll. Bartholomew, with dark curls and beard, raises his right hand and holds a scroll. Their names are written in red.">
+  <figcaption>Attributed to Paolo and Giovanni Veneziano, <em>Saints Thomas Aquinas, Thomas the Apostle and Bartholomew</em>, polyptych from San Severino, about 1358. San Severino Marche, Pinacoteca civica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_e_giovannino_veneziano,_polittico_da_s.m._del_mercato_a_s._severino,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The programme is shaped by its Dominican destination. Dominic stands in the main register, with the lily of purity and the book of his preaching, and two later saints of the order, Peter Martyr and Thomas Aquinas, occupy the upper tier. Thomas, canonised in 1323, holds the book of his doctrine and a church, emblem of the order he sustained by his teaching. The local saint with the town model joins the order to the city in which the convent stood.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-77.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-77-zoom.jpg" alt="Catherine turns her pale face to the side under a jewelled crown. She wears a pink dress covered with gold and blue flowers and a bright blue mantle lined in white. She holds a palm in one hand and rests the other on a tall yellow wheel. Her name is written in red on the gold ground.">
+  <figcaption>Attributed to Paolo and Giovanni Veneziano, <em>Saint Catherine of Alexandria</em>, polyptych from San Severino, about 1358. San Severino Marche, Pinacoteca civica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_e_giovannino_veneziano,_polittico_da_s.m._del_mercato_a_s._severino,_04_caterina_d%27alessandria.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The figures are tall and slender, with small heads and long, flowing mantles that fall in ample curves to the ground. Michael, in a gilded cuirass over a red cloak, plants his spear in the dragon at his feet with a graceful turn of the body. Catherine and Ursula wear mantles lined with ermine and patterned in gold, and Ursula gathers two of her companions under her cloak, an allusion to the eleven thousand virgins of her legend.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-78.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-78-zoom.jpg" alt="The body of the archangel in blue armour traced with gold scrolls and rows of gold-edged feathers. A red cloak is knotted on his chest, and green wings appear behind it. He holds a dark blue globe with gold stars and a cross, and a white cord runs across his hips.">
+  <figcaption>Attributed to Paolo and Giovanni Veneziano, <em>Saint Michael</em>, polyptych from San Severino, about 1358. San Severino Marche, Pinacoteca civica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_e_giovannino_veneziano,_polittico_da_s.m._del_mercato_a_s._severino,_06_michele.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The carving of the frame is largely preserved: the twisted colonnettes, the trilobed arches with crockets, the band of shells and the pinnacles with their gables. It shows the type of gilded wooden structure that Venetian workshops produced for altarpieces sent to the Adriatic coast, and that Paolo had developed in the Santa Chiara polyptych.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-79.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-79-zoom.jpg" alt="A young apostle with reddish curls and a short beard bends his head and looks down. He wears a blue tunic with a gold panel and a pink mantle lined in green, and holds a rolled scroll in both hands. The red inscription at the left reads S PHILIPVS.">
+  <figcaption>Attributed to Paolo and Giovanni Veneziano, <em>Saint Philip</em>, polyptych from San Severino, about 1358. San Severino Marche, Pinacoteca civica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_e_giovannino_veneziano,_polittico_da_s.m._del_mercato_a_s._severino,_10_giovanni_evangelista.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The connection of these wings with the *Coronation* in the Frick Collection, signed by Paolo and his son Giovannino and dated 1358, was proposed in 1977 and is now widely accepted, though not proven. If the reconstruction is correct, the polyptych is among the last works of Paolo, painted with the collaboration of his son. The precious textiles, the elongated proportions and the soft colour of the saints agree with the Frick panel.
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-80.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-80-zoom.jpg" alt="Ursula, crowned and with fair hair, crosses her hands on her breast. She wears a dark blue dress with gold flowers and a yellow mantle lined with white fur, closed by a round jewelled brooch. Two crowned companions in pink and red stand close behind her, and one of them raises her hand.">
+  <figcaption>Attributed to Paolo and Giovanni Veneziano, <em>Saint Ursula with Two Companions</em>, polyptych from San Severino, about 1358. San Severino Marche, Pinacoteca civica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_e_giovannino_veneziano,_polittico_da_s.m._del_mercato_a_s._severino,_12_orsola_con_le_compagne_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The panels are in good condition. The gold grounds and the colours of the mantles are well preserved, and the frame has lost only some of its crockets and the finials of the pinnacles. The gap between the two wings and the lack of pinnacles above the inner compartments suggest that the upper tier was once more extensive.
+## Workshop and Followers
+
+### New York
+
+The enthroned *Madonna and Child* in the Metropolitan Museum of Art, 81.9 × 50.2 cm, is catalogued as workshop of Paolo, about 1350. Zeri and Gardner joined it with the Yale saints, a proposal that Palladino rejects.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-81.jpg" alt="The Virgin sits on a grey-green stone throne before an orange cloth, in a blue mantle with gold leaves over a pink dress. The Child stands on her knee, half wrapped in a gold-brown cloth, and reaches for something small and dark in her hand. The panel is pointed at the top, and its edges are worn to the wood.">
+  <figcaption>Workshop of Paolo Veneziano, <em>Madonna and Child Enthroned</em>, about 1350, 81.9 × 50.2 cm. Tempera and gold on panel. New York, The Metropolitan Museum of Art, 1971.115.5. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_Enthroned_MET_EP178.jpg">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+A second panel in the same museum shows the *Madonna and Child* with Saints James the Less and Lucy, 31.1 × 43.8 cm. The museum gives it to Paolo's son Marco.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-82.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-82-zoom.jpg" alt="Black-and-white photograph of a small horizontal panel. The Virgin sits on a low stone bench in a dark mantle and looks down at the Child, who sits on her knee and reads from a small book. James the Less stands at the left in a dark tunic and mantle. Lucy stands at the right and stretches out a hand with a small lamp. Losses run across the background and Lucy's mantle.">
+  <figcaption>Marco di Paolo Veneziano, <em>Madonna and Child with Saints James the Less and Lucy</em>, 31.1 × 43.8 cm. Tempera and gold on panel. New York, The Metropolitan Museum of Art, 32.100.87. Black-and-white photograph. Image: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_Enthroned_with_Saints_James_Minor_and_Lucy_MET_ep32.100.87.bw.R.jpg">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Harvard, Hartford and London
+
+Four saints in the Harvard Art Museums, Thomas Aquinas, John the Evangelist, Paul and Dominic, 91.8 × 125.5 cm, are catalogued as workshop of Paolo. Rullo also lists an *Annunciation* in the Wadsworth Atheneum, Hartford, and a *Madonna and Child* in the National Gallery, London, among the works of Paolo and his shop. The works are not reproduced here; no free reproductions are available.
+
+### Bloomington
+
+A small panel with Saints Ursula and Christina, 30.5 × 21.6 cm, is in the Eskenazi Museum of Art, Bloomington. The Kress Collection archive lists it as Paolo Veneziano or workshop, between 1333 and 1358. Samuel Kress bought it in 1939 from Alessandro Contini Bonacossi as a work by Paolo.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-83.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-83-zoom.jpg" alt="Two female saints stand under arches in a gilded double frame. The saint at the left wears a red dress with gold scrolls and a green mantle, and holds a long thin staff. The saint at the right wears a blue dress with gold trim and holds a pale oval stone against her side.">
+  <figcaption>Attributed to Paolo Veneziano or workshop, <em>Saints Ursula and Christina</em>, 30.5 × 21.6 cm. Tempera and gold on panel. Bloomington, Eskenazi Museum of Art, Indiana University, 62.161. Image: <a href="https://commons.wikimedia.org/wiki/File:Saints_Ursula_and_Christina_by_Paolo_Veneziano_or_workshop,_Eskenazi_Museum_of_Art.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+### Saints Andrew and John the Baptist, Rome
+
+This panel in the Galleria Nazionale di Arte Antica, Rome, 70 × 42 cm, once passed as a work by Paolo. Guarnieri, who recorded it in the Museo di Palazzo Venezia in 2006, gives it to the Master of the Zagreb Apostles, a painter close to the late products of Paolo's workshop. She joins it to two panels with John the Evangelist and Bartholomew in the Mimara Museum, Zagreb, as parts of the same dismembered work.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-84.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-84-zoom.jpg" alt="Two saints stand side by side on gold with large tooled haloes. Andrew, bearded, in red and blue with a green mantle, holds a small double cross. John the Baptist, with long hair and a rose-coloured mantle over a hair shirt, walks to the right, points and lets a scroll with the words ECCE AGNUS DEI hang down.">
+  <figcaption>Attributed to the Master of the Zagreb Apostles by Guarnieri, <em>Saints Andrew and John the Baptist</em>, 70 × 42 cm. Tempera and gold on panel. Rome, Gallerie Nazionali di Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_santi_andrea_apostolo_e_giovanni_battista,_1350_circa.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Paolo's Sons and Pupils
+
+Marco di Paolo is the only son with a separate body of work in Guarnieri's study. It is built around the *Madonna of Humility* at Kiev, which he signed as the son of the late master Paolo. His name is missing from the *Pala Feriale*, where only Luca and Giovanni appear. Works attributed to him are discussed on the page on [Catarino di Marco da Venezia](/Content/Artists/XIV-c/Caterino-di-Marco-da-Venezia.html).
+
+Lorenzo Veneziano was not a member of the family, and no document makes him Paolo's pupil. Stefano, the parish priest of Sant'Agnese who signed as “plebanus”, is likewise a separate painter; Guarnieri finds Paolo's manner in his beginnings.
+
+### Further Attributions
+
+Rullo's list of agreed works of Paolo and his workshop also includes the *Madonna of the Rose*, formerly in the Malabarba collection, Milan, a *Saint Augustine* once in a private collection in Milan, and an *Annunciation* formerly in the Loeser collection, Florence. Flores d'Arcais adds an image of Christ of the type said to be not made by hands, formerly in the Pope-Hennessy collection. The Getty checklist of 2021 included a *Veronica* in the Alana collection, about 1350–1354. Guarnieri considers the repainted *Madonna* in the church of the Gesuati, Venice, a mature work by Paolo, although it had been given to Stefano. She also accepts a *Madonna* in a private collection at Verona and argues that two mourning figures in the Galleria Sabauda, Turin, belonged to a lost cross. Kruno Prijatelj published a polyptych at Skradin in Dalmatia under Paolo's name. A *Madonna of Mercy*, 103 × 58 cm, in a private collection in Venice, was given to Paolo by Pallucchini, who dated it about 1349, and by Cozzi; Muraro called it a work of the workshop, and Pedrocco gave it to a master older than Paolo. Cozzi also gives Paolo and his workshop a *Madonna* once in the Cookson collection, which Pedrocco left to a follower. The works are not reproduced here; no free reproductions are available.
+
+Platts announced in January 2026 a painting of Saint Prisca, which he connects with Cardinal Gozio Battagli and with a route between Avignon and Rimini.
+
+## Rejected Attributions
+
+### The Washington Coronation of 1324
+
+The *Coronation of the Virgin* dated 1324 in the National Gallery of Art, Washington, was long considered Paolo's first dated work. Muraro and Guarnieri give it to another painter with a stronger Byzantine training, now called the Master of the Washington Coronation. Flores d'Arcais agrees. Palladino thinks that he may have been Paolo's brother Marco or, more probably, his father Martino.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-85.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-85-zoom.jpg" alt="Christ and the Virgin sit together on a golden bench with green cushions, before a red cloth held by angels. Christ, in a yellow tunic and a dark gold-lined mantle, reaches out to the head of the Virgin, who opens her hands. More angels look over a blue and gold arc behind them. The carved frame has a pointed arch with thick leaves, and a date is written on the step.">
+  <figcaption>Attributed to the Master of the Washington Coronation, <em>The Coronation of the Virgin</em>, 1324, painted surface 99.3 × 77.4 cm. Tempera and gold on panel. Washington, National Gallery of Art, 1952.5.87. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paolo_veneziano,_incoronazione_della_vergine,_1324.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Other Works No Longer Given to Paolo
+
+The *Pentecost* in the Musée des Beaux-Arts, Strasbourg, is given by Guarnieri to the Master of the Pesaro Crucifix, a painter whom Boskovits first singled out. The *Augustus and the Tiburtine Sibyl* in Stuttgart bears the date 1358 and the name of “Paulus” with a son, but Longhi recognised the inscription as false. Testi had already doubted the lettering, while still believing in the picture. The polyptych at Piove di Sacco was linked with Paolo through an inscription reported in 1891, which cannot be found on the work.
+
+<figure>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-86.jpg" data-zoom-src="/Images/Paolo-Veneziano/paolo-veneziano-86-zoom.jpg" alt="The Virgin and the apostles sit in a ring inside a room with a red floor. The Virgin, in dark blue with joined hands, is at the top between two older apostles on a curved bench. The others sit around the sides and at the front, some with their backs to the viewer. All have gold haloes.">
+  <figcaption>Attributed to the Master of the Pesaro Crucifix by Guarnieri, <em>Pentecost</em>. Tempera and gold on panel. Strasbourg, Musée des Beaux-Arts. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pentecote_mg_9924.jpg">Rama</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/fr/">CC BY-SA 2.0 fr</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## Style and Technique
+
+Flores d'Arcais describes Paolo's art as a fine balance between Byzantine tradition and modern elegance. The signed works show the change over twenty-five years. At Vicenza the saints still follow Byzantine types, while the hem of the Virgin's mantle already runs in a soft Gothic line. By 1347 the bodies are longer and the colours lighter, and in 1358 the figures of the Frick *Coronation* are slender and almost weightless.
+
+Giotto's part is debated. Platts holds that Paolo copied the Arena Chapel and later worked with Giotto's followers at Verona. Testi, by contrast, denied in 1909 that he had learned anything from Giotto.
+
+Patterned silks cover thrones, cushions and mantles. Cozzi found one stamped palmette pattern on the mantle of Saint Lucy at Krk and in the Madonnas at Maderno, in the Norton Simon Museum and formerly in the Cookson collection. It is number 125 in Brigitte Klesse's repertory of painted silks. Such repetitions show how the workshop reused its tools.
+
+The punches in the gold help with dates, but the evidence does not all agree. Salvador found the three-dot punch in Paolo's haloes from 1349 onwards. The restorers of the *Choir of Angels*, which Petrocchi dates about 1345, found at least three punches there, and one of them has three dots.
+
+Several works were made to move. Guarnieri has studied the folding cover of San Marco and the reversible altarpiece of Piran, and considers a similar function for the panel at Rab. Palladino suggests a folding structure for the Yale saints.
+
+## Critical Fortune
+
+<a href="/scholars.html#cavalcaselle-giovanni-battista">Giovanni Battista Cavalcaselle</a> accepted only four works by Paolo. Testi collected the documents in 1909 and judged him a modest painter beside his contemporaries elsewhere, yet the best in Venice in his time. The modern catalogue begins in 1930, when Sandberg Vavalà brought about thirty paintings together.
+
+Two tendencies followed. Pallucchini enlarged the catalogue and gave Paolo a youth on the mainland; Lazarev and Muraro kept close to the signed works. An exhibition at Zagreb in 1967 gathered the paintings of Dalmatia and Istria, and another at Rimini in 2002 set Paolo at the centre of the painting of the Adriatic. Pedrocco's monograph appeared in 2003, and Boskovits reconsidered the painter's course in 2009. The Getty exhibition of 2021 turned attention to the small triptychs and to their reconstruction.
+
+[Guariento](/Content/Artists/XIV-c/Guariento-di-Arpo.html) is among the mainland painters for whom, according to Flores d'Arcais, Paolo's Madonnas served as models.
+
+## Sources
+
+**Documents**
+
+Dubrovnik, will of Šimun Rastić, 3 March 1348, and will of Nikola Lukarić, 18 April 1352 (published by Muraro 1969, p. 88; cited by Rullo 2014).
+
+Treviso, memorandum of Oliviero Forzetta, 1335 (published by Muraro 1969, pp. 86–87; cited by Rullo 2014 and Cozzi 2016).
+
+Venice, sale of land from the dowry of Caterina Baldoino, 25 February 1339 (published by Pedrocco 2003, p. 54; cited by Rullo 2014 and Cozzi 2016).
+
+Venice, will of Doge Francesco Dandolo, 26 October 1339 (published by Muraro 1969, p. 40; cited by Rullo 2014).
+
+Venice, Archivio di Stato, act of the notary Pietro Della Torre, 30 March 1341 (cited by Testi 1909, p. 187, and Rullo 2014).
+
+Venice, appointment of “ser Paulus pinctor” for the Feast of the Marys, 16 September 1342 (published by Muraro 1969, p. 87; cited by Rullo 2014 and Baradel 2019).
+
+Venice, Procurators of San Marco, allocation of 20 May 1343 and payment of 20 January 1346 *more veneto* (published by Muraro 1969, pp. 87–88; cited by Testi 1909 and Rullo 2014).
+
+Venice, Archivio di Stato, Grazie, XV, fol. 73, September 1362, and XVI, fol. 62, 1366 (cited by Testi 1909, pp. 135, 187).
+
+Venice, will of Nicolò, son of Cipriano of Zara, 16 August 1374 (cited by Testi 1909, pp. 135–136).
+
+**Modern studies**
+
+Art Institute of Chicago, records 1947.116 and 1958.304, https://api.artic.edu (consulted 30 December 2026).
+
+Baradel, Valentina, “Diramazioni adriatiche di botteghe veneziane. L'isola di Veglia (Krk), da Paolo Veneziano a Jacobello del Fiore”, in *La Serenissima via mare*, edited by Valentina Baradel and Cristina Guarnieri, Padova University Press, 2019, pp. 57–74, https://www.padovauniversitypress.it/it/publications/9788869381775 (consulted 30 December 2026).
+
+Bettini, Sergio, *Pitture cretesi-veneziane, slave e italiane del Museo Nazionale di Ravenna*, Ravenna, 1940, pp. 98–102 (cited by Flores d'Arcais 1998).
+
+Boskovits, Miklós, “Paolo Veneziano: riflessioni sul percorso”, *Arte cristiana*, XCVII, 2009, 851, pp. 81–90, and 852, pp. 161–170 (cited by Rullo 2014 and Cozzi 2016).
+
+Boskovits, Miklós, catalogue entries on *The Crucifixion* (1939.1.143) and *The Coronation of the Virgin* (1952.5.87), National Gallery of Art, Washington, 2016, https://www.nga.gov (consulted 30 December 2026).
+
+Cavalcaselle, Giovanni Battista, and Crowe, Joseph Archer, *Storia della pittura in Italia dal secolo II al secolo XVI*, IV, Florence, 1887, pp. 277–286 (cited by Rullo 2014).
+
+Cozzi, Enrica, “Paolo Veneziano e bottega: il polittico di Santa Lucia e gli antependia per l'isola di Veglia”, *AFAT*, 35, 2016, pp. 235–293, https://doi.org/10.13137/2499-6750/16269.
+
+De Marchi, Andrea, review of the exhibition of 2021, *The Burlington Magazine*, April 2022, pp. 404–406, https://flore.unifi.it (consulted 30 December 2026).
+
+Fiocco, Giuseppe, “Primizie di Maestro Paolo Veneziano”, *Dedalo*, XI, 1930–1931, pp. 877–894 (cited by Rullo 2014).
+
+Fiocco, Giuseppe, “Le pale feriali”, in *La Pala d'oro*, edited by Hahnloser, Venice, 1965, pp. 161–167 (cited by Rullo 2014).
+
+Flores d'Arcais, Francesca, “Paolo Veneziano”, *Enciclopedia dell'Arte Medievale*, 1998, https://www.treccani.it (consulted 30 December 2026).
+
+Fossaluzza, Giorgio, in *Da Paolo Veneziano a Canova*, Venice, 2000, pp. 38–43 (cited by Rullo 2014 and Palladino 2023).
+
+Gallerie dell'Accademia, Venice, records of the Santa Chiara polyptych (cat. 21) and the *Madonna* with two donors (cat. 786), https://www.gallerieaccademia.it (consulted 30 December 2026).
+
+Gamulin, Grgo, “Un crocifisso di Maestro Paolo e altri due del Trecento”, *Arte Veneta*, XIX, 1965, pp. 32–43 (cited by Rullo 2014 and Cozzi 2016).
+
+Guarnieri, Cristina, “Per un corpus della pittura veneziana del Trecento al tempo di Lorenzo”, *Saggi e Memorie di storia dell'arte*, 30, 2006, pp. 1–131.
+
+Guarnieri, Cristina, “Problemi di attribuzione e classificazione tipologica nella pittura veneziana del Trecento, a partire da tre tavole della Collezione Crespi”, in *I Fondi oro della Collezione Alberto Crespi al Museo Diocesano di Milano*, Silvana Editoriale.
+
+Guarnieri, Cristina, “Il passaggio tra due generazioni: dal Maestro dell'Incoronazione a Paolo Veneziano”, in *Il secolo di Giotto nel Veneto*, Venice, 2007, pp. 153–201 (cited by Rullo 2014).
+
+Guarnieri, Cristina, “Per la restituzione di due croci perdute di Paolo Veneziano: il leone marciano del Museo Correr e i dolenti della Galleria Sabauda”, in *Medioevo adriatico*, Rome, 2010, pp. 133–158 (cited by Rullo 2014).
+
+Guarnieri, Cristina, “Lo svelamento rituale delle reliquie e le pale ribaltabili di Paolo Veneziano sulla costa istriano-dalmata”, in *La Serenissima via mare*, Padova University Press, 2019, pp. 39–53, https://www.padovauniversitypress.it/it/publications/9788869381775 (consulted 30 December 2026).
+
+Gvelesiani, Mariam, “Paolo Veneziano. Polyptych. 14th century”, in *The Integrated Study of the Western European Fine Arts Collections of the Georgian National Museum*, edited by Nino Tabutsadze, Tbilisi, 2021, pp. 65–105.
+
+Harvard Art Museums, record 1937.33, https://harvardartmuseums.org (consulted 30 December 2026).
+
+J. Paul Getty Museum, checklist of the exhibition *Paolo Veneziano: Art and Devotion in 14th-Century Venice*, Los Angeles, 2021 (consulted 30 December 2026).
+
+Kiel, “Das Polyptychon von Paolo und Giovanni Veneziano in Sanseverino Marche”, *Pantheon*, XXXV, 1977, pp. 105–108 (cited by Rullo 2014 and De Marchi 2022).
+
+King, Donald, study of the Krk frontal, 1965 (cited by Cozzi 2016).
+
+Kress Collection Digital Archive, record K1225, https://kress.nga.gov/Detail/objects/2741 (consulted 30 December 2026).
+
+Klesse, Brigitte, repertory of silks in Italian painting of the fourteenth century, 1967, no. 125 (cited by Cozzi 2016).
+
+Laclotte, Michel, 1956 (cited by De Marchi 2022 and by Boskovits 2016).
+
+Lazarev, Viktor, “Maestro Paolo e la pittura veneziana del suo tempo”, *Arte Veneta*, VIII, 1954, pp. 77–89 (cited by Rullo 2014 and Cozzi 2016).
+
+Longhi, Roberto, *Viatico per cinque secoli di pittura veneziana*, Florence, 1946, pp. 6–7, 44–46 (cited by Rullo 2014).
+
+Lucco, Mauro, “Pittura del Trecento a Venezia”, in *La pittura in Italia. Il Duecento e il Trecento*, I, Milan, 1986, pp. 176–188 (cited by Rullo 2014).
+
+Marchi, Alessandro, “Madonna della pera”, in *Imago Virginis*, edited by Cellini, Cesena, 1988, pp. 10–15 (cited by Rullo 2014).
+
+Metropolitan Museum of Art, New York, records 1971.115.5 and 32.100.87, https://www.metmuseum.org (consulted 30 December 2026).
+
+Morozzi, in *Histria. Opere d'arte restaurate: da Paolo Veneziano a Tiepolo*, Milan, 2005, pp. 100–108 (cited by Rullo 2014 and Guarnieri 2019).
+
+Muraro, Michelangelo, *Paolo da Venezia*, Milan, 1969 (cited by Rullo 2014 and Cozzi 2016).
+
+National Gallery of Art, Washington, biography of Paolo Veneziano, https://www.nga.gov (consulted 30 December 2026).
+
+National Gallery of Victoria, Melbourne, record and essay on the *Crucifixion*, 1966-4, https://www.ngv.vic.gov.au (consulted 30 December 2026).
+
+Paciaroni, 2018 (cited by De Marchi 2022).
+
+Palladino, Pia, catalogue entries 73a and 73b, *Italian Paintings*, 1, Yale University Art Gallery, https://publications.artgallery.yale.edu/italian-paintings/catalogue/volume-1/north-italian-schools/73b/ (consulted 30 December 2026).
+
+Pallucchini, Rodolfo, *La pittura veneziana del Trecento*, Venice and Rome, 1964, pp. 17–60 (cited by Rullo 2014 and Cozzi 2016).
+
+Pedrocco, Filippo, *Paolo Veneziano*, Milan, 2003 (cited by Rullo 2014 and Cozzi 2016).
+
+Petrocchi, Stefano, “Paolo Veneziano, Coro di angeli”, catalogue entry 22, with a restoration report by Carlotta Banchelli, Maria Rita Ciardi and Isabella Righetti, 2018.
+
+Pilo, “La ‘Crux de media ecclesia’ di Paolo Veneziano nella chiesa dei domenicani a Ragusa”, in *Gli affanni del collezionista*, Padua, 2005, pp. 21–25 (cited by Rullo 2014).
+
+Platts, Christopher, “Paolo Veneziano and Early Venetian Painting between Northern Europe, the Eastern Mediterranean, and Central Italy”, abstract, College Art Association, New York, 2019.
+
+Platts, Christopher, “A cardinal patron for Paolo Veneziano: Gozio Battagli and Venetian Gothic painting between Avignon and Rimini”, *The Burlington Magazine*, 168, January 2026 (abstract only).
+
+Prijatelj, Kruno, “Un polittico di Paolo Veneziano a Skradin”, *Arte Veneta*, XIII–XIV, 1959–1960, pp. 25–29 (cited by Cozzi 2016).
+
+Rullo, Alessandra, “Paolo Veneziano (Paolo da Venezia)”, *Dizionario Biografico degli Italiani*, 81, 2014, https://www.treccani.it/enciclopedia/paolo-veneziano_(Dizionario-Biografico)/ (consulted 30 December 2026).
+
+Salvador, Roberta, 2006–2007 (cited by Gallerie dell'Accademia).
+
+Sandberg Vavalà, Evelyn, “Maestro Paolo Veneziano”, *The Burlington Magazine*, LVII, 1930, pp. 160–183 (cited by Rullo 2014 and Cozzi 2016).
+
+Save Venice, record of the Santa Chiara polyptych, https://www.savevenice.org (consulted 30 December 2026).
+
+Testi, Laudedeo, *La storia della pittura veneziana*, I, *Le origini*, Bergamo, 1909, pp. 135–136, 185–208, https://archive.org/details/lastoriadellapit01test (consulted 30 December 2026).
+
+van Marle, Raimond, *The Development of the Italian Schools of Painting*, IV, The Hague, 1924, pp. 5–29 (cited by Rullo 2014).
+
+Victoria and Albert Museum, London, “Veglia Altar Frontal”, T.1-1965, https://collections.vam.ac.uk (consulted 30 December 2026).
+
+Witty, John, doctoral thesis, Emory University, 2021, https://etd.library.emory.edu (consulted 30 December 2026).
