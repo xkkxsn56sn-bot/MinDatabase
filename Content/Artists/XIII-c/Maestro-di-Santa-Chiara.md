@@ -264,9 +264,9 @@ On each side four scenes are stacked one above the other. They tell her life fro
 
 The panel was heavily repainted in the seventeenth century. A restoration of 1920 freed the narrative scenes from the repaints. The figure of Clare was cleaned later. The inscription at the foot was painted in oil in recent letters when Aubert saw it in 1905. According to Frugoni, it disappeared in a restoration of 1954.
 
-In 2024 the dossal was lent to the exhibition on the Maestro di San Francesco at the Galleria Nazionale dell'Umbria in Perugia. The exhibition placed it beside works by the painter whom Garrison had seen as its model. The photograph was taken there, against the blue wall of the exhibition. It shows the panel frontally and in good light. It has been cropped to remove the exhibition label.
+In 2024 the dossal was lent to the exhibition on the Maestro di San Francesco at the Galleria Nazionale dell'Umbria in Perugia. The exhibition placed it beside works by the painter whom Garrison had seen as its model.
 
-The dossal normally stands in one arm of the transept of Santa Chiara. The sources do not agree on whether it is the left or the right arm. Zappasodi places it on the end wall of the left transept, facing the Maestà. The Fondazione Zeri and the *Enciclopedia dell'Arte Medievale* give the opposite arrangement. The zoom shows the details of the face and of the scenes.
+The dossal normally stands in one arm of the transept of Santa Chiara. The sources do not agree on whether it is the left or the right arm. Zappasodi places it on the end wall of the left transept, facing the Maestà. The Fondazione Zeri and the *Enciclopedia dell'Arte Medievale* give the opposite arrangement.
 
 ### The Upper Part of the Dossal
 
@@ -289,7 +289,7 @@ The head of Clare dominates the centre. Her face is long and oval, with a long s
 
 The scenes are painted with great liveliness. The figures are small but expressive, with simple gestures. The buildings are drawn as boxes with towers and coloured roofs. The painter uses bright colours: red, blue, white and gold. Small inscriptions in the red bands name each scene.
 
-The photograph is a detail of the full image of the dossal shown at Perugia in 2024. The zoom shows each scene clearly. Small losses and cracks can be seen in the paint and the gold. The colours are well preserved after the removal of the repaints. The image allows the scenes to be read one by one.
+Small losses and cracks can be seen in the paint and the gold. The colours are well preserved after the removal of the repaints.
 
 ### The Lower Part of the Dossal
 
@@ -312,7 +312,7 @@ At the foot of the central figure, the words SANCTA CLARA are painted in gold. A
 
 The scenes of the lower part are more crowded than those of the upper part. The crowds of the palm and of the funeral fill the compartments to the edge. The faces are drawn in rows, one behind the other. The painter uses the red of the young Clare to mark her in the crowd. The rich colours contrast with the plain dress of the saint in the centre.
 
-The photograph is a detail of the full image of the dossal shown at Perugia in 2024. The zoom shows the scenes and the inscription. The lower edge of the frame shows some damage. The colours are bright and well preserved. The image completes the reading of the eight stories.
+The lower edge of the frame shows some damage. The colours are bright and well preserved.
 
 ### The Head of Saint Clare
 
@@ -335,7 +335,7 @@ The image of Clare in the dossal became a model for later images. Painters of th
 
 The comparison with the Virgin of the Maestà is close. Both faces are long, with large eyes and arched brows. Both figures point with one hand. Zappasodi saw in this gesture a deliberate echo between the two panels. The two images were probably meant to be seen together.
 
-The detail is cropped from the photograph of the dossal shown at Perugia in 2024. Its size does not allow a zoom. The cracks in the paint and the tooling of the halo can be seen. The colours are shown under the even light of the exhibition. The image gives a close view of the master's way of painting a face.
+Cracks can be seen in the paint, and the halo is tooled.
 
 ### The Painted Cross of Santa Chiara
 
@@ -358,8 +358,6 @@ The cross was restored in 1938. In 1983 it was hung on a steel structure behind 
 
 The inscription at the base has been repainted. Cavalcaselle noted in 1875 that it was in oil and in modern letters. Aubert saw remains of older gold letters beneath. Frugoni, according to the guide of the basilica, considered it a seventeenth-century addition. The date of the cross therefore cannot rest on the inscription alone.
 
-The photograph was taken from below, near the altar. A stained-glass window and fragments of frescoes can be seen behind the cross. The perspective makes the lower part look larger than the upper. The zoom shows the face of Christ and the figures at the ends of the arms. The figures at the foot are small in this view.
-
 ### The Cross in the Apse of Santa Chiara
 
 <figure>
@@ -380,8 +378,6 @@ The cross is the largest of the master's works. It dominates the apse and the wh
 The view also shows the condition of the building. Much of the medieval decoration of the apse is lost. The walls are mostly bare, with a few fragments. The stained glass and the painted vault give colour to the space. The cross remains the main medieval image of the apse.
 
 The fragments of frescoes in the apse and the transept belong to later painters. Among them is the Maestro Espressionista di Santa Chiara, who worked in the church in the early fourteenth century. Thode had used the name Maestro di Santa Chiara for him. Aubert transferred the name to the painter of the cross. The two painters must not be confused.
-
-The photograph was taken by Sailko. It has been cropped at the bottom to remove the head of a visitor. The zoom shows the cross and the windows. The light comes from the windows and from lamps. No people can be recognized in the image.
 
 ### The Maestà of Santa Chiara
 
@@ -404,7 +400,7 @@ The Maestà has often been compared with the dossal for its style. Both faces ar
 
 The function of the panel is discussed. Todini and Gardner connected it with the altar of the Virgin in the transept. Hueck, followed by De Marchi and Zappasodi, placed it on the beam beside the cross, facing the dossal. A document of 1509 locates the altar of the Virgin on the east wall of the southern transept. The size of the panel matches that of the dossal, which supports the idea of a pair.
 
-The photograph was taken in the church by Sailko. The panel is seen slightly from below, with reflections on the gold. The zoom shows the faces and the throne. Some losses appear in the lower part. The colours are dark but well preserved.
+Some losses appear in the lower part of the panel. The colours are dark but well preserved.
 
 ### Painted Cross in the Fogg Museum
 
@@ -420,8 +416,6 @@ Christ hangs dead on the cross, his body bent to the left. His head falls on his
 The figures beside the body replace the large mourners at the ends of the arms. This arrangement is common in smaller crosses. The arms of the cross end in short square panels. The cross was probably made for a smaller church or for private devotion. Its original place is not known.
 
 Garrison catalogued the cross in 1949 as a work of the Master of Gualdo Tadino. He gave the same painter the great cross of Gualdo Tadino. Todini joined both crosses to the Master of Santa Chiara in 1989. The Harvard Art Museums follow this attribution. The Fondazione Zeri records both opinions.
-
-The photograph is an old black and white image. It does not show the colours of the painting. It is a reproduction released into the public domain. Its size does not allow a zoom. It shows the shape of the cross and the position of the figures.
 
 The comparison with the cross of Santa Chiara is instructive. The body of Christ has the same curve and the same thin limbs. The face has the same long features. The scale is different, and the figures are arranged differently. The attribution rests on these similarities of style.
 
@@ -448,7 +442,7 @@ The comparison with the cross of Santa Chiara shows similarities and differences
 
 Gualdo Tadino lies north of Assisi, on the old road through the Apennines. Its church of San Francesco belonged to the Franciscan friars. A cross with Francis at the foot was a common image in Franciscan churches. The cross of Gualdo is one of several such crosses in Umbria. It shows how the model spread through the region.
 
-The photograph was taken in the museum by Sailko. The cross hangs under a wooden ceiling, which can be seen at the top. The zoom shows the face of Christ and the figures. The colours are well preserved. Some losses can be seen on the surface.
+The colours are well preserved. Some losses can be seen on the surface.
 
 This page includes it because of Todini's attribution. The reader can compare it with the cross of Santa Chiara in the previous entries. The attribution is presented as uncertain.
 
@@ -471,9 +465,7 @@ The comparison with the cross of Santa Chiara is close. In both crosses Francis 
 
 The legs of Christ are long and thin, with a greenish tone. The painter has shaded them with care. The gold frame of the panel is decorated with small patterns. The blue panel below the feet has patches of loss. The colours are bright under the light of the museum.
 
-The detail allows a close study of the painter's hand. The face of Francis is drawn with a few lines. The folds of the habit are simple. The blood is painted in thin red lines. These features can be compared with the small figures of the dossal of Santa Chiara.
-
-The photograph was taken in the museum by Sailko. It is one of a series of details of the cross. The zoom shows the figure of Francis and the blood in detail. The surface shows cracks and small losses. The image is shared under a CC BY licence.
+The detail allows a close study of the painter's hand. The face of Francis is drawn with a few lines. The folds of the habit are simple. The blood is painted in thin red lines. These features can be compared with the small figures of the dossal of Santa Chiara. The surface shows cracks and small losses.
 
 ### The Façade of Santa Chiara
 
@@ -495,8 +487,6 @@ The master's panels were painted for the interior of this church. The cross, the
 The church was altered in later centuries. Large flying buttresses were added along its side. The interior was remodelled and much of its painting was lost. The façade, however, keeps its medieval form. It is one of the best-known images of Assisi.
 
 The square in front of the church offers a wide view over the Umbrian plain. Pilgrims gather there before entering the church. The square was enlarged in later times. The church and the convent of the Poor Clares close its eastern side. The façade dominates the square.
-
-The photograph was taken in 2016. It shows only the upper part of the façade, without the portal. The sky is white and the light is soft. The zoom shows the stones and the tracery of the rose window. No people appear in the image.
 
 ### Maestro di San Francesco, Painted Cross of 1272
 
@@ -540,8 +530,6 @@ The detail also shows the quality of the Maestro di San Francesco. His figures a
 
 The cross of 1272 helps to date other works of the period. It is one of the few crosses with a precise date. Zappasodi used it to argue that the cross of Santa Chiara is later. The dossal of 1283 belongs to the following decade. The two works mark the development of Umbrian painting in these years.
 
-The photograph was taken in the Galleria Nazionale by Sailko in 2020. It shows the foot of the cross at high resolution. The zoom shows the face of Francis and the blood. The colours are well preserved. The image is shared under a CC BY licence.
-
 ### Giunta Pisano, Painted Cross of San Domenico, Bologna
 
 <figure>
@@ -563,8 +551,6 @@ Aubert compared the cross of Santa Chiara with Giunta's cross at Santa Maria deg
 
 Giunta's crosses were made for the churches of the mendicant orders. The Dominicans of Bologna and the Franciscans of Assisi and Pisa commissioned them. The image of the dead Christ suited the preaching of the friars on the Passion. The Poor Clares of Assisi took up the same image. The master of Santa Chiara painted it for them.
 
-The photograph was taken in the church by Sailko. The cross is seen slightly from the side, and its lower end is cut. The zoom shows the face of Christ and the pattern behind his body. The colours are dark but well preserved. The image is shared under a CC BY licence.
-
 ### The Cross of San Damiano
 
 <figure>
@@ -585,5 +571,3 @@ The comparison with the master's cross is striking. The cross of San Damiano sho
 For the nuns of Santa Chiara the cross of San Damiano was a precious relic. It recalled the conversion of Francis and the origins of their order. The cross of the master was a new image for the new church. It joined the founder, Clare and the abbess at the foot of the dead Christ. The two crosses together tell the history of the community.
 
 The cross of San Damiano is now kept in a chapel of the church of Santa Chiara. Pilgrims come to pray before it. Copies of it are found in Franciscan churches all over the world. It has become a symbol of the Franciscan order. Its fame far exceeds that of the master's cross.
-
-The photograph comes from the Web Gallery of Art. The background has been removed and replaced with black. Its size does not allow a zoom. The colours are bright and well preserved. The image is in the public domain.
