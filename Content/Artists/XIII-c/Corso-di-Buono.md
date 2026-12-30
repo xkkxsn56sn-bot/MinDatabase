@@ -53,6 +53,7 @@ meta:
       - "Small Cross in the Harvard Art Museums (Fogg Museum), Cambridge, Massachusetts: 'perhaps' Corso for Bellosi; catalogued by the museum as by an unidentified Florentine artist"
       - "Madonna and Child with two angels, Misericordia, Lastra a Signa: Corso for Boskovits; Salerno di Coppo for Bellosi"
       - "Madonna and Child with two angels, Worcester Art Museum: Corso for Boskovits; for Bellosi a more modest painter close to the Magdalen Master"
+      - "Deposition and Entombment, Amsterdam, Rijksmuseum, SK-A-3392 and SK-A-3393: Corso for Boon and Chiodo; Grifo di Tancredi for Tartuferi; anonymous for the museum"
       - "Mosaics of the Baptistery dome in Florence: Corso's part, and whether he worked under Cimabue or on his own, is debated (Floridia, citing Schwarz)"
 
   - title: "STYLE AND FORMATION"
@@ -79,6 +80,8 @@ scholars:
     url: "/scholars.html#bellosi-luciano"
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
+  - title: "Chiodo, Sonia"
+    url: "/scholars.html#chiodo-sonia"
   - title: "Conti, Alessandro"
     url: "/scholars.html#conti-alessandro"
   - title: "Donati, Pier Paolo"
@@ -125,7 +128,7 @@ Bellosi did not accept all the additions. He removed two Madonnas, at Lastra a S
 
 ## Works
 
-The works below follow the order that Bellosi proposed in 1988: Remole, the Turin Cross, Montelupo, Girone, Mosciano and Signa. The Cambiano and Cambridge Crosses, the rejected attributions and the Baptistery mosaics come after them.
+The works below follow the order that Bellosi proposed in 1988: Remole, the Turin Cross, Montelupo, Girone, Mosciano and Signa. The Cambiano and Cambridge Crosses, the rejected attributions, the Amsterdam panels and the Baptistery mosaics come after them.
 
 ### The Madonna of Remole
 
@@ -291,6 +294,20 @@ The second is in the Worcester Art Museum, Massachusetts, inventory 1922.4. It w
   <figcaption>Madonna and Child with two angels, panel, 70 × 52 cm. Worcester, Massachusetts, Worcester Art Museum, inv. 1922.4. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
 </figure>
 
+### Two small panels in Amsterdam
+
+<figure>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-22.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-22-zoom.jpg" alt="A small square panel: a man lifts the body of Christ down from the cross, the Virgin holds his head, a kneeling man pulls a nail from his feet with pincers, and two mourning women stand at the sides before towers and walls.">
+  <figcaption>Attributed to Corso di Buono by Boon and Chiodo, to Grifo di Tancredi by Tartuferi, Deposition from the Cross, tempera on panel, 18.5 × 18 cm. Amsterdam, Rijksmuseum, SK-A-3392. Image: <a href="https://commons.wikimedia.org/wiki/File:De_kruisafneming_en_graflegging_De_kruisafneming,_SK-A-3392.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-23.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-23-zoom.jpg" alt="A small square panel: the Virgin bends over the body of Christ laid in a red tomb and embraces him; women with raised arms mourn behind her, and a dense group of haloed apostles fills the right side.">
+  <figcaption>Attributed to Corso di Buono by Boon and Chiodo, to Grifo di Tancredi by Tartuferi, Entombment of Christ, tempera on panel, 18.5 × 18 cm. Amsterdam, Rijksmuseum, SK-A-3393. Image: <a href="https://commons.wikimedia.org/wiki/File:De_kruisafneming_en_graflegging_De_graflegging,_SK-A-3393.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+Boon proposed in 1994 that Corso painted a *Deposition* and an *Entombment* in the Rijksmuseum. [Sonia Chiodo](/scholars.html#chiodo-sonia) found this more convincing than other names in 2004. Tartuferi gives the two panels to the young [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html), as a working hypothesis. The museum catalogues them as anonymous, about 1290, and lists the circle of Corso di Buono among the possible makers.
+
 ### The mosaics of the Baptistery
 
 Floridia writes that Corso worked on the mosaic decoration of the dome of the Baptistery of San Giovanni in Florence. Scholars do not agree on his role there, whether he worked under Cimabue or as a fully independent master (Schwarz 2014). Neither Bellosi nor Tartuferi gives him a particular scene. Bellosi linked the mosaic of the Annunciation to Zacharias with the painter of the Cross of San Miniato al Monte. Tartuferi quoted Ragghianti on the author of the stories in which a share by Cimabue has been supposed: a Cimabuesque master standing between the author of the Mosciano Madonna, Corso di Buono and the painter of the San Miniato Cross.
@@ -323,9 +340,13 @@ Bellosi, Luciano, *La pecora di Giotto*, Turin, 1985.
 
 Bellosi, Luciano, "Su Corso di Buono", in Luciano Bellosi (ed.), *Umbri e toscani tra Due e Trecento*, exhibition catalogue, Turin, 1988, pp. 39–52; reprinted in Luciano Bellosi, *«I vivi parean vivi». Scritti di storia dell'arte italiana del Duecento e del Trecento*, *Prospettiva*, 121–124, January–October 2006, Centro Di, pp. 95–102.
 
+Boon, "Twee dertiende-eeuwse Florentijnse paneelschilderingen in het Rijksmuseum", *Bulletin van het Rijksmuseum*, 42, 1994, pp. 347–355 (cited by Chiodo).
+
 Boskovits, Miklós, *Cimabue e i precursori di Giotto*, Florence, 1976, entry 57.
 
 Castelfranco, Giorgio, "Restauri e scoperte d'affreschi. Il pittore Corso", *Bollettino d'arte*, XXVIII, 1934–1935, pp. 322–334.
+
+Chiodo, Sonia, entry 15, in *L'arte a Firenze nell'età di Dante (1250–1300)*, ed. Angelo Tartuferi and Mario Scalini, Florence, Giunti, 2004, pp. 110–111.
 
 Conti, Alessandro, *I dintorni di Firenze*, Florence, 1983.
 
@@ -355,8 +376,12 @@ Tartuferi, Angelo, "Per il pittore fiorentino Corso di Buono", *Arte cristiana*,
 
 Tartuferi, Angelo, *La pittura a Firenze nel Duecento*, Florence, 1990, pp. 47–48, 103–104.
 
+Tartuferi, Angelo, "Riflessioni, conferme e proposte ulteriori sulla pittura fiorentina del Duecento", in *L'arte a Firenze nell'età di Dante (1250–1300)*, Florence, Giunti, 2004, pp. 51–65.
+
 **Museums and catalogue records**
 
 Harvard Art Museums, "Crucifix with the Virgin and Saint John the Evangelist, Christ the Redeemer, and a Praying Woman", 1929.250, collection online.
 
 Santuario di Santa Verdiana, Castelfiorentino, "Il Museo di Santa Verdiana", online.
+
+Rijksmuseum, Amsterdam, "The Deposition and the Entombment", SK-A-3392 and SK-A-3393, https://id.rijksmuseum.nl/200109813 and https://id.rijksmuseum.nl/200109814 (consulted 30 December 2026).

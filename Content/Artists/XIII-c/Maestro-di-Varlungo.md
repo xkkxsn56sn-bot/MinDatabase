@@ -180,7 +180,7 @@ The relation with Giotto became clearer after the recovery of a fragment of a la
 
 In 1987 and 1990 Tartuferi removed three works from the group: the Madonna in the Metropolitan Museum, a dossal once in the Fiammingo collection in Rome and a dossal at Yale. In his opinion they showed a much more modern response to the first works of Giotto. The distance from the panels of Varlungo, Romena and Stia seemed to him too great for the development of one artist. He called their painter the "Pseudo-Maestro di Varlungo" and dated his activity to the 1290s, beside that of the master.
 
-Parenti rejected this division in 2004. For her the three works belong to the last phase of a single painter. Tartuferi then changed his position. In the same year he admitted that the Metropolitan Museum Madonna could belong to the master's own development (reported by Stefano Casu). In 2009 he described it as a late work of the master, together with the two dossals, and in 2010 he again revised his first opinion (reported by Christiansen).
+Parenti rejected this division in 2004. For her the three works belong to the last phase of a single painter. Tartuferi then changed his position. In the same year he wrote that he could not decide between one painter and two. He could imagine the Metropolitan Museum Madonna as a later step of the master. He found it much harder to give him the two dossals. In 2009 he described the Madonna as a late work of the master, together with the two dossals, and in 2010 he again revised his first opinion (reported by Christiansen).
 
 The catalogue of the Yale University Art Gallery takes a middle position. Its author, [Laurence Kanter](/scholars.html#kanter-laurence), agrees with Parenti about the Metropolitan Museum and Fiammingo panels. He agrees with Tartuferi that the Yale dossal is by another hand, and gives it to Lippo di Benivieni.
 
@@ -188,7 +188,7 @@ The catalogue of the Yale University Art Gallery takes a middle position. Its au
 
 The proposed dates differ widely, sometimes by more than twenty years for the same work. Garrison's span from 1285 to 1310 seemed too long to Tartuferi, who placed the activity mostly in the last decade of the century. In the catalogue of the same book he speaks of the last fifteen years. Previtali considered several possibilities: 1285–1305 for a companion of Giotto, 1265–1285 for his most important forerunner, or even the young Giotto himself in 1280–85. Marques dated some works as early as 1275–80.
 
-The order of the works is equally open. Kanter notes that no two writers after Previtali have agreed on the criteria for a sequence. Casu explains the difficulty by the mixture of modern and traditional features. For this reason each work below is given with its proposed dates and their authors.
+The order of the works is equally open. Kanter notes that no two writers after Previtali have agreed on the criteria for a sequence. Stefano Casu explains the difficulty by the mixture of modern and traditional features. For this reason each work below is given with its proposed dates and their authors.
 
 ## Works I: the core group
 
@@ -475,7 +475,7 @@ Tartuferi, Angelo, "Dipinti del Due e Trecento alla mostra 'Capolavori e Restaur
 
 Tartuferi, Angelo, *La pittura a Firenze nel Duecento*, Florence, Bruschi, 1990, pp. 47, 63–65, 67 and 111–113.
 
-Tartuferi, Angelo, "Riflessioni, conferme e proposte ulteriori sulla pittura fiorentina del Duecento", in *L'arte a Firenze nell'età di Dante (1250–1300)*, Florence, Giunti, 2004, pp. 51–65 (cited by Casu).
+Tartuferi, Angelo, "Riflessioni, conferme e proposte ulteriori sulla pittura fiorentina del Duecento", in *L'arte a Firenze nell'età di Dante (1250–1300)*, Florence, Giunti, 2004, pp. 51–65.
 
 Tartuferi, Angelo, 2009, p. 75, and 2010, p. 105 (cited by the Metropolitan Museum).
 

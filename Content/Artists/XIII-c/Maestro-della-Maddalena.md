@@ -528,9 +528,14 @@ A Madonna once in the Albrighi collection in Florence, 58.5 × 36.5 cm, has been
 
 ## The San Diego dossal
 
-The Timken Museum of Art in San Diego owns a dossal from the convent of Santa Maria a Candeli near Florence. The Virgin and Child sit in the middle with two angels, and scenes of the Passion stand on both sides. The Fondazione Zeri lists twelve scenes, from the Last Supper to the *Noli me tangere*. Tartuferi speaks of six stories. The size is given as 67.3 × 179.4 cm by the museum, 66.5 × 179 cm by the Fondazione Zeri and 60.8 × 171.3 cm by Tartuferi.
+The Timken Museum of Art in San Diego owns a dossal from the convent of Santa Maria a Candeli near Florence. The Virgin and Child sit in the middle with two angels, and scenes of the Passion stand on both sides. The Fondazione Zeri lists twelve scenes, from the Last Supper to the *Noli me tangere*. Tartuferi speaks of six stories in one place of his book of 1990 (p. 93) and of twelve in two others (pp. 62 and 109). The size is given as 67.3 × 179.4 cm by the museum, 66.5 × 179 cm by the Fondazione Zeri and 60.8 × 171.3 cm by Tartuferi.
 
-Two painters shared the work. The middle is given to the Magdalen Master, whose last works Tartuferi places here, in 1285–90. The Passion scenes are by the painter once called the Maestro di San Gaggio and now identified by many scholars with [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html). Tartuferi thinks that this younger painter was trained in a circle close to the Magdalen Master's workshop. No document records their collaboration. The work is not reproduced here; no free reproduction is available.
+Two painters shared the work. The middle is given to the Magdalen Master, whose last works Tartuferi places here, in 1285–90. The Passion scenes are by the painter once called the Maestro di San Gaggio and now identified by many scholars with [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html). Tartuferi thinks that this younger painter was trained in a circle close to the Magdalen Master's workshop. No document records their collaboration.
+
+<figure>
+  <img src="/Images/Grifo-di-Tancredi/grifo-di-tancredi-38.jpg" alt="A long panel in a wooden frame with metal rosettes. The crowned Virgin holds the Child, dressed in red, in the centre, under two bowing angels. Twelve small Passion scenes fill the sides in two rows, three on each side of each row.">
+  <figcaption>Magdalen Master (centre) and the Master of San Gaggio, now often called Grifo di Tancredi (scenes), Madonna and Child with two angels and twelve scenes of the Passion, centre 1285–90 (Tartuferi), panel, 67.3 × 179.4 cm (museum). San Diego, Timken Museum of Art, 1967:001. Image: <a href="https://commons.wikimedia.org/wiki/File:Magdalene_Master_-_Madonna_and_Child_and_Two_Angels,_with_Twelve_Scenes_from_the_Passion.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
 ## The Last Supper in Avignon and the small works
 

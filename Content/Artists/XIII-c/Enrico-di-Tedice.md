@@ -53,7 +53,7 @@ meta:
       - "Cross from Castellare and Bargello panel: Master of the Castellare Crucifix (Garrison 1949); sometimes Enrico himself (cf. Caleca 1986); Enrico's circle (Tartuferi 1990); perhaps an earlier phase of Enrico (Ascani 1993)"
       - "Fragment in the Sante Eufrasia e Barbara, Pisa: Enrico's circle (Tartuferi 1990); a different painter (Carli 1958)"
       - "Madonna, Peccioli: brought close to Enrico by Ragghianti (1955), followed by Marques (1987); Florentine, 1270–1280 (Garrison 1949); a Florentine painter close to the Master of the Bigallo, shortly after the middle of the century (Tartuferi 1990, after a note of Offner)"
-      - "Two small panels with the Deposition and the Entombment, Amsterdam, Rijksmuseum, SK-A-3392 and SK-A-3393, and a panel with the Mocking of Christ and the Way to Calvary, formerly in the Harris collection, London: given to Enrico by Van Marle; a Florentine follower of Cimabue, 1295–1305 (Garrison 1949); catalogued by Tartuferi (1990) with the Master of San Gaggio; anonymous, c. 1290 (Rijksmuseum)"
+      - "Two small panels with the Deposition and the Entombment, Amsterdam, Rijksmuseum, SK-A-3392 and SK-A-3393, and a panel with the Mocking of Christ and the Way to Calvary, formerly in the Harris collection, London: given to Enrico by Van Marle; a Florentine follower of Cimabue, 1295–1305 (Garrison 1949); catalogued by Tartuferi (1990) with the Master of San Gaggio; the Amsterdam panels: Corso di Buono for Boon (1994) and Chiodo (2004); anonymous, c. 1290 (Rijksmuseum)"
       - "'Maestro Tedice' as Enrico's father: a construction of Sirén (1922) without evidence"
       - "Ranieri di Ugolino as the Master of San Martino: proposed by Garrison (1949) on a suggestion of Offner, opposed by Lasareff (1955); without evidence for Ascani"
 
@@ -81,6 +81,8 @@ scholars:
     url: "/scholars.html#caleca-antonino"
   - title: "Carli, Enzo"
     url: "/scholars.html#carli-enzo"
+  - title: "Chiodo, Sonia"
+    url: "/scholars.html#chiodo-sonia"
   - title: "Cuppini, Luciano"
     url: "/scholars.html#cuppini-luciano"
   - title: "Garrison, Edward B."
@@ -264,7 +266,7 @@ Two other works in the Museo Nazionale di San Matteo are often shown under Enric
 
 Two small panels in the Rijksmuseum in Amsterdam, SK-A-3392 and SK-A-3393, show the Deposition from the Cross and the Entombment of Christ. Each measures 18.5 × 18 cm (Tartuferi; Rijksmuseum). They came to the museum with the bequest of J. W. E. vom Rath in 1941 (Rijksmuseum). A third small panel, formerly in the Harris collection in London, shows the Mocking of Christ and the Way to Calvary. Tartuferi describes it as much abraded and retouched. The work is not reproduced here; no free reproduction is available.
 
-[Van Marle](/scholars.html#van-marle-raimond) gave the panels to Enrico di Tedice and treated the Harris panel as part of the same ensemble (Tartuferi). Garrison (1949) classed them as works of a Florentine follower of Cimabue, of 1295–1305. Tartuferi lists them in his catalogue of the Master of San Gaggio, a Florentine painter active from the last decades of the thirteenth century into the first years of the fourteenth; he records Marques' name "Maestro delle tavole Harris" for the Harris panel. The Rijksmuseum now catalogues its two panels as anonymous, about 1290, and lists the circle of [Corso di Buono](/Content/Artists/XIII-c/Corso-di-Buono.html) among the possible makers. No recent study cited here keeps the attribution to Enrico.
+[Van Marle](/scholars.html#van-marle-raimond) gave the panels to Enrico di Tedice and treated the Harris panel as part of the same ensemble (Tartuferi). Garrison (1949) classed them as works of a Florentine follower of Cimabue, of 1295–1305. Tartuferi lists them in his catalogue of the Master of San Gaggio, a Florentine painter active from the last decades of the thirteenth century into the first years of the fourteenth; he records Marques' name "Maestro delle tavole Harris" for the Harris panel. In 2004 he confirmed the Amsterdam panels, as a working hypothesis, as early works of the same painter, whom he now called [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html). Boon had proposed [Corso di Buono](/Content/Artists/XIII-c/Corso-di-Buono.html) in 1994, and [Sonia Chiodo](/scholars.html#chiodo-sonia) found this more convincing in 2004. The Rijksmuseum now catalogues its two panels as anonymous, about 1290, and lists the circle of Corso di Buono among the possible makers. No recent study cited here keeps the attribution to Enrico.
 
 <figure>
   <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-22.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-22-zoom.jpg" alt="A small square panel: a man lifts the body of Christ down from the cross, the Virgin holds his head, a kneeling man pulls a nail from his feet with pincers, and two mourning women stand at the sides before towers and walls.">
@@ -300,6 +302,8 @@ Bacci, Peleo, *Il Camposanto di Pisa non è di Giovanni di Nicola Pisano*, Pisa,
 
 Bacci, Peleo, "Un crocifisso ignorato di Giunta Pisano e i suoi rapporti con la pittura umbra del XIII secolo", *Bollettino d'arte*, IV, 1924–1925, 1, pp. 241–252.
 
+Boon, "Twee dertiende-eeuwse Florentijnse paneelschilderingen in het Rijksmuseum", *Bulletin van het Rijksmuseum*, 42, 1994, pp. 347–355 (cited by Chiodo).
+
 Caleca, Antonino, in *Mostra del restauro*, exhibition catalogue, Pisa, 1972, p. 27.
 
 Caleca, Antonino, "Pittura del Duecento e del Trecento a Pisa e a Lucca", in *La pittura in Italia. Il Duecento e il Trecento*, Milan, 1986, I, pp. 233, 235, 238 f.; II, pp. 569, 655, 667.
@@ -307,6 +311,8 @@ Caleca, Antonino, "Pittura del Duecento e del Trecento a Pisa e a Lucca", in *La
 Carli, Enzo, *Pittura medievale pisana*, Milan, 1958, pp. 36–39, 47–52.
 
 Carli, Enzo, *Il Museo di Pisa*, Pisa, 1974, pp. 39–42.
+
+Chiodo, Sonia, entry 15, in *L'arte a Firenze nell'età di Dante (1250–1300)*, ed. Angelo Tartuferi and Mario Scalini, Florence, Giunti, 2004, pp. 110–111.
 
 Coor-Achenbach, G., 1944, p. 145, n. 60 (cited by Tartuferi).
 
@@ -341,6 +347,8 @@ Sirén, Osvald, *Toskanische Maler im XIII. Jahrhundert*, Berlin, 1922, pp. 181�
 Supino, Igino Benvenuto, *Arte pisana*, Florence, 1904, p. 250.
 
 Tartuferi, Angelo, *La pittura a Firenze nel Duecento*, Florence, Alberto Bruschi, 1990, pp. 9, 14, 18 n. 3, 22 n. 41, 32, 36 n. 41, 51, 107–108.
+
+Tartuferi, Angelo, "Riflessioni, conferme e proposte ulteriori sulla pittura fiorentina del Duecento", in *L'arte a Firenze nell'età di Dante (1250–1300)*, Florence, Giunti, 2004, pp. 51–65.
 
 Toesca, Pietro, *Il Medioevo*, Turin, 1927, pp. 990 f., 1037 n. 42, 1039 n. 46.
 

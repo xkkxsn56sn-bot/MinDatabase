@@ -415,6 +415,8 @@ The panel in the church of San Remigio shows the Virgin with the Child on her le
 
 Later scholars returned to Florence. Ragghianti spoke in 1955 of a Master of San Remigio, trained near the [Magdalen Master](/Content/Artists/XIII-c/Maestro-della-Maddalena.html). Bologna saw a Florentine painter who looks forward to the last mosaics of the Baptistery. Boskovits attributed the panel to the supposed Gaddo in 1976, and placed it in the early 1280s. Marques preferred an unnamed Florentine and a date of about 1275–1280.
 
+Boskovits later changed his view. He proposed that the Magdalen Master began the panel and that [Grifo di Tancredi](/Content/Artists/XIII-c/Grifo-di-Tancredi.html) finished it, above all the two angels. Labriola reported this idea in 2000, and [Sonia Chiodo](/scholars.html#chiodo-sonia) largely accepted it in 2003. Tartuferi did not agree in 2004. He found the angels fully in keeping with the rest of the panel, and kept "Gaddo Gaddi" as a convenient name for the group.
+
 [Federico Zeri](/scholars.html#zeri-federico) wrote the name of the school of Cimabue on his photograph. The catalogue of the Fondazione Zeri lists the panel under an anonymous Florentine influenced by Cimabue, about 1290–1300. It also records that Bellosi used the name Master of San Remigio in 1985.
 
 ### The Cross of the Galleria dell'Accademia, Florence
@@ -425,7 +427,7 @@ The work is not reproduced here; no free reproduction is available.
 
 Wilhelm Suida published it in 1905 with the painter of the Rucellai Madonna, now recognised as Duccio. [Osvald Sirén](/scholars.html#siren-osvald) linked it with Cimabue in 1922. [Evelyn Sandberg Vavalà](/scholars.html#sandberg-vavala-evelyn) in 1929 saw a Florentine influenced by Siena, who also painted the Cross at Paterno. [Luisa Marcucci](/scholars.html#marcucci-luisa) gave it to Duccio in the 1950s, and Marques returned to that view in 1987.
 
-Boskovits attributed the Cross firmly to the supposed Gaddo in 1976. Bellosi in 1998 separated it from the Cross of Paterno and from the Madonna of San Remigio. [Sonia Chiodo](/scholars.html#chiodo-sonia) in 2003 found it very close to the Cross of Paterno, but doubted that its painter made the lunette of the cathedral. The Cross was restored by Sandra Pucci and presented in 2019. The announcement stated that scholars now question the unity of the "Gaddo Gaddi" group. It kept together only this Cross, the Cross of Paterno and the small Madonna in Birmingham.
+Boskovits attributed the Cross firmly to the supposed Gaddo in 1976. Bellosi in 1998 separated it from the Cross of Paterno and from the Madonna of San Remigio. Chiodo in 2003 found it very close to the Cross of Paterno, but doubted that its painter made the lunette of the cathedral. The Cross was restored by Sandra Pucci and presented in 2019. The announcement stated that scholars now question the unity of the "Gaddo Gaddi" group. It kept together only this Cross, the Cross of Paterno and the small Madonna in Birmingham.
 
 ### The Cross of Santo Stefano a Paterno
 
@@ -621,6 +623,8 @@ Hueck, Irene, "Le matricole dei pittori fiorentini prima e dopo il 1320", *Bolle
 
 Labriola, Ada, "Gaddi, Gaddo", *Dizionario Biografico degli Italiani*, 51, Rome, 1998.
 
+Labriola, Ada, review of Bellosi's *Cimabue*, 2000, pp. 341–352, at p. 352, n. 51 (cited by Tartuferi).
+
 Longhi, Roberto, "Giudizio sul Duecento", *Proporzioni*, 2, 1948, pp. 5–54 (cited by Labriola and Tartuferi).
 
 Marcucci, Luisa, *Gallerie nazionali di Firenze. I dipinti toscani del secolo XIII*, Rome, 1958, pp. 68–71 (cited by Labriola and Tartuferi).
@@ -642,6 +646,8 @@ Sandberg Vavalà, Evelyn, *La Croce dipinta italiana*, Verona, 1929 (cited by La
 Tartuferi, Angelo, *La pittura a Firenze nel Duecento*, Florence, Bruschi, 1990, pp. 49–50, 57–58, 105–106.
 
 Tartuferi, Angelo, "Gaddi, Gaddo di Zanobi", *Enciclopedia dell'Arte Medievale*, VI, Rome, 1995, pp. 428–430.
+
+Tartuferi, Angelo, "Riflessioni, conferme e proposte ulteriori sulla pittura fiorentina del Duecento", in *L'arte a Firenze nell'età di Dante (1250–1300)*, Florence, Giunti, 2004, pp. 51–65.
 
 Toesca, Pietro, *Il Medioevo*, Turin, 1927, p. 1002 (cited by Labriola and Tartuferi).
 
