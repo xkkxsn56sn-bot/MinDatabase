@@ -116,7 +116,7 @@ Nothing is known of the painter's life, his workshop or his other works. The sou
 
 <figure>
   <img src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-04.jpg" data-zoom-src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-04-zoom.jpg" alt="A round-arched stone portal set into a wall of brick and pale stone, under a small tiled roof. Several thin columns, some of them twisted, stand on each side of the opening and continue above the capitals as carved mouldings; the outermost arch is edged with leaves. The dark wooden door has a lobed top. Two green flags hang across the opening, and the street in front is paved with stone.">
-  <figcaption>Fabriano, church of Sant'Agostino, portal, fourteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fabriano,_Chiesa_di_S.Agostino,_XIII-XIV_e_XVIII_secolo.jpg">Parsifall</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Fabriano, church of Sant'Agostino, portal, early fourteenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fabriano,_Chiesa_di_S.Agostino,_XIII-XIV_e_XVIII_secolo.jpg">Parsifall</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 According to the *Enciclopedia dell'Arte Medievale*, hermits of Saint Augustine settled in Fabriano in 1216. Their church was first called Santa Maria Nova. The museum says that the name of Sant'Agostino is documented only from 1457. Little remains of the fourteenth-century building: the encyclopaedia names a finely carved portal and two painted chapels.

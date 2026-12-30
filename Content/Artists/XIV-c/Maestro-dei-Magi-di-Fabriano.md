@@ -28,7 +28,7 @@ meta:
       - "Identification with Fra' Giovanni di Bartolomeo, an Olivetan monk documented as a sculptor in Fabriano from 1365, proposed by Sassi in 1955 (Rivista storica benedettina 24, pp. 1-4) and sustained by Donnini in 1993 and 2014. It rests on a coincidence of place, date and medium: no document ties the monk to any surviving statue. The Pinacoteca adopts it; the English catalogue entry of 2004 finds no basis for it and the Palazzo Venezia entry of 2025 records that it has had little following"
       - "The form Fra' Giovanni di Girolamo, found in an online review of the 2014 exhibition, is an error for Giovanni di Bartolomeo and has no documentary basis"
       - "Not to be confused with the Maestro di Campodonico, the fresco painter of San Biagio in Caprile, nor with the Maestro della Madonna di Campodonico, an anonymous carver named after a wooden Madonna: the shared toponym is a coincidence of provenance"
-      - "Not the author of the Calvary of the Beati Becchetti, made after 1393 by another carver of Fabriano; the link is one of context and not of attribution"
+      - "Not the author of the Calvary of the Beati Becchetti, dated by the museum to the second half or the end of the fourteenth century, by another carver of Fabriano; the link is one of context and not of attribution"
       - "Corpus built outward from an eponymous nucleus by chains of comparison: the core is accepted by the scholarship, the outer bands are graded and stay provisional"
 
   - title: "CHRONOLOGY"
