@@ -455,13 +455,13 @@ This page includes it because of Todini's attribution. The reader can compare it
 ### Saint Francis at the Foot of the Gualdo Cross
 
 <figure>
-  <img src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-19.jpg" data-zoom-src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-19-zoom.jpg" alt="Detail of the foot of a painted cross: the long green-tinged legs and crossed feet of Christ, pierced by a nail, with streams of red blood running down onto a blue panel below; at the left a small friar in a brown habit with a halo kneels and reaches towards the feet; the panel is framed in gold.">
+  <img src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-19.jpg" data-zoom-src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-19-zoom.jpg" alt="Detail of the foot of a painted cross: the long green-tinged legs of Christ, his feet side by side, each pierced by its own nail, with streams of red blood running down onto a blue panel below; at the left a small friar in a brown habit with a halo kneels and reaches towards the feet; the panel is framed in gold.">
   <figcaption>Painted cross of Gualdo Tadino, detail with Saint Francis at the feet of Christ, second half of the thirteenth century. Gualdo Tadino, Museo Civico Rocca Flea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_crocifisso_di_gualdo_tadino,_crocifisso_con_la_vergine,_giovanni_e_san_francesco,_1250-1300_ca._07.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This detail* shows the foot of the cross of Gualdo Tadino. Saint Francis kneels at the feet of Christ. He wears his brown habit and a gold halo. He reaches towards the feet with his hands. The image shows the devotion of the founder to the crucified Christ.
 
-The feet of Christ are crossed and pierced by a single nail. Blood flows from the wound in long red streams. The streams run down onto the blue panel below. The painter has shown the blood with great insistence. The detail invites the viewer to meditate on the Passion.
+The feet of Christ are set side by side, and each is pierced by its own nail. Blood flows from the wounds in long red streams. The streams run down onto the blue panel below. The painter has shown the blood with great insistence. The detail invites the viewer to meditate on the Passion.
 
 Francis is small beside the feet of Christ. His figure is bent, in an attitude of humility and love. His face turns towards the wounds. His hands seem to collect the blood. The image recalls the stigmata that Francis received on Mount La Verna.
 
@@ -522,13 +522,13 @@ Aubert had already noted points of contact between the Master of Santa Chiara an
 ### Saint Francis at the Foot of the Cross of 1272
 
 <figure>
-  <img src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22.jpg" data-zoom-src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22-zoom.jpg" alt="Detail of the foot of a painted cross: the large pale feet of Christ, crossed and nailed, with blood running down; at the left a small friar in a brown habit with a gold halo kneels with bent head and stretches both hands towards the feet; the background is dark with a gold lattice pattern; red and gold frame.">
+  <img src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22.jpg" data-zoom-src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22-zoom.jpg" alt="Detail of the foot of a painted cross: the large pale feet of Christ, side by side, each pierced by its own nail, with blood running down; at the left a small friar in a brown habit with a gold halo kneels with bent head and stretches both hands towards the feet; the background is dark with a gold lattice pattern; red and gold frame.">
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, detail with Saint Francis. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_07_francesco.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This detail* shows the foot of the cross of the Maestro di San Francesco. Saint Francis kneels at the feet of Christ and stretches out his hands towards them. He wears his brown habit and a gold halo. Blood runs from the wounds of the feet. The image is one of the finest early representations of this motif.
 
-The feet of Christ are large and pale. They are crossed and pierced by a single nail. Blood flows from the wound in thin red streams. The feet rest on a small ledge. The painter has modelled them with soft shading.
+The feet of Christ are large and pale. They are set side by side, and each is pierced by its own nail. Blood flows from the wounds in thin red streams. The painter has modelled them with soft shading.
 
 Francis kneels with his body bent forward. His head is bent, but his face does not touch the feet of Christ. His hands are stretched out towards the wound of the nearer foot. His habit falls in simple folds. The small figure expresses humility and love.
 
