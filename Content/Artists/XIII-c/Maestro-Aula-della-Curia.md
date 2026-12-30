@@ -147,6 +147,22 @@ An older view links the building with an earthquake of 1222. [Luigi Angelini](/s
   <figcaption>Pediment of the entrance, with an inscription of 1544 above. Bergamo, Palazzo vescovile. Photographed in 2016. Photo: <a href="https://commons.wikimedia.org/wiki/File:Palazzo_della_Curia_Vescovile_(Bergamo).jpg">Nazasca</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The words on the tablet, CVRIA EPISCOPALIS, mean "episcopal curia". The worn inscription above names two bishops of the Lippomano family. The end of the third line and of the fourth is not certain:
+
+> Nic(olao) Lypomano patruo<br>
+> ep(iscop)o Berg(omensi) et Petro ep(iscop)o<br>
+> succ(essori) adolesc(enti) ann(is) XXV[…]<br>
+> in sede religose praes[…]<br>
+> a Pau(lo) III pont(ifice) m(aximo) in episc(opatum)<br>
+> Veron(ensem) translato<br>
+> MDXLIIII
+{: .quote-latin}
+
+> To Niccolò Lippomano, the uncle, bishop of Bergamo, and to Pietro, bishop, his young successor, who presided devoutly in this see for twenty-five years or more and was transferred by Pope Paul III to the bishopric of Verona. 1544
+{: .quote-translation}
+
+The English translation was made for this page.
+
 ### The level of the floor
 
 The present floor rests on vaults. Scholars disagree about what was there when the walls were painted. Miller thought that the room originally rose through both storeys. Wartenberg follows her. She notes that the fragment of painted curtain on the north wall begins just above the present floor, which suggests a lower one. The stories of Christ would then have stood more than seven metres up.

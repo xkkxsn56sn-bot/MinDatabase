@@ -109,6 +109,8 @@ scholars:
     url: "/scholars.html#kreytenberg-gert"
   - title: "Milanesi, Gaetano"
     url: "/scholars.html#milanesi-gaetano"
+  - title: "Pasqui, Ubaldo"
+    url: "/scholars.html#pasqui-ubaldo"
   - title: "Toesca, Pietro"
     url: "/scholars.html#toesca-pietro"
   - title: "Valentiner, Wilhelm R."
@@ -196,6 +198,24 @@ Two cautions must accompany all of this. The first is methodological and has bee
 The physical history of the monument is a second, slower narrative laid over the first, and it must be reckoned with before the reliefs are used as evidence of anything. The first assault came within eleven years of completion: in 1341, with the collapse of Pier Saccone's rule and the passage of Arezzo into Florentine hands, the statuettes of the excommunicated bishop-lord that articulated the monument's framework were decapitated — a precisely targeted damnatio that spared the narrative reliefs, whose cities and soldiers carried no portrait charge, and struck only the repeated image of Guido himself. The monument then stood, mutilated but entire, through four centuries of the cathedral's history, until the great reordering of the building in the later eighteenth century. In 1783, under Bishop Niccolò Marcacci, the ensemble was taken down from its original position and re-erected in its present location against the north aisle wall; the operation, carried out in the climate of eighteenth-century liturgical rationalisation that was then also displacing the chapel of the Sacrament, was entrusted on the practical side to Angiolo Bini, and it was in this campaign that losses and disorders in the fabric were made good with stucco integrations — so that the monument the nineteenth century admired, and the one Milanesi's generation studied, was already a translation, its marble narrative patched with plaster and its architectural members re-jointed by eighteenth-century hands.
 
 The tradition about this translation deserves the same critical hygiene applied elsewhere in this entry. That the monument was moved in 1783 and that Bini reassembled it with stucco infills is reported in the modern restoration literature and in the diocesan documentation; the precise original site within the medieval cathedral, the extent of what was lost or recut in transit, and the degree to which the present sequence of the sixteen reliefs reproduces the original order are questions on which the published accounts are summary. The plaque set below the monument in 1783 records only that Bishop Marcacci had it brought "e sanctiore huiusce templi sacello", from the holiest chapel of the church. What is securely recent is the last chapter: a full conservative restoration of the cenotaph, conducted by a specialist studio for the diocese and the heritage authorities, was completed and unveiled at the end of 2016, with a public presentation of the results in January 2017 announced by the diocese of Arezzo. The cleaning recovered the legibility of the reliefs' surfaces — and with it the evidential basis for any future refinement of the division of hands — while documenting, as restorations do, how much of what the visitor sees is Trecento marble and how much is Settecento repair. For the student of Agnolo di Ventura the lesson is sobering and useful in equal measure: the principal, indeed the only signed, witness to his art is a monument twice remade — once by iconoclasm, once by relocation — and connoisseurship must read it as one reads a palimpsest, through the later layers and not as though they were absent.
+
+The plaque of 1783 can still be read. Angiolo and [Ubaldo Pasqui](/scholars.html#pasqui-ubaldo) printed its text in 1880 (*La cattedrale aretina e suoi monumenti*, p. 66, note 22); they left out the word *magis*, which is on the stone:
+
+> Guidonis Tarlati Aret(ini) antistitis<br>
+> cenotaphium miro artificio structum<br>
+> hominum magis quam temporis iniuria<br>
+> confractum<br>
+> e sanctiore huiusce templi sacello<br>
+> in hunc locum transferri<br>
+> pristinaeq(ue) formae restitui curavit<br>
+> Nicolaus Marcaccius episc(opus) Aretinus<br>
+> A. D. MDCCLXXXIII
+{: .quote-latin}
+
+> The cenotaph of Guido Tarlati, bishop of Arezzo, built with wonderful skill and broken more by the violence of men than by that of time, was moved from the holiest chapel of this church to this place and given back its former shape through the care of Niccolò Marcacci, bishop of Arezzo, in the year of the Lord 1783.
+{: .quote-translation}
+
+The English translation was made for this page.
 
 ## The Volterra question
 

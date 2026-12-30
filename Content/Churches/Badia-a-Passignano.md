@@ -372,6 +372,16 @@ Three canvases hang in the chapel. On the right wall, Pietro Igneo passes throug
   <figcaption>Alessandro Pieroni (attributed by Nicastro), John Gualbert pardons the murderer of his brother, canvas. Badia a Passignano, church of San Michele Arcangelo, chapel of John Gualbert. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_abbaziale_di_s._michele_a_passignano,_int.,_cappella_di_s.g._gualberto,_pala_di_aless._pieroni,_1580-1.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The marble plaque below the canvas tells what happened next:
+
+> Ob vitam amore Christi inimico condonatam Crucifixi imaginem sibi caput flectere seque benignis oculis intueri conspexit D(ivus) Io(annes).
+{: .quote-latin}
+
+> Because he had spared the life of his enemy for the love of Christ, Saint John saw the image of the Crucified bow its head to him and look at him with kind eyes.
+{: .quote-translation}
+
+The English translation was made for this page.
+
 <figure>
   <img src="/Images/Badia-a-Passignano/badia-a-passignano-29.jpg" data-zoom-src="/Images/Badia-a-Passignano/badia-a-passignano-29-zoom.jpg" alt="Marble altar wall with columns and a pediment framing a canvas of a crowned woman with a cross and keys among angels above kneeling monks; in front, a white marble effigy of a reclining monk holding a cross.">
   <figcaption>Altar wall of the chapel of John Gualbert, with the central canvas above the statue by Caccini. Badia a Passignano, church of San Michele Arcangelo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vincenzo_meucci,_Allegoria_della_Chiesa_Romana,_1709.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>

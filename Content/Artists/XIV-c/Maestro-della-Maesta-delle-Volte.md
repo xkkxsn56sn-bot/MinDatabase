@@ -173,6 +173,16 @@ In 1566 Fulvio della Corgna joined the oratory to the seminary, which used it as
   <figcaption>Perugia, church of the Maestà delle Volte, façade designed by Bernardino Sozi in 1584, with the inscription of 1590. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia_(37283).jpg">Accurimbono</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The inscription reads:
+
+> Antonio Maria Gallo S(anctae) R(omanae) E(cclesiae) cardinale et ep(iscop)o Perusino, huius sacri parietis ornamentu(m) partim ex pecunia legata olim a M(arco) Ant(onio) Oradino ep(iscop)o Uticensi, partim ex annuis huius ecclesiae vectigalibus concinnatum atque constructum est A. D. MDXC
+{: .quote-latin}
+
+> When Antonio Maria Gallo was cardinal of the Holy Roman Church and bishop of Perugia, the ornament of this sacred wall was put together and built, partly with the money once left by Marco Antonio Oradini, bishop of Utica, partly with the yearly income of this church, in the year of the Lord 1590.
+{: .quote-translation}
+
+Over the two doors run the words *Domus Dei est et porta coeli*, "It is the house of God and the gate of heaven" (Genesis 28:17). The English translations were made for this page.
+
 ## The painter and his works
 
 [Roberto Longhi](/scholars.html#longhi-roberto) treated the painter in his university lectures of 1953–1954 on Umbrian painting. The notes, edited by [Mina Gregori](/scholars.html#gregori-mina), were printed in 1973. Conti reviewed them in the following year. They confirm, he wrote, that the Maestro della Maestà delle Volte must not be confused with [Meo da Siena](/Content/Artists/XIV-c/Meo-da-Siena.html).

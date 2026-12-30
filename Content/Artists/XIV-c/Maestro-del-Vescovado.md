@@ -141,6 +141,24 @@ An early Christian sarcophagus now stands in front of the painted wall and hides
   <figcaption>Early Christian sarcophagus in front of the frescoes. Arezzo, cathedral, Tarlati chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_di_ciuccio_tarlati,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The inscriptions on the base were printed by Angiolo and [Ubaldo Pasqui](/scholars.html#pasqui-ubaldo) in 1880 (pp. 115–117). The first is dated 1340 and begins:
+
+> Anno Domini nostri Yhesu Christi MCCCXL, tempore domini Benedicti papae XII, indictione octava, tempore domini Bosii Dei gratia episcopi Aretini. Infrascriptae litterae fuerunt repertae in quodam pilastro marmoreo supra sepulcrum sancti Marcelli et Capsiae eius filiae et XII martirum Yhesu Christi et LIIII nobilissimorum et notissimorum omnium de urbe Aretina; qui sanctus Marcellus fuit vicarius generalis iustissimi imperatoris Tehodosii, qui Tehodosius dotavit ecclesiam sancti Donati et sancti Marcelli.
+{: .quote-latin}
+
+> In the year of our Lord Jesus Christ 1340, in the time of the lord Pope Benedict XII, in the eighth indiction, in the time of the lord Boso, by the grace of God bishop of Arezzo. The words written below were found on a marble pillar above the tomb of Saint Marcellus, of Capsia his daughter, of twelve martyrs of Jesus Christ and of fifty-four of the noblest and best known of all from the city of Arezzo. This Saint Marcellus was vicar general of the most just emperor Theodosius, and Theodosius endowed the church of Saint Donatus and Saint Marcellus.
+{: .quote-translation}
+
+The words copied from the pillar follow. They are an older epitaph, which names a woman called Cunemunda, but the stonecutter put them in the wrong order. A second text, also of 1340, lists the saints buried in the old cathedral. The last lines are later:
+
+> Supradictae sanctorum reliquiae post veteris Domus eversionem an. Domini MDLXI in hanc ecclesiam translatae partim in superiori ac inferiori altaris maioris loco, partim in hac urna reconditae servantur.
+{: .quote-latin}
+
+> The relics of the saints named above were brought into this church after the destruction of the old cathedral in the year of the Lord 1561. They are kept partly in the upper and lower place of the high altar, partly in this urn.
+{: .quote-translation}
+
+The English translations were made for this page.
+
 ## The frescoes of the Tarlati chapel
 
 ### The Crucifixion
@@ -159,7 +177,7 @@ The fresco fills the wall under the arch. Christ hangs on a tall cross against a
 
 The blood of Christ runs down the cross and over the rock, and reaches a skull in a hollow below. To the right of the rock kneels a knight in armour, with bare, joined hands. He wears a close-fitting cap, a mail collar and a blue surcoat, and carries a long sword. John's lowered hand points towards him, as Bartalini notes.
 
-The position of the knight is the usual one for the person who paid for a work. An inscription in Gothic capitals gives another answer. It named him as CIUCIUS VANNIS DE PETRAMALA, the dead man for whom the chapel was made. The sarcophagus now hides most of these words. They are known from a copy by the painter Johann Anton Ramboux, now in Düsseldorf, and from the book on the cathedral by Angiolo and [Ubaldo Pasqui](/scholars.html#pasqui-ubaldo) (1880, cited by Bartalini). The Pasqui also observed that the painted face had been scratched. They supposed that someone had attacked the image in 1343, during the last conflict with the exiled Ghibellines. Bartalini does not consider the argument conclusive, and he doubts the date as well.
+The position of the knight is the usual one for the person who paid for a work. An inscription in Gothic capitals gives another answer. It named him as CIUCIUS VANNIS DE PETRAMALA, the dead man for whom the chapel was made. The sarcophagus now hides most of these words. They are known from a copy by the painter Johann Anton Ramboux, now in Düsseldorf, and from the book on the cathedral by Angiolo and Ubaldo Pasqui (1880, cited by Bartalini). The Pasqui also observed that the painted face had been scratched. They supposed that someone had attacked the image in 1343, during the last conflict with the exiled Ghibellines. Bartalini does not consider the argument conclusive, and he doubts the date as well.
 
 <figure>
   <img src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-08.jpg" data-zoom-src="/Images/Maestro-del-Vescovado/maestro-del-vescovado-08-zoom.jpg" alt="A knight in profile kneels with joined, bare hands. He wears a close-fitting cap, a dark mail collar, a worn blue surcoat edged in red and a long dark sword. Behind his shoulders hangs a pointed object with a tuft of feathers, perhaps a helmet. In front of him blood runs over the pale rock onto a skull in a hollow. Behind him falls the orange mantle of Saint John.">
@@ -332,7 +350,7 @@ Florence, Archivio di Stato, Notarile antecosimiano 992, c. 15r, contract of 28 
 
 Vasari, Giorgio, *Le vite de' più eccellenti pittori, scultori e architettori*, I, Florence, Giunti, 1568, Life of Berna.
 
-Pasqui, Angiolo, and Pasqui, Ubaldo, *La cattedrale aretina e i suoi monumenti*, Arezzo, 1880, pp. 84–85 (cited by Bartalini 1996 and the Catalogo generale dei beni culturali).
+Pasqui, Angiolo, and Pasqui, Ubaldo, *La cattedrale aretina e i suoi monumenti*, Arezzo, 1880, pp. 84–85 (cited by Bartalini 1996 and the Catalogo generale dei beni culturali) and pp. 115–117.
 
 Borghesi, Scipione, and Banchi, Luciano, *Nuovi documenti per la storia dell'arte senese*, Siena, 1898, p. 21 (cited by Bartalini 2011).
 

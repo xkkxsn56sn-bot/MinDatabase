@@ -162,6 +162,25 @@ The floor of Santa Maria was laid with mosaics paid for by its congregation. Wor
 
 The largest inscription lies near the entrance of the basilica and was found in 1894. It names Theodorus and Marta, then Liberius and Pientia. Daniela Sgarzi adds a third couple, whose names are lost. Each couple, with their family, paid for seventeen feet of mosaic. The text says only "feet". Sgarzi gives the Roman foot a length of 29.7 centimetres. The whole piece measures 376 by 274 centimetres.
 
+Sgarzi reads the text as follows. Square brackets mark lost letters, and round brackets fill out the abbreviations:
+
+> Theodo[rus]<br>
+> et Marta<br>
+> [cum] suis<br>
+> fecerun(t) p(e)d(es septendecim)<br>
+> Liberius et<br>
+> Pientia c(um) s(uis)<br>
+> f(e)c(erunt) p(edes septendecim)<br>
+> […]<br>
+> cum [sui]s fe(cerunt)<br>
+> ped(es septendecim)
+{: .quote-latin}
+
+> Theodorus, Marta and their family gave 17 feet of mosaic; Liberius, Pientia and their family gave the same. […] and family gave 17 feet of mosaic.
+{: .quote-translation}
+
+The English version follows the Italian translation of Sgarzi.
+
 <figure>
   <img src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-44.jpg" data-zoom-src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-44-zoom.jpg" alt="Mosaic inscription in a square frame. The letters are dark on a pale ground, in several lines: «THEO[…] / ET MARTA / […] SVIS / FECERVN PD XVII / LIBERIVS ET / PIENTIA C S / F C P XVII». A pattern of small curved shields surrounds the frame. Parts of the mosaic are lost and show white patches.">
   <figcaption>Mosaic inscription of Theodorus and Marta, Liberius and Pientia, 5th or 6th century. The whole piece 376 × 274 cm. Brescia, Old Cathedral, floor of the basilica of Santa Maria. Photo: <a href="https://commons.wikimedia.org/wiki/File:BRESCIA_s_maria_mag_dom_mos6.jpg">SjRodier</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>, via Wikimedia Commons.</figcaption>
@@ -591,7 +610,15 @@ A chronicle by Camillo Maggi, written in the sixteenth century, says that Maffeo
 
 ### The chest
 
-The chest is smooth. A long inscription in capital letters names the lord Berardo Maggi, bishop and prince of the city of Brescia. The date 1308 stands below it. The letters are not medieval. Cupperi dates them to the second half of the sixteenth century.
+The chest is smooth. A long inscription in capital letters runs along it (Freeman 2007):
+
+> Domini Berardi Madii episcopi ac principis urbis Brixie sepulchrum. 1308
+{: .quote-latin}
+
+> The tomb of the lord Berardo Maggi, bishop and prince of the city of Brescia. 1308
+{: .quote-translation}
+
+The English translation was made for this page. The letters are not medieval. Cupperi dates them to the second half of the sixteenth century.
 
 <figure>
   <img src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-47.jpg" data-zoom-src="/Images/Duomo-Vecchio-Brescia/duomo-vecchio-brescia-47-zoom.jpg" alt="Colour photograph of the long side of a red marble chest seen at an angle. The upper edge has a moulding. Along the chest runs an inscription in capital letters, partly worn and difficult to read. Above it the edge of the carved lid is visible, with a row of small figures. The chest stands on a stone ball.">

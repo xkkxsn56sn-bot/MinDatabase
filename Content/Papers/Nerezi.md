@@ -156,6 +156,16 @@ This essay presents a comprehensive account of the Church of Saint Panteleimon a
 
 The foundation of the Church of Saint Panteleimon is one of the most precisely dated events in the history of Byzantine monumental art. A Greek dedicatory inscription carved on the marble lintel between the narthex and the naos records, with unusual specificity, the name of the patron, his imperial genealogy, and the month and year of the dedication: September 1164. The patron, Alexios Angelos Komnenos, was the son of Constantine Angelos and Theodora Komnene, the youngest daughter of Emperor Alexios I and sister of John II; he was thus first cousin to the reigning emperor Manuel I Komnenos<a href="/endnotes.html#fn-manuel-i-komnenos" class="footnote"><sup>2</sup></a> (r. 1143–1180), one of the most energetic and intellectually ambitious sovereigns of the Komnenian dynasty. The Angelos family, which would itself seize the throne in 1185 under Alexios's nephew Isaac II, belonged to the innermost circle of the ruling elite, and the church at Nerezi must be understood as an aristocratic dynastic foundation of the highest order.
 
+Arthur Evans printed the inscription in his *Antiquarian Researches in Illyricum* (1885, p. 96). It is given here in ordinary spelling:
+
+> Ἐκαλλιεργήθη ὁ ναὸς τοῦ ἁγίου καὶ ἐνδόξου μεγαλομάρτυρος Παντελεήμονος ἐκ συνδρομῆς κυροῦ Ἀλεξίου τοῦ Κομνηνοῦ, υἱοῦ τῆς πορφυρογεννήτου κυρᾶς Θεοδώρας, μηνὶ Σεπτεμβρίῳ, ἰνδικτιῶνος γʹ, ἔτους ͵ϛχογʹ, ἡγουμενεύοντος Ἰωαννικίου.
+{: .quote-latin}
+
+> The church of the holy and glorious great martyr Panteleimon was embellished with the support of the lord Alexios Komnenos, son of the lady Theodora, born in the purple, in the month of September, in the third indiction, in the year 6673, when Ioannikios was abbot.
+{: .quote-translation}
+
+The English translation was made for this page. Evans translated only a part of the text. The Byzantine year began on the first of September, so September of the year 6673 falls in 1164, not in 1165, the date given by Evans. The indiction of that month was the thirteenth. Evans read a three.
+
 The political and cultural context of the 1160s is indispensable for reading the monument. Manuel I's reign represented the apex of the Komnenian second renaissance: the emperor pursued an ambitious foreign policy on all frontiers, engaged in protracted negotiations with Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>3</sup></a> over Church union, and presided over a court celebrated for its theological sophistication and its patronage of the arts. The concentration at Nerezi of unusually learned iconographic choices — the Hymnographers' cycle, the Eucharistic imagery in the bema, the patristic portraits in the bishop-saint frieze — reflects the theological preoccupations of a court that debated Christological subtleties with scholarly rigour. Ida Sinkević argues persuasively that Alexios's documented presence at the Church Council of Constantinople in 1166, alongside his brothers John, Andronikos, and Isaac, indicates a patron well integrated into the intellectual life of the Komnenian court and capable of commissioning a programme of corresponding depth.
 
 <figure class="figure--right figure--right-400">

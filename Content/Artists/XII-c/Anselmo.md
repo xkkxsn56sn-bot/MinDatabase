@@ -222,6 +222,18 @@ Natoli identifies many of the figures. She also suggests, as an alternative hypo
 
 The front of the slab records that on Thursday, 27 April 1167, the Milanese entered the city, and that in March 1171 "this work of towers and gates" had its beginning. It then names the consuls who had it made: Passaguadus de Setara, Ardericus de la Turre, Pinamonte de Vimercato, Obertus de Orto, Malconventus Cotta, Arnaldus de Mariola, Adobadus Butraffus, Malagallia de Alliate, Malfilliocius de Ermenulfis and Rogerius Marcellinus. The same men also had the work *de la clusa* carried out.
 
+Forcella printed the text in 1892 (X, p. 4). Here the spelling is his and the division into lines is left out:
+
+> Anno dominice incarnationis millesimo centesimo sexagesimo septimo, die iovis quinto kalendas magii, Mediolanenses intraverunt civitatem.<br>
+> Anno dominice incarnationis millesimo centesimo septuagesimo primo, mense martii, hoc opus turrium et portarum habuit initium. Consules reipublice qui tunc erant et hoc opus fieri fecerunt fuerunt Passaguadus de Setara, Ardericus de la Turre, Pinamonte da Vimercato, Obertus de Orto, Malconventus Cotta, Arnaldus de Mariola, Adobadus Butraffus, Malagallia de Aliate, Malfilliocius de Ermenulfis, Rogerius Marcellinus, et ipsimet opus de la clusa fieri fecerunt.
+{: .quote-latin}
+
+> In the year of the Lord's incarnation 1167, on Thursday, the fifth day before the calends of May, the Milanese entered the city.<br>
+> In the year of the Lord's incarnation 1171, in the month of March, this work of towers and gates had its beginning. The consuls of the republic who were then in office and had this work made were Passaguadus de Setara, Ardericus de la Turre, Pinamonte da Vimercato, Obertus de Orto, Malconventus Cotta, Arnaldus de Mariola, Adobadus Butraffus, Malagallia de Aliate, Malfilliocius de Ermenulfis and Rogerius Marcellinus, and the same men had the work *de la clusa* made.
+{: .quote-translation}
+
+The English translation was made for this page.
+
 The two flanks add three names. On the left is GIRARDUS DE MASTEGNIANEGA FECIT HOC OPUS, "Girardus de Mastegnianega made this work". On the right are Guilielmus Burrus and Prevede Marcellinus, in a line that breaks off. Forcella completed it with *huius operis superstites fuerunt*, and Romussi took *superstites* to mean that they were the overseers of the work.
 
 Was this Girardus the sculptor of the return? Forcella believed that he was both architect and sculptor. Giulini and the *Enciclopedia dell'Arte Medievale* call him the architect of the gate. The slab itself says only that he made the work.

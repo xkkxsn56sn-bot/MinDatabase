@@ -253,7 +253,15 @@ The artisans who executed the mosaics were Byzantine craftsmen—likely summoned
 
 At the apex of the dome, the majestic bust of Christ Pantocrator—from the Greek Pantokrator, “Ruler of All Things”—dominates, set within a circular medallion on a gold background. Christ is depicted in a half-length portrait with his head and shoulders slightly turned to the left, wearing a golden tunic and a blue cloak, in accordance with the most classical Byzantine iconographic canons. With his right hand in a gesture of blessing (in the Greek manner) and his left hand holding the closed, jewelled Gospel book, Christ gazes at the viewer with a frontal and solemn expression.
 
-The Greek inscription surrounding the medallion reads: “Thus says the Lord: Heaven is my throne, and the earth is my footstool” (Isaiah 66:1).
+The Greek inscription surrounding the medallion comes from Isaiah 66:1:
+
+> Ὁ οὐρανός μοι θρόνος, ἡ δὲ γῆ ὑποπόδιον τῶν ποδῶν μου, λέγει Κύριος Παντοκράτωρ.
+{: .quote-latin}
+
+> Heaven is my throne, and the earth is my footstool, says the Lord Almighty.
+{: .quote-translation}
+
+Cesare Pasca gave the same text in Italian in 1841 (*Descrizione della imperiale e regal Cappella Palatina di Palermo*, p. 24). The English translation was made for this page.
 
 Immediately surrounding the medallion of Christ, four Archangels are arranged in a circle, identified as Michael, Gabriel, Uriel, and Raphael, joined by four Angels not explicitly named in the inscriptions. The figures are depicted in a strictly frontal pose, clothed in Byzantine royal robes of vivid colors—blue, green, gold, red—enriched with precious decorations. In their right hands they hold the labarum (the Christian imperial military standard), a symbol of power and victory, while in their left hands they hold the globe cruciger or are depicted in a prayerful posture.
 

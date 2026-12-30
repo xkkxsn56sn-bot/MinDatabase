@@ -304,6 +304,29 @@ The lunette stands above the tomb of Doge Francesco Dandolo, who died in 1339, i
   <figcaption><em>Tomb of Doge Francesco Dandolo</em>, with the lunette by Paolo Veneziano. Venice, Santa Maria Gloriosa dei Frari, chapter house. Photo: <a href="https://commons.wikimedia.org/wiki/File:Frari_(Venice)_-_Chapter_Room_-_Monument_to_Doge_Francesco_Dandolo.jpg">Didier Descouens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The slab below the sarcophagus has lost much of its text. Francesco Sansovino printed it in 1581, when it could still be read. Here it follows his text, with the letters that survive on the stone as a check:
+
+> Laudibus innumeris meritisque parentibus iste<br>
+> Franciscus, virtute nitens, clarissima proles<br>
+> Dandula quem genuit, patrie venerabilis huius<br>
+> Dux fuit illustris, qui libertatis amator<br>
+> Edomuit fastus tumidos et vincla resolvit<br>
+> Marchia quas dudum nimium quoque pressa iacebat<br>
+> Tervisina quidem, vicinaque castra Salinis<br>
+> Attentata ruit, clara dum rexit habenas,<br>
+> Quaque decus terraque mari successibus auxit.<br>
+> Hic Venetum patriam hosti magis esse timendam<br>
+> Fecit. Sat undeno solii presignis in anno<br>
+> Decessit felix. Domini tunc mille trecentos<br>
+> Terdenosque novem Phebus devolverat annos,<br>
+> Luxque novembris erat cunctis celeberrima divis.
+{: .quote-latin}
+
+> This Francesco, shining with virtue, born of the famous house of Dandolo, from parents of countless praises and merits, was the illustrious doge of this venerable country. A lover of liberty, he tamed swollen pride and loosed the bonds in which the March of Treviso had long lain, pressed too hard. He pulled down the fort near the salt pans, which had been attacked, while he held the reins, and he increased the glory of the state with successes by land and sea. He made the country of the Venetians more to be feared by the enemy. Distinguished enough, he died happily in the eleventh year of his rule. Phoebus had then unrolled one thousand three hundred and thirty-nine years of the Lord, and it was the day of November most celebrated for all the saints.
+{: .quote-translation}
+
+The English translation was made for this page. The grammar of the lines on Treviso and the fort is difficult, and that part of the translation is free. The day is the first of November, the feast of All Saints.
+
 Sandberg Vavalà gave the painting to Paolo in 1930. It has been connected with the doge's will of 26 October 1339, in which he chose the Frari for his burial. Muraro saw in it Paolo's first official commission; Pedrocco thought that the Franciscans of the church had ordered it.
 
 ### The Polyptych of Santa Chiara
@@ -899,6 +922,8 @@ Venice, Procurators of San Marco, allocation of 20 May 1343 and payment of 20 Ja
 Venice, Archivio di Stato, Grazie, XV, fol. 73, September 1362, and XVI, fol. 62, 1366 (cited by Testi 1909, pp. 135, 187).
 
 Venice, will of Nicolò, son of Cipriano of Zara, 16 August 1374 (cited by Testi 1909, pp. 135–136).
+
+Sansovino, Francesco, *Venetia città nobilissima et singolare*, Venice, 1581, description of the Frari (epitaph of Francesco Dandolo).
 
 **Modern studies**
 

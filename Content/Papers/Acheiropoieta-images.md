@@ -210,7 +210,7 @@ A panel at Sinai shows Abgar on his throne with the cloth in his hands. It was p
   <figcaption><em>King Abgar with the Mandylion</em>, tenth century, upper part of an icon panel. Sinai, Monastery of Saint Catherine. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Abgarwithimageofedessa10thcentury.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The Madrid manuscript of the chronicle of John Skylitzes, of the twelfth century, shows the arrival of 944. Romanos I bends to kiss the head of Christ, which lies on the cloth. The words "the holy Mandylion" are written above.
+The Madrid manuscript of the chronicle of John Skylitzes, of the twelfth century, shows the arrival of 944. Romanos I bends to kiss the head of Christ, which lies on the cloth. The words τὸ ἅγιον μανδύλ(ιον), "the holy Mandylion", are written above.
 
 <figure>
   <img src="/Images/Acheropoieta/acheropoieta-08.jpg" alt="Miniature with Greek text above and below. In the centre a man holds out a long pink cloth, on which the head of Christ lies, to an emperor in a green robe, who bends to kiss it. Groups of men stand behind them, between buildings." loading="lazy" decoding="async" />
@@ -238,7 +238,7 @@ The icon at Laon has a Slavonic inscription, "image of the Lord on the cloth". T
   <figcaption><em>The Holy Face</em>, icon, second half of the twelfth century. Laon, cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Icone_serbe_de_la_Sainte-Face_conservée_dans_la_cathedrale_de_Laon_DSC_0152.jpg">Pline</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Mandylion appears in wall paintings from the twelfth century. There are four examples in the churches of Göreme in Cappadocia. In the church of the Panagia tou Arakos at Lagoudera in Cyprus both the Mandylion and the tile are painted. The Mandylion is shown as a white cloth with red stripes, stretched flat over the arch. At Bojana in Bulgaria the two images are painted in the drum of the dome, in 1259.
+The Mandylion appears in wall paintings from the twelfth century. There are four examples in the churches of Göreme in Cappadocia. In the church of the Panagia tou Arakos at Lagoudera in Cyprus both the Mandylion and the tile are painted. The Mandylion is shown as a white cloth with red stripes, stretched flat over the arch. The red letters beside the head read Ἰ(ησοῦ)ς Χ(ριστό)ς, "Jesus Christ", and τὸ ἅγιον μανδήλιον, "the holy Mandylion". At Bojana in Bulgaria the two images are painted in the drum of the dome, in 1259.
 
 <figure>
   <img src="/Images/Acheropoieta/acheropoieta-09.jpg" data-zoom-src="/Images/Acheropoieta/acheropoieta-09-zoom.jpg" alt="Wall painting over an arch. A white cloth with red stripes at both ends is stretched on a blue ground. The head of Christ stands in a round nimbus at its centre, between red Greek letters." loading="lazy" decoding="async" />

@@ -289,7 +289,7 @@ Fontana is a witness to the old restorations. By 1848 unskilled mosaicists had d
 
 The tower stands to the left of the façade. It consists of two square towers, one inside the other, with the stairs between them. The website of the cathedral dates it probably between 1173 and 1198 and adds that it also served for defence. *Key to Umbria* reports a stone with the name of Bishop Lotharius, whom it dates 1175–1178, reused in the walls.
 
-The builders used many stones from Roman buildings. Fontana noticed cornices, friezes, triglyphs, columns and inscriptions. Sansi copied the Roman inscriptions one by one. One of them, with the name of Lucius Matrinius Diochares, is set upside down on the side of the square. Another, a fragment that gives a measure in feet, is in the wall of the stairs, near the twenty-first step.
+The builders used many stones from Roman buildings. Fontana noticed cornices, friezes, triglyphs, columns and inscriptions. Sansi copied the Roman inscriptions one by one. One of them, with the name of Lucius Matrinius Diochares, is set upside down on the side of the square. Another, a fragment that gives a measure in feet, is in the wall of the stairs, near the twenty-first step. Its upper line is damaged. The lower one reads PED VI S ALT, that is *pedes VI semis* and the beginning of a word for height: "six and a half feet high".
 
 <figure>
   <img src="/Images/Spoleto-Cathedral/spoleto-cathedral-44.jpg" data-zoom-src="/Images/Spoleto-Cathedral/spoleto-cathedral-44-zoom.jpg" alt="Rough stone block with two lines of Roman capital letters. The upper line is damaged; the lower one reads PED VI S ALT.">

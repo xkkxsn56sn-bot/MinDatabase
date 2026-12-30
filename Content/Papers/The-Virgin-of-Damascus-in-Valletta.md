@@ -215,6 +215,18 @@ The church lived on benefices founded by Maltese and Rhodiot families and on inc
   <figcaption>Sword and hat of Grand Master Jean Parisot de la Valette in the aedicule built by Grand Master Rohan. Birgu, chapel of Our Lady of Damascus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battle_sword_and_hat_of_Grandmaster_de_Valette.jpg">Marika Caruana</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The marble plaque below the aedicule dates it to 1779 and explains the offering:
+
+> Emmanuel Rohanus magnus ordinis Hieros(olymitani) magister sacellum Deiparae Virgini Conservatrici sacrum vetustate conlapsum cum omni cultu restituit anno MDCCLXXIX<br>
+> idemque providentia sua cavit ut iniuria superiorum temporum neglecta decentiore loco servarentur ensis et galerus quae Iohannes Valletta eiusdem ordinis supremus magister anno MDLXV Turca devicto Melitae obsidione soluta republica bene gesta servataque lubens et laetus heic Sospitae Dei Genetrici suspenderat
+{: .quote-latin}
+
+> Emmanuel de Rohan, grand master of the Order of Jerusalem, restored with all its furnishings in the year 1779 the chapel sacred to the Virgin Mother of God, the Preserver, which had fallen into ruin through age.<br>
+> With his foresight he also took care that the sword and the hat, neglected through the fault of earlier times, should be kept in a worthier place. Jean de la Valette, supreme master of the same order, had hung them here, willingly and gladly, to the Mother of God who saves, in the year 1565, when the Turk had been defeated, the siege of Malta raised, and the state well governed and preserved.
+{: .quote-translation}
+
+The English translation was made for this page.
+
 The chapel of Our Lady of Damascus in Birgu has today an icon of the Virgin and Child on its altar, between two carved angels. The sources used for this page do not discuss this icon.
 
 <figure>

@@ -397,6 +397,38 @@ The panel holds twelve lines of capitals, in Latin verse. They ask Christ and Sa
   <figcaption>Arnolfo di Cambio, inscription with signature on the monument of Cardinal Guillaume de Braye, after 1282, marble and mosaic. Orvieto, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_sepolcrale_del_cardinale_de_braye,_12_iscrizione.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The text on the stone can be read in full. Lodovico Luzi printed it in 1866, with a few small differences:
+
+> Sit Christo gratus hic Guillelmus tumulatus<br>
+> De Brayo natus Marci titulo decoratus.<br>
+> Sit per te Marce celi Guillelmus in arce.<br>
+> Queso non parce Deus omnipotens sibi parce.<br>
+> Francia plange virum: mors istius tibi mirum<br>
+> Defectum pariet, quia vix similis sibi fiet.<br>
+> Defleat hunc mathesis, lex et decreta, poesis<br>
+> Necnon sinderesis, heu michi, que Themesis.<br>
+> Bis sex centenus binus bis bisque vicenus<br>
+> Annus erat Christi quando mors affuit isti.<br>
+> Obiit tercio kalendas Maii.<br>
+> Hoc opus fecit Arnolfus.
+{: .quote-latin}
+
+> May Guillaume, who is buried here, be pleasing to Christ,<br>
+> born at Braye, honoured with the title of Saint Mark.<br>
+> Through you, Mark, may Guillaume be in the citadel of heaven.<br>
+> I beg you, almighty God, spare him unsparingly.<br>
+> France, weep for the man: his death will bring you a strange loss,<br>
+> for hardly anyone will be his equal.<br>
+> Let mathematics weep for him, law and the decretals, poetry,<br>
+> conscience too and, alas for me, Themis.<br>
+> It was the year of Christ twice six hundred, two, and twice twice twenty,<br>
+> when death came to him.<br>
+> He died on the third day before the calends of May.<br>
+> Arnolfus made this work.
+{: .quote-translation}
+
+The English translation was made for this page. The fourth line plays on two senses of *parce*, "sparingly" and "spare". Themis is the goddess of justice.
+
 ### The fragments in the museum
 
 Pieces of the architectural frame and two headless acolytes with censers are in the Museo dell'Opera del Duomo in Orvieto. Romanini warns that the fragments are not all of one kind.
@@ -1012,6 +1044,8 @@ ICCD, *Scheda OA 10/00060520*, cast of the head of the de Braye Virgin, Orvieto,
 Keller, "Der Bildhauer Arnolfo di Cambio und seine Werkstatt", *Jahrbuch der preussischen Kunstsammlungen*, 55, 1934, pp. 205–228, and 1935, pp. 22–43 (cited by Poeschke).
 
 Lunghi, Elvio, "Orvieto", *Enciclopedia dell'Arte Medievale*, Rome.
+
+Luzi, Lodovico, *Il Duomo di Orvieto descritto ed illustrato*, Florence, Le Monnier, 1866, p. 259.
 
 Mariani, "Una sconosciuta scultura di Arnolfo di Cambio", *Rivista dell'Istituto di archeologia e storia dell'arte*, 6, 1938, pp. 260–265 (cited by Bottari).
 

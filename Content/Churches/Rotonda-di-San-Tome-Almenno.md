@@ -161,6 +161,22 @@ For the early modern period the record is thinner still. The apostolic visitatio
   <figcaption>The lunette of the west portal, with the inscription on the restoration of 1704. Almenno San Bartolomeo, San Tomè. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tom%C3%A86.JPG">Giorces</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
+The text can be read on the photograph, except for the damaged end of the sixth line:
+
+> Aedem hanc D(ivo) Thomae<br>
+> sacram vetustate<br>
+> et fulminis ictu<br>
+> deformem<br>
+> restauravit et ornavit<br>
+> Io(annes) Andreas Quaeregus […]<br>
+> MDCCIV
+{: .quote-latin}
+
+> This church, sacred to Saint Thomas and disfigured by age and by a stroke of lightning, was restored and adorned by Giovanni Andrea Quaeregus […] 1704.
+{: .quote-translation}
+
+The English translation was made for this page.
+
 Lightning struck again in 1885, and the damage prompted the restoration begun in 1892 that would transform the building and that is discussed at length in a later section. The modern institutional history can be summarised briefly. A decree of 22 March 1983 protects the church and describes it as of the “SECOLO XI” (Bigoni 2007). Since 2018 the Fondazione Lemine has managed the rotunda and the seat of the Antenna Europea del Romanico, a centre for the study of Romanesque architecture, in the former monastery beside it (Fondazione Lemine). The house beside the church has thus become the headquarters of the body charged with explaining it to the public, and this has given institutional authority to some of the conjectures that Piva and Gemelli reject.
 
 ## The question of an earlier church

@@ -502,6 +502,14 @@ What ultimately makes this fresco the supreme achievement of the Protaton cycle 
   <figcaption>Christ Enthroned (The Blessing Christ), 1290-1300, fresco, Protaton church, Karyes, Mount Athos, Greece. Image: <a href="https://commons.wikimedia.org/wiki/File:Icono_religioso_de_Dios_Hijo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
+The open book shows words of Christ from the Gospel of Matthew (11:29–30):
+
+> Μάθετε ἀπ᾽ ἐμοῦ, ὅτι πρᾷός εἰμι καὶ ταπεινὸς τῇ καρδίᾳ, καὶ εὑρήσετε ἀνάπαυσιν ταῖς ψυχαῖς ὑμῶν· ὁ γὰρ ζυγός μου χρηστό[ς].
+{: .quote-latin}
+
+> Learn from me, for I am gentle and humble in heart, and you will find rest for your souls; for my yoke is easy.
+{: .quote-translation}
+
 Among all the works that constitute the decorative programme of the Protaton at Karyes, the image of Christ Enthroned in the act of blessing — the *Christos Pantokrator* in his seated, full-length manifestation — occupies a position of supreme theological and hierarchical authority within the sacred space of the church. It is, in the most fundamental sense, the image to which all other images in the programme are subordinate and towards which they are ultimately oriented: the representation of the divine source from which every act of sanctity, every miracle, every martyrdom, and every moment of sacred history depicted elsewhere upon these walls ultimately proceeds. To describe this fresco adequately is therefore not merely to account for a single composition within a larger programme, but to engage with the theological and pictorial centre of gravity around which the entire decorative scheme of the Protaton revolves.
 
 The composition belongs to the iconographic type known in the Byzantine tradition as the *Christos en Doxe* — Christ in Glory — or, in its most specific formal realisation, as Christ Pantokrator Enthroned: the Ruler of All, seated upon a throne of cosmic authority, blessing the faithful with his right hand and holding open before them the sacred text of his Gospel with his left. This type, one of the oldest and most theologically laden in the entire vocabulary of Christian sacred art, carries within it the full weight of the Christological definitions articulated by the Ecumenical Councils — the affirmation of the full divinity and full humanity of the one person of Christ — and its formal conventions are therefore not merely aesthetic choices but theological statements of the most precise and binding kind. What distinguishes Panselinos's treatment of this canonical type is the degree to which he succeeds in honouring its theological requirements with complete fidelity while simultaneously investing it with a pictorial life, a human warmth, and an expressive depth that lift it far above the level of mere iconographic compliance.

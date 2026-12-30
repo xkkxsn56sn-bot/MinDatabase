@@ -1208,6 +1208,21 @@ The same sculptor, for Lomartire, carved the podestà Oldrado da Tresseno on hor
 <figcaption>Workshop of Benedetto Antelami, Oldrado da Tresseno, dated 1233. Milan, Palazzo della Ragione. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_-_Broletto_nuovo,_Oldrado_da_Tresseno.jpg">Welleschik</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The inscription below the niche gives the date and the name, and then four verses. Forcella printed it in 1892 (X, p. 13), and Lomartire in 2022:
+
+> MCCXXXIII dominus Oldradus de Trexeno potestas Mediolani.<br>
+> Atria qui grandis solii regalia scandis<br>
+> Presidis hic memores Oldradi semper honores<br>
+> Civis Laudensis fidei tutoris et ensis<br>
+> Qui solium struxit catharos ut debuit uxit.
+{: .quote-latin}
+
+> In the year 1233, the lord Oldrado da Tresseno, podestà of Milan.<br>
+> O you who walk the porticoes of this royal seat, remember always the merits of the podestà Oldrado, citizen of Lodi, protector and sword of the Faith, who built the palace and burned the Cathars, as was his duty.
+{: .quote-translation}
+
+The English version of the verses follows the Italian translation of Lomartire.
+
 A relief of the Magi in the Castello Sforzesco in Milan has also been proposed as a work of Benedetto. Lomartire mentions the proposal with caution.
 
 ### A model: the Madonna of Santa Margherita Ligure
