@@ -3321,6 +3321,34 @@
       "sha256": "9147373b11c1c93a373390625c1224bae29fbbee84802bf205d46748be5f8c44"
     },
     {
+      "path": "Images/Barone-Berlinghieri/barone-berlinghieri-03-zoom.jpg",
+      "width": 3000,
+      "height": 2249,
+      "bytes": 3076585,
+      "sha256": "caa7d2d4963d082d79e402384f44a76a3d1ca813364661d5e04901c535db3d3c"
+    },
+    {
+      "path": "Images/Barone-Berlinghieri/barone-berlinghieri-04-zoom.jpg",
+      "width": 2656,
+      "height": 1796,
+      "bytes": 798436,
+      "sha256": "8a13c79a93ea7e196ccb875badde1a8075f10839f85d816d08581a65af2e00f7"
+    },
+    {
+      "path": "Images/Barone-Berlinghieri/barone-berlinghieri-05-zoom.jpg",
+      "width": 3000,
+      "height": 2444,
+      "bytes": 4220613,
+      "sha256": "5f4b7b13e2e4f1ae1b9e200d1a8328ab56c38872b8ea81c17a3f29eac42ced88"
+    },
+    {
+      "path": "Images/Barone-Berlinghieri/barone-berlinghieri-06-zoom.jpg",
+      "width": 3000,
+      "height": 2534,
+      "bytes": 3176465,
+      "sha256": "888d78a7a7228052a33a78e1015fc1d73cada1b6eced831998f4de5c83efd74d"
+    },
+    {
       "path": "Images/Bartolomeo-Bulgarini/bartolomeo-bulgarini-01-zoom.jpg",
       "width": 1720,
       "height": 2450,
