@@ -255,6 +255,7 @@ They present a rectangular tabula, itself doubly framed: an outer purple band be
 The verses are dedicatory or explanatory, glossing the image on the facing page and the purpose of the book. What can be made out with reasonable confidence, with lacunae marked, runs *approximately*:
 
 > PRIMA FRONTE LI[BRI] / RESIDET RE[X] […] / HINC POSITVS PRIMVS / QVIA NON PRECE[DIT] FAMVLVS / CVNCTORVM REGVM / REX EST D(EV)S ATQ(VE) […]ORVM / ET ILLI D(OMI)NO QVI SERVIT CELI[…] / QVISQVIS CONIVNGI / SIB(I) VVLT ET CONSOCIARI / QVOD IVBET ISTE LIBER / AGAT […] CRIMINE LIBER / H[…] PERVENIAT / SAECLA PER OM[NIA] VIVAT
+{: .quote-latin}
 
 The sense, so far as it can be recovered, appears to be: at the front of the book the King is enthroned, placed first because no servant goes before his lord; God is King of all kings; whoever wishes to be joined and made a companion to that Lord should do what this book commands, free of sin, and so attain [the heavenly reward] and live through all ages. The final line, `SAECLA PER OMNIA VIVAT`, is clear.
 
@@ -280,6 +281,7 @@ Within, the ground is a cool green — the same olive-toned green used for the p
 Six horizontal bands are laid across this ground, each framed by a stepped moulding in rose and vermilion that gives the bar a shallow relief, as though each were a separate metal strip fixed to the panel. Each carries one line of the incipit in gold-ground display capitals:
 
 > INCIPIT / PRAEFATIO / S(AN)C(T)I HIERONIMI / PRAESBITERI / IN LIBRVM / EVANGELIORV(M)
+{: .quote-latin}
 
 The letters are square capitals of a deliberately antiquarian cast, generously spaced and reserved in white or silver against the burnished gold. Their condition varies markedly across the page: lines one, three and five remain crisp, while the gold of lines two, four and six has oxidised and darkened, so that the letterforms there survive largely as shadows. The final line ends with a horizontal stroke above the V marking the suspended *-M*, and *PRAESBITERI* preserves the parasitic S common in early medieval spellings of *presbyter*.
 

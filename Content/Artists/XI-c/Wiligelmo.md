@@ -210,20 +210,20 @@ The slab is set into the wall of the façade to the left of the main portal, at 
 
 The inscription, in the text given in the entry on the cathedral, reads:
 
-Dum Gemini Cancer cursum consendit ovantes,<br>
-idibus in quintis Iunii sub tempore mensis,<br>
-mille Dei carnis monos centum minus annis,<br>
-ista domus clari fundatur Geminiani.<br>
-Inter scultores quanto sis dignus onore<br>
-claret scultura nunc, Wiligelme, tua.
+> Dum Gemini Cancer cursum consendit ovantes,<br>
+> idibus in quintis Iunii sub tempore mensis,<br>
+> mille Dei carnis monos centum minus annis,<br>
+> ista domus clari fundatur Geminiani.<br>
+> Inter scultores quanto sis dignus onore<br>
+> claret scultura nunc, Wiligelme, tua.
 {: .quote-latin}
 
-While Cancer was climbing the course of the rejoicing Twins,<br>
-on the fifth day before the Ides of the month of June,<br>
-in the year of God's flesh one thousand and one hundred less one,<br>
-this house of the illustrious Geminianus is founded.<br>
-How worthy you are of honour among sculptors,<br>
-Wiligelmo, your sculpture now makes plain.
+> While Cancer was climbing the course of the rejoicing Twins,<br>
+> on the fifth day before the Ides of the month of June,<br>
+> in the year of God's flesh one thousand and one hundred less one,<br>
+> this house of the illustrious Geminianus is founded.<br>
+> How worthy you are of honour among sculptors,<br>
+> Wiligelmo, your sculpture now makes plain.
 {: .quote-translation}
 
 The first four lines give the date of the foundation, 9 June 1099, with learned elaboration: the sun passing from the Twins into Cancer, the Roman reckoning of the Ides and the year expressed as a hundred less one after a thousand, with the Greek *monos*, "one". The last two lines, a single elegiac distich, turn from the building to its sculptor. The letters as cut show the spelling of the time, *consendit* for *conscendit*, *scultores* and *onore* without the aspirate, which an edition normalises.
@@ -572,16 +572,16 @@ The abbey of San Silvestro at Nonantola, east of Modena, was one of the greatest
 
 The lunette is framed by an archivolt carved with vine scrolls inhabited by birds and animals, in the manner of the main portal of Modena, and by a band of lattice ornament. Below it, the lintel carries two lines of inscription, which record the collapse of the church and its rebuilding. In the text usually given, they read:
 
-Silvestri celsi ceciderunt culmina templi,<br>
-mille redemptoris lapsis vertigine solis<br>
-annis centenis septem nec non quoque denis;<br>
-quod refici magnos cepit post quattuor annos.
+> Silvestri celsi ceciderunt culmina templi,<br>
+> mille redemptoris lapsis vertigine solis<br>
+> annis centenis septem nec non quoque denis;<br>
+> quod refici magnos cepit post quattuor annos.
 {: .quote-latin}
 
-The summits of the lofty temple of Silvester fell<br>
-when, in the turning of the sun, a thousand years of the Redeemer had passed,<br>
-and a hundred, seven and ten years besides;<br>
-it began to be rebuilt after four long years.
+> The summits of the lofty temple of Silvester fell<br>
+> when, in the turning of the sun, a thousand years of the Redeemer had passed,<br>
+> and a hundred, seven and ten years besides;<br>
+> it began to be rebuilt after four long years.
 {: .quote-translation}
 
 In the summary of Sauro Gelichi, in the sixth volume of the excavation reports on the abbey (2018), the inscription says that the high vaults of the temple, perhaps of the church, collapsed in the eleven hundred and seventeenth year from the birth of the Redeemer, and that rebuilding began after four years, that is in 1121. The extent of the damage is debated: some scholars think the church was entirely rebuilt, others, Quintavalle among them, that only its upper parts were affected. The stratigraphic study of the walls has shown that the present plan of the church follows the rebuilding after 1117.

@@ -225,19 +225,22 @@ The inscription illustrated here is the dedication stone of the church of St Pau
 
 The inscription is cut in two registers, divided by a horizontal band, and reads:
 
-> ✠ DEDICATIO BASILICAE
-> SCI PAVLI VIIII KL MAI
+> ✠ DEDICATIO BASILICAE<br>
+> SCI PAVLI VIIII KL MAI<br>
 > ANNO XV ECFRIDI REG
 >
-> CEOLFRIDI ABB EIVSDEMQ
-> ECCLES DO AVCTORE
+> CEOLFRIDI ABB EIVSDEMQ<br>
+> ECCLES DO AVCTORE<br>
 > CONDITORIS ANNO IIII
+{: .quote-latin}
 
 Expanded, with abbreviations resolved:
 
 > Dedicatio basilicae Sancti Pauli VIIII Kalendas Maias, anno XV Ecfridi regis, Ceolfridi abbatis eiusdemque ecclesiae Deo auctore conditoris anno IIII.
+{: .quote-latin}
 
-"The dedication of the basilica of St Paul on the ninth day before the Kalends of May, in the fifteenth year of King Ecgfrith, and in the fourth year of Ceolfrith, abbot and, under God's guidance, founder of the same church."
+> The dedication of the basilica of St Paul on the ninth day before the Kalends of May, in the fifteenth year of King Ecgfrith, and in the fourth year of Ceolfrith, abbot and, under God's guidance, founder of the same church.
+{: .quote-translation}
 
 The Jarrow stone is therefore among the very small number of securely dated inscriptions from Anglo-Saxon England, and one of the earliest. Its evidential value for the chronology of early Northumbrian building, for the career of Ceolfrith, and for the palaeography of Insular display lettering is correspondingly high. Elisabeth Okasha's *Hand-List of Anglo-Saxon Non-Runic Inscriptions* (Cambridge, 1971) and Rosemary Cramp's volume on County Durham and Northumberland in the *Corpus of Anglo-Saxon Stone Sculpture* (Oxford, 1984) remain the standard points of reference for its description and context.
 
@@ -256,18 +259,23 @@ Bede's *Historia abbatum*, chapter 15, records that Ceolfrith arranged that *tre
 The anonymous *Vita Ceolfridi*, chapter 20, supplies the purpose:
 
 > ita ut inter alia tres pandectes faceret describi, quorum duo per totidem sua monasteria posuit in ecclesiis… tertium autem Romam profecturus donum beato Petro apostolorum principi offerre decreuit
+{: .quote-latin}
 
-"so that among other things he had three pandects copied, of which he placed two in the churches of his two monasteries… but the third he decided to offer as a gift to the blessed Peter, prince of the apostles, when he set out for Rome."
+> so that among other things he had three pandects copied, of which he placed two in the churches of his two monasteries… but the third he decided to offer as a gift to the blessed Peter, prince of the apostles, when he set out for Rome.
+{: .quote-translation}
 
 Chapter 37 of the same text describes the gift as a pandect
 
 > interpretatione beati Hieronimi presbiteri ex Hebreo et Greco fonte transfusus,
+{: .quote-latin}
 
-"translated by the blessed Jerome the priest into Latin from the Hebrew and Greek source."
+> translated by the blessed Jerome the priest into Latin from the Hebrew and Greek source.
+{: .quote-translation}
 
 Bede repeats the notice in *De temporum ratione*, chapter 66:
 
 > misit ecclesiae sancti petri pandectem a beato hieronimo in latinum ex hebreo uel graeco fonte translatum.
+{: .quote-latin}
 
 The consistency of these statements across three independent notices, two of them by Bede, is unusual and valuable. It establishes that three complete single-volume Bibles were made at Wearmouth-Jarrow; that two remained in the monastery's churches; that the third was destined for Rome; and that the text was understood to be Jerome's.
 
@@ -290,23 +298,26 @@ The opening leaf of the Codex Amiatinus carries no image, no diagram, and no bib
 
 The text reads:
 
-> ✠ CENOBIUM AD EXIMII MERITO VENERABILE SALVATORIS
-> QVEM CAPVT ECCLESIAE DEDICAT ALTA
-> FIDES PETRVS LANGOBARDORVM EXTREMIS DE FINIB·
-> ABBAS DEVOTI AFFECTVS PIGNORA MITTO MEI MEQVE
-> MEOSQ· OPTANS TANTI INTER GAVDIA PATRIS IN CAELIS
+> ✠ CENOBIUM AD EXIMII MERITO VENERABILE SALVATORIS<br>
+> QVEM CAPVT ECCLESIAE DEDICAT ALTA<br>
+> FIDES PETRVS LANGOBARDORVM EXTREMIS DE FINIB·<br>
+> ABBAS DEVOTI AFFECTVS PIGNORA MITTO MEI MEQVE<br>
+> MEOSQ· OPTANS TANTI INTER GAVDIA PATRIS IN CAELIS<br>
 > MEMOREM SEMPER HABERE LOCVM
+{: .quote-latin}
 
 Set as verse, these twelve written lines resolve into six, three elegiac couplets:
 
-> Cenobium ad eximii merito venerabile Salvatoris
-> quem caput ecclesiae dedicat alta fides,
-> Petrus Langobardorum extremis de finib(us) abbas
-> devoti affectus pignora mitto mei,
-> meque meosque optans tanti inter gaudia patris
+> Cenobium ad eximii merito venerabile Salvatoris<br>
+> quem caput ecclesiae dedicat alta fides,<br>
+> Petrus Langobardorum extremis de finib(us) abbas<br>
+> devoti affectus pignora mitto mei,<br>
+> meque meosque optans tanti inter gaudia patris<br>
 > in caelis memorem semper habere locum.
+{: .quote-latin}
 
-"To the community venerable by the merit of the exalted Saviour, whom lofty faith dedicates head of the Church, I, Peter, abbot from the far borders of the Lombards, send these pledges of my devoted affection, desiring that I and mine may always have a place of remembrance in heaven amid the joys of so great a father."
+> To the community venerable by the merit of the exalted Saviour, whom lofty faith dedicates head of the Church, I, Peter, abbot from the far borders of the Lombards, send these pledges of my devoted affection, desiring that I and mine may always have a place of remembrance in heaven amid the joys of so great a father.
+{: .quote-translation}
 
 Three stretches of text are written in a visibly different ink, a warm reddish brown against the dense blackish brown of the remainder, and in a hand whose letterforms sit less comfortably in the line. They are: **NOBIVM** in the first line, following an original **CE**; **SALVATORIS** in the second; and **PETRVS LANGOBARDORVM** in the fifth. These are precisely the passages that Angelo Maria Bandini, cataloguing the manuscript at the Biblioteca Medicea Laurenziana in the eighteenth century, identified as later substitutions written over erasures.
 
@@ -316,11 +327,15 @@ His observations were nonetheless acute and remain the foundation of all subsequ
 
 The resolution came in the 1880s. Giovanni Battista de Rossi proposed the connection between this tampered dedication and the pandect that Bede records Abbot Ceolfrith of Wearmouth-Jarrow carrying toward Rome in 716; Fenton John Anthony Hort confirmed it by locating, in the anonymous *Vita Ceolfridi*, a transcription of the original verses:
 
-> CORPUS AD EXIMII MERITO VENERABILE PETRI
-> DEDICAT ECCLESIAE QUEM CAPUT ALTA FIDES
+> CORPUS AD EXIMII MERITO VENERABILE PETRI<br>
+> DEDICAT ECCLESIAE QUEM CAPUT ALTA FIDES<br>
 > CEOLFRIDUS ANGLORUM EXTIMIS DE FINIBUS ABBAS...
+{: .quote-latin}
 
-"To the body of Peter, rightly to be venerated for his surpassing merit, whom lofty faith [acknowledges as] head of the Church, Ceolfrith, abbot from the furthest borders of the English." The first word was *Corpus*, not Bandini's *Culmen*; and, as [Samuel Berger](/scholars.html#berger-samuel) recorded, the *Vita Ceolfridi* gave *Anglorum* where de Rossi had conjectured *Britonum*. Once the two states of the text were set side by side, the mechanism of the alteration became transparent. A later hand had converted a dedication to the body of Peter at Rome into a dedication to a monastery of the Saviour, and had replaced the name and origin of the Anglo-Saxon abbot with those of a Lombard one.
+> To the body of Peter, rightly to be venerated for his surpassing merit, whom lofty faith [acknowledges as] head of the Church, Ceolfrith, abbot from the furthest borders of the English.
+{: .quote-translation}
+
+The first word was *Corpus*, not Bandini's *Culmen*; and, as [Samuel Berger](/scholars.html#berger-samuel) recorded, the *Vita Ceolfridi* gave *Anglorum* where de Rossi had conjectured *Britonum*. Once the two states of the text were set side by side, the mechanism of the alteration became transparent. A later hand had converted a dedication to the body of Peter at Rome into a dedication to a monastery of the Saviour, and had replaced the name and origin of the Anglo-Saxon abbot with those of a Lombard one.
 
 The consequences were immediate and total. A manuscript universally assigned to sixth-century Italy was revealed as Northumbrian, made at Ceolfrith's command within Bede's lifetime and almost certainly within his sight. Every subsequent discussion of Insular art, of the Anglo-Saxon library, and of the transmission of the Vulgate had to be revised accordingly.
 
@@ -387,10 +402,12 @@ The image therefore does something conceptually unusual. It depicts, inside a Bi
 
 Above the frame runs a hexameter couplet:
 
-> Codicibus sacris hostili clade perustis
+> Codicibus sacris hostili clade perustis<br>
 > Esdra Deo fervens hoc reparavit opus
+{: .quote-latin}
 
-"When the sacred books had been burnt in the enemy's destruction, Ezra, burning with zeal for God, restored this work."
+> When the sacred books had been burnt in the enemy's destruction, Ezra, burning with zeal for God, restored this work.
+{: .quote-translation}
 
 The allusion is to the legend, developed in 4 Esdras 14, according to which Ezra restored the Scriptures destroyed at the fall of Jerusalem. The volumes in the *armarium* are labelled with the divisions of Scripture: OCT[ateuchus] LIB. LEG.; REG. PAR. L. VI; HIST. LIB. VIII; PSAL. LIB. I; SAL. LIB. V; PROP. L. XVI; EVANGL. L. IIII; EPIST. AP. XXI; ACT. AP. APOC. — the nine-codex scheme identified by O'Loughlin as Augustinian by way of Cassiodorus.
 

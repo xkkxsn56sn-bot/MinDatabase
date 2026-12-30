@@ -163,6 +163,7 @@ The colophon stands on folio 293r, after the end of Jerome's Commentary on Danie
 > Ut suppleti videlicet codix huius inducta reducta quoque duo gemina ter terna centiese et ter dena bina era.
 >
 > Sit gloria Patri soli Filioque, Spiritu simul cum sancto Trinitate, per cuncta secla seclis infinitis temporis.
+{: .quote-latin}
 
 In plain English, the voice of the faithful is to sound again and again. Maius, small but eager, is to rejoice, sing and cry out. The servants of Christ who live in the monastery of the Archangel Michael, messenger of the highest God, are to remember him. He writes in awe of the exalted patron and at an abbot's command, out of love for the book of the vision of John, the beloved disciple. For its adornment he has painted the wonderful words of the stories in a series, so that those who know them may fear the coming judgement at the end of the world. The book is then said to be complete, and the date follows. The last lines praise the Trinity.
 

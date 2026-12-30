@@ -1339,7 +1339,13 @@ The Easter table thus links the book's liturgical function with its historical o
 
 ## The Easter Note
 
-The note on folio 125r reads, in Latin, «In isto anno fuit domnus rex Carolus ad sanctum Petrum et baptizatus est filius eius Pippinus a domno apostolico». In translation: «In this year the lord king Charles was at Saint Peter's, and his son Pippin was baptized by the lord apostolic».
+The note on folio 125r reads, in Latin:
+
+> In isto anno fuit domnus rex Carolus ad sanctum Petrum et baptizatus est filius eius Pippinus a domno apostolico.
+{: .quote-latin}
+
+> In this year the lord king Charles was at Saint Peter's, and his son Pippin was baptized by the lord apostolic.
+{: .quote-translation}
 
 The note is written in rustic capitals. It is the only note of its kind in the book.
 

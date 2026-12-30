@@ -235,10 +235,12 @@ Facing the portrait of Luke across the opening, fol. 1r demonstrates that in the
 The text is written throughout in gold uncial, the chrysography from which the codex takes its name, laid directly onto the unstained parchment so that the letters glimmer against the warm tone of the vellum. The opening rubric, set off in red-orange capitals
 
 > INCIPIT ARGUMENTUM EVANGELII SECUNDUM LUCAM
+{: .quote-latin}
 
 introduces not the Gospel itself but its ancient preface: the so-called Monarchian prologue, which begins
 
 > Lucas Syrus Antiochensis, arte medicus, discipulus apostolorum,
+{: .quote-latin}
 
 presenting Luke as a Syrian of Antioch, a physician by profession and disciple of the apostles who later followed Paul, and rehearsing the traditions of his celibate life, his death in Bithynia at seventy-four, and the circumstances under which he wrote after Matthew and Mark. An enlarged gold initial *L* marks the beginning of the prologue proper.
 
@@ -269,12 +271,15 @@ The recto facing the portrait of John completes the second of the two great open
 The text, again in the gold uncial that gives the manuscript its name, opens with the rubric
 
 > INCIPIT ARGUMENTUM SECUNDUM IOHANNEM,
+{: .quote-latin}
 
 followed by an enlarged initial *H* introducing the Monarchian prologue to the fourth Gospel:
 
 > Hic est Iohannes evangelista unus ex discipulis Dei
+{: .quote-latin}
 
-"This is John the evangelist, one of the disciples of God, who was chosen by God as a virgin."
+> This is John the evangelist, one of the disciples of God, who was chosen by God as a virgin.
+{: .quote-translation}
 
 The preface rehearses the themes that shaped the medieval image of John: his virginity, doubly attested when Christ called him from his wedding and entrusted the Virgin Mother to him from the Cross; the miracle at Cana, in which water turned to wine signals the old order transformed into the new; and the incorruptible "Word made flesh" — *Verbum caro factum* — that opens his Gospel, the light shining uncomprehended in the darkness. The prologue closes by noting that John wrote his Gospel in Asia, after the Apocalypse composed on Patmos.
 
@@ -292,6 +297,7 @@ With this opening the codex reaches the climax of its decorative programme for t
 On the verso, the announcement:
 
 > INCIPIT EVANGELIUM SECUNDUM IOHANNEM,
+{: .quote-latin}
 
 disposed in four widely spaced lines of red-orange capitals across the gold ground. The lettering is a stately Roman capital, consciously epigraphic in spirit, its forms recalling the inscriptions of imperial monuments rather than the book scripts of the period; abbreviation strokes and the small superscript letters are handled with the same lapidary poise. The frame is among the richest in the manuscript: an inner band of gold lozenges set on purple-grey ground and studded with dark bosses like cabochon gems, an outer band of gold interlace and diapered panels, and at the four corners great splayed acanthus rosettes in gold and lavender. Fine gold hasps project beyond the frame at the corners, strengthening the impression that the page reproduces, in paint, an actual object of precious metalwork.
 
@@ -305,8 +311,10 @@ Openings such as this stand behind the entire tradition of the medieval incipit 
 The recto answers with the opening words of the Gospel itself, the passage that medieval exegesis prized above all others:
 
 > IN PRINCIPIO ERAT VERBUM ET VERBUM ERAT APUD D(EU)M ET D(EU)S ERAT VERBUM. HOC ERAT IN PRINCIPIO APUD D(EU)M
+{: .quote-latin}
 
-"In the beginning was the Word, and the Word was with God, and God was the Word."
+> In the beginning was the Word, and the Word was with God, and God was the Word.
+{: .quote-translation}
 
 Seven lines of red capitals, contracted with the *nomina sacra*, descend the golden field within a matching jewelled border. Here the theology of the page and its material realisation coincide perfectly: the eternal Word is not merely written but enshrined, gold made to serve as the visual equivalent of the uncreated light of which John's prologue speaks. Where the body of the manuscript renders its text in gold letters on parchment, these pages invert the relationship — red letters swimming in a sea of gold — reserving the most extravagant use of the precious metal for the moment of the Gospel's beginning.
 
@@ -353,9 +361,12 @@ Set at the threshold of Matthew's Gospel, the Maiestas Domini is the theological
 
 The folio is bounded by a double frame of goldsmith's character: an outer border of gold lozenges on red, studded at intervals with green and red cabochon-like stones, and an inner system of diapered bands and gold meander panels. Within lies a field of deep purple — the imperial ground par excellence — bearing a metrical titulus in monumental gold capitals, two lines above the circle and two below:
 
-> Quattuor ergo viros animalia sancta figurant / sacra salutiferi narrantes munera Christi
+> Quattuor ergo viros animalia sancta figurant<br>
+> sacra salutiferi narrantes munera Christi
+{: .quote-latin}
 
-"The holy creatures thus figure the four men who narrate the sacred gifts of salvation-bearing Christ."
+> The holy creatures thus figure the four men who narrate the sacred gifts of salvation-bearing Christ.
+{: .quote-translation}
 
 Script, colour and image are here fused into a single exegetical statement: the verses explain the picture, and the picture enacts the verses.
 

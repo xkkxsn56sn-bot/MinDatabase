@@ -170,11 +170,13 @@ The motif of interlaced animals has roots in Insular and Carolingian ornament. T
 
 The inscription consists of three lines of verse, each divided into two lines of writing and separated from the others by blank space. The 1884 edition describes them as three leonine hexameters. The text, preserved in the standard edition of Ottonian Latin verse in the *Monumenta Germaniae Historica*, reads:
 
-> HUNC EGB(ER)TE LIBRUM DIVINO DOGMATE PLENU(M)
-> SUSCIPIENDO VALE NEC NON IN S(AE)C(U)LA GAUDE
+> HUNC EGB(ER)TE LIBRUM DIVINO DOGMATE PLENU(M)<br>
+> SUSCIPIENDO VALE NEC NON IN S(AE)C(U)LA GAUDE<br>
 > AUGIA FAUSTA TIBI QUE(M) DEFERT P(RAE)SUL HONORI
+{: .quote-latin}
 
-It may be rendered: "This book, O Egbert, full of divine teaching: as you receive it, fare well, and rejoice for ever. Fortunate Augia presents it to you, O prelate, in your honour."
+> This book, O Egbert, full of divine teaching: as you receive it, fare well, and rejoice for ever. Fortunate Augia presents it to you, O prelate, in your honour.
+{: .quote-translation}
 
 The verses are written in gold capitals of a slightly irregular, almost calligraphic character, with mixed letterforms, abbreviation marks over EGB(ER)TE, PLENU(M), S(AE)C(U)LA, QUE(M) and P(RAE)SUL, and small triangular points between words. The text addresses Egbert directly in the vocative. It calls the book "full of divine teaching", wishes him well, and names its giver: *Augia fausta*, "fortunate Augia". As the 1884 edition notes, this is a variant of the usual epithet *Augia dives*, "rich Augia", the Latin name of the monastery of Reichenau on Lake Constance. The poem thus states, in the manuscript's own voice, that the book was a gift from Reichenau to the archbishop of Trier. On the facing page, the two monks who present the book, Keraldus and Heribertus, are labelled *Augienses*, "of Augia".
 
@@ -325,8 +327,10 @@ The reproduction makes the full arrangement of the page visible, though only in 
 The text, as it can be read on the page and as the 1884 edition transcribed it, runs:
 
 > IN NOMINE D(OMI)NI INCIPIT LIBER EVANGELIOR(UM) PER CIRCULUM ANNI SUMPTU(S) EX LIBRO COMITIS. IN VIGILIA NATALIS D(OMI)NI STATITIO [*sic*, for *statio*] AD S(ANCTAM) MARIAM HORA VIIII. SEQUENTIA S(AN)C(T)I EV(ANGELII) SEC(UNDUM) MATHEUM.
+{: .quote-latin}
 
-That is: "In the name of the Lord begins the book of the Gospels for the cycle of the year, taken from the book of the *Comes*. On the vigil of the Nativity of the Lord, the station at Saint Mary's, at the ninth hour. The continuation of the holy Gospel according to Matthew."
+> In the name of the Lord begins the book of the Gospels for the cycle of the year, taken from the book of the *Comes*. On the vigil of the Nativity of the Lord, the station at Saint Mary's, at the ninth hour. The continuation of the holy Gospel according to Matthew.
+{: .quote-translation}
 
 The lettering is arranged in lines of different sizes. Large display capitals set off three moments of the text: the invocation *In nomine*, the source *ex libro co[mitis]*, and the opening of the reading, *Sequentia*. Between them, smaller capitals carry the rest. A larger initial I marks *In vigilia*, the beginning of the liturgical rubric. The alternation gives the page a clear visual hierarchy. It distinguishes the title of the book from the first rubric and from the formula that introduces the Gospel text. The gold is applied thickly, and the letters stand out with a metallic sheen against the deep purple.
 
@@ -350,12 +354,17 @@ Fol. 8r of the Codex Egberti (Trier, Stadtbibliothek, Hs. 24) is the first page 
 The page is framed by a broad border in which dark leaves and gold and silver strokes alternate in a running garland. This is the "schwarzgoldne Blumengewinde" of the 1884 description. Within it the purple field, velvety and slightly mottled, carries the text in gold capitals. At the top stands GLORIA TIBI D(OMI)NE. At the bottom, in two lines,
 
 > APPROPINQUAS–SENT HIEROSOLYMIS.
+{: .quote-latin}
 
 Between them the initial fills almost the whole of the field.
 
 The text gives the opening of Matthew 21:1,
 
-> Cum appropinquassent Hierosolymis, "And when they drew nigh unto Jerusalem".
+> Cum appropinquassent Hierosolymis
+{: .quote-latin}
+
+> And when they drew nigh unto Jerusalem.
+{: .quote-translation}
 
 The 1884 edition identifies this as the older Gospel of the first Sunday of Advent, the reading of Christ's entry into Jerusalem, with which the season began in the earlier Roman tradition. The acclamation above, *Gloria tibi, Domine*, is the response with which the congregation greeted the announcement of the Gospel at Mass. Written into the page, it makes the book record the liturgical exchange that surrounded the reading.
 
@@ -383,6 +392,7 @@ The explanation proposed was that the painter's picture cycle began with the Ann
 The page itself bears out the Advent setting. The three lines of text above the miniature close a pericope with the words
 
 > Hic est enim de quo scriptum est: Ecce mitto angelum meum ante faciem tuam, qui praeparabit viam tuam ante te.
+{: .quote-latin}
 
 The phrase *hic est enim* identifies the passage as Matthew 11:9–10 rather than its Lucan parallel. In the Roman lectionary this passage concludes the Gospel of the second Sunday of Advent. The reading the miniature introduces, Luke 1:26–38 (*Missus est angelus Gabriel*), belongs in the same tradition to the Wednesday of the Advent Ember days, and the Visitation to the following Friday. The sequence is consistent with that setting.
 
@@ -412,10 +422,12 @@ The Visitation on fol. 10v of the Codex Egberti (Trier, Stadtbibliothek, Hs. 24)
 The page itself confirms their liturgical setting. The line above the miniature closes the preceding reading with the last words of the Annunciation, *fiat mihi secundum verbum tuum* (Luke 1:38). It then gives the rubric FERIA VI in gold capitals. Below the miniature, red Rustic Capitals announce
 
 > Sequentia sancti evangelii secundum Lucam,
+{: .quote-latin}
 
 and a large gold initial I opens the new pericope at the left margin. This is the reading of Luke 1:39 and following,
 
 > Exsurgens autem Maria abiit in montana cum festinatione in civitatem Iuda,
+{: .quote-latin}
 
 appointed in the Roman tradition for the Friday of the Advent Ember days. The Annunciation and the Visitation are thus the Gospels of two successive Ember days, the Wednesday and the Friday. The miniatures follow the rhythm of that penitential week.
 
@@ -443,14 +455,17 @@ The Dream of Joseph on fol. 12r is the third narrative miniature of the Codex Eg
 Above the miniature a line closes the preceding reading with the words
 
 > trans Iordanem, ubi erat Iohannes baptizans (John 1:28),
+{: .quote-latin}
 
 the end of the Gospel of the fourth Sunday of Advent in the Roman tradition. Below the miniature, in red Rustic Capitals, stands the rubric
 
 > In vigilia natalis Domini. Secundum Mattheum,
+{: .quote-latin}
 
 and a large gold initial I opens the new reading at the left margin. This is the Gospel of the Christmas vigil, Matthew 1:18 and following:
 
 > Cum esset desponsata mater Iesu Maria Ioseph…
+{: .quote-latin}
 
 The rubric echoes the original title page of the book on fol. 7v. That page announces a liber evangeliorum per circulum anni sumptus ex libro Comitis, a book of Gospels for the year taken from the Comes, which begins precisely in vigilia natalis Domini, with the station at Saint Mary’s. The nineteenth-century study of the gatherings, adopted in the 1884 plate edition, observed that the title page and this leaf belonged together. The Advent section between them, with the Annunciation and the Visitation, was inserted afterwards. If that reconstruction is right, the Dream of Joseph would have been the image that opened the narrative cycle before the two Marian scenes were placed in front of it.
 
@@ -478,6 +493,7 @@ The Nativity and the Annunciation to the Shepherds on fol. 13r is the fourth min
 The upper register bears the gold inscription
 
 > NATIVITAS D(OMI)NI.
+{: .quote-latin}
 
 The scene is set inside Bethlehem, which the painter represents, in the manner of Late Antique and Early Christian art, as a walled *castellum*. This is the 1884 edition's description: a curving circuit of crenellated ashlar walls with arcades, ending at the right in a round tower. Within it stands a building with a pedimented front and a long roof of rose-red tiles. Through three window openings in its upper wall, the ox and the ass look down on the manger. They are not mentioned in the Gospel, but they were present in the iconography of the Nativity from its earliest examples, in keeping with Isaiah 1:3.
 
@@ -619,6 +635,7 @@ At the left stands John the Baptist, nimbed and bearded, in a white tunic and a 
 From the top of the picture a beam of rays descends towards Christ's head. Within it the dove of the Holy Spirit swoops downwards, its own nimbus marking it as divine. This is the visual equivalent of John's words,
 
 > vidi Spiritum descendentem quasi columbam de caelo, et mansit super eum.
+{: .quote-latin}
 
 The vertical axis formed by the rays, the dove and the frontal figure of Christ is the backbone of the composition. The Baptist and the angels frame it symmetrically on either side.
 
@@ -644,10 +661,12 @@ The relationship between image and text is unusually direct. The miniature does 
 The line above the frame carries the end of John 2:2,
 
 > [vocatus] est autem et Ihs et discipuli eius ad nuptias.
+{: .quote-latin}
 
 The line below, opening with a display capital, resumes with John 2:3,
 
 > Et deficiente vino dicit mater Ihu ad eum: Vinu[m non habent].
+{: .quote-latin}
 
 The picture is thus placed at the precise hinge of the narrative, between the arrival of Christ at the wedding and his mother's intervention. That intervention is exactly what the miniature shows.
 
@@ -751,7 +770,11 @@ At the far left stand two men labelled in gold SENIOR(ES), "elders". This is the
 
 Christ stands at the centre, labelled IHC XPC and marked by a gold nimbus with a red rim. He appears youthful and beardless, with a purple-brown pallium over a white tunic. As in the collaborators' miniatures of Cana (fol. 20v) and the Leper (fol. 21v), he differs from the bearded Christ of the Gregory Master's Centurion on fol. 22r. Close behind him stand two apostles, one of them white-haired, in keeping with the type used for Peter throughout the cycle. That apostle raises his open palm in a gesture of witness. A small gold inscription above the apostles is damaged. Christ extends his right hand towards the sick man with two fingers raised, the conventional sign of speech:
 
-> Extende manum tuam, "Stretch forth thy hand."
+> Extende manum tuam
+{: .quote-latin}
+
+> Stretch forth thy hand.
+{: .quote-translation}
 
 At the right, separated from Christ by a wide interval of empty ground, the man with the withered hand bends forward. He wears a short ochre tunic, dark leggings and boots. He holds out his right hand, curled and stiff, while his left hand supports it from below. The painter shows the very instant of obedience. The man stretches out the hand as he is commanded, but it is not yet visibly restored. The healing is thus located, as the text locates it, in the act of extending the hand at Christ's word. The stooping posture, the supporting hand and the cramped fingers make the affliction legible without exaggeration. Together they give the figure a quiet pathos that contrasts with the guarded stillness of the elders on the other side.
 
@@ -771,14 +794,17 @@ The Calming of the Storm occupies fol. 24r of the Codex Egberti (Trier, Stadtbib
 The miniature is one of the clearest examples in the cycle of continuous narrative: two successive moments of the story are combined in a single pictorial field and a single boat. Christ appears twice, each time identified by the gold label IHC XPC. At the left, in the stern, he lies asleep, his eyes closed and his head sunk against his shoulder. This illustrates Matthew's laconic
 
 > ipse vero dormiebat (8:24).
+{: .quote-latin}
 
 At the right, in the prow, he stands awake and erect, raising his right hand with two fingers extended in the gesture of command. This is the moment in which he rebukes the winds and the sea and there follows a great calm
 
 > imperavit ventis et mari, et facta est tranquillitas magna, (8:26).
+{: .quote-latin}
 
 Between the two figures of Christ the apostles fill the hull. A white-haired apostle, Peter by the convention used throughout the cycle, bends over the sleeping Christ and lays a hand on him. He gives visual form to the disciples' cry, "Lord, save us: we perish"
 
 > Domine, salva nos, perimus, (8:25).
+{: .quote-latin}
 
 Behind him the other apostles, one in a red mantle, a younger figure, and an older apostle in ochre, turn their heads towards the sleeper. Their bodies are compressed together in the boat, conveying both crowding and anxiety. A gold label above them identifies them as the apostles.
 
@@ -854,12 +880,17 @@ The Healing of the Gerasene Demoniac occupies fol. 26v of the Codex Egberti (Tri
 The image interrupts the pericope immediately after its first verse. The lines of text below it continue with Mark 5:2–4:
 
 > statim occurrit de monumentis homo in spiritu immundo… et neque catenis iam quisquam eum poterat ligare, quoniam saepe compedibus et catenis vinctus dirupisset catenas.
+{: .quote-latin}
 
 The miniature has an unusual vertical format and compresses into a single field the whole sequence of the Gospel story: the exorcism, the passage of the demons into the swine, the drowning of the herd, and the flight of the herdsmen to the city. The painter organises this sequence by means of the landscape. A rising green-yellow ground, the 1884 edition's "grüngelb", divides into two hills. A valley between them separates the upper zone of the page from the lower.
 
 In the upper zone two walled towns stand on the hilltops at left and right, built of grey ashlar with red roofs. A figure looks out from a window in the left-hand town, and another peers round the tower of the right-hand one. A gold inscription runs across the top:
 
-> URBES GERASENORUM, "the cities of the Gerasenes".
+> URBES GERASENORUM
+{: .quote-latin}
+
+> the cities of the Gerasenes.
+{: .quote-translation}
 
 The 1884 edition flags the plural URBES with a "sic", but it agrees with the painting, which shows two towns. It may also reflect the Gospel's statement that the herdsmen told it "in the city, and in the country" (*in civitatem et in agros*, Mark 5:14).
 
@@ -868,16 +899,22 @@ Between the towns, labelled PASTORES, two pairs of herdsmen in white tunics, red
 The lower zone presents the miracle itself, reading from left to right. At the left stand the apostles, labelled APLI, the foremost grey-haired in keeping with the codex's type for Peter. In front of them is Christ, labelled IHC XPC, with a gold cross-nimbus. He appears beardless with long hair, as on other collaborators' pages, and wears an ochre tunic and a violet mantle; the 1884 edition gives ochre and violet. He raises his right hand with two fingers extended in the gesture of command, corresponding to the words of Mark 5:8:
 
 > Exi, spiritus immunde, ab homine.
+{: .quote-latin}
 
 Opposite him, at the centre, stands the possessed man. He wears a short grey-white tunic, the colour given in 1884. His long, dishevelled hair falls in a braid over his shoulder. His wrists are bound, and his ankles are held by iron fetters joined by a chain. These are the *compedes* and *catenae* of the text written immediately below the image. From the crown of his head a small dark spiky shape springs upward: the unclean spirit leaving him at Christ's command. The painter has kept the chains on the man even at the moment of his deliverance. They are less a narrative detail than an attribute of his condition, the bonds that, according to the Gospel, no one could make hold.
 
 At the right, labelled
 
-> GREX PORCORUM, "the herd of swine",
+> GREX PORCORUM
+{: .quote-latin}
+
+> the herd of swine,
+{: .quote-translation}
 
 four purple-violet pigs plunge headlong down a steep white slope towards the sea. The 1884 edition describes the sea as white and the swine as purple-violet. Above the topmost pig a further dark shape suggests the demons entering the animals. The swine's downward rush illustrates Mark 5:13:
 
 > et magno impetu grex praecipitatus est in mare.
+{: .quote-latin}
 
 The composition is remarkable for the way it leads the eye around the page in a continuous movement. Christ's commanding gesture is directed at the man. The demon rising from the man's head points towards the swine. The swine's plunge to the right is answered, above, by the herdsmen's flight back towards the cities, and the cities in turn frame the whole narrative from the hilltops. Several moments of the story thus coexist in one landscape without confusion, held together by the clear separation of the zones and by the labels that name each group.
 
@@ -901,6 +938,7 @@ At the centre right, outside the boat, Peter, labelled PETRUS, has sunk to his w
 The miniature thus shows the moment of rescue described in Matthew 14:31,
 
 > extendens manum apprehendit eum.
+{: .quote-latin}
 
 As in the Raising of Jairus's Daughter (fol. 25r), and unlike the healings on fols. 21v and 22v, the painter represents a physical grasp exactly as the text describes it. The firm grip, the stability of Christ's figure on the water, and Peter's precarious position in the waves give visual form to the contrast between faith and doubt that closes the episode: "O thou of little faith, wherefore didst thou doubt?"
 
@@ -921,7 +959,11 @@ The Calling of Levi occupies fol. 28v of the Codex Egberti (Trier, Stadtbiblioth
 
 The composition is divided into two parts. At the left, before a building with arched openings, a cornice and a gabled roof crowned by a crossed finial, sits the tax collector. The 1884 edition describes the building as greenish; in the black-and-white plate shown here it appears pale grey. On the facade, above the arches, a gold inscription reads
 
-> TELONEARIUS, "the toll-collector".
+> TELONEARIUS
+{: .quote-latin}
+
+> the toll-collector.
+{: .quote-translation}
 
 Placed on the building rather than over the man's head, the label identifies him by his office instead of his name. It also marks the building itself as the *telonium*, the custom house at which he sits.
 
@@ -932,6 +974,7 @@ At the right Christ approaches from the apostles' side, labelled IHC XPC and mar
 The gesture carries the words
 
 > Sequere me,
+{: .quote-latin}
 
 the command and invitation that the whole scene illustrates.
 
@@ -978,10 +1021,15 @@ At the far left rises a large stylised tree, its trunk violet and its branches e
 At the foot of the tree, labelled CAECUS, "the blind man", sits the beggar. He is bearded and wears a blue-violet cloak. His eyes are covered with a white bandage bound around his head, a pictorial convention that makes his blindness immediately legible. A long staff leans against his shoulder, and his bare legs are drawn up beneath the cloak. He rests his cheek on one hand and stretches out the other, open, towards Christ: the beggar's gesture, which here also becomes the gesture of petition,
 
 > Domine, ut videam.
+{: .quote-latin}
 
 At the right Christ approaches with the apostles, labelled IHC XPC and APLI. He is nimbed with a gold cross-nimbus and appears beardless with long hair. He wears a white tunic and a dark violet pallium and holds a book in his left hand. He leans slightly forward and stretches his right hand towards the blind man. His fingers reach into the empty space between them without touching. This is the gesture of the word that heals,
 
-> Respice, "Receive thy sight".
+> Respice
+{: .quote-latin}
+
+> Receive thy sight.
+{: .quote-translation}
 
 Behind Christ stand three apostles. One raises an open hand in wonder, and the last is grey-haired and bearded in an ochre mantle, the codex's type for Peter. The 1884 edition gives the remaining mantles as ochre.
 
@@ -1036,6 +1084,7 @@ At the right Christ stands among the apostles. Peter, labelled PETR, white-haire
 Christ, labelled IHC XPC, is nimbed with a gold cross-nimbus. He appears beardless and wears a white tunic and a violet mantle, holding a book against his body. He raises his right hand in the gesture of speech. His face and body are turned not towards the woman but towards the viewer and his disciples. The painter has rendered with great precision the moment in which Christ "answered her not a word" and addressed his reply to the disciples instead. His raised hand belongs to that reply,
 
 > Non sum missus nisi ad oves quae perierunt domus Israel.
+{: .quote-latin}
 
 The meaning of the composition depends on its relation to the facing page. On fol. 36r, according to the 1884 description and the catalogue title *Erhörung der kananäischen Frau*, "the granting of the Canaanite woman's request", the encounter is resolved. Read together, the two images trace the movement of the Gospel narrative from refusal to acceptance. The interval that separates the woman from Christ on the left page is closed on the right.
 
@@ -1082,6 +1131,7 @@ The scene in the upper corner thus shows precisely what the paralytic below lack
 That main scene occupies the lower part of the picture. At the right the sick man lies on a long curved bed, green inside and violet outside, the colours recorded in 1884. He is bearded and half-naked, the lower part of his body covered with a white cloth, and he lifts himself slightly and stretches out his hand towards Christ. Christ stands at the centre, labelled IHC XPC, with a gold cross-nimbus. He appears beardless and wears a white tunic and a violet mantle, the "Obergewänder violett" of the 1884 description, and holds a book. He raises his right hand with two fingers extended in the gesture of speech. As in the Gospel account, he does not touch the sick man. The healing is accomplished entirely by the command
 
 > Surge, tolle grabatum tuum et ambula.
+{: .quote-latin}
 
 At the left stand the apostles, labelled APLI. The foremost is white-haired and bearded in a dark mantle, in keeping with the codex's type for Peter, and raises both hands in a gesture of wonder.
 
@@ -1105,6 +1155,7 @@ The painter condenses this extended exchange into a single scene in three parts,
 At the centre Christ, labelled IHC XPC and nimbed with a gold cross-nimbus, sits on a low mound of rock. He appears beardless and wears a white tunic and a violet mantle, the "violett (Christus)" of the 1884 description. His seated posture follows the text precisely:
 
 > Iesus ergo fatigatus ex itinere sedebat sic supra fontem (John 4:6).
+{: .quote-latin}
 
 He raises his right hand with two fingers extended in the gesture of speech, which carries the whole of the dialogue, from the first request for water to the discourse on the living water.
 
@@ -1136,6 +1187,7 @@ At the centre, framed by the arched doorway of the building, stands the woman, l
 At the right, through a second door in the building, the accusers depart. The 1884 edition explains that "on the right the elders slip away" (*Rechts entweichen die Seniores*). Three men in white tunics with coloured hose and boots move out of the picture, one of them looking back over his shoulder. Their exit through the door corresponds to the Gospel's
 
 > exibant unus post unum, incipientes a senioribus.
+{: .quote-latin}
 
 The last moment of the narrative, Christ alone with the woman, is thus already in preparation within the same image.
 
@@ -1226,6 +1278,7 @@ At his feet, labelled MARIA in faint letters below the figure, kneels Mary of Be
 Behind Mary stands Martha, labelled MARTHA. She is long-haired and dressed in white, the colour given in 1884, and holds a bowl in both hands. Her presence, standing and carrying a vessel, corresponds to the Gospel's
 
 > et Martha ministrabat
+{: .quote-latin}
 
 Martha serves at the meal while her sister kneels at Christ's feet. The contrast between the two sisters, the active and the contemplative, was a familiar theme of medieval exegesis, mainly in connection with Luke 10:38–42. Whether the painter intended to evoke it here is an interpretation, but the two figures are clearly set apart by posture and action.
 
@@ -1278,6 +1331,7 @@ The scene takes place beneath an architectural setting of four columns with cush
 At the left, labelled PETR, Peter sits on a red seat. He is white-haired and bearded and wears a white tunic beneath a blue mantle, the "blau (Petrus)" of the 1884 description. His right foot rests in a round basin of water at the foot of the seat. He stretches out both hands towards Christ in an emphatic gesture. It can be read as his protest,
 
 > Domine, tu mihi lavas pedes?,
+{: .quote-latin}
 
 or as his final plea that Christ should wash "also my hands and my head". The painter does not specify which moment is intended; the gesture conveys Peter's agitation in the exchange as a whole. Behind him stand other apostles, labelled APLI, one of them in a red mantle, also as recorded in 1884. One raises his hands in prayer.
 
@@ -1331,7 +1385,11 @@ The page belongs to the sequence of miniatures accompanying the Johannine Passio
 
 The band at the top bears the inscription transcribed in 1884 as
 
-> ANNAS QUEM DAMNAT, "Annas, whom he condemns", or "whom Annas condemns",
+> ANNAS QUEM DAMNAT
+{: .quote-latin}
+
+> Annas, whom he condemns, or whom Annas condemns,
+{: .quote-translation}
 
 depending on how the fragment is construed. Christ, labelled IHC XPC and nimbed in gold, wears a violet mantle, the colour recorded in 1884. He is led towards the right by men who hold his arms, in accordance with John 18:12–13: "they bound him, and led him away to Annas first".
 
@@ -1343,7 +1401,11 @@ At the far left, beside a masonry wall or tower, stands a white-haired man in a 
 
 The band reads
 
-> PETRUS HIC NEGAT, "here Peter denies".
+> PETRUS HIC NEGAT
+{: .quote-latin}
+
+> here Peter denies.
+{: .quote-translation}
 
 The 1884 edition notes that the band continues with an ornament or illegible letters, perhaps *Iesum* or *Dominum*. Peter, white-haired and in his blue mantle, is seated and raises his open hands in a gesture of refusal.
 
@@ -1355,7 +1417,11 @@ At the right, on a grey tower crowned by a red domed roof, stands a cock, the bi
 
 The band reads
 
-> ISTE FLAGELLATUR, "this man is scourged".
+> ISTE FLAGELLATUR
+{: .quote-latin}
+
+> this man is scourged.
+{: .quote-translation}
 
 At the left stands Pilate, labelled PILATUS, in a white tunic and dark cloak. He raises his index finger in a gesture of command, the *apprehendit Pilatus Iesum et flagellavit* of John 19:1.
 
@@ -1404,6 +1470,7 @@ The composition is among the most sparing in the cycle, after the crowded scenes
 At the left Christ, labelled IHC XPC and nimbed in gold, stands frontally and barefoot. He wears a long tunic and a mantle wrapped closely around his body. The 1884 edition gives the tunic as blue and the mantle as red-brown; in the black-and-white plate shown here both appear dark. He holds his right hand before his chest with two fingers extended in the gesture of speech. That gesture corresponds to his reply,
 
 > Non haberes potestatem adversum me ullam, nisi tibi datum esset desuper.
+{: .quote-latin}
 
 His upright, enclosed figure and his calm face give him a dignity that contrasts with his situation as the accused.
 
@@ -1488,11 +1555,16 @@ The miniature reduces the scene to two groups facing each other across an open f
 
 At the left stand the three women, labelled MULIERES, the number given by Mark. All three are nimbed in gold, a mark of honour that the codex here gives to the holy women. They are veiled and wear tunics of red and white with outer garments of white, green and violet, as the 1884 edition records. The foremost carries a round vessel and stretches out her other hand; the others hold vessels as well. These are the containers of the spices with which they came to anoint the body. The women stand close together, their heads slightly inclined, in an attitude of hesitation and attentiveness that suits the Gospel's
 
-> et obstupuerunt, "they were affrighted".
+> et obstupuerunt
+{: .quote-latin}
+
+> they were affrighted.
+{: .quote-translation}
 
 At the right the angel, labelled ANGELUS D(OMI)NI, "the angel of the Lord", sits on a large green slab drawn in steep perspective, the "Grab grün" of the 1884 description. He is nimbed in gold, has large yellow wings, and wears a white tunic and a green-yellow mantle, all colours recorded in 1884. He holds a long staff in his left hand and raises his right towards the women in the gesture of speech that carries his announcement,
 
 > Surrexit, non est hic.
+{: .quote-latin}
 
 The angel's seated position follows Mark, who describes a young man "sitting on the right side". At the same time the slab on which he sits recalls Matthew's account, in which the angel rolled back the stone from the door of the sepulchre "and sat upon it" (Matthew 28:2). The painter thus combines the two Gospels in one image, as he does elsewhere in the cycle. Whether the green slab is meant as the stone or as the tomb itself, the 1884 edition's "Grab", cannot be decided from the image alone. In either case the empty tomb is not shown as an architectural structure. It is suggested only by this single, tilted plane on which the messenger of the Resurrection is enthroned.
 
@@ -1566,6 +1638,7 @@ At the left lies the empty tomb, a large open sarcophagus of green stone drawn i
 Two angels, nimbed and holding staffs, keep watch over the tomb. The 1884 edition describes their wings as red. One appears in half-length above the far end of the sarcophagus, the other sits on the ground at its near end. The painter has thus followed the precise detail of the Gospel, "one at the head, and the other at the feet". Both are dressed in white, *in albis*, and the upper angel raises his hand towards Mary, as if addressing her:
 
 > Mulier, quid ploras?
+{: .quote-latin}
 
 At the centre of the picture rises a slender grey tree with stylised branches, the "Baum grau" of 1884. It marks the garden in which the tomb lay (John 19:41). It may also allude to Mary's mistaking Christ for the gardener, *hortulanus*, although this is an interpretation rather than a documented intention. The tree stands between the angels and the tomb on one side and the meeting of Christ and Mary on the other, dividing the composition into its two episodes.
 
@@ -1593,10 +1666,12 @@ At the left stand the apostles, labelled APLI. They wear white-bluish tunics, as
 At the centre Thomas, labelled THOMAS, steps forward in a violet mantle, the "violett (Thomas)" of the 1884 description. He extends his right index finger towards Christ's side, while his left hand is held open below it. His posture, leaning forward with arm outstretched, is the visual equivalent of Christ's invitation,
 
 > Infer digitum tuum huc.
+{: .quote-latin}
 
 His upturned face and the gesture of his second hand suggest the confession that follows,
 
 > Dominus meus et Deus meus.
+{: .quote-latin}
 
 At the right Christ, labelled IHC XPC and nimbed with a gold cross-nimbus, stands on a low mound of earth, slightly raised above Thomas and the apostles. He wears a white-bluish tunic and a greenish mantle, the "grünlich (Christus)" of 1884. He raises his right arm high above his head, so that his side is exposed, and with his left hand draws back the folds of his garment to reveal the wound. The gesture is the most distinctive element of the composition. It is Christ himself who presents his body for examination, in response to Thomas's doubt. The raised arm creates a strong vertical accent, and the drawn-back garment directs attention to the precise point of the wound towards which Thomas's finger is moving.
 
@@ -1618,10 +1693,12 @@ Mark's text is brief and solemn: "Afterward he appeared unto the eleven as they 
 At the left Christ, labelled IHC XPC and nimbed with a gold cross-nimbus, stands alone on a strip of yellow-green earth. The sky above is lilac in the 1884 description. He wears a white tunic and a yellow-green mantle, the colour recorded in 1884. He raises his right hand with the index finger extended. The gesture can be read as the reproach of their unbelief,
 
 > exprobravit incredulitatem eorum,
+{: .quote-latin}
 
 or as the command to go and preach,
 
 > euntes in mundum universum.
+{: .quote-latin}
 
 The image does not distinguish between the two. Christ's standing, isolated figure faces the whole college of the apostles and addresses them with authority.
 
@@ -1678,8 +1755,12 @@ At the apex of the arcade the dove of the Holy Spirit descends, small and white,
 Above the arcade runs the inscription
 
 > SPIRITUS HOS EDOCENS LINGUIS HIC ARDET ET IGNE.
+{: .quote-latin}
 
-It may be rendered, "Here the Spirit, teaching them, burns with tongues and with fire." The dove interrupts the word EDOCENS at the centre, so that the Spirit is placed visually within the very word that names his teaching. A more recent study of this page has drawn attention to this division of the word. It has interpreted the page in terms of the relationship between sight and hearing, the "spiritual seeing" through which the image and the inscription work together.
+> Here the Spirit, teaching them, burns with tongues and with fire.
+{: .quote-translation}
+
+The dove interrupts the word EDOCENS at the centre, so that the Spirit is placed visually within the very word that names his teaching. A more recent study of this page has drawn attention to this division of the word. It has interpreted the page in terms of the relationship between sight and hearing, the "spiritual seeing" through which the image and the inscription work together.
 
 In the lower zone stand the Jews from foreign lands, in secular dress: white tunics, cloaks, coloured hose and dark boots, as the 1884 edition describes in detail, including one mantle "blue with stars". They stand on uneven ground and look up towards the apostles, several raising their hands in astonishment. Across this zone runs the second inscription, QUA CAUSA TREMULI CONVENIUNT POPULI, "for which reason the trembling peoples come together". It corresponds to the amazement and confusion of the multitude in Acts 2:6–12.
 

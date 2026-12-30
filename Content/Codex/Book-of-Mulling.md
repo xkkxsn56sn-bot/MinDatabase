@@ -203,9 +203,21 @@ That single fact excludes, on physical grounds, the possibility that the seventh
 
 ## The Colophon
 
-The colophon stands at the end of John, on fol. 94r. It is an address to the reader: *O tu quicumque scripseris uel scrutatus fueris uel etiam uideris haec uolumina*, «O you, whoever you are who shall have written, or examined, or even looked upon these volumes».
+The colophon stands at the end of John, on fol. 94r. It is an address to the reader:
 
-After a prayer for mercy it ends: *Nomen scriptoris Mulling dicitur. Finiunt quatuor euangelia*, «the name of the scribe is said to be Mulling. Here end the four Gospels».
+> O tu quicumque scripseris uel scrutatus fueris uel etiam uideris haec uolumina.
+{: .quote-latin}
+
+> O you, whoever you are who shall have written, or examined, or even looked upon these volumes.
+{: .quote-translation}
+
+After a prayer for mercy it ends:
+
+> Nomen scriptoris Mulling dicitur. Finiunt quatuor euangelia.
+{: .quote-latin}
+
+> The name of the scribe is said to be Mulling. Here end the four Gospels.
+{: .quote-translation}
 
 Lawlor drew attention to the plural *haec uolumina*, «these volumes», which earlier writers had misread. He took it to refer to the separate gatherings of the book, one for each Gospel besides the prefatory gathering.
 

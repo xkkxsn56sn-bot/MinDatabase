@@ -218,7 +218,13 @@ The Armagh text is shortened. Large passages are missing, and the letter to Coro
 
 The missing passages are mostly those in which Patrick defends himself, speaks of his lack of learning or alludes to opposition within the church. The Patrick who remains is more confident and less troubled than the author of the full text.
 
-After the *Confessio* stands the note: «Huc usque volumen quod Patricius manu conscripsit sua. Septima decima Martii die translatus est Patricius ad caelos» — «Thus far the volume which Patrick wrote with his own hand. On the seventeenth day of March Patrick was taken up to heaven».
+After the *Confessio* stands the note:
+
+> Huc usque volumen quod Patricius manu conscripsit sua. Septima decima Martii die translatus est Patricius ad caelos.
+{: .quote-latin}
+
+> Thus far the volume which Patrick wrote with his own hand. On the seventeenth day of March Patrick was taken up to heaven.
+{: .quote-translation}
 
 The note gave rise to the belief that the whole Book of Armagh was written by Patrick. James Ware, publishing the *Confessio* in 1656, already saw from the script that the book was not an autograph but a much later copy.
 

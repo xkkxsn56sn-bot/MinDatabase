@@ -184,12 +184,12 @@ The first page was left empty in 870 and was painted in Regensburg under Ramwold
 
 Four roundels at the points of the lozenge hold busts of women. Swarzenski names them as Wisdom at the top, Prudence at the bottom, Mercy at the right and Justice at the left. The symbols of the evangelists sit in the corners: the winged man, the eagle, the lion and the ox. Two gold hexameters run along the band of the lozenge:
 
-Hunc librum Karolus quondam perfecit honorus,<br>
-Quem nunc Hemrammo Ramvold renovaverat almo.
+> Hunc librum Karolus quondam perfecit honorus,<br>
+> Quem nunc Hemrammo Ramvold renovaverat almo.
 {: .quote-latin}
 
-Charles, honoured in his day, once completed this book,<br>
-which Ramwold has now renewed for the kindly Emmeram.
+> Charles, honoured in his day, once completed this book,<br>
+> which Ramwold has now renewed for the kindly Emmeram.
 {: .quote-translation}
 
 The ornament follows the older pages of the book. Swarzenski calls the picture the first monument of the new painting of Regensburg.
@@ -240,52 +240,52 @@ An armour-bearer with a sheathed sword stands at the left, and another with a la
 
 The poem is written on purple panels, four lines above the king and eight below:
 
-Hic residet Karolus divino munere fultus,<br>
-Ornat quem pietas et bonitatis amor.<br>
-Hludowic iustus erat (quo rex non iustior alter),<br>
-Qui genuit prolem hanc tribuente deo.<br>
-Alma viro peperit Iudith de sanguine claro,<br>
-Cum genitor regnis iura dabat propriis.<br>
-Hic nomen magni Karoli de nomine sumpsit,<br>
-Nomen et indicium sceptra tenendo sua.<br>
-Hic David vario fulgescit stemmate regis<br>
-Atque Salomonica iura docentis habet.<br>
-Istius imperio hic codex resplendet et auro,<br>
-Qui bona construxit multa favente deo.
+> Hic residet Karolus divino munere fultus,<br>
+> Ornat quem pietas et bonitatis amor.<br>
+> Hludowic iustus erat (quo rex non iustior alter),<br>
+> Qui genuit prolem hanc tribuente deo.<br>
+> Alma viro peperit Iudith de sanguine claro,<br>
+> Cum genitor regnis iura dabat propriis.<br>
+> Hic nomen magni Karoli de nomine sumpsit,<br>
+> Nomen et indicium sceptra tenendo sua.<br>
+> Hic David vario fulgescit stemmate regis<br>
+> Atque Salomonica iura docentis habet.<br>
+> Istius imperio hic codex resplendet et auro,<br>
+> Qui bona construxit multa favente deo.
 {: .quote-latin}
 
-Here sits Charles, upheld by the gift of God,<br>
-whom piety and the love of goodness adorn.<br>
-Louis was just (no other king was more just than he),<br>
-who by the grace of God begot this offspring.<br>
-Gracious Judith, of illustrious blood, bore him to her husband<br>
-while his father was giving laws to his own kingdoms.<br>
-From the name of Charles the Great he took his name,<br>
-the name and its token, holding his sceptre.<br>
-Here he shines as David in the many-coloured crown of a king<br>
-and holds the laws of Solomon the teacher.<br>
-By his command this codex shines with gold as well,<br>
-he who with the favour of God has built many good things.
+> Here sits Charles, upheld by the gift of God,<br>
+> whom piety and the love of goodness adorn.<br>
+> Louis was just (no other king was more just than he),<br>
+> who by the grace of God begot this offspring.<br>
+> Gracious Judith, of illustrious blood, bore him to her husband<br>
+> while his father was giving laws to his own kingdoms.<br>
+> From the name of Charles the Great he took his name,<br>
+> the name and its token, holding his sceptre.<br>
+> Here he shines as David in the many-coloured crown of a king<br>
+> and holds the laws of Solomon the teacher.<br>
+> By his command this codex shines with gold as well,<br>
+> he who with the favour of God has built many good things.
 {: .quote-translation}
 
 This is our translation, compared with the English version printed by Pizzinato. One couplet belongs to the two armour-bearers, with one line above each:
 
-Arma tibi faveant Christi stabilita per aevum,<br>
-Muniat et clipeus semper ab hoste suus.
+> Arma tibi faveant Christi stabilita per aevum,<br>
+> Muniat et clipeus semper ab hoste suus.
 {: .quote-latin}
 
-May the arms of Christ, firm through a lifetime, favor you for eternity,<br>
-And may his shield always defend you from the enemy.
+> May the arms of Christ, firm through a lifetime, favor you for eternity,<br>
+> And may his shield always defend you from the enemy.
 {: .quote-translation}
 
 Francia and Gotia each speak one line, written in the margin beside them:
 
-Francia grata tibi, rex inclite, munera defert.<br>
-Gotia te pariter cum regnis inchoat altis.
+> Francia grata tibi, rex inclite, munera defert.<br>
+> Gotia te pariter cum regnis inchoat altis.
 {: .quote-latin}
 
-Grateful Francia bears gifts to you, O distinguished king.<br>
-Gotia equally begins to honor you with lofty kingdoms.
+> Grateful Francia bears gifts to you, O distinguished king.<br>
+> Gotia equally begins to honor you with lofty kingdoms.
 {: .quote-translation}
 
 The English of the first couplet was adapted from Michael Herren and is cited by Riccardo Pizzinato. The two lines of Francia and Gotia are also cited from Pizzinato, who does not name the translator.
@@ -305,36 +305,36 @@ The Sea sits at the lower left. He is a bearded, half-naked man with red claws o
 
 A couplet runs around the Lamb:
 
-Suscipit, agne, tuum populus venerande cruorem,<br>
-Et synagoga suo fuscata colore recessit.
+> Suscipit, agne, tuum populus venerande cruorem,<br>
+> Et synagoga suo fuscata colore recessit.
 {: .quote-latin}
 
-O venerable Lamb, the people receive your blood,<br>
-And the synagogue, darkened by its color, recedes.
+> O venerable Lamb, the people receive your blood,<br>
+> And the synagogue, darkened by its color, recedes.
 {: .quote-translation}
 
 The English was adapted from Michael Herren and is cited by Riccardo Pizzinato. Traube compared the second line with a verse of Sedulius, a Christian poet of the fifth century. It sets the Christian people, who receive the blood of the Lamb, against the synagogue, which withdraws. No synagogue is painted on the page.
 
 The poem below the picture has eight lines:
 
-Omnia, quae praesens tellus producit alendo<br>
-Et maris haec facies limbo circumvenit amplo,<br>
-Agne, deum solio temet venerantur in alto.<br>
-Cana caterva cluens, vatum et venerabilis ordo,<br>
-Coetus apostolicus sertis coelestibus instans<br>
-Laudat, adorat, amat devoto pectore temet;<br>
-Et princeps Karolus vultu speculatur aperto<br>
-Orans, ut tecum vivat longevus in aevum.
+> Omnia, quae praesens tellus producit alendo<br>
+> Et maris haec facies limbo circumvenit amplo,<br>
+> Agne, deum solio temet venerantur in alto.<br>
+> Cana caterva cluens, vatum et venerabilis ordo,<br>
+> Coetus apostolicus sertis coelestibus instans<br>
+> Laudat, adorat, amat devoto pectore temet;<br>
+> Et princeps Karolus vultu speculatur aperto<br>
+> Orans, ut tecum vivat longevus in aevum.
 {: .quote-latin}
 
-All that this present earth brings forth and nourishes,<br>
-and all that this face of the sea encircles with its wide border,<br>
-venerate you, O Lamb, as God on the high throne.<br>
-The renowned white-haired throng, the venerable order of the prophets,<br>
-and the company of the apostles, pressing on with heavenly crowns,<br>
-praise you, worship you and love you with devout heart;<br>
-and Prince Charles gazes with open face,<br>
-praying that he may live long with you for ever.
+> All that this present earth brings forth and nourishes,<br>
+> and all that this face of the sea encircles with its wide border,<br>
+> venerate you, O Lamb, as God on the high throne.<br>
+> The renowned white-haired throng, the venerable order of the prophets,<br>
+> and the company of the apostles, pressing on with heavenly crowns,<br>
+> praise you, worship you and love you with devout heart;<br>
+> and Prince Charles gazes with open face,<br>
+> praying that he may live long with you for ever.
 {: .quote-translation}
 
 This too is our translation, compared with that of Herren.
@@ -356,36 +356,36 @@ Christ sits on a globe within a pointed oval. He holds a small gold disc in his 
 
 Fourteen lines of verse are spread over the page. The first two surround Christ, and the next two are at the top. Each prophet and each evangelist then has one line beside him, and the last two lines are at the bottom:
 
-Christus, vita hominum, caelorum gloria summa,<br>
-Librat tetragonum miro discrimine mundum.<br>
-Ordine quadrato variis depicta figuris<br>
-Agmina sanctorum gaudia magna vident.<br>
-Ex quibus Isaias divino munere fartus,<br>
-Hieremias pariter domini miracula psallunt,<br>
-Hiezechihel sedemque dei describit et ista,<br>
-Et Danihel Christum narrat de monte recisum.<br>
-Humanum Christi describit Mattheus ortum;<br>
-Scribendo penitras coelum tu mente, Iohannes;<br>
-More boat Marcus frendentis voce leonis;<br>
-Mugit amore pio Lucas in carmine Christi.<br>
-Pagina nunc praesens retinet splendore venusto,<br>
-Quae proceres octo ore pio reboant.
+> Christus, vita hominum, caelorum gloria summa,<br>
+> Librat tetragonum miro discrimine mundum.<br>
+> Ordine quadrato variis depicta figuris<br>
+> Agmina sanctorum gaudia magna vident.<br>
+> Ex quibus Isaias divino munere fartus,<br>
+> Hieremias pariter domini miracula psallunt,<br>
+> Hiezechihel sedemque dei describit et ista,<br>
+> Et Danihel Christum narrat de monte recisum.<br>
+> Humanum Christi describit Mattheus ortum;<br>
+> Scribendo penitras coelum tu mente, Iohannes;<br>
+> More boat Marcus frendentis voce leonis;<br>
+> Mugit amore pio Lucas in carmine Christi.<br>
+> Pagina nunc praesens retinet splendore venusto,<br>
+> Quae proceres octo ore pio reboant.
 {: .quote-latin}
 
-Christ, the life of men, the highest glory of the heavens,<br>
-holds the four-square world in balance with wondrous distinction.<br>
-Painted in square order with various figures,<br>
-the hosts of the saints behold great joys.<br>
-Of these, Isaiah, filled with the divine gift,<br>
-and Jeremiah likewise sing the wonders of the Lord;<br>
-Ezekiel describes the throne of God and these things,<br>
-and Daniel tells of Christ, the stone cut from the mountain.<br>
-Matthew describes the human birth of Christ;<br>
-you, John, reach into heaven with your mind as you write;<br>
-Mark roars after the manner of a lion with gnashing voice;<br>
-Luke lows with pious love in the song of Christ.<br>
-This present page holds in lovely splendour<br>
-what the eight princes proclaim with pious voice.
+> Christ, the life of men, the highest glory of the heavens,<br>
+> holds the four-square world in balance with wondrous distinction.<br>
+> Painted in square order with various figures,<br>
+> the hosts of the saints behold great joys.<br>
+> Of these, Isaiah, filled with the divine gift,<br>
+> and Jeremiah likewise sing the wonders of the Lord;<br>
+> Ezekiel describes the throne of God and these things,<br>
+> and Daniel tells of Christ, the stone cut from the mountain.<br>
+> Matthew describes the human birth of Christ;<br>
+> you, John, reach into heaven with your mind as you write;<br>
+> Mark roars after the manner of a lion with gnashing voice;<br>
+> Luke lows with pious love in the song of Christ.<br>
+> This present page holds in lovely splendour<br>
+> what the eight princes proclaim with pious voice.
 {: .quote-translation}
 
 The translation is our own. Swarzenski saw little repainting here. He suggested, as a very doubtful guess, that the head of Matthew was retouched in the second restoration.
@@ -474,20 +474,20 @@ Swarzenski noticed that the pictures in the arches of fols. 7v, 8r, 10v and 11r 
 
 Six lines on Matthew stand alone on fol. 15v. They are written on purple strips between panels sprinkled with coloured dots:
 
-Christus ut humanam traxit de virgine vestem,<br>
-Mattheus ter iuncto componit in ordine patrum.<br>
-Hic, deitate potens actus quos gessit Iesus,<br>
-Pandit: et in hominis speciem depingitur idem.<br>
-Multa legenda sibi genti descripsit Hebreae,<br>
-Quo nunquam legis sese succumbat in umbris.
+> Christus ut humanam traxit de virgine vestem,<br>
+> Mattheus ter iuncto componit in ordine patrum.<br>
+> Hic, deitate potens actus quos gessit Iesus,<br>
+> Pandit: et in hominis speciem depingitur idem.<br>
+> Multa legenda sibi genti descripsit Hebreae,<br>
+> Quo nunquam legis sese succumbat in umbris.
 {: .quote-latin}
 
-How Christ put on a human garment from the Virgin,<br>
-Matthew sets out in the threefold order of the fathers.<br>
-Here he unfolds the deeds that Jesus did, mighty in godhead,<br>
-and he himself is painted in the likeness of a man.<br>
-Many things he wrote for the Hebrew people to read,<br>
-so that they should never sink down in the shadows of the Law.
+> How Christ put on a human garment from the Virgin,<br>
+> Matthew sets out in the threefold order of the fathers.<br>
+> Here he unfolds the deeds that Jesus did, mighty in godhead,<br>
+> and he himself is painted in the likeness of a man.<br>
+> Many things he wrote for the Hebrew people to read,<br>
+> so that they should never sink down in the shadows of the Law.
 {: .quote-translation}
 
 <figure>
@@ -509,12 +509,12 @@ Matthew sits on a jewelled throne between two tall buildings full of scrolls. He
   <figcaption>The title page of the Gospel of Matthew, with the lion. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 16v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=29">Bayerische Staatsbibliothek München, Clm 14000, fol. 16v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Hic leo surgendo portas confregit Averni,<br>
-Qui numquam dormit, nusquam dormitat in aevum.
+> Hic leo surgendo portas confregit Averni,<br>
+> Qui numquam dormit, nusquam dormitat in aevum.
 {: .quote-latin}
 
-Here the lion, by rising, broke the gates of hell,<br>
-he who never sleeps and nowhere slumbers for ever.
+> Here the lion, by rising, broke the gates of hell,<br>
+> he who never sleeps and nowhere slumbers for ever.
 {: .quote-translation}
 
 The lion of this page is therefore the risen Christ and not the symbol of Mark. The Gospel itself opens on fol. 17r with the letters LIB of *Liber generationis*, filled with interlace.
@@ -553,20 +553,20 @@ The verses on Mark fill the right column of fol. 45v, after the end of the list 
   <figcaption>The end of the list of chapters of Mark and the verses on the evangelist. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 45v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=35">Bayerische Staatsbibliothek München, Clm 14000, fol. 45v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Filius hic Petri Marcus, quia fonte renatus<br>
-Famine praepulchro perstringit gaudia verbi,<br>
-Quae didicit sollers ipso monstrante magistro<br>
-Pervigil Italicam fecit cognoscere plebem.<br>
-Terribili specie formaris rite leonis<br>
-Tu, quia terribilem fingis rugire leonem.
+> Filius hic Petri Marcus, quia fonte renatus<br>
+> Famine praepulchro perstringit gaudia verbi,<br>
+> Quae didicit sollers ipso monstrante magistro<br>
+> Pervigil Italicam fecit cognoscere plebem.<br>
+> Terribili specie formaris rite leonis<br>
+> Tu, quia terribilem fingis rugire leonem.
 {: .quote-latin}
 
-This Mark, son of Peter because he was reborn at the font,<br>
-touches on the joys of the Word in most beautiful speech.<br>
-What he had skilfully learned, as the master himself showed him,<br>
-he watchfully made known to the people of Italy.<br>
-Rightly are you shaped in the fearful likeness of a lion,<br>
-because you make a fearful lion roar.
+> This Mark, son of Peter because he was reborn at the font,<br>
+> touches on the joys of the Word in most beautiful speech.<br>
+> What he had skilfully learned, as the master himself showed him,<br>
+> he watchfully made known to the people of Italy.<br>
+> Rightly are you shaped in the fearful likeness of a lion,<br>
+> because you make a fearful lion roar.
 {: .quote-translation}
 
 <figure>
@@ -607,20 +607,20 @@ The verses on Luke follow the list of chapters on fol. 64v:
   <figcaption>The end of the list of chapters of Luke and the verses on the evangelist. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 64v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=41">Bayerische Staatsbibliothek München, Clm 14000, fol. 64v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Lucas Achaicis calamo describit honesto,<br>
-Quae tanti sedulus Pauli per verba secutus<br>
-Audierat docilis, peregrina veste decorus.<br>
-Nec pelagi fluctus potuit compescere verbis,<br>
-Iura sacerdotis quin scriberet themate primo:<br>
-Haec ideo facies vituli depingitur illi.
+> Lucas Achaicis calamo describit honesto,<br>
+> Quae tanti sedulus Pauli per verba secutus<br>
+> Audierat docilis, peregrina veste decorus.<br>
+> Nec pelagi fluctus potuit compescere verbis,<br>
+> Iura sacerdotis quin scriberet themate primo:<br>
+> Haec ideo facies vituli depingitur illi.
 {: .quote-latin}
 
-With a noble pen Luke describes for the Achaeans<br>
-what he had heard, eagerly following the words of the great Paul,<br>
-ready to learn, and comely in a pilgrim's dress.<br>
-Nor could the swell of the sea keep him from writing<br>
-in words of the rights of the priest in his first theme:<br>
-for this reason the face of a calf is painted for him.
+> With a noble pen Luke describes for the Achaeans<br>
+> what he had heard, eagerly following the words of the great Paul,<br>
+> ready to learn, and comely in a pilgrim's dress.<br>
+> Nor could the swell of the sea keep him from writing<br>
+> in words of the rights of the priest in his first theme:<br>
+> for this reason the face of a calf is painted for him.
 {: .quote-translation}
 
 The Latin of the fourth and fifth lines is difficult, and our reading of them is not certain. The first theme is the priest Zechariah in the temple, with whom the Gospel of Luke begins (Luke 1:5–9).
@@ -637,12 +637,12 @@ Luke sits before walls and towers. He raises his pen in his right hand and lays 
   <figcaption>The title page of the Gospel of Luke, with the Lamb. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 65v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=43">Bayerische Staatsbibliothek München, Clm 14000, fol. 65v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Hunc Moyses agnum monstravit lege futurum:<br>
-Cunctis pro populis sufferri vulnera mortis.
+> Hunc Moyses agnum monstravit lege futurum:<br>
+> Cunctis pro populis sufferri vulnera mortis.
 {: .quote-latin}
 
-Moses showed in the Law that this Lamb was to come,<br>
-that the wounds of death should be suffered for all peoples.
+> Moses showed in the Law that this Lamb was to come,<br>
+> that the wounds of death should be suffered for all peoples.
 {: .quote-translation}
 
 The opposite page, fol. 66r, completes the title with *secundum Lucam* and gives the first words of the Gospel, *Quoniam quidem*. Painted stones and pearls imitate a jewelled frame on both pages.
@@ -671,20 +671,20 @@ The verses on John run across both columns of fol. 96v, on two purple panels:
   <figcaption>The verses on John. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 96v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=47">Bayerische Staatsbibliothek München, Clm 14000, fol. 96v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Cum sancto penitras arcana labore, Iohannes,<br>
-Quae nullus potuit hominum nec mentis acumen,<br>
-Alta sophya nitens unquam penitrare legendo:<br>
-Ut deus aeternus factus caro virgine natus.<br>
-Et quia verborum pennis super astra petisti,<br>
-Te species aquilae sequitur, quae pervolat ethra.
+> Cum sancto penitras arcana labore, Iohannes,<br>
+> Quae nullus potuit hominum nec mentis acumen,<br>
+> Alta sophya nitens unquam penitrare legendo:<br>
+> Ut deus aeternus factus caro virgine natus.<br>
+> Et quia verborum pennis super astra petisti,<br>
+> Te species aquilae sequitur, quae pervolat ethra.
 {: .quote-latin}
 
-With holy labour, John, you reach the secrets<br>
-that no man and no keenness of mind<br>
-could ever reach by reading, for all its striving with high wisdom:<br>
-how the eternal God was made flesh, born of the Virgin.<br>
-And because on the wings of words you made for the stars and beyond,<br>
-the likeness of the eagle follows you, which flies through the heavens.
+> With holy labour, John, you reach the secrets<br>
+> that no man and no keenness of mind<br>
+> could ever reach by reading, for all its striving with high wisdom:<br>
+> how the eternal God was made flesh, born of the Virgin.<br>
+> And because on the wings of words you made for the stars and beyond,<br>
+> the likeness of the eagle follows you, which flies through the heavens.
 {: .quote-translation}
 
 <figure>
@@ -701,12 +701,12 @@ The golden hand of God rises from a green cloud on the title page, fol. 97v. The
   <figcaption>The title page of the Gospel of John, with the hand of God. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 97v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=49">Bayerische Staatsbibliothek München, Clm 14000, fol. 97v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Dextera haec patris mundum dicione gubernans<br>
-Protegat et Karolum semper ab hoste suum.
+> Dextera haec patris mundum dicione gubernans<br>
+> Protegat et Karolum semper ab hoste suum.
 {: .quote-latin}
 
-May this right hand of the Father, governing the world by his authority,<br>
-Protect his Charles always from the enemy.
+> May this right hand of the Father, governing the world by his authority,<br>
+> Protect his Charles always from the enemy.
 {: .quote-translation}
 
 The English was adapted from Michael Herren and is cited by Riccardo Pizzinato. The Gospel opens on fol. 98r with *In principio erat verbum*, in which the letters I and N are joined in one great sign.
@@ -732,32 +732,32 @@ The list gives the Gospel passages for the Sundays, weekdays and feasts of the y
 
 The list ends in the right column of fol. 126r. The colophon follows in six couplets, on two purple strips and a larger purple panel:
 
-Bis quadringenti volitant et septuaginta<br>
-Anni, quo deus est virgine natus homo.<br>
-Ter denis annis Karolus regnabat et uno,<br>
-Cum codex actus illius imperio.<br>
-Hactenus undosum calamo descripsimus aequor,<br>
-Litoris ad finem nostra carina manet.<br>
-Sanguine nos uno patris matrisque creati,<br>
-Atque sacerdotis servat uterque gradum.<br>
-En Beringarius, Liuthardus nomine dicti,<br>
-Quis fuerat sudor difficilisque nimis.<br>
-Hic tibimet, lector, succedant verba precantis,<br>
-Ut dicas: capiant regna beata dei.
+> Bis quadringenti volitant et septuaginta<br>
+> Anni, quo deus est virgine natus homo.<br>
+> Ter denis annis Karolus regnabat et uno,<br>
+> Cum codex actus illius imperio.<br>
+> Hactenus undosum calamo descripsimus aequor,<br>
+> Litoris ad finem nostra carina manet.<br>
+> Sanguine nos uno patris matrisque creati,<br>
+> Atque sacerdotis servat uterque gradum.<br>
+> En Beringarius, Liuthardus nomine dicti,<br>
+> Quis fuerat sudor difficilisque nimis.<br>
+> Hic tibimet, lector, succedant verba precantis,<br>
+> Ut dicas: capiant regna beata dei.
 {: .quote-latin}
 
-Twice four hundred years and seventy have flown by<br>
-since God was born of a virgin as a man.<br>
-Charles was king for three times ten years and one<br>
-when the codex was made by his order.<br>
-Thus far with the pen we have written our way across the billowy sea;<br>
-our ship now rests at the end of the shore.<br>
-We are two, sprung from the one blood of a father and a mother,<br>
-and both of us hold the rank of priest.<br>
-See, Beringar and Liuthard are the names we bear;<br>
-the labour was ours, and it was very hard.<br>
-Here, reader, may the words of one who prays come to you,<br>
-so that you say: may they gain the blessed kingdoms of God.
+> Twice four hundred years and seventy have flown by<br>
+> since God was born of a virgin as a man.<br>
+> Charles was king for three times ten years and one<br>
+> when the codex was made by his order.<br>
+> Thus far with the pen we have written our way across the billowy sea;<br>
+> our ship now rests at the end of the shore.<br>
+> We are two, sprung from the one blood of a father and a mother,<br>
+> and both of us hold the rank of priest.<br>
+> See, Beringar and Liuthard are the names we bear;<br>
+> the labour was ours, and it was very hard.<br>
+> Here, reader, may the words of one who prays come to you,<br>
+> so that you say: may they gain the blessed kingdoms of God.
 {: .quote-translation}
 
 The translation is our own.
@@ -778,10 +778,10 @@ A later text from the abbey, the *Translatio sancti Dionysii*, has another story
 
 Ramwold became abbot of Saint Emmeram in 975. He died on 17 June 1000 according to Karl Uhlirz, while Pistilli gives his years as 975–1001. A short note in gold on fol. 126r names the two monks who worked for him:
 
-Domni abbatis Ramvoldi iussione hunc librum Aripo et Adalpertus renovaverunt. Sis memor eorum.
+> Domni abbatis Ramvoldi iussione hunc librum Aripo et Adalpertus renovaverunt. Sis memor eorum.
 {: .quote-latin}
 
-At the command of the lord abbot Ramwold, Aripo and Adalpertus renewed this book. Remember them.
+> At the command of the lord abbot Ramwold, Aripo and Adalpertus renewed this book. Remember them.
 {: .quote-translation}
 
 The translation is our own. The note is written in a simple cipher, with groups of dots in place of the vowels: one for *a*, two for *e*, three for *i*, and so on. Sanftl explained the system. Swarzenski found an Aripo and an Adalbert as witnesses in charters of the abbey.

@@ -233,9 +233,34 @@ The five hands also contradict the legend. A book written by several scribes can
 
 Each of the four Gospels ends with a short subscription in Irish asking for a prayer for the scribe. The texts were printed by [Whitley Stokes](/scholars.html#stokes-whitley) and [John Strachan](/scholars.html#strachan-john) in the *Thesaurus Palaeohibernicus* (II, 1903, p. 257).
 
-At the end of Matthew: *Oróit do Dimmu rodscríb pro Deo et benedictione*, «a prayer for Dimma, who wrote it for God, and a blessing». At the end of Mark: *Oróit do Dimmu*, «a prayer for Dimma».
+At the end of Matthew:
 
-At the end of Luke: *Oróit do Dianchridiu diaroscribad hic liber et do Dimmu scribenti*, «a prayer for Dianchride, for whom this book was written, and for Dimma, writing». At the end of John: *Finit. Amen. Dimma macc Nathi*.
+> Oróit do Dimmu rodscríb pro Deo et benedictione.
+{: .quote-latin}
+
+> A prayer for Dimma, who wrote it for God, and a blessing.
+{: .quote-translation}
+
+At the end of Mark:
+
+> Oróit do Dimmu.
+{: .quote-latin}
+
+> A prayer for Dimma.
+{: .quote-translation}
+
+At the end of Luke:
+
+> Oróit do Dianchridiu diaroscribad hic liber et do Dimmu scribenti.
+{: .quote-latin}
+
+> A prayer for Dianchride, for whom this book was written, and for Dimma, writing.
+{: .quote-translation}
+
+At the end of John:
+
+> Finit. Amen. Dimma macc Nathi.
+{: .quote-latin}
 
 An Old Irish quatrain stands at the end of the book. In it the scribe asks for a reward for his labour and a dwelling in heaven; O'Curry counted these lines among the oldest specimens of Irish writing then known.
 
