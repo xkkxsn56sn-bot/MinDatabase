@@ -30,6 +30,8 @@ meta:
         value: "Alexander IV confirms the union of several groups of hermits, the subject that the museum sees in the Giving of the Rule"
       - label: "1457"
         value: "The church is first documented with the name of Sant'Agostino"
+      - label: "1901"
+        value: "Frescoes taken off the walls of the convent, according to Veruska Picchiarelli"
       - label: "1905"
         value: "Frescoes from the convent, recently moved to canvas, are shown in the exhibition at Macerata"
       - label: "1905–1906"
@@ -82,6 +84,8 @@ scholars:
     url: "/scholars.html#molajoli-bruno"
   - title: "Perkins, Frederick Mason"
     url: "/scholars.html#perkins-frederick-mason"
+  - title: "Picchiarelli, Veruska"
+    url: "/scholars.html#picchiarelli-veruska"
   - title: "Venturi, Adolfo"
     url: "/scholars.html#venturi-adolfo"
 ---
@@ -127,6 +131,11 @@ The convent building has been taken over by the hospital of the town. The church
 
 ### Crucifixion
 
+<figure data-no-download>
+  <img src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-06.jpg" alt="Damaged fresco on a dark blue ground inside a green, black and white painted frame. Christ hangs dead on a wide red cross, with closed eyes, his head fallen to one side and a red loincloth round his hips. The Virgin, in a dark mantle, stands at the left and Saint John, in red and pale green, at the right, each with one cheek on a hand. Three small angels hold cups near the hands and the side of Christ. A pale disc and a crescent with a face are above the arms of the cross. A separate panel with curling stems and palmettes is mounted above; the lower part of the scene is lost.">
+  <figcaption>Maestro di Sant'Agostino, Crucifixion, second half of the thirteenth century. Fresco transferred to a stretcher. From the former convent of Sant'Agostino, Fabriano. Fabriano, Pinacoteca Civica "Bruno Molajoli", property of the Comune di Fabriano. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
+
 <figure>
   <img src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-05.jpg" alt="Old black-and-white photograph of a damaged fresco. Christ hangs dead on a wide cross, with his head fallen to one side. The Virgin stands at the left and Saint John at the right, each with one cheek on a hand. Three small angels fly near the hands and the side of Christ. A pale disc and a crescent with a face are above the arms of the cross. A separate band with curling stems and palmettes runs along the top, and the lower part of the scene is lost.">
   <figcaption>Maestro di Sant'Agostino, Crucifixion, second half of the thirteenth century, detached fresco. Fabriano, Pinacoteca Civica "Bruno Molajoli". Photograph by Gargiolli, printed by Adolfo Venturi in 1907. Image: <a href="https://commons.wikimedia.org/wiki/File:Storia_dell%27arte_italiana_(IA_storiadellarteit05vent).pdf">Wikimedia Commons</a>, public domain.</figcaption>
@@ -140,21 +149,26 @@ The Virgin stands at the left and Saint John at the right. Each rests one cheek 
 
 Three small angels fly around the cross and collect the blood in cups, which the museum describes as golden. Two are at the hands of Christ, and the third is at the wound in his side.
 
-The sun and the moon appear above the arms of the cross. The moon, at the right, has a face with a greenish tint inside a pale crescent. The sun, at the left, looks at first like an empty disc. In the museum's photograph, however, one painted eye and some thin brown lines can be seen, so it probably had a face too.
+The sun and the moon appear above the arms of the cross. The moon, at the right, has a face with a greenish tint inside a pale crescent. The sun, at the left, looks at first like an empty disc. In the museum's photograph, however, one painted eye and some thin reddish lines can be seen, so it probably had a face too.
 
 The lower part of the fresco is badly damaged. The feet of Christ are lost, and so are the lower parts of the two mourners. Other gaps lie beside the moon and between Christ and Saint John.
 
 ### Saint Augustine Giving the Rule to the Hermits
 
-The work is not reproduced here; no free reproduction is available. It is a detached fresco of 238.6 × 290.3 cm.
+<figure data-no-download>
+  <img src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-07.jpg" alt="Damaged fresco. At the right a bearded bishop with a halo, a mitre marked with crosses and a crozier sits under a wide arch and raises one hand in blessing; tonsured friars in pale garments with dark hoods stand behind him. At the left a group of tonsured friars in dark brown habits faces him beneath a heavy cornice with leafy capitals, and two of them hold out an open hand. An open book with a few letters stands between them. Buildings, two with red roofs, and a green vault rise above. A separate panel with curling stems and palmettes is mounted at the top; the lower part of the scene is lost.">
+  <figcaption>Maestro di Sant'Agostino, Saint Augustine Giving the Rule to the Hermits, second half of the thirteenth century. Fresco transferred to a stretcher. From the former convent of Sant'Agostino, Fabriano. Fabriano, Pinacoteca Civica "Bruno Molajoli", property of the Comune di Fabriano. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
+
+It is a detached fresco of 238.6 × 290.3 cm.
 
 **The scene.** Augustine sits under a wide arch and raises his right hand in blessing. The museum places him in the centre of a large hall, but in its photograph he is in the right half of the picture. He is dressed as a bishop, with a mitre marked with crosses, a crozier and a vestment patterned with lozenges.
 
 A group of friars faces him from the left. The museum says that they are kneeling as a sign of obedience, although the lower part of the picture is lost. At least twelve tonsured heads can be counted on the photograph; cassiciaco.it counts eleven. Two friars in the front row hold out their open hands towards the book.
 
-More friars stand behind Augustine. The museum counts eight, in ceremonial dress. Only about six heads can be made out in the photograph, and some of them are partly hidden or damaged.
+More friars stand behind Augustine. The museum counts eight, in ceremonial dress. About seven heads can be made out in the photograph, and some of them are partly hidden or damaged.
 
-**The book.** An open book stands between Augustine and the friars, on what the museum calls a pedestal. Cassiciaco.it reads on its pages the words *ANTE OMNIA FRATRES KARISSIMI DILIGATUR DEUS*, "Above all, dearest brothers, let God be loved". This is how the Rule of Saint Augustine begins in one version of the Latin text. Today only a few letters are clear in the photograph: TE and O on the left page, and ILI on the right. They agree with *ante*, *omnia* and *diligatur*.
+**The book.** An open book stands between Augustine and the friars, on what the museum calls a pedestal. Cassiciaco.it reads on its pages the words *ANTE OMNIA FRATRES KARISSIMI DILIGATUR DEUS*, "Above all, dearest brothers, let God be loved". This is how the Rule of Saint Augustine begins in one version of the Latin text. Today only a few letters are clear in the photograph: NTE, O and F on the left page, and ILI on the right. They agree with *ante*, *omnia*, *fratres* and *diligatur*.
 
 **The clothes.** The museum describes the habits of the kneeling friars as brown. Blume and Hansen called them black, and so does cassiciaco.it. In the photograph they are dark brown. The friars behind Augustine look different: they wear pale garments with dark, blue-black hoods. None of the sources used here explains the difference.
 
@@ -164,17 +178,22 @@ More friars stand behind Augustine. The museum counts eight, in ceremonial dress
 
 ### Saint William of Malavalle
 
-The work is not reproduced here; no free reproduction is available. It is a detached fresco of 292 × 219.9 cm.
+<figure data-no-download>
+  <img src="/Images/Maestro-di-Sant-Agostino/maestro-di-sant-agostino-08.jpg" alt="Damaged fresco. An old man with a halo, a tonsure and a long pale beard stands in a brown hooded habit under an arch with three lobes, holding a pale object with a red pattern. A hand comes down from the upper right and touches the edge of his halo. A flowering plant grows at the left and a plant with feathery, palm-like branches at the right. The wall above the arch has narrow windows, two round openings and one in the shape of a lozenge. A band of curling stems and palmettes on a dark ground runs along the top.">
+  <figcaption>Maestro di Sant'Agostino, Saint William of Malavalle, second half of the thirteenth century. Fresco transferred to a stretcher. From the former convent of Sant'Agostino, Fabriano. Fabriano, Pinacoteca Civica "Bruno Molajoli", property of the Comune di Fabriano. Photo: Claudio Ciabochi. Fabriano, Pinacoteca Civica "Bruno Molajoli", reproduced with permission.</figcaption>
+</figure>
+
+It is a detached fresco of 292 × 219.9 cm.
 
 An old man with a long, pale beard stands under an arch with three lobes, carried by two columns with leafy capitals. The wall above the arch has four narrow windows, two round openings and one in the shape of a lozenge. A hand comes down from the upper right and touches the edge of his halo. The museum calls it the blessing hand of Christ.
 
-The man has a tonsure with a fringe of grey hair, and his hood lies behind his head. He wears a brown habit with a long belt and wide sleeves, which the museum considers typical of the Williamites. The sleeves have a white edge and hang down from both wrists.
+The man has a tonsure with a fringe of grey hair, and his hood is drawn up around the back of his head. He wears a brown habit with a long belt and wide sleeves, which the museum considers typical of the Williamites. The sleeves have a white edge and hang down from both wrists.
 
 He holds a pale object with a red pattern of leaves. The museum calls it mysterious and offers two explanations: a roll of the Scriptures wrapped in a decorated cloth, or a jug. Two plants grow beside him. The museum sees a palm at the right, for heroic faith, and a lily at the left, for purity of soul.
 
 **Who is he?** The museum and the Fondazione Zeri call him William of Malavalle. Blume and Hansen thought of another hermit, Saint Paul, but only as a possibility. Cassiciaco.it simply calls him a hermit.
 
-There are remains of white letters on the dark ground to the right of the halo. A rounded letter and a short upright stroke can be seen, and the rest seems to be lost. None of the sources used here mentions them, and they are too few to give a name.
+There are remains of white letters on the dark ground to the right of the halo. A rounded letter, a curved stroke and a short upright stroke can be seen, and the rest seems to be lost. None of the sources used here mentions them, and they are too few to give a name.
 
 ## One decoration?
 
@@ -184,7 +203,7 @@ All three frescoes come from the same convent, and there are signs that they bel
 
 **The frame.** The Crucifixion and the Giving of the Rule have the same painted frame, with a red line, a green band and a white wavy line on black. The fresco of Saint William is framed differently, with a row of green and white blocks above the wall.
 
-**The ornamental band.** A band of curling stems and palmettes on a dark ground runs above Saint William. The museum praises it as a refined fragment of the old painted border. The old photographs in the Fondazione Zeri show a band of the same type above the other two frescoes as well. Above the Crucifixion it is mounted as a separate piece, and above the Giving of the Rule a pale line divides it from the scene. The damaged places are different in each, so these are three different pieces. The museum's photographs of the Crucifixion and of the Giving of the Rule do not include the band, and the sources used here do not say where those two pieces are now.
+**The ornamental band.** A band of curling stems and palmettes on a dark ground runs above Saint William. The museum praises it as a refined fragment of the old painted border. The old photographs in the Fondazione Zeri show a band of the same type above the other two frescoes as well. Above the Crucifixion it is mounted as a separate piece, and above the Giving of the Rule a pale line divides it from the scene. The damaged places are different in each, so these are three different pieces. All three frescoes are now shown in the Pinacoteca with their bands. Above the Crucifixion and the Giving of the Rule the band is mounted as a separate panel.
 
 The bands show how the frescoes were presented when they were photographed. They do not prove how the paintings were arranged on the original walls.
 
@@ -198,7 +217,7 @@ On its website the museum lists the three frescoes under the heading "Romanico",
 
 ## Detachment and the museum
 
-The frescoes seem to have been taken off the walls not long before 1905. In that year a group of frescoes from the convent was shown in an exhibition at Macerata. Perkins wrote in April 1906 that they had recently been moved to canvas, and that this had been a mistake. The most important of them, he said, was a large Crucifixion with the Virgin and Saint John. Ricci adds that the frescoes had been sent by the town of Fabriano. Neither of them gives a list, so it is not certain that all three works discussed here were at Macerata.
+According to [Veruska Picchiarelli](/scholars.html#picchiarelli-veruska), the frescoes were taken off the walls in 1901. In 1905 a group of frescoes from the convent was shown in an exhibition at Macerata. Perkins wrote in April 1906 that they had recently been moved to canvas, and that this had been a mistake. The most important of them, he said, was a large Crucifixion with the Virgin and Saint John. Ricci adds that the frescoes had been sent by the town of Fabriano. Neither of them gives a list, so it is not certain that all three works discussed here were at Macerata.
 
 The old photographs agree with this. The one of the Crucifixion was taken between about 1890 and 1920, and once belonged to Ricci. A note on the back calls it a detached fresco and adds "Esp. Municipio di Fabriano". In Ricci's article the same kind of note stands under the illustrations and names the lender, so it probably means that the town lent the fresco to the exhibition. The Giving of the Rule and Saint William were photographed in 1905–1906. In 1907 [Adolfo Venturi](/scholars.html#venturi-adolfo) printed a photograph of the Crucifixion in his history of Italian art, and gave its place as the museum of Fabriano. Two frescoes from the convent, on canvas, were also shown in an exhibition at Perugia. Gnoli described them in 1908, but he did not name their subjects.
 
@@ -237,6 +256,8 @@ Marcelli, Fabio, "Botteghe", 1998, p. 159, note 2 (cited by Mazzalupi in this sh
 Mazzalupi, Matteo, "Allegretto e gli altri (veri e finti): ricerche sul Trecento a Fabriano", in *Elogio del Trecento fabrianese. Materiali per Allegretto Nuzi e dintorni*, edited by Biondi and De Marchi, Florence, 2017, p. 96, note 6.
 
 Perkins, Frederick Mason, "Note sull'Esposizione d'Arte Marchigiana a Macerata", in *Rassegna d'arte*, VI, 4, April 1906, p. 50.
+
+Picchiarelli, Veruska, entry on the frescoes, in the catalogue *Da Giotto a Gentile*, p. 116, as cited by the Pinacoteca Civica "Bruno Molajoli" in a letter of 28 December 2026.
 
 Ricci, Corrado, "La pittura antica alla Mostra di Macerata", in *Emporium*, XXIII, 1906, p. 99.
 
