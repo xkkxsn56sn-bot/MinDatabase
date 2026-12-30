@@ -1011,6 +1011,132 @@
       "sha256": "aa8b124a19ead3a2acdde367c2185b4d0dff1741a8fa16e4bd93b764b9ce44ea"
     },
     {
+      "path": "Images/Andrea-Tafi/andrea-tafi-14-zoom.jpg",
+      "width": 2204,
+      "height": 2092,
+      "bytes": 1111415,
+      "sha256": "0626a72374ddadcd1cffd6319bad4c2c2c6db12ca3bdc96b7a4ddb48a5c89f1b"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-15-zoom.jpg",
+      "width": 2876,
+      "height": 2856,
+      "bytes": 2309607,
+      "sha256": "dcbe0a9467c815bb23b389d3bec6d133a0fe779ed6859dae22e40d9f32ddd28b"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-16-zoom.jpg",
+      "width": 2160,
+      "height": 720,
+      "bytes": 447227,
+      "sha256": "2fe41243058c7dd3cb5c33002b2093230122f23a0e38576919ff7b8740e2def4"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-17-zoom.jpg",
+      "width": 3000,
+      "height": 1930,
+      "bytes": 2184624,
+      "sha256": "10b99cfb7a3d80119f80aa31e28b99d9970b761091d997e59082e1407d65e3f3"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-18-zoom.jpg",
+      "width": 1200,
+      "height": 1900,
+      "bytes": 907105,
+      "sha256": "c0b0a29660647284b4895e75a532651ea21bcc548485e100686475a4fcead2b8"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-20-zoom.jpg",
+      "width": 3000,
+      "height": 2085,
+      "bytes": 2465930,
+      "sha256": "8800cd2aebba25077acf6d91546b4874d999867b3ab3583362a0cce4f6798f1f"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-21-zoom.jpg",
+      "width": 2863,
+      "height": 2071,
+      "bytes": 2365988,
+      "sha256": "ed2f321241aad18f1a1bcd18c79cbe829ab33d04f2563afde9ccde4b4a2667a4"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-22-zoom.jpg",
+      "width": 1800,
+      "height": 1280,
+      "bytes": 780497,
+      "sha256": "5a0808b893d57912cb421d021ccf8be5833c2bf88987d58ee64dd4b89913db78"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-23-zoom.jpg",
+      "width": 3000,
+      "height": 1674,
+      "bytes": 1650035,
+      "sha256": "68fc117b7682673c27a68cdb5dfcceb66013e2eb7905c84eca9c22e90598edc6"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-24-zoom.jpg",
+      "width": 3000,
+      "height": 1634,
+      "bytes": 1275522,
+      "sha256": "65f3d228f5c03d06aedc85acd14f64f4d2a64a7efd47b859897b33a0d7276833"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-25-zoom.jpg",
+      "width": 3000,
+      "height": 1103,
+      "bytes": 1372246,
+      "sha256": "1760558537014d835de925c69181418cf8c76f2234c87ce6be01f5783844194d"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-26-zoom.jpg",
+      "width": 2928,
+      "height": 2304,
+      "bytes": 2189180,
+      "sha256": "fb4b6f6294f4d8c1b98beb6807a54b7165b2d5e53b242f0c100beb8ca9ce0fdf"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-27-zoom.jpg",
+      "width": 3000,
+      "height": 985,
+      "bytes": 1043189,
+      "sha256": "ec42c059e02b6711722b882fa764f0c7de0f2eb983e77c05448c2ddb0d8f0fd1"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-28-zoom.jpg",
+      "width": 3000,
+      "height": 804,
+      "bytes": 732691,
+      "sha256": "08d1ab15772ecb07d27822a5a35eae83430ea06fde3ed2075b7907bb82feeacb"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-29-zoom.jpg",
+      "width": 3000,
+      "height": 1628,
+      "bytes": 1510914,
+      "sha256": "3a77960308e32fde2fa5ff062e18a9f5b6c7884f6a59c5be14b27fa5e994713c"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-30-zoom.jpg",
+      "width": 3000,
+      "height": 1812,
+      "bytes": 1538169,
+      "sha256": "5255f65eda7258884fe30690ee05960a7a48057a54b1737604e99b5069037f82"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-31-zoom.jpg",
+      "width": 3000,
+      "height": 1969,
+      "bytes": 2058606,
+      "sha256": "fae442f4b535093a496a85263b7c2de86226c0ed37ec5b67f1b53308156f40d9"
+    },
+    {
+      "path": "Images/Andrea-Tafi/andrea-tafi-32-zoom.jpg",
+      "width": 3000,
+      "height": 1753,
+      "bytes": 1604611,
+      "sha256": "ac57bfcfaa7c1840f59e9a09361e2d17166fc073ceaf1f62f71c51a153e80ff6"
+    },
+    {
       "path": "Images/Andrea-de-Bartoli/andrea-de-bartoli-03-zoom.jpg",
       "width": 2209,
       "height": 3000,
