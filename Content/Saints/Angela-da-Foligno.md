@@ -1,7 +1,7 @@
 ---
 layout: entry
 title: "Angela of Foligno"
-subtitle: "Penitent of the Franciscan Third Order at Foligno, whose visions of the crucified Christ were written down in Latin by a Franciscan friar in the Book of Blessed Angela, one of the founding texts of Italian mysticism"
+subtitle: "Penitent of the Franciscan Third Order at Foligno, whose words a friar wrote down in Latin in the Book of Blessed Angela"
 dates: "Born at Foligno about 1248; died at Foligno, 4 January 1309; canonized by equipollent canonization, 9 October 2013"
 century: "XIII"
 
@@ -11,104 +11,114 @@ meta:
       - label: "Name"
         value: "Angela da Foligno; Latin Angela de Fulgineo; called Lella, a diminutive of Angela"
       - label: "Status"
-        value: "Widow and penitent of the Franciscan Third Order at Foligno; spiritual mother of a circle of disciples"
+        value: "Widow and penitent of the Franciscan Third Order at Foligno"
       - label: "Scribe"
-        value: "A Franciscan friar of Foligno, her relative and confessor, named only as Brother A.; later tradition calls him Arnaldo"
+        value: "A Franciscan friar, her relative and confessor, named in the oldest manuscript only as Brother A."
       - label: "Text"
         value: "The Book of Blessed Angela: the Memorial, written about 1292–1296, and the Instructions"
       - label: "Oldest manuscript"
-        value: "Assisi, Biblioteca comunale, ms. 342, copied about 1306–1309"
+        value: "Assisi, Biblioteca comunale, ms. 342; 1306–1309 for Bartoli Langeli, about 1315–1381 for Lachance"
       - label: "Place of death"
-        value: "Foligno, 4 January 1309; buried in the church of San Francesco"
+        value: "Foligno, 4 January 1309; body venerated in the church of San Francesco"
       - label: "Feast"
         value: "4 January"
 
   - title: "IDENTITY AND LIMITS"
     list:
       - "Almost everything known about her life comes from her Book; only the date of her death is securely documented"
-      - "The year of her birth, about 1248, and the date of her marriage, about 1270, are estimates of the historian M.-J. Ferré"
-      - "The name of her scribe is given in the oldest manuscripts only as an initial; the name Arnaldo comes from later tradition"
-      - "The title Book of Sister Lella was added to the Assisi manuscript in 1381, not by its first copyist"
-      - "The Memorial says that she saw Saint Francis painted in the bosom of Christ at Assisi; the identification with a stained-glass window is a modern reading"
+      - "The years of her birth, marriage and family losses are estimates by Ferré"
+      - "The scribe is Brother A. in the oldest manuscript; Adam, Arnaldo and Andrea are later or modern readings"
+      - "The title Book of Sister Lella was given to the Assisi manuscript in 1381"
+      - "The Memorial says that she saw Saint Francis depicted in the bosom of Christ at Assisi; the identification with a stained-glass window is the work of scholars"
+      - "No portrait from her lifetime is known"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "c. 1248"
-        value: "Birth at Foligno, in a well-to-do family"
-      - label: "c. 1270"
-        value: "Marriage; she had several sons"
+      - label: "About 1248"
+        value: "Birth at Foligno (Ferré)"
+      - label: "About 1270"
+        value: "Marriage (Ferré)"
       - label: "1285"
-        value: "Conversion and full confession in the cathedral of San Feliciano"
-      - label: "c. 1288"
-        value: "Death of her mother, her husband and her sons"
+        value: "Confession in the cathedral of San Feliciano"
+      - label: "About 1288"
+        value: "Death of her mother, husband and sons (Ferré)"
       - label: "1290–1291"
-        value: "Profession in the Franciscan Third Order"
+        value: "Promise of the rule of the Third Order; end of 1290 or beginning of 1291 for Petrocchi, early summer of 1291 for Lachance"
       - label: "Autumn 1291"
-        value: "Pilgrimage to Assisi and vision in the upper church of San Francesco"
-      - label: "c. 1292–1296"
+        value: "Pilgrimage to Assisi; 1296 in the Enciclopedia dell'Arte Medievale"
+      - label: "About 1292–1296"
         value: "Brother A. writes down the Memorial"
-      - label: "Before May 1297"
-        value: "Approval of the Memorial by Cardinal Giacomo Colonna and eight Franciscan theologians"
+      - label: "Before May 1297, 1298 or 1309–1310"
+        value: "Approval of the Memorial, according to different scholars"
       - label: "1298"
         value: "Meeting with Ubertino da Casale"
+      - label: "2 August 1300"
+        value: "Vision at the Porziuncola (Ferré)"
       - label: "4 January 1309"
         value: "Death at Foligno"
-      - label: "1701"
-        value: "Clement XI grants the Office in her honour"
+      - label: "1505"
+        value: "Latin edition printed at Toledo"
+      - label: "7 May 1701"
+        value: "Clement XI approves the Office in her honour"
       - label: "20 December 1766"
         value: "Clement XIII grants the Mass"
-      - label: "1985"
-        value: "Critical edition of the Book by Ludger Thier and Abele Calufetti"
       - label: "9 October 2013"
         value: "Equipollent canonization by Pope Francis"
 
   - title: "KEY WORKS"
     list:
-      - "Brother A., Memorial, written down about 1292–1296, Latin"
-      - "Instructions: letters, teachings and accounts of her last days, gathered by her disciples"
-      - "Assisi, Biblioteca comunale, ms. 342, about 1306–1309, the oldest manuscript of the Book"
-      - "Libro utile et devoto, Italian translation of the Book, Genoa, Antonio Bellone, 1536"
-      - "Burial of Angela in San Francesco, Foligno, with an urn and bust of the second half of the seventeenth century"
+      - "Memorial, written down in Latin by Brother A., about 1292–1296"
+      - "Instructions: letters, teachings and the account of her last days"
+      - "Assisi, Biblioteca comunale, ms. 342, the oldest manuscript of the Book"
+      - "Window with Saint Francis held by Christ, Assisi, San Francesco, upper church"
+      - "Latin edition of Venice, 1521, with a woodcut of Angela"
+      - "Wooden statue and reliquary of the sixteenth century; gilded urn and bust of 1650–1699, Foligno"
+      - "Gaetano Gandolfi, Vision of the Blessed Angela, about 1790–1791, Foligno, San Francesco"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Brother A. as a friar called Arnaldo: a later tradition, adopted by scholars only for convenience"
-      - "The fresco by Pierantonio Mezzastris at Sant'Anna in Foligno, published in 1909 as a portrait of Angela: it shows the Blessed Angelina of Montegiove"
-      - "A beatification by Innocent XII in 1693: not found in the Vatican documents, which begin with Clement XI in 1701"
-      - "The mention of Avignon in the note of her death: the note names only the time of Pope Clement V"
-      - "Two redactions of the Memorial, a shorter and a longer: a hypothesis of the editors of the critical text, still discussed"
+      - "The Assisi window: foreign to the Maestro di San Francesco for the Enciclopedia dell'Arte Medievale, by him for the website Key to Umbria"
+      - "Shorter and longer versions of the Memorial: the shorter is the older for Thier and Calufetti, a later abridgement for Ferré and Paoli"
+      - "The companion called Pasqualina and the visit to Vallegloria in 1307: fiction for the critical editors, not disproved for Lachance"
+      - "The fresco by Pierantonio Mezzastris at Sant'Anna in Foligno, published in 1909 as Angela: it shows Angelina of Montegiove"
+      - "A beatification by Innocent XII in 1693: not found in the papal documents consulted"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "She had no formal schooling; she could probably read, and she dictated her experiences in the dialect of Foligno"
-      - "Her scribe translated her words into Latin as he wrote"
-      - "The spirituality of Saint Francis, of poverty and of the cross"
-      - "The thirty steps of the Memorial, from the knowledge of sin to the vision of God in darkness"
-      - "Devotion to the crucified Christ, nourished by the painted crosses and the images of Franciscan churches"
+      - "Without schooling, though she could read a little (Petrocchi)"
+      - "She spoke in the dialect of Foligno and the friar wrote in Latin"
+      - "Thirty steps, the last ones gathered by the scribe in seven supplementary steps"
+      - "Painted images appear in the Memorial in different ways: they make her ill, they seem nothing to her, and one stands at the centre of the vision at Assisi"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The Franciscan friary of San Francesco in Foligno, near her house"
-      - "The cathedral of San Feliciano, where she made her confession in 1285"
-      - "The basilica of San Francesco at Assisi, goal of her pilgrimages"
-      - "Her companion, called Masazuola in the critical edition, and a circle of disciples, friars and lay people"
+      - "Friary of San Francesco at Foligno, where most of the Memorial was dictated"
+      - "Cathedral of San Feliciano at Foligno"
+      - "Basilica of San Francesco at Assisi and the Porziuncola"
+      - "A companion, named M. in the manuscripts, and a circle of disciples"
       - "Cardinal Giacomo Colonna, who approved the Memorial"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "Ubertino da Casale praises her in the prologue of his Arbor vitae crucifixae Iesu"
-      - "Latin edition of 1505 and Spanish translation of 1510, promoted by Cardinal Francisco Jiménez de Cisneros"
-      - "Edition by the Bollandist Johannes Bolland in 1643"
-      - "French translation by Ernest Hello, 1868, and English translation by Mary G. Steegmann, 1909"
-      - "Visit of Pope John Paul II to her tomb, 20 June 1993"
+      - "Ubertino da Casale names her in the prologue of his Arbor vitae crucifixae Iesu"
+      - "Printed in Latin, Castilian, Italian and Flemish between the early sixteenth century and 1628"
+      - "Edition by Johannes Bolland, Antwerp, 1643"
+      - "French translation by Ernest Hello, 1868; English translation by Mary Steegmann, 1909"
+      - "Critical edition by Ludger Thier and Abele Calufetti, 1985; edition of the Memorial by Enrico Menestò, 2013"
 
 scholars:
   - title: "Bartoli Langeli, Attilio"
     url: "/scholars.html#bartoli-langeli-attilio"
-  - title: "Benazzi, Giordana"
-    url: "/scholars.html#benazzi-giordana"
+  - title: "Bellosi, Luciano"
+    url: "/scholars.html#bellosi-luciano"
+  - title: "Boskovits, Miklós"
+    url: "/scholars.html#boskovits-miklos"
+  - title: "Ciatti, Marco"
+    url: "/scholars.html#ciatti-marco"
   - title: "Dalarun, Jacques"
     url: "/scholars.html#dalarun-jacques"
+  - title: "Frugoni, Chiara"
+    url: "/scholars.html#frugoni-chiara"
   - title: "Guarnieri, Romana"
     url: "/scholars.html#guarnieri-romana"
   - title: "Lachance, Paul"
@@ -119,167 +129,215 @@ scholars:
     url: "/scholars.html#menesto-enrico"
   - title: "Mooney, Catherine M."
     url: "/scholars.html#mooney-catherine-m"
+  - title: "Paoli, Emore"
+    url: "/scholars.html#paoli-emore"
+  - title: "Potestà, Gian Luca"
+    url: "/scholars.html#potesta-gian-luca"
+  - title: "Sensi, Mario"
+    url: "/scholars.html#sensi-mario"
+  - title: "Tomei, Alessandro"
+    url: "/scholars.html#tomei-alessandro"
+  - title: "Toscano, Bruno"
+    url: "/scholars.html#toscano-bruno"
 ---
 
 ## The Penitent of Foligno
 
-*Angela of Foligno* was a married woman of the Umbrian town of Foligno who, after a sudden conversion, became a penitent of the Franciscan Third Order. Between about 1292 and 1296 she told the story of her inner life to a Franciscan friar, her relative and confessor, who wrote it down in Latin. This account, called the Memorial, and a second collection of her teachings, the Instructions, together form the Book of Blessed Angela. The Book is one of the earliest and most powerful records of a woman's mystical experience in medieval Italy. Its centre is the crucified Christ, whom Angela sought to know through poverty, penance and suffering.
+Angela of Foligno was a married woman of the Umbrian town of Foligno who became a penitent of the Franciscan Third Order. In the 1290s she told the story of her inner life to a Franciscan friar, her relative and confessor. He wrote it down in Latin. This account, called the Memorial, and a second collection, the Instructions, form the Book of Blessed Angela.
 
-Very little is known about Angela outside her Book. [Paul Lachance](/scholars.html#lachance-paul), the translator of her complete works into English, wrote that almost nothing is known of the details and outer circumstances of her life. Only the date of her death, 4 January 1309, is well documented. Everything else must be deduced or inferred from the text dictated to her confessor. Even the dates of her birth, her marriage and the death of her family rest on the reconstruction of the French scholar Ferré, published in 1925.
+Very little is known about her outside the Book. Her English translator, [Paul Lachance](/scholars.html#lachance-paul), counts the date of her death as the only secure one. The years of her birth, her marriage and the death of her family come from the reckoning published by Ferré in 1925. In the title of an article of 1995 [Jacques Dalarun](/scholars.html#dalarun-jacques) asked whether Angela had existed. He later called the question a joke: his subject was the relation between the woman and the Book that bears her name.
 
-The scribe himself is hardly better known than Angela. In the oldest manuscripts he is named only by an initial, as Brother A., and Angela herself appears as L., for Lella. Later tradition gave him the name Arnaldo, which modern scholars use only for convenience. The text is therefore a double voice: Angela speaks, and the friar translates, selects and orders what he hears. The French historian [Jacques Dalarun](/scholars.html#dalarun-jacques) once asked, with deliberate provocation, whether Angela had existed at all.
+The oldest manuscript names the scribe only as Brother A., and Angela as L., for Lella. Lachance reports that two manuscripts of the fifteenth century, kept in Perugia, call him Adam, and that one in Avignon calls him Arnaldus. The name Arnaldo first stands in a title in the edition of Boccolini, printed at Foligno in 1714. Another proposal, by [Mario Sensi](/scholars.html#sensi-mario), is a friar named Andrea. The friar's part as an author is the subject of a chapter by [Catherine M. Mooney](/scholars.html#mooney-catherine-m).
 
-Dalarun later explained that his question was only a joke, and he was surprised to see it taken seriously. His real subject was the exact relation between the woman and the Book that bears her name. The American historian [Catherine M. Mooney](/scholars.html#mooney-catherine-m) studied the same question in a chapter on the role of Brother A. as an author. Both scholars accept that a real woman of Foligno stands behind the text. Both insist that we meet her only through the words of the men who wrote and copied it.
+No portrait from her lifetime is known. The works gathered here are of three kinds: places and images named in the Book or tied to it by scholars, manuscripts and early prints of the text, and later images made for her cult.
 
-The Book spread slowly and almost secretly in the first two centuries after her death. In the fifteenth century the reformed Franciscans of the Observance took Angela as one of their heroines. Printed editions in Latin, Spanish and Italian followed in the sixteenth century, and translations into all the main languages of Europe in the seventeenth. In 1985 the Franciscans Ludger Thier and Abele Calufetti published the first critical edition of the Latin text. Pope Francis<a href="/endnotes.html#fn-francis-pope" class="footnote"><sup>1</sup></a> enrolled her among the saints on 9 October 2013, by an equipollent canonization that confirmed a long-standing cult.
+## Life at Foligno
 
-The sections that follow trace her life as the Book and the documents allow it to be known. They then describe the formation of the text, its steps, its oldest manuscript and its readers. A last section follows her tomb and her cult at Foligno from the fourteenth century to the canonization of 2013. The catalogue gathers the places of her life and a small group of images connected with her. There is no surviving portrait of Angela from the Middle Ages, and most images of her are late.
+Ferré placed her birth at Foligno in about 1248 and her marriage in about 1270. The decree of her canonization says that her family was rich, that she lost her father as a girl, and that she married a nobleman of the town and had several children. Lachance warns that stories about her life before her conversion come from local traditions that cannot be checked, collected by Ludovico Jacobilli in 1628. Giorgio Petrocchi wrote that she had no schooling and read only a little, yet came to understand Latin.
 
-## Conversion
+In 1285 she was afraid of damnation. She had received communion with a sin that she was ashamed to confess; the Book does not say what it was. She prayed to Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> for a confessor, and an old friar promised her in a dream that she had been heard. The next morning she went to the church of San Francesco. On her way back she entered the cathedral of San Feliciano, where a friar was preaching. He was the chaplain of the bishop and her relative, and she made a full confession to him. Lachance thinks him very probably the friar who later wrote the Memorial, though he notes that this is not certain.
 
-According to the reconstruction of Ferré, Angela was born at Foligno in about 1248, some twenty years after the death of Francis of Assisi<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>2</sup></a>. The decree of her canonization says that she came from a rich family and lost her father while still a girl. Local tradition places her house near the church of San Francesco, the church of the Franciscan friars in the town. She married when she was about twenty, a man of Foligno whose name is unknown, and had several sons. She received no formal schooling, but she could probably read, and the *Dizionario Biografico degli Italiani* says that she came to understand Latin.
+The first steps of the Memorial are slow. In the eighth, standing near the cross, she took off her clothes and offered herself to Christ. Within a short time her mother, her husband and her sons died, in about 1288 according to Ferré. She said that she had prayed for this, because they were an obstacle to her, and that she felt great consolation. Cristina Politano reads the rejection of family as a necessary stage towards freedom and spiritual authority, with models in Scripture and in the lives of the saints.
 
-Angela later described her earlier life in severe terms. In a pattern of confession written for her disciples, she listed vanities of dress and food, fine perfumes, harsh words and pride. Lachance suggests that this list reflects her own life before her conversion. The Memorial speaks of a grave sin that she was ashamed to confess, and of communions received with this sin still on her conscience. The nature of the sin is unknown, and the Book does not describe it.
+She went to Rome to ask Saint Peter that she might become truly poor. She sold her best property, a country house called *casalenum* in the Latin text, and gave the money away. The Memorial names a certain Petruccio whom she had once mocked and then wished to imitate. Lachance identifies him as Pietro Crisci, a hermit of Foligno whose life was written by the Dominican Giovanni Gorini in 1364.
 
-The turning point came in 1285, when Angela was about thirty-seven. Afraid of damnation, she prayed to Saint Francis to find her a confessor who would understand her sins. In a dream, an old friar appeared to her and promised that her prayer was answered. The next morning she went to San Francesco but did not find the confessor she sought. On her way home she entered the cathedral of San Feliciano, where a Franciscan was preaching.
-
-This friar was her relative and chaplain of the bishop of Foligno. She made a full confession to him and received absolution. Lachance thinks that he was very probably the same friar who later wrote down her experiences. The decree of 2013 names him as Arnaldo, her fellow citizen and kinsman. With this confession began the first of the thirty steps described in the Memorial.
-
-The first years after her conversion were slow and painful. Angela gave up her finest clothes, her food and her ornaments, and promised chastity before the crucifix. Within a short time her mother, her husband and her sons died, around 1288 according to Ferré. Angela later said that she had prayed for their death, because they stood in her way to God. She felt great consolation when they died, a statement that has troubled many readers.
-
-Free of her family, she sold her goods and gave the money to the poor. In June 1291 she went on pilgrimage to Rome to ask Saint Peter for the grace of true poverty. Her advisers feared that she was ill or possessed, and urged her not to give away everything. Between the end of 1290 and the beginning of 1291, according to the *Dizionario Biografico*, she entered the Franciscan Third Order. The Third Order was a rule of life for lay men and women who lived as penitents in the world, under the guidance of the friars.
+A fraternity of penitents had existed at San Francesco since 1270. The date of her entry is disputed. Petrocchi gives the end of 1290 or the beginning of 1291, Lachance the early summer of 1291, and the decree of 2013 only the year 1291. The Memorial says that she went to Assisi to ask Saint Francis for the grace to observe the rule that she had recently promised.
 
 ## The Pilgrimage to Assisi
 
-In the early autumn of 1291 Angela set out from Foligno on pilgrimage to Assisi. She went to ask Saint Francis for the grace to feel the presence of Christ and to remain truly poor. A small group walked with her, among them her companion and a man from Apulia who had given away his goods. Near Spello, at a small chapel dedicated to the Trinity, she felt the presence of God speaking to her. The voice accompanied her along the road and promised to stay with her until she reached the basilica.
+Angela walked to Assisi with a small group in the early autumn of 1291, in the reckoning of Ferré and Lachance. The *Enciclopedia dell'Arte Medievale* gives 1296, after Beda Kleinschmidt. The other studies consulted follow the earlier date.
 
-The Memorial reports the words that she heard as a long dialogue of love. God called her his daughter, his bride and his temple. He told her that he had been with the apostles, but that they had not felt him as she did. Angela walked behind the others, absorbed in what she heard. It promised not to leave her until she entered the church of Saint Francis for the second time.
+Between Spello and Assisi the road divides and climbs. At this crossroads, the Memorial says, the Holy Spirit began to speak to her and promised to stay with her until she entered the church of Saint Francis for the second time. Ferré wrote in 1927 that the crossroads was still there, with an old chapel of the Trinity close by, which in his opinion Angela must have known.
 
-The group first prayed in the lower church and then returned after a meal to the upper church. At the entrance, Angela knelt and saw Saint Francis painted in the bosom of Christ. The Latin text says that she saw him *depictum*, painted or represented, not that he was in glass. At that moment she heard the words: "Thus I will hold you closely to me and much more closely than can be observed with the eyes of the body," in the translation of Lachance. Then the presence withdrew from her.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-18.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-18-zoom.jpg" alt="A small stone chapel at the side of a road, seen at an angle. The gabled front has a wide round-arched doorway closed by old wooden doors and, above it, a small relief in a brick frame. An iron cross stands on the roof, with large trees behind.">
+  <figcaption>Spello, church of the Santissima Trinità, front and right side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cammino_Francescano_della_Marca,_Spello,_Chiesa_della_Santissima_Trinit%C3%A0_02.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Scholars have identified the image with a stained-glass window of the upper church. It is the double window of the first bay of the nave on the south side, the first window on the left for a visitor entering from the façade. One light shows Christ holding Saint Francis against his breast, and the other the Virgin holding Christ. The *Enciclopedia dell'Arte Medievale* calls it the Glorification of Saint Francis, and other studies call it the window of the angels. Lachance's translation speaks of a stained-glass window, although the Latin word does not.
+The company prayed first in the church and then went to eat. When Angela came back and knelt at the entrance, she saw Saint Francis *depictum in sinu Christi*, depicted in the bosom of Christ. The words can mean that he was painted or that he was represented; the text names neither glass nor a window. She heard a voice say that it would hold her as closely as this, and much more closely than the eyes of the body could see. Then the presence left her.
 
-As the presence departed, Angela began to scream at the threshold of the church. Her cry is given in the critical edition of [Enrico Menestò](/scholars.html#menesto-enrico) as *Amor incognite, quare et quare et quare?*, "Love unknown, why, why, why?" She lay on the pavement, unable to speak clearly, before her companions and the friars who came out of the convent. Her confessor, then a friar of the Sacro Convento at Assisi, was ashamed of her behaviour and angry. He told her never to come back to Assisi, and told her companions never to bring her there again.
+She began to cry out at the door of the church. The manuscript of Assisi, printed by Ferré, gives two cries. The first asks why Love, not known, is leaving her. The second is *Amor incognite, quare? et quare? et quare?*, "Unknown Love, why? and why? and why?" She sat on the ground at the entrance, and the friars of the house came to see. Her confessor, who was then living there, was ashamed. He told her never to come back to Assisi and told her companions never to bring her.
 
-The episode at Assisi is the hinge of the Book. It explains why the friar began to question Angela and to write down what she said. The Enciclopedia dell'Arte Medievale uses the visit to argue that the window existed by the 1290s, although it dates the visit to 1296. The *Dizionario Biografico*, the decree of 2013 and most studies place the pilgrimage in 1291. The window, the cry and the anger of the confessor make this scene one of the most vivid moments of medieval religious writing.
+She did return. The Memorial records a Mass said by Brother Apicus in the church of San Francesco at Assisi, and Lachance counts a stay there of more than nine days. An Instruction places her at Assisi and the Porziuncola for the indulgence of August, in the year 1300 according to Ferré.
 
-## The Scribe and the Book
+## The Memorial and Its Scribe
 
-In May 1292 the provincial chapter sent Angela's confessor back to the friary of San Francesco in Foligno. There he questioned her about what had happened at Assisi, fearing that an evil spirit had seized her. He promised to show her words only to some wise and spiritual men who did not know her. Angela agreed to tell him everything, and warned him that he would need a large notebook rather than a few sheets. Thus began the Memorial, written between about 1292 and 1296.
+The friar came back to Foligno and asked Angela what had happened. He feared an evil spirit. She agreed to speak and told him to bring a large notebook. They met most often in the church of San Francesco, where she spoke in her own dialect and he wrote in Latin, in haste. When he read a part back to her, she said that it was dry and without savour, and that she did not recognise it. Around 1294 some friars complained of the meetings, and the friar was forbidden to sit with her in the church. A boy wrote down one part for him in the vernacular.
 
-The friar met Angela most often in the church of San Francesco. She spoke in the dialect of Foligno, and he wrote down her words in haste, translating them into Latin. He then read his text back to her, sometimes many times, to be sure that he had kept only her words. Angela found many weaknesses in his version, but nothing false or superfluous. Once she told him that what he had written was dry and without savour, and that she did not recognize it.
+The scribe describes his own work with an image from the craft of painting. He says that he set down some of her words without understanding them and added nothing, *sicut pictor pingens*, "like a painter who paints".
 
-The scribe was well aware of his limits. He compared himself to a sieve that lets the fine flour pass and keeps only the coarse. Around 1294 some friars complained of the time he spent with a woman, and the minister provincial forbade their meetings in the church. For one part of the text he used a young boy to take down Angela's words, and translated them later. At the end he asked Angela to pray that God would show whether he had written anything false, and she answered that God had approved the whole.
+Angela counted thirty steps in her way to God. The friar could not separate the later ones and gathered them in seven supplementary steps. On Holy Thursday, 3 April 1292, she and her companion washed the lepers in the hospital of Foligno and drank the water. In another passage, at Assisi in the octave of the Assumption, she prepared for communion and stood by the iron grilles. Lachance's translation says that she was near the cross; Ferré's Latin text names only the grilles. During the Mass she saw the power of God filling everything, and cried out that this world is pregnant with God. Ferré dates this to 22 August 1292 and places it in the lower church of San Francesco. The Memorial names no church.
 
-The Memorial opens with an approbation that names no author. It says that a trustworthy Friar Minor wrote the book at the dictation of a follower of Christ. It adds that the text was read and approved by Cardinal Giacomo Colonna<a href="/endnotes.html#fn-giacomo-colonna" class="footnote"><sup>3</sup></a> and by eight famous lectors of the Franciscan order. Colonna was deposed by Pope Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>4</sup></a> in May 1297, so the approval must be earlier. Dalarun thinks that the text of the approbation itself was written later, after Colonna's restoration in 1305.
+The sixth supplementary step tells of darkness and torment. It began, the Memorial says, some time before the pontificate of Celestine V<a href="/endnotes.html#fn-pope-celestine-v" class="footnote"><sup>2</sup></a>, who was elected in 1294. The seventh tells of God seen in darkness.
 
-Thier and Calufetti, the editors of the critical text, studied twenty-eight manuscripts in Latin and in the vernacular. They divided them into seven families and proposed that the Book survives in two redactions, a shorter and a longer. In their view the longer redaction was made later by the same scribe, with a better order and some added material. Lachance accepted their theory as a hypothesis, while Menestò later argued for the longer version as the original. The debate shows how much of the Book depends on the work of its scribe.
+An approbation says that the text was read by Cardinal Giacomo Colonna<a href="/endnotes.html#fn-giacomo-colonna" class="footnote"><sup>3</sup></a>, before he came into conflict with the pope, and by eight Franciscan lectors, named only by their offices. Three other friars also examined it. The approbation has been washed from the Assisi manuscript. It survives in Latin copies at Rieti and Subiaco and in an Italian version in Milan.
 
-Mooney and Dalarun read the text with this mediation in mind. They ask where Angela's words end and those of the friar begin, and how the Latin reshaped an oral account. The scribe himself admits that he reorganized his notes and left out what he did not understand. Yet the Memorial often keeps the abrupt and vivid tone of spoken words, and even some Umbrian expressions. Lachance concluded that, for the most part, the text deserves great trust.
+Its date is disputed. The conflict with Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>4</sup></a> began in May 1297, and most scholars place the approval before that month. Dalarun thinks that the document itself was written only after Colonna was restored in 1305. Damien Boquet puts its writing between 1297 and 1303. Lachance dates the approval tentatively to 1298. Ferré placed it after her death, between 4 January 1309 and 8 September 1310.
 
-## The Steps of the Memorial
+Scholars also disagree about two versions of the Memorial. Ludger Thier and Abele Calufetti, in their edition of 1985, held that the shorter came first and that the same scribe later made the longer one. Ferré thought the shorter an extract. In 1999 [Emore Paoli](/scholars.html#paoli-emore) argued that it is a later summary, made in the circles of the *devotio moderna* in the Low Countries.
 
-The Memorial describes Angela's way to God as a series of thirty steps. The first nineteen or twenty cover the years from her conversion to the pilgrimage to Assisi. They begin with the knowledge of sin, shame and confession, and lead through penance to the love of Christ crucified. The remaining steps were too many for the scribe to set down one by one. He gathered them in seven supplementary steps, which cover the years from 1291 to 1296.
+## Angela and Images
 
-In the early steps Angela strips herself before the cross, in imitation of Saint Francis. She gives up her possessions and her family ties, and seeks to become truly poor. The Memorial describes increasingly vivid visions of the Passion, of the wounds of Christ and of his suffering. Christ shows her his wounds one by one and asks her what she can do that would seem enough. Her prayer is a constant effort to share the poverty, the pain and the contempt endured by Christ.
+The Memorial speaks of images of the Passion and of the cross in several places. The passages do not all point in the same direction. They are given here in the order of the text.
 
-The supplementary steps tell of visions of God's presence in the whole world and of the love of the Trinity. On Holy Thursday, 3 April 1292, Angela and her companion washed the sick in the leper hospital of Foligno. They drank the water in which they had washed a leper, and Angela compared the taste to that of communion. Many visions are connected with the Mass and the Eucharist. Others have no form at all and speak only of the power, the wisdom and the goodness of God.
+**Pictures of the Passion.** In the eighteenth step Angela could hardly bear to see the Passion of Christ painted. A fever took her and she fell ill. Her companion therefore hid the pictures of the Passion from her.
 
-In 1294 a period of certainty and joy came to an end. For about two years Angela lived through a deep darkness, with temptations, despair and the feeling of being abandoned by God. The sixth supplementary step describes these sufferings of soul and body. The seventh describes the opposite: the vision of God in darkness, beyond every image and every word. With this step the scribe brought the Memorial to a close, around 1296.
+**Saint Francis in the bosom of Christ.** At Assisi the sight of the image and the words of the voice come together. What the voice promises is compared with what she sees, and goes beyond it.
 
-The Instructions, the second part of the Book, show Angela as a spiritual mother. They contain letters, teachings and accounts of visions collected by her disciples. Some were written by learned friars, perhaps close to the Spiritual party of the Franciscans, who shared her love of poverty. Others are short sayings or prayers. The last Instruction gathers her words during her final illness, from a few days before Christmas 1308 to her death on 4 January 1309.
+**The painted cross.** After a vision of the Passion, she says, a painted cross or Passion seemed to her almost nothing when she passed by it. She compared it with the suffering that had been shown to her, and she did not wish to look at it.
 
-Angela spoke of Christ as the God-man who suffered, and of the soul's union with him through poverty, suffering and contempt. The American theologian [Bernard McGinn](/scholars.html#mcginn-bernard) placed her among the great mystics of the later Middle Ages in his history of Christian mysticism. Her teaching combines the imitation of the cross with an experience of God beyond every form. The Italian scholar [Romana Guarnieri](/scholars.html#guarnieri-romana), who studied Angela for many years, wrote the preface to Lachance's translation. The title of *magistra theologorum*, teacher of theologians, given to her by later admirers, reflects the reputation of the Book.
+**The cross at vespers.** On another day she was gazing at the cross during vespers, looking at the crucified Christ with the eyes of the body. Her soul was suddenly set ablaze with love. Christ within her embraced her soul with the arm with which he had been crucified, at that moment or a little later. The text does not say whether the cross was painted or carved, or in which church it stood.
+
+**The Passion in the square.** The Passion of Christ was once performed in the piazza of Santa Maria. The bystanders thought that it was a time to weep. Angela was seized by joy, lost the power of speech and fell. It seemed to her that she entered the side of Christ. Ferré dated the performance soon after 22 June 1293. He placed it in front of the church of Santa Maria infraportas at Foligno and called it the oldest one on record.
+
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-19.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-19-zoom.jpg" alt="The front of a low medieval church on a paved square. A porch with a tiled roof stands on short stone columns. Above it a narrow upper wall of pink and white stone has a double window with pointed lights, and a square bell tower rises at the right.">
+  <figcaption>Foligno, church of Santa Maria infraportas, front with the porch. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_Infraportas.jpg">Antonella Nigro</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+**The foot of the cross.** In the fifth supplementary step she says that her state is higher than standing at the foot of the cross, and that her soul passes from one state to the other. Lachance's translation adds here the example of Saint Francis; the Latin text printed by Ferré does not name him.
+
+Modern scholars have linked some of her visions with works of art. In a study cited by Lachance, [Chiara Frugoni](/scholars.html#frugoni-chiara) compared paintings of the dead Christ in the tomb with the vision of Holy Saturday. In that vision Angela lay in the sepulchre with Christ, kissed his breast and his mouth, and laid her cheek on his. In the darkness of the sixth supplementary step Angela calls out to God as a mother, begging her son not to leave her. Monica Chiellini Nari, as reported by Luca Fuso, says that she thus takes the place of the Virgin in a picture of the Pietà. Lachance also refers to Margaret Miles, *Image as Insight*. Pablo García Acosta considers the image at Assisi the one clear historical object in the Memorial. An exhibition at Foligno in 2012, edited by Massimiliano Bassetti and [Bruno Toscano](/scholars.html#toscano-bruno), set crucifixes of the time beside her Book.
 
 ## Companions and Disciples
 
-Angela did not live her conversion alone. From the beginning of the Memorial a woman appears at her side, her constant companion. The manuscripts give only the first letters of her name, and one manuscript of Milan completes it as Masazuola, the form adopted by the editors of the critical text. Lachance thinks that she may first have been Angela's servant, and then became her spiritual companion and confidante. She probably walked with Angela to Assisi in 1291, and she shared her service to the lepers in 1292.
+A woman companion is with Angela throughout the Memorial. The manuscripts call her M., Ma. or Mas., and one in Milan completes the name as Masazuola. Lachance thinks that she may first have been a servant. She told the scribe about a light that she had seen on Angela.
 
-The companion was also a witness for the scribe. She told him of the light she had seen around Angela after the vision of Assisi, and of Angela's eyes shining like candles on a road. The Memorial calls her a woman of great simplicity, purity and chastity. In a letter Angela even wrote that she envied her, perhaps because she thought her more advanced in grace. The *Dizionario Biografico* names a faithful companion of Lella, the tertiary Pasqualina, who died in 1313.
+Giovanni Olorini of Spello, who died in 1348, is cited for a visit of 1307. In his account Angela passed through Spello with a companion called Pasqualina and visited Sister Gregoria di Vanni in the monastery of Vallegloria. Petrocchi took Pasqualina for the companion of the Memorial and gave 1313 as the year of her death. Thier and Calufetti considered the meeting at Vallegloria an invention. Lachance did not find their argument wholly convincing. Whether Pasqualina and Masazuola were one person remains open.
 
-The chronicler Giovanni Olorini of Spello also mentions Pasqualina. He records that in 1307 Angela passed through Spello with her companion, the blessed Pasqualina, on her way to Assisi. She visited a religious woman of the monastery of Vallegloria at Spello and then continued to the holy places of Assisi. On the way back she stopped at the church of Santa Maria degli Angeli. This short notice is one of the very few records of Angela outside her Book.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-21.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-21-zoom.jpg" alt="A flat church front of pale stone with a straight cornice. A round window with a ring of small arches opens in the upper half, and a pointed doorway in pink and white stone below. Rows of small carved arches divide and crown the wall.">
+  <figcaption>Spello, church of the monastery of Santa Maria di Vallegloria, front. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_di_Vallegloria_(Spello)_08_05_2026_03.jpg">Effems</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Around Angela gathered a small group of disciples, whom she called her sons and, more rarely, her daughters. Some of them were friars who shared the ideals of the Spiritual Franciscans and their love of strict poverty. The Instructions contain letters and teachings addressed to them, and some passages seem to have been written by learned members of the group. In her last blessing Angela spoke of her sons and daughters on this side of the sea and beyond it. Lachance notes that very little is known about these disciples as individuals.
+Around Angela there was a group of followers, whom she called her sons. An Instruction describes their journey to the Porziuncola, the small chapel of Saint Francis below Assisi. On the morning of the indulgence, in the press of the crowd, Angela held the hand of a woman who was helping her to enter, and set her foot on the threshold. The church suddenly seemed to her of wonderful size and beauty, with nothing material in it. She was amazed, because she knew that it was very small.
 
-The most famous of her disciples was Ubertino da Casale, a leader of the Spiritual Franciscans. He met Angela probably in 1298, when he was in a grave spiritual crisis. In the prologue of his *Arbor vitae* he called her a true angel and said that she had restored to him the spiritual gifts he had lost. He wrote that no one who had known him before could doubt that the spirit of Christ had been born again in him through her. Lachance, following the study of Marino Damiata, notes that Angela's gaze remained fixed on the sufferings of Christ, while Ubertino turned his attention to the struggles within his order and the Church.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-20.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-20-zoom.jpg" alt="A small rough-stone chapel standing inside a very large white church. Its long side has two narrow windows and an iron gate. The steep roof is laid in a pattern of light and grey stone, and dark wooden benches stand in front.">
+  <figcaption>Santa Maria degli Angeli near Assisi, the Porziuncola inside the basilica, seen from the side. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_degli_Angeli_(Assisi)_08_05_2026_56.jpg">Effems</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The scribe himself became one of her spiritual sons. Lachance thinks that the roles were gradually reversed, so that Angela became his spiritual mother. Instruction 26 tells how he celebrated his last Mass in her presence during a pilgrimage to the Porziuncola, probably in the summer of 1300. After the Mass, the text says, he took off his hood, bowed his head and wept. He seems to have died soon afterwards, although later Franciscan chroniclers placed his death in 1313.
+Cardinal Giacomo Colonna, who approved the Memorial, was portrayed at Rome in 1295 or 1296. In the apse mosaic of Santa Maria Maggiore, by [Jacopo Torriti](/Content/Artists/XIII-c/Jacopo-Torriti.html), he kneels in a white mitre and a green cope, with his name beside him.
 
-## The Manuscript of Assisi and the Readers of the Book
+<figure>
+  <img src="/Images/Jacopo-Torriti/jacopo-torriti-33.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-33-zoom.jpg" alt="Detail of a gold-ground mosaic. Three tall saints walk to the left: the Baptist with a scroll, the young Evangelist with a scroll and Saint Anthony in a friar's habit. Their names run vertically beside them. At the lower left kneels a small cardinal in a white mitre and a green cope. A blurred column covers the left edge, and a large acanthus plant rises at the right.">
+  <figcaption>Saints John the Baptist, John the Evangelist and Anthony of Padua with Cardinal Giacomo Colonna, Jacopo Torriti, 1295 or 1296, mosaic. Rome, Santa Maria Maggiore, apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti,_Santi_e_il_cardinale_Giacomo_Colonna,_mosaici_dell'abside_di_Santa_Maria_Maggiore_a_Roma,_datati_1296_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The oldest surviving manuscript of the Book is in Assisi, in the Biblioteca comunale, under the number 342. It is a small parchment book of fifty-two leaves, about twenty-four by seventeen centimetres, written in two columns. [Attilio Bartoli Langeli](/scholars.html#bartoli-langeli-attilio) dated the copy to 1306–1309 and attributed it to a single friar of Assisi. The Memorial fills the first twenty-six leaves, and twenty-eight Instructions follow. The first lines of the opening rubric, which probably contained the approbation, were washed away.
+Ubertino da Casale, a leader of the Spiritual Franciscans, met Angela probably in 1298. He tells of it in the prologue of his *Arbor vitae crucifixae Iesu*. She revealed to him the faults of his heart, he writes, so that he could not doubt that Christ spoke in her, and from then on he was no longer the man he had been. He wrote the work at La Verna. Lachance, after Callaey and [Gian Luca Potestà](/scholars.html#potesta-gian-luca), gives 1304–1307; other accounts give 1305. Outside the prologue he never names her.
 
-In the lower margin of leaf 48 verso the copyist added a short note of Angela's death. It says that the bride of Christ passed from the shipwreck of this world to the joys of heaven on 4 January 1309, in the time of Pope Clement V<a href="/endnotes.html#fn-clement-v" class="footnote"><sup>5</sup></a>. Dalarun and Bartoli Langeli concluded that the copyist was finishing his work when the news of her death reached him. The title *Liber sororis Lelle*, Book of Sister Lella, was written on the cover only in 1381, during an inventory of the library of the Sacro Convento. A friar of the fourteenth century also wrote on one leaf that the book had been given to him by an unknown donor.
+The *Arbor vitae* was printed at Venice by Andreas de Bonetis in 1485. The passage on Angela stands in the left column of the second leaf.
 
-The Book was read at first in a narrow circle. Ubertino da Casale, the leader of the Spiritual Franciscans, met Angela in 1298. In the prologue of his *Arbor vitae crucifixae Iesu*, written in 1305, he said that she had changed his whole life. Lachance suggests that her association with Ubertino and with Cardinal Colonna may have made the Book suspect. Some fourteenth-century manuscripts even present extracts under the name of another visionary, Elisabeth of Schönau.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-24.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-24-zoom.jpg" alt="A printed page in two dense columns of dark roman type on cream paper, with wide margins and the words Libri primi at the top. The page has no decoration.">
+  <figcaption>Ubertino da Casale, <em>Arbor vitae crucifixae Iesu</em>, Venice, Andreas de Bonetis, 1485, page of the prologue with the passage on Angela. Copy of the Boston Public Library. Image: <a href="https://archive.org/details/arborvitaecrucif00uber">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-In the fifteenth century the Book found readers among the canons regular and the Benedictines<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>6</sup></a> of the Low Countries, and among the Observant Franciscans in Italy. Cardinal Francisco Jiménez de Cisneros promoted a printed Latin edition in 1505 and a Spanish translation in 1510. An Italian translation, the *Libro utile et devoto*, was printed at Genoa by Antonio Bellone in 1536. A Latin edition appeared at Venice in 1521 and an Italian one at Rome in 1542. In 1643 the Bollandist<a href="/endnotes.html#fn-bollandists" class="footnote"><sup>7</sup></a> Johannes Bolland published a Latin edition on which many later translations depended.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-25.jpg" alt="Part of a column of dark roman type on cream paper. In the fourth line stand the words angele de fulgineo uere angelice uite.">
+  <figcaption>The lines on Angela in the prologue of the <em>Arbor vitae crucifixae Iesu</em>, Venice, 1485. Detail. Image: <a href="https://archive.org/details/arborvitaecrucif00uber">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-Lachance lists many later readers. Francis de Sales cited Angela often, and the bishops Bossuet and Fénelon both appealed to her authority. In 1868 the French writer Ernest Hello published a free translation that made her known to a wide public in France. The first English translations appeared in 1871 and in 1909, the second by Mary G. Steegmann, with an introduction by Algar Thorold. Both followed late and unreliable texts.
+## Manuscripts and Editions
 
-The twentieth century brought the first scholarly editions. Paul Doncoeur in 1925 and Ferré in 1927 published Latin texts based on the Assisi manuscript, with French translations. The critical edition of Thier and Calufetti appeared at Grottaferrata in 1985, and Lachance's English translation followed in 1993. In 1999 Dalarun and Giulia Barone published *Angèle de Foligno. Le dossier*, a volume of studies on the text and its history. Menestò published a facsimile of the Assisi manuscript in 2009 and a new critical edition of the Memorial in 2013.
+Thier and Calufetti used twenty-eight manuscripts, eighteen in Latin and ten in vernacular languages, and divided them into seven families. Sara Bischetti and Michele Lodone counted thirty-five in 2018: twenty-four in Latin, eight in Italian and three in Catalan.
 
-## Tomb, Cult and Canonization
+**Assisi, Biblioteca comunale, ms. 342.** This is the oldest copy, a parchment book of fifty-two leaves, about 24 by 17 centimetres, written in two columns. The Memorial fills the first twenty-six leaves, and twenty-eight Instructions follow; Lachance's translation has thirty-six. The date proposed by [Attilio Bartoli Langeli](/scholars.html#bartoli-langeli-attilio) is 1306–1309; he gives it to a friar of Assisi working with a small group of copyists. Lachance had proposed about 1315–1381.
 
-Angela died at Foligno on 4 January 1309, after a long illness. The last Instruction says that she died after Compline, the last office of the day, surrounded by her disciples. Before her death she blessed her spiritual sons and daughters, both present and absent. She was buried in the church of San Francesco, near the house where she had lived. A chronicler of Spello, Giovanni Olorini, who died in 1348, wrote that many people from Spello and its region came to venerate her body.
+A note on leaf 48 verso records her death on 4 January 1309, in the time of Pope Clement V<a href="/endnotes.html#fn-clement-v" class="footnote"><sup>5</sup></a>. Bartoli Langeli and Dalarun conclude that the copyist was finishing his work when the news came. Another note says that the book was given by an unknown person. In 1381 Giovanni di Iolo listed it in the library of the friary and gave it the title *Liber sororis Lelle*, the Book of Sister Lella. A facsimile edited by [Enrico Menestò](/scholars.html#menesto-enrico) appeared in 2009, and his critical edition of the Memorial in 2013.
 
-The original tomb has not survived. Her body now lies in a wooden urn of the second half of the seventeenth century, with a gilded bust of the saint above it. The catalogue of the Italian cultural heritage describes the urn as the work of an Umbrian workshop that replaced the fourteenth-century sarcophagus. The urn stands on an altar in the transept, opposite the urn of the Blessed Angelina of Montegiove. A heavy gilding was added in 1963, according to local church sources.
+**Other manuscripts.** Rome, Sant'Isidoro, 1/141, is a small parchment book of the end of the fourteenth century, 133 by 93 millimetres. Subiaco, Santa Scolastica, ms. 112, on paper, is dated 1496. Milan, Biblioteca Trivulziana, ms. 150, contains the Italian version with the approbation and the name Masazuola. The Beinecke Library at Yale has a paper manuscript copied in Italy and dated 17 February 1492 (MS 993). It also has ninety leaves of the first half of the sixteenth century with extracts from the Book, a treatise by Johannes von Kastel and a page in English (Osborn a48).
 
-The church of San Francesco was rebuilt in neoclassical style from 1796. During the works the two urns were moved to the nearby oratory of the Gonfalone, and returned when the new church was consecrated. The altarpieces of the two altars came from the old church and were enlarged to fit the new transept. The altarpiece of Angela's altar, a Vision of the Blessed Angela, was painted by Gaetano Gandolfi of Bologna around 1790–1791. In recent years the celebrations of her feast have often been held in the oratory of the Gonfalone.
+The manuscripts are not reproduced here; no free reproduction is available.
 
-Her cult grew slowly. The Franciscans of the Observance counted her among their saints in the fifteenth century, and Ludovico Jacobilli wrote her first biography in 1628. In 1701 Pope Clement XI<a href="/endnotes.html#fn-clement-xi" class="footnote"><sup>8</sup></a> granted an Office in her honour to the Conventual Franciscans and to the diocese of Foligno. In 1766 Pope Clement XIII<a href="/endnotes.html#fn-clement-xiii" class="footnote"><sup>9</sup></a> added a proper Mass. A page of the diocese of Foligno speaks of a beatification by Innocent XII in 1693, but the Vatican documents do not mention it.
+### Printed Editions
 
-Images of Angela are rare and mostly late. A fresco by Pierantonio Mezzastris at the monastery of Sant'Anna in Foligno was published in 1909 as her portrait, but it shows the Blessed Angelina, founder of that monastery. In 1718 the Franciscan painter Ippolito Lemmi painted nineteen lunettes on her life in the convent of San Bartolomeo at Marano, near Foligno. A few years later Francesco Mancini included her among the local saints in the apse of the cathedral of San Feliciano. Outside Italy her portrait appears in Franciscan churches such as the church of the Holy Cross at Vác in Hungary.
+The sources do not agree on the first edition. Petrocchi and Lachance name the Latin text printed at Toledo in 1505. Ferré also lists a Latin edition of Alcalá, 1502, and an Italian one of Vicenza, about 1497. A Castilian translation followed at Toledo in 1510. Lachance connects the Spanish editions with Cardinal Francisco Jiménez de Cisneros.
 
-Pope John Paul II<a href="/endnotes.html#fn-john-paul-ii" class="footnote"><sup>10</sup></a> prayed at her tomb on 20 June 1993. In December 2012 the Franciscan family and the bishops of Umbria asked for her canonization without a new process. Pope Benedict XVI<a href="/endnotes.html#fn-benedict-xvi" class="footnote"><sup>11</sup></a> allowed the cause to proceed, and on 9 October 2013 Pope Francis declared her a saint. The decree, *Cum sanctus*, was published in the *Acta Apostolicae Sedis* in 2019. It describes Angela as a member of the Secular Franciscan Order, the modern name of the Third Order she had entered in 1291.
+**Venice, 1521.** The Latin *Libellus spiritualis doctrinae* was printed by Giovanni Antonio Nicolini da Sabbio and his brothers for Lorenzo Lorio and finished on 14 October 1521. The woodcut on its title page shows Angela standing, with a veil, a wimple and a halo. In one hand she holds a crucifix with leafy shoots growing from its shaft, and in the other a book. Veiled women kneel on both sides of her.
 
-## Catalogue
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-26.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-26-zoom.jpg" alt="A title page on yellowed, stained paper. Six lines of gothic type stand above a woodcut: a tall woman with a halo, veil and wimple holds a crucifix with leafy shoots in one hand and a book in the other. Small veiled women kneel at both sides, and a dark arched window opens at the upper right.">
+  <figcaption>Title page of the <em>Libellus spiritualis doctrinae</em>, Venice, Giovanni Antonio Nicolini da Sabbio and brothers for Lorenzo Lorio, 1521, woodcut. Copy of the Biblioteca Nazionale Centrale, Rome. Image: <a href="https://archive.org/details/bub_gb_IYhfShWYi2IC">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-### The Italian Edition of 1536
+**Genoa, 1536.** The Turin printer Antonio Bellone published the *Libro utile et devoto* at Genoa in 1536, a small octavo translated from Latin into Italian. Bellone's woodcut shows a woman with a halo kneeling before the crucifix in a room with columns and a beamed ceiling. Her long hair is loose and she has no veil. Behind the columns there is a landscape, and a plant stands in the window at the right. Algar Thorold, in the English translation of 1909, spoke of an Italian text of 1510; the census of sixteenth-century editions records none from that year.
 
 <figure>
   <img src="/Images/Angela-da-Foligno/angela-da-foligno-10.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-10-zoom.jpg" alt="A printed title page in black gothic and roman type on yellowed paper: six lines of title, the date 1536, and below a woodcut of the crucified Christ on a tall cross inside a room with a coffered ceiling, columns and windows opening on a landscape; at the lower left a woman with a halo kneels in prayer, her hands joined, looking up at Christ.">
-  <figcaption>Title page of the Libro utile et devoto of the Blessed Angela of Foligno, Genoa, Antonio Bellone, 1536, woodcut. Facsimile from Mary G. Steegmann (trans.), The Book of Divine Consolation of the Blessed Angela of Foligno, London, 1909, p. xxxi. Image: <a href="https://archive.org/details/divineconsolatio00angeuoft">Internet Archive</a>, public domain.</figcaption>
+  <figcaption>Title page of the Libro utile et devoto of the Blessed Angela of Foligno, Genoa, Antonio Bellone, 1536, woodcut. Facsimile from Mary Steegmann (trans.), The Book of Divine Consolation of the Blessed Angela of Foligno, London, 1909, p. xxxi. Image: <a href="https://archive.org/details/divineconsolatio00angeuoft">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*This title page* opens the first Italian edition of the Book of Blessed Angela known to the national census of sixteenth-century editions. The book was printed at Genoa in 1536 by Antonio Bellone, a printer from Turin. It is a small octavo volume of about one hundred and eighty leaves. The title calls it a useful and devout book on the conversion, penance, temptations, teaching, visions and divine consolations of the Blessed Angela of Foligno. It adds that the text has been newly translated from Latin into the vernacular.
-
-The upper part of the page holds the title in six lines. The first words, *Libro utile et devoto*, are set in a large gothic type. The rest of the title is in a smaller roman type, in lines that grow shorter towards the centre. Below stands the date, 1536, in large figures. The page shows the care of a printer who wanted his book to be attractive to lay readers.
-
-The lower half of the page is filled by a woodcut. The crucified Christ hangs on a tall cross in the middle of a room. A small panel with the letters of the title of the cross is fixed above his head. His body is long and thin, and his head falls on his shoulder. The cross rises from a floor of square tiles that recede towards the back of the room.
-
-At the lower left, a woman kneels at the foot of the cross. She wears a long dress and a veil, and her head is surrounded by a halo. She joins her hands in prayer and looks up at Christ. In this book she can only be Angela, the Blessed of the title. The woodcut thus turns her Book into a single image: the penitent before the crucified Christ.
-
-The room around the cross is drawn with simple lines. A coffered ceiling covers it, and columns open at the left onto a landscape with trees. At the right a window shows another landscape with a plant. The perspective is uncertain, and the figures are larger than the room. The name of the designer of the woodcut is not known.
-
-The facsimile comes from the English translation of Mary G. Steegmann, published in London in 1909. Steegmann reproduced the title page and several other woodcuts of the Italian edition. She dated it with a question mark to 1536, a date confirmed by the copy recorded in the national census. The introduction by Algar Thorold says that the Italian text was made in 1510 from the Latin of Fra Arnaldo. No Italian edition of 1510 is recorded, however, and the edition of that year was the Spanish one promoted by Cardinal Cisneros.
-
-The edition of 1536 belongs to the slow diffusion of the Book in Italy described by Lachance. Italian versions were copied in Florence, Parma and Verona in the fourteenth century, and in Treviso, Milan, Perugia and Liguria later. The printed edition of Genoa fits this pattern. A Latin edition had appeared at Venice in 1521, and a new Italian translation followed at Rome in 1542. Through these books Angela reached readers who could not read Latin.
-
-The scene of the woodcut recalls several moments of the Memorial. In the eighth step Angela stood before the cross, stripped herself and offered her whole self to Christ. In later steps she prayed before the crucifix and saw Christ show her his wounds. The woodcut does not illustrate one episode but sums up her devotion. It is the oldest image in this catalogue that certainly represents Angela.
-
-### Portrait of the Blessed Angela at Vác
+**Rome, 1542.** Baldassarre Cartolari printed a new Italian translation at Rome in October 1542. In its woodcut Angela kneels before the crucifix with a tall burning torch in her hands. She wears a habit, a veil and a halo.
 
 <figure>
-  <img src="/Images/Angela-da-Foligno/angela-da-foligno-11.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-11-zoom.jpg" alt="An oval painting set in a silver-grey carved frame of curling leaves on a gilded altar: a half-length woman in a black veil over a white wimple and a dark habit, her pale face turned slightly to the left, one hand on her breast and the other lower; on a scroll below the oval the painted words B. ANGELA FULGINAT.">
-  <figcaption>The Blessed Angela of Foligno, oval painting on the altar of Saint Elizabeth of Hungary. Vác, Franciscan church of the Holy Cross. Photo: <a href="https://commons.wikimedia.org/wiki/File:V%C3%A1c,_ferences_templom,_Szent_Erzs%C3%A9bet-olt%C3%A1r_2025_12.jpg">Pasztilla aka Attila Terbócs</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-27.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-27-zoom.jpg" alt="A title page on brown-stained paper with eight lines of roman type, a red and a black library stamp, and a woodcut. Christ hangs on the cross at the left. At the right a woman with a halo, veil and habit kneels on a mound and holds a tall burning torch, with bushy trees behind her.">
+  <figcaption>Title page of the <em>Opera utile et divota</em>, Rome, Baldassarre Cartolari, 1542, woodcut. Copy of the Biblioteca Nazionale Centrale, Rome. Image: <a href="https://archive.org/details/bub_gb_ZFs7qWiIlSAC">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*This small oval portrait* shows the Blessed Angela of Foligno on an altar of the Franciscan church at Vác, in Hungary. A scroll below the painting names her as B. ANGELA FULGINAT., the Blessed Angela of Foligno. The portrait belongs to the altar of Saint Elizabeth of Hungary in the church of the Holy Cross. The painter and the exact date of the work are not known. It is one of the few images of Angela that can be shown here in good resolution.
+**Paris, 1598.** The Latin edition of Guillaume Chaudière has an engraving with her name. Angela bends her head and presses to her breast the column, the cross, a bundle of rods and the scourge. Behind her are the ladder and the veil with the face of Christ, and on the ground lie a wreath of flowers and a crown of thorns. The words below come from the Song of Songs and compare the beloved to a bundle of myrrh. Mottoes on suffering and contempt frame the picture.
 
-Angela appears in half-length, against a dark background. She wears a black veil over a white wimple and a dark habit. Her face is pale and calm, turned slightly to the left. One hand rests on her breast, the other is held lower, in front of her body. The dress is that of a religious woman, as the eighteenth century imagined the penitents of the Third Order.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-28.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-28-zoom.jpg" alt="A title page with an engraving of a woman in a veil and mantle, seen to the hips. She bends her head and crosses her arms over a column, a cross, a bundle of rods and a scourge. A ladder and a cloth with the face of Christ are behind her; a wreath of flowers and a crown of thorns lie on the ground. Below are the words B. ANGELA DE FVLGINIO.">
+  <figcaption>Title page of <em>B. Angela de Fulginio</em>, Paris, Guillaume Chaudière, 1598, engraving. Copy of the Biblioteca Nazionale Centrale, Rome. Image: <a href="https://archive.org/details/bub_gb_MenxDnbo1JgC">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The oval is set in a carved frame of curling leaves, painted silver-grey. The frame stands out against the gilded architecture of the altar. The scroll with the inscription curves below the oval like a ribbon. The ensemble is typical of the late Baroque altars of central Europe. The portrait is a small part of a larger decoration, meant to be seen from a short distance.
+**Cologne, 1601.** Johann Gymnich printed the Latin text at Cologne in 1601 and called it the first edition in Germany. The engraving repeats the one of Paris in almost every detail. The three mottoes around it name the greatest poverty, the greatest pain and the greatest contempt.
 
-The Franciscans settled at Vác in the early eighteenth century. Their church of the Holy Cross was consecrated in 1766, after a gift of Count István Koháry. Painters such as Franz Anton Maulbertsch and Johann Martin Schmidt worked on its decoration. The altar of Saint Elizabeth belongs to the same campaign of furnishing, but its author is not named in the sources found. The portrait can therefore be dated only broadly to the eighteenth century.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-29.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-29-zoom.jpg" alt="A title page in stark black and white with the same picture as the Paris edition: a veiled woman bends over the column, cross, rods and scourge that she holds in her crossed arms. Three short Latin mottoes are printed above and beside the picture.">
+  <figcaption>Title page of <em>B. Angela de Fulginio</em>, Cologne, Johann Gymnich, 1601, engraving. Copy of the Biblioteca Nazionale Centrale, Rome. Image: <a href="https://archive.org/details/bub_gb_Xf3IS-6i-SQC">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-Saint Elizabeth of Hungary was a princess who became a penitent and served the poor and the sick. The Franciscans venerated her as a patron of the Third Order. An image of Angela, also a widow and a penitent of the Third Order, suits her altar well. The two women had both lost their husbands, given away their goods and served the sick. The altar thus joins a Hungarian saint and an Umbrian penitent in the same Franciscan model of holiness.
+**Venice, 1604.** The Dominican Girolamo Capugnano of Bologna translated the Book into Italian for the Sessa press. The title page has no image of Angela, only the printer's mark, a cat with its tail raised.
 
-The portrait shows how far the fame of Angela had travelled by the eighteenth century. In 1701 Pope Clement XI had granted an Office in her honour, and her cult was confirmed by the Church. Her Book had been printed in Latin and translated into many languages. Franciscan churches across Europe included her among the saints and blessed of the order. At Vác she appears far from Foligno, in the land of Saint Elizabeth.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-30.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-30-zoom.jpg" alt="A title page with lines of roman and italic type above a large woodcut of a cat walking to the left on a round base, its tail raised. Below are the words In Venetia, MDCIIII, Appresso i Sessa, and a crossed-out note in ink.">
+  <figcaption>Title page of the <em>Vita, e conversione maravigliosa della B. Angela da Fuligno</em>, Venice, Sessa, 1604. Copy of the Biblioteca Nazionale Centrale, Rome. Image: <a href="https://archive.org/details/bub_gb_8anJtU5mrWgC">Internet Archive</a>, public domain.</figcaption>
+</figure>
 
-The painter did not try to give Angela the features of a real woman. Her face is regular and idealized, like the faces of many saints on Baroque altars. Only the inscription distinguishes her from other holy women of the order. No portrait of Angela from her own time survives. All her images are works of imagination, guided by her Book and by the conventions of religious painting.
+**Later editions.** A Flemish translation appeared at Antwerp in 1628. The Bollandist<a href="/endnotes.html#fn-bollandists" class="footnote"><sup>6</sup></a> Johannes Bolland printed the Latin text at Antwerp in 1643. Lachance traces it through the Paris edition of 1598, probably back to the one of Toledo. Boccolini's edition of 1714 was the first to make some use of the Assisi manuscript. Ernest Hello published a free French translation in 1868, and Mary Steegmann an English one in 1909. Paul Doncoeur in 1925 and Ferré in 1927 returned to the Assisi manuscript.
 
-The photograph was taken in 2025 and shows the oval and part of the surrounding altar. It is one of a series of photographs of the altar of Saint Elizabeth on Wikimedia Commons. The gilding of the altar and the carving of the frame are well visible. The inscription on the scroll is clearly legible. The zoom shows the details of the face and the habit.
+In the twentieth century Georges Bataille and Simone de Beauvoir discussed her. Beauvoir doubted her mysticism in *Le Deuxième Sexe* (1949), a judgement that Politano corrects. Among historians of mysticism, [Bernard McGinn](/scholars.html#mcginn-bernard) includes her in *The Flowering of Mysticism* (1998), and [Romana Guarnieri](/scholars.html#guarnieri-romana) studied her links with Ubertino in 1999.
+
+## Tomb and Cult
+
+The last Instruction tells that Angela blessed her followers and died in the evening, after Compline. Olorini reports that people from Spello came to venerate her body. Members of the Trinci family, lords of Foligno, visited her tomb after 1390. A Life by Vincenzo Mecocci, printed in 1870, says that she was laid in a marble chest in a chapel beside the sacristy of San Francesco, and that the place could still be seen in his time.
+
+The Observant Franciscans counted her among their holy women in the fifteenth century, and Lachance mentions images of her in their cloisters. Jacobilli wrote her Life in 1628. The Congregation of Rites granted an Office in her honour on 30 April 1701, and Clement XI<a href="/endnotes.html#fn-clement-xi" class="footnote"><sup>7</sup></a> gave his assent on 7 May. Mecocci prints the decree, and the document of 2013 repeats the second date; Lachance gives 11 July. Clement XIII<a href="/endnotes.html#fn-clement-xiii" class="footnote"><sup>8</sup></a> granted the Mass on 20 December 1766. A page of the diocese of Foligno mentions a beatification by Innocent XII in 1693, which these documents do not confirm.
+
+Pope John Paul II<a href="/endnotes.html#fn-john-paul-ii" class="footnote"><sup>9</sup></a> prayed at her tomb on 20 June 1993. The Franciscan family and the bishops of Umbria asked for her canonization in December 2012, and Benedict XVI<a href="/endnotes.html#fn-benedict-xvi" class="footnote"><sup>10</sup></a> let the cause proceed. He had spoken of her in a [catechesis](/assets/pdf/ben-xvi-aud2010-angela-da-foligno-en.pdf) in 2010. Pope Francis<a href="/endnotes.html#fn-francis-pope" class="footnote"><sup>11</sup></a> inscribed her among the saints on 9 October 2013, without a new process. The decree, *Cum sanctus*, was published in the *Acta Apostolicae Sedis* in 2019.
+
+Her relics have been moved more than once. When the rebuilding of San Francesco began in 1796 they went to the neighbouring Oratorio del Gonfalone, and they came back when the new church was consecrated. The earthquake of 2016 closed the church, and they were taken to the oratory again. The website Key to Umbria records them there on the altar of the left wall, as a temporary measure.
+
+The oratory was designed by Sebastiano Cipriani in 1724. In the view below, part of a gilded urn is visible on the altar at the left edge.
+
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-31.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-31-zoom.jpg" alt="The inside of an oval Baroque church in cream, pale blue and gold. Rows of wooden pews lead to a high altar with a tall painting between marble columns. At the left and right edges, gilded urns stand on side altars covered with lace.">
+  <figcaption>Foligno, oratorio della Madonna del Gonfalone, interior. Photo: <a href="https://commons.wikimedia.org/wiki/File:Foligno,_Chiesa_della_Madonna_del_Gonfalone.jpg">Andreas Manessinger</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## Catalogue: Places and Works
 
 ### The Cathedral of San Feliciano at Foligno
 
@@ -288,21 +346,31 @@ The photograph was taken in 2025 and shows the oval and part of the surrounding 
   <figcaption>Foligno, cathedral of San Feliciano, the secondary façade on Piazza della Repubblica, 1201, with the Palazzo delle Canoniche. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_San_Feliciano,_Foligno,_Province_of_Perugia,_Umbria,_Italy_-_panoramio.jpg">trolvag</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cathedral of San Feliciano* is the church where Angela made her confession in 1285. It stands in the centre of Foligno, on the site of the tomb of the martyr Felician, the patron saint of the city. The building was begun in 1133 and has two façades. The main façade faces the square of the cathedral. The secondary façade, shown here, faces Piazza della Repubblica, the old centre of the town.
+Angela made her confession of 1285 in this church. The Memorial names it and tells that a friar was preaching there. Benedict XVI recalled the event in his catechesis.
 
-The secondary façade dates from 1201. An inscription on the portal names the masters Rodolfo and Binello and gives this year. The façade is built of pink and white stone, with a large rose window in the centre. Two smaller rose windows and a round-arched portal complete the composition. Steps lead up from the square to the door.
+Michele Faloci Pulignani dates the building to 1133. In 1201 Bishop Anselmo enlarged it on the side of the square and gave it a second front. The masters Rodolfo and Binello, who also worked at Bevagna, carved the doorway with symbols and figures, among them the Emperor Frederick Barbarossa and the bishop himself. They added mosaics to it. The front was much altered later, and a restoration to a design by the architect Benvenuti was under way in 1903.
 
-The portal is richly carved. Its arches are decorated with the symbols of the evangelists, the signs of the zodiac and bands of mosaic. On the inner faces of the jambs, reliefs show an emperor and a bishop or pope. The carved wooden doors date from 1620. In 1993 the art historian [Giordana Benazzi](/scholars.html#benazzi-giordana) edited a volume devoted to this façade and its date.
+A large rose window fills the upper part of the front, with a smaller one on each side. Arcades and a balcony of the palace of the canons join it at the right, and the dome and a bell tower rise behind.
 
-Behind the façade rise the dome and the bell tower of the cathedral. The interior of the church was transformed in later centuries and no longer looks as it did in Angela's time. At the right stands the Palazzo delle Canoniche, the house of the canons, with its arcades. Today the square is the heart of the town, with cafés and shops. The photograph shows the façade on a sunny day, with a few people far away on the square.
+### Remains of the Old Church of San Francesco at Foligno
 
-The Memorial tells how Angela came to the cathedral. In 1285 she prayed to Saint Francis to find her a confessor, and an old friar appeared to her in a dream. The next morning she went to San Francesco, but left without finding the friar she sought. On her way home she entered the cathedral of San Feliciano. There she saw a friar preaching, the chaplain of the bishop.
+The Memorial was dictated for the most part in this church, and Angela was buried in it. The Franciscans of Foligno took over two buildings in 1255: the small church of San Matteo, first recorded in 1226, and the old palace of the commune. A bull of 1256 allowed them to build a church and a convent. The Italian state catalogue describes the same campaign as the addition of a nave to San Matteo. A second nave followed in the fourteenth century.
 
-Angela decided at once to confess to this friar, if he had the power from the bishop to absolve her. She made a full confession, and he assured her that he could absolve her without the bishop. The scene marks the second step of her journey, the confession of sins. Angela says that in this step the soul still feels only shame and bitterness, not love. The friar was very probably the confessor who later wrote down the Memorial.
+Almost everything was rebuilt from 1796. Faloci Pulignani records that high, irregular pointed vaults disappeared, that altars and frescoes were lost and that the tombs of the Trinci were destroyed. Some parts remain. The chapel of San Matteo keeps a *Crucifixion* and single saints of the fourteenth century and a *Way to Calvary* of about 1400, given to the Maestro dell'Abside Destra di San Francesco di Montefalco. On the back wall of the old chapter room there is a damaged *Crucifixion* of the fourteenth century. The frescoes are not reproduced here; no free reproduction is available.
 
-The church therefore holds a central place in her story, as the scene of her conversion. Benedict XVI recalled the confession of 1285 at San Feliciano in a [catechesis on Angela](/assets/pdf/ben-xvi-aud2010-angela-da-foligno-en.pdf) in 2010. The cathedral was also the seat of the bishop of Foligno, whose chaplain heard her confession. In Angela's time the bishop was most likely Berardo of Attignano, according to Lachance. The friars of San Francesco and the clergy of the cathedral thus met in the life of the penitent.
+The rose window of the thirteenth century went to another Franciscan church. According to the website Key to Umbria, it was set in the front of San Francesco at Gubbio in 1958.
 
-The cathedral also keeps a later image of Angela. In the apse, the painter Francesco Mancini painted in 1722–1723 a large fresco of San Feliciano entrusting Foligno to Religion. A guide to the churches of Umbria names Angela among the local saints at the left of this composition. Her presence in the cathedral recalls the place of her conversion. The photograph of the fresco now available is not sharp enough to show the figure clearly.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-22.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-22-zoom.jpg" alt="A wide church front of white stone in low sunlight. A deep round-arched doorway opens at the centre between two rectangular windows. The upper wall is patched with rougher, darker stone in zigzag edges, and a small rose window is set in a plain square panel under the gable.">
+  <figcaption>Gubbio, church of San Francesco, front, with the rose window from San Francesco at Foligno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Francesco_-_esterno.jpg">Labicanense</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Twelve small columns, some smooth and some twisted, run from the centre to a ring of round arches. The Lamb of God with a cross is carved in the central disc.
+
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-23.jpg" alt="A round stone window with twelve small columns set like the spokes of a wheel, some smooth and some twisted. They join a ring of round arches at the rim. In the central disc is a small carved lamb with a cross.">
+  <figcaption>Rose window from San Francesco at Foligno, thirteenth century. Gubbio, church of San Francesco. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Francesco_-_esterno.jpg">Labicanense</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 ### The Upper Church of San Francesco at Assisi
 
@@ -311,21 +379,17 @@ The cathedral also keeps a later image of Angela. In the apse, the painter Franc
   <figcaption>Assisi, basilica of San Francesco, the nave of the upper church towards the apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:000_Upper_Basilica_in_Assisi.jpg">Dennis G. Jarvis</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The upper church of San Francesco* at Assisi is the place of Angela's great vision of 1291. The basilica was built over the tomb of Saint Francis from 1228, two years after his death. It has two churches, one above the other. The lower church holds the tomb, and the upper church, shown here, is a tall single nave with a transept and an apse. Both were decorated in the second half of the thirteenth century with frescoes and stained glass.
+Angela prayed in this basilica in 1291 and came back later for the Mass of Brother Apicus. The upper church is a single nave of four bays with a transept and an apse. Its first windows were probably being made by 1253, according to the *Enciclopedia dell'Arte Medievale*. Frescoes in framed rows cover the walls below the painted vaults, and a wooden choir stands in the apse. The window that scholars connect with her vision is in the first bay, beside the entrance.
 
-The photograph shows the nave from near the entrance. Ribbed vaults cover the four bays, painted blue with gold stars. The walls are divided into rows of framed frescoes. At the end of the nave, the apse is lit by tall stained-glass windows. A carved wooden choir surrounds the altar.
+### The Window with Saint Francis Held by Christ
 
-In the lower part of the walls runs the cycle of the life of Saint Francis, in twenty-eight scenes. Above, in the upper registers, are scenes from the Old and the New Testament. The transepts and the apse were painted by [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and his workshop, in 1277–1280 or in 1288–1292. The windows of the nave and the apse are among the oldest stained glass in Italy. Together they made the upper church a vast picture book of the life of Christ and of Francis.
+This double window is the first on the left for a visitor who comes in by the main door. The *Enciclopedia dell'Arte Medievale* calls it the *Glorification of Saint Francis*; Jérôme Poulenc and García Acosta call it the window of the angels. In one light Christ stands with Francis before his breast. In the other the Virgin holds the Child in the same way. Six angels fill the upper parts.
 
-Angela came to Assisi with her companions in the early autumn of 1291. They first prayed in the lower church, and then went to eat. When they came back, Angela knelt at the entrance of the upper church. There she saw Saint Francis represented in the bosom of Christ. She heard Christ say that he would hold her close in the same way, far more than could be seen with the eyes of the body.
+Egidio Maria Giusto described it in 1911. Christ wears a purple-red robe and a yellow mantle. Francis, in a pale tunic, holds a cross in his right hand and a book in his left. The heads of Christ and Francis were new, made by the nineteenth-century restorer Bertini. So were the heads of the Virgin and the Child and those of several angels. Most of the faces are therefore not those of Angela's time.
 
-Scholars identify the image with the double window in the first bay of the nave, on the south side. For a visitor entering from the façade it is the first window on the left. One light shows Christ holding Francis to his breast, and the other the Virgin holding the Child. Six angels stand above, which explains the name of window of the angels. The window is near the entrance, just where the Memorial places the vision.
+Its date and workshop are disputed. García Acosta dates it to about 1275, after Bassetti and Toscano. Giusto gave it to the master of the window of the Apostles opposite. Key to Umbria gives it to the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html). In the *Enciclopedia* [Alessandro Tomei](/scholars.html#tomei-alessandro) considers it foreign to that workshop and close to the frescoes of [Cimabue](/Content/Artists/XIII-c/Cimabue.html) in the left transept. The *Enciclopedia* also uses Angela's vision, which it places in 1296, as evidence that the window existed by then.
 
-The photograph is taken looking towards the apse, so the first window of the nave is behind the viewer. The windows that can be seen are those of the transept and the apse. Free photographs of the window of the angels exist only in small reproductions. For this reason the catalogue shows the nave as a whole. The text of the Memorial and the position of the window allow the reader to imagine the scene.
-
-After the vision, Angela screamed on the threshold of the church. The friars came out of the adjoining convent to see what was happening. Her confessor, then a member of the community of the Sacro Convento, was ashamed and angry. He forbade her to return to Assisi. Yet the scandal became the origin of the Memorial, because it led him to question her.
-
-Angela returned to Assisi later in her life. The Instructions record a pilgrimage to the Porziuncola, the small church of Saint Francis below the town, in August 1300. In 1307 a chronicler of Spello saw her pass on her way to Assisi with her companion. The basilica remained for her the place where God had first left her and promised never to leave her. In 2023 the friars of her shrine at Foligno opened the tenth anniversary of her canonization with a pilgrimage on foot to Assisi.
+The Book does not say that Angela saw a window. Lachance's translation speaks of a stained-glass window, but the Latin has only *depictum*. The link rests on the position beside the entrance and on the subject, which matches the words of the Memorial. The window is not reproduced here; no free reproduction of sufficient quality is available.
 
 ### Cimabue, the Crucifixion in the Upper Church
 
@@ -334,87 +398,184 @@ Angela returned to Assisi later in her life. The Instructions record a pilgrimag
   <figcaption>Cimabue, Crucifixion, 1277–1280 or 1288–1292, fresco. Assisi, basilica of San Francesco, upper church, left transept. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_crocifissione_del_transetto_sinistro.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This Crucifixion* was painted by Cimabue on the wall of the left transept of the upper church at Assisi. It belongs to the decoration that he and his workshop carried out in the transepts and the apse. Miklós Boskovits and John White date this work to 1277–1280, Luciano Bellosi and Marco Ciatti to 1288–1292. With the earlier date, the scene was already on the wall when Angela visited the basilica in 1291. With the later date, this is not certain. It is one of the most dramatic images of the Passion in Italian art of the thirteenth century. Its subject, the crucified Christ, is the centre of Angela's spirituality.
+This fresco is in the left (south) transept of the church where Angela prayed. The work of Cimabue there is dated to 1277–1280 by [Miklós Boskovits](/scholars.html#boskovits-miklos) and John White, and to 1288–1292 by [Luciano Bellosi](/scholars.html#bellosi-luciano) and [Marco Ciatti](/scholars.html#ciatti-marco). The Book does not mention it.
 
-Christ hangs on a tall cross in the centre of the scene. His body bends strongly to the left, in the curve that Cimabue took from the painted crosses of his time. Angels fly around the cross, some with their hands raised in grief. Below, two crowds stand on either side. At the left are the holy women and Saint John, at the right the soldiers and the Jews.
-
-In the middle of the crowd at the left, a figure raises both arms towards the cross in a gesture of despair. At the foot of the cross a small friar kneels and embraces the wood. He is Saint Francis, placed by the painter among the witnesses of the Passion. The presence of Francis at the foot of the cross was a new and powerful idea. It showed the founder of the order as the perfect follower of the crucified Christ.
-
-The fresco is badly damaged. Cimabue used lead white in his colours, and this pigment has turned dark with time. The light parts of the figures now look dark, and the image appears like a photographic negative. The scene can still be read, but its original colours are lost. The reproduction used here gives the surface a warm yellow tone.
-
-The Memorial describes Angela's visions of the Passion in terms close to such images. She saw Christ on the cross, his body and his wounds, and felt his suffering in her own body. She stood at the foot of the cross in her prayer, like Francis in the fresco. In the ninth step she said that she wanted to stand at the foot of the cross, where all sinners find refuge. The image of Francis embracing the cross gave form to the same devotion.
-
-The Book does not mention this fresco. Angela speaks only of the image she saw at the entrance of the church, Francis in the bosom of Christ. Yet she prayed in the upper church on her pilgrimage, and the Crucifixion may already have been on its walls. The *Enciclopedia dell'Arte Medievale* links the window of the angels in style with the frescoes of Cimabue in this transept. The two works belong to the same visual world.
-
-Painted images of the crucified Christ were everywhere in the Franciscan churches of Umbria. The friars used them in preaching and in prayer. Angela's devotion grew in this setting of Franciscan churches and images. The Memorial often speaks of looking at the cross and of seeing Christ crucified. Images such as this Crucifixion help us to understand what she and her contemporaries saw.
-
-The photograph shows the whole fresco, with its frame at the bottom. The yellow tone is partly due to the reproduction and partly to the condition of the paint. The zoom allows the reader to follow the figures in the crowd and the angels. The kneeling Francis is visible at the foot of the cross. The image is in the public domain.
+Christ's body swings out from the cross in a wide curve, and his loincloth flies to one side. Angels circle in the air. A woman at the left throws up both arms, and a man with a halo at the right stretches one arm towards Christ. Saint Francis kneels at the foot of the cross with his head close to the wood. The lead white has darkened, so that light and shade look reversed.
 
 ### Maestro di San Francesco, Painted Cross of 1272
 
 <figure>
-  <img src="/Images/Angela-da-Foligno/angela-da-foligno-15.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-15-zoom.jpg" alt="A large painted cross against a black background: the dead Christ bends to the left, his head on his shoulder, wearing a red loincloth; behind him a blue panel with a patterned border; at the ends of the arms full-length figures of the Virgin and Saint John on gold; at the top a medallion with Christ blessing and a panel with a figure between two angels; at the foot a small friar with a halo kneels and kisses the feet of Christ; gold edges outline the shaped panel.">
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-15.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-15-zoom.jpg" alt="A large painted cross against a black background: the dead Christ bends to the left, his head on his shoulder, wearing a red loincloth; behind him a blue panel with a patterned border; at the ends of the arms full-length figures of the Virgin and Saint John on gold; at the top a medallion with Christ blessing and a panel with a figure between two angels; at the foot a small friar with a halo kneels with bent head and stretches his hands towards the feet of Christ; gold edges outline the shaped panel.">
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Detail cropped for this page. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This painted cross* by the [Maestro di San Francesco](/Content/Artists/XIII-c/Maestro-di-San-Francesco.html) is dated 1272. It comes from the Franciscan church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria. The painter takes his name from a panel of Saint Francis in the Museo della Porziuncola. He also painted the nave of the lower church at Assisi. He was one of the leading painters of Umbria in the years when Angela was a young married woman at Foligno.
+The cross comes from the Franciscan church of San Francesco al Prato in Perugia. An inscription at its foot gives the year 1272 and the name of Pope Gregory X. The Book does not mention it. It is shown as a dated example of the painted crosses of the Franciscans of Umbria in Angela's lifetime.
 
-The dead Christ hangs on the cross with his head on his shoulder. His body bends to the left in a long curve. His skin is pale and greenish, and a red loincloth falls in folds around his hips. Behind him the panel is blue, with a patterned border of red and gold. The body seems to hang from the arms, with all its weight.
+The dead Christ hangs with his head on his shoulder and his body bent to one side. The Virgin and Saint John stand at the ends of the arms. At the top Christ blesses from a round medallion, above the Virgin between two angels. Below, a small Saint Francis kneels with bent head and stretches his hands towards the foot of Christ. Blood runs down the lower part of the cross.
 
-At the ends of the arms stand two full-length figures on a gold ground. At the left is the Virgin, in a dark mantle over a blue dress, her head bowed in grief. At the right is Saint John, his hand raised to his face. At the top, a round medallion shows Christ blessing, and a panel below shows a figure with raised hands between two angels. These figures turn the cross into a complete image of the Passion and the glory.
+### The Statue and Reliquary of Foligno
 
-At the foot of the cross kneels a small friar with a halo, in a brown habit. He bends towards the feet of Christ and kisses them, while drops of blood fall from the wounds. He is Saint Francis, the founder of the order for which the cross was painted. The small figure gives the viewer a model of prayer. Like Francis, the friar or the lay visitor was to kneel before the cross and contemplate the wounds of Christ.
+Lachance describes a wooden statue of Angela lying down, made in the sixteenth century by an unknown Umbrian sculptor. It has closed eyes, a tunic, a wimple, a veil and folded hands. The sculptor dressed her, wrongly in Lachance's view, as a nun. A hollow in the statue held her relics until 1856. They were then placed in a wax figure on her altar, which was still there in 1993. Fabio Bisogni studied the statue in 1986. Ferré saw in it the round face of a true woman of Foligno; his remark is a guess about her looks, and the statue is not a portrait from life. Key to Umbria also mentions a wooden reliquary of the sixteenth century in the sacristy.
 
-The type of the cross, with the dead Christ bent to the side, comes from [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html). Giunta painted such crosses for Franciscan churches, including one for Assisi, before the middle of the century. The Maestro di San Francesco followed this model and refined it. His cross of 1272 is one of the few dated works of the period in Umbria. It helps to place many other works of the same years.
+The statue is not reproduced here; no free reproduction is available.
 
-Angela's Memorial is full of the crucified Christ as such crosses showed him. In the seventh step she began to look at the cross on which Christ died for us. In the eighth, standing near the cross, she stripped herself of her clothes and offered herself to Christ. In the tenth, Christ showed her his wounds one by one and asked what she could do that would seem enough. The painted crosses of the Franciscan churches gave these visions their form.
+### The Urn and Bust of the Seventeenth Century
 
-Angela lived near the church of San Francesco in Foligno, according to local tradition. Large painted crosses of this kind hung in many Franciscan churches of Umbria. The cross of Perugia, painted for a sister church of the same order, gives an idea of what she could have seen. Its image of Francis at the feet of Christ matches the scene of her vision at Assisi, where she saw Francis held by Christ. The Franciscan devotion to the cross linked the painter, the friars and the penitent.
+The Italian state catalogue records a different object: a gilded wooden urn with glass sides, 122 centimetres high and 180 wide, from an Umbrian workshop of 1650–1699. The record says that it holds the body, and places it on an altar in the transept of San Francesco, facing the urn of Angelina of Montegiove. On its lid is a bust 57 centimetres high. The head leans back under a long veil, with half-closed eyes. According to the clergy the gilding was renewed in 1963. Key to Umbria, unlike the catalogue, says that the relics were moved to the present reliquary only in the twentieth century.
 
-The photograph was taken in the Galleria Nazionale in 2020. For this page the background has been darkened, so that the cross stands out as a shaped panel. The colours are well preserved, and the gold of the edges shines. The inscription with the date runs at the foot of the cross. The zoom shows the kneeling Francis and the faces of the Virgin and Saint John.
+The urn is not reproduced here; no free reproduction of sufficient quality is available.
 
-### The Church of San Francesco at Foligno
+### Portrait at Vác
 
 <figure>
-  <img src="/Images/Angela-da-Foligno/angela-da-foligno-16.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-16-zoom.jpg" alt="The back of a church in warm evening light: a round apse with a dome and a lantern, a tall bell tower with an open belfry and a statue on top, and in the foreground a brick wall with battlements and a pointed Gothic window, against a pale blue sky.">
-  <figcaption>Foligno, church of San Francesco, apse, dome and bell tower. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Foligno,_san_francesco_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-11.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-11-zoom.jpg" alt="An oval painting set in a silver-grey carved frame of curling leaves on a gilded altar: a half-length woman in a black veil over a white wimple and a dark habit, her pale face turned slightly to the left, one hand on her breast and the other lower; on a scroll below the oval the painted words B. ANGELA FULGINAT.">
+  <figcaption>The Blessed Angela of Foligno, oval painting on the altar of Saint Elizabeth of Hungary. Vác, Franciscan church of the Holy Cross. Photo: <a href="https://commons.wikimedia.org/wiki/File:V%C3%A1c,_ferences_templom,_Szent_Erzs%C3%A9bet-olt%C3%A1r_2025_12.jpg">Pasztilla aka Attila Terbócs</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The church of San Francesco* at Foligno holds the tomb of Angela. It was the church of the Franciscan friars, near the house where she lived. The friars received an older church dedicated to Saint Matthew and enlarged it in the middle of the thirteenth century. The catalogue of the Italian cultural heritage records the addition of a nave in 1255–1256. This was the church that Angela knew.
+The painting is on the altar of Saint Elizabeth of Hungary in the Franciscan church of the Holy Cross at Vác. The scroll below names Angela. No painter or date is given in the sources consulted.
 
-The present church is not the one she knew. From 1796 the church was rebuilt in neoclassical style, and the works continued until the middle of the nineteenth century. The photograph shows the rounded apse, the dome with its lantern and the bell tower with a statue on top. In the foreground stands a brick wall with battlements and a pointed window. The warm evening light brings out the colours of the brick and the stone.
+She raises her eyes and her lips are slightly parted. One hand lies on her breast, the other lower at her waist. She wears a black veil, a white wimple and a dark mantle over a red-brown habit. Clouds surround her.
 
-Angela met her confessor most often in this church. Here he took down in Latin the words she spoke in the dialect of Foligno. Here, around 1294, the friars complained of these long meetings, and the minister provincial forbade them for a time. The Memorial was thus born in the church of San Francesco. The church and the friary were the centre of her life as a penitent.
+### Ippolito Lemmi, Scenes from the Life of Angela
 
-When she died on 4 January 1309, Angela was buried in this church. Her tomb soon attracted pilgrims from Foligno, Spello and the surrounding country. In the seventeenth century her body was placed in a carved and gilded wooden urn, with a bust of the saint above it. The catalogue of the Italian cultural heritage dates the urn and the bust to the second half of that century. It notes that the urn replaced the original sarcophagus of the fourteenth century.
+In the entrance of the convent of San Bartolomeo di Marano, near Foligno, Ippolito Lemmi painted nineteen lunettes, datable to 1718. Two are no longer visible. Most show visions from the Memorial, and some have short inscriptions in verse. Lemmi was born in the province of Lucca in 1681, became an Observant Franciscan in 1699 and died at the Porziuncola in 1731. Emanuela Cecconelli, in a study reviewed by Luca Dalvit, sees in the cycle an Angela who announces the Observance, with poverty at the centre. The lunettes are not reproduced here; no free reproduction is available.
 
-The urn stands today on an altar in the transept. It faces the urn of the Blessed Angelina of Montegiove, who founded a congregation of Franciscan tertiaries at Foligno in the fifteenth century. During the rebuilding of the church the two urns were moved to the nearby oratory of the Gonfalone. They returned when the new church was consecrated. The marble altars of the two saints follow the forms of the nineteenth-century altars that they replaced.
-
-Above Angela's altar hangs a Vision of the Blessed Angela by Gaetano Gandolfi of Bologna. The painting was made around 1790–1791 for the old church. When the new transept was built, it was enlarged to fit its new place, like the painting by Giuseppe Cades on the altar of Angelina opposite. The two altarpieces show the two holy women of Foligno in their visions. Both were probably painted for the old church in the last years of the eighteenth century.
-
-In 1993 Pope John Paul II prayed at the tomb of Angela. A community of Franciscan friars looks after her shrine. In recent years the celebrations of her feast on 4 January have often taken place in the oratory of the Gonfalone. The church remains the traditional place of her tomb.
-
-The photograph was taken in December 2011. It has been cropped to remove road signs and a building site at the lower left. It shows the church from the back, where the apse and the bell tower rise above the surrounding houses. The façade, on the other side, faces a small square. No free photograph of the interior or of the urn is available.
-
-### San Francesco at Foligno in 1834
+### Francesco Mancini, Saint Felician Entrusting Foligno to Religion
 
 <figure>
-  <img src="/Images/Angela-da-Foligno/angela-da-foligno-17.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-17-zoom.jpg" alt="A black and white etching of a small square in an old town: at the centre a low church with a porch on short columns and a tall square bell tower, between high plain houses; a few friars and figures in cloaks walk or kneel on the uneven ground; below the image the words Chiesa di S. Francesco, Fuligno, Eglise St François.">
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-32.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-32-zoom.jpg" alt="An oval ceiling painting in a gilded frame. Groups of figures sit and kneel on clouds: saints at the left, a woman in white beside a tall cross near the centre, a figure in red below her, and flying angels in a golden and blue sky.">
+  <figcaption>Francesco Mancini, <em>Saint Felician Entrusting Foligno to Religion</em>, 1722–1723, fresco. Foligno, cathedral of San Feliciano, apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Foligno088.jpg">JoJan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Francesco Mancini received the commission for the apse of the cathedral of Foligno in 1719 and painted the fresco in 1722–1723. Religion, in white, stands beside a large cross. Key to Umbria names the local saints at the left as Angela, Angelina of Montegiove and Pietro Crisci. Two women in white head-cloths kneel there behind a bare-shouldered man. The source does not say which of the two is Angela.
+
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-33.jpg" alt="The left part of the painting. A bearded man in a dark cloak holds a long staff; below him a bare-shouldered man bows his head. Two women in white head-cloths and dark habits kneel beside them. Other saints turn towards a woman in white who stands by a cross.">
+  <figcaption>Francesco Mancini, <em>Saint Felician Entrusting Foligno to Religion</em>, 1722–1723: the saints at the left. Foligno, cathedral of San Feliciano, apse. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Foligno088.jpg">JoJan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+### Gaetano Gandolfi, Vision of the Blessed Angela
+
+Bishop Filippo Trenta commissioned this altarpiece from the Bolognese painter Gaetano Gandolfi for San Francesco. The Fondazione Zeri dates it to about 1790–1791 and records a canvas of 390 by 255 centimetres. Key to Umbria gives about 1791. The painting was later enlarged for the transept of the new church, like the *Vision of the Blessed Angelina* by Giuseppe Cades opposite. It is not reproduced here; no free reproduction is available.
+
+### San Francesco at Foligno in a Print of 1834
+
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-17.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-17-zoom.jpg" alt="A black and white etching of a small square in an old town: at the centre a low church with a porch on short columns and a tall square bell tower, between high plain houses; a few friars and figures in cloaks walk, stand or sit on the uneven ground; below the image the words Chiesa di S. Francesco, Fuligno, Eglise St François.">
   <figcaption>Chiesa di S. Francesco, Fuligno, etching after a drawing signed Granet, from L'Italie, Paris, Audot, 1834. Image: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Francesco._Foligno_(acquaforte).jpg">Internet Archive</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This etching* shows the church of San Francesco at Foligno in the first half of the nineteenth century. It was published in 1834 in *L'Italie*, a French illustrated description of Italy issued by the publisher Audot in Paris. The caption gives the title in Italian and in French: Chiesa di S. Francesco, Fuligno, and Église St François. The plate is signed Granet as the author of the drawing. It shows the church as a French artist saw it in the early nineteenth century.
+The plate was published in *L'Italie* by Audot in Paris in 1834. It has titles in Italian and French, and the drawing is signed Granet. The year in which the drawing was made is not known. The rebuilding of the church had begun in 1796 and ended in 1856, so the print alone does not prove which state of the building it shows.
 
-The view shows a small square between tall plain houses. At the centre stands a low church with a porch on short columns. Behind it rises a square bell tower with arched openings at the top. At the right, a tower of an older building rises above the roofs. The ground of the square is uneven and bare.
+A low church with a porch on short columns stands at the back of a small square. A square bell tower with paired openings rises beside it. Friars and cloaked figures cross the uneven ground, and at the right one figure sits or crouches. Two more look on from a balcony.
 
-A few figures give life to the scene. Friars in habits walk at the left, and a man kneels in prayer at the right. Other figures in cloaks stand near the porch. The artist has used them to show the scale of the buildings and the religious life of the place. The scene is quiet and almost rural.
+### The Present Church of San Francesco at Foligno
 
-The church of San Francesco was rebuilt from 1796, and the new church was finished only in the middle of the nineteenth century. The etching may therefore show the old buildings of the friars, or a part of them, before or during the works. It is not certain when the drawing was made, since the plate was published in 1834. Prints of this kind often reused drawings made years before. The view must be read with this caution.
+<figure>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-16.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-16-zoom.jpg" alt="The back of a church in warm evening light: a round apse with the drum and lantern of a dome above it, a tall bell tower with an open belfry and a statue on top, and in the foreground a brick wall with battlements and a pointed Gothic window, against a pale blue sky.">
+  <figcaption>Foligno, church of San Francesco, apse, dome and bell tower. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Foligno,_san_francesco_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The French publications of the early nineteenth century made the towns of Italy familiar to travellers. *L'Italie* presented churches, squares and monuments in small plates with short texts. Foligno lay on the road from Rome to Ancona and to Florence through Umbria. Many travellers passed through it on their way to Assisi. The plate of San Francesco shows a church that was famous above all for its tomb.
+Andrea Vici designed the new church, built between 1796 and 1856. Its front was finished only in 1886, without the portico that had been planned. The old bell tower stood on the other side of the choir and was demolished. The tower with the statue in the view dates from 1911. In the foreground is an older brick wall with battlements and blind pointed arches.
 
-In the same years Angela's Book was being rediscovered in France. In 1868 Ernest Hello published his free translation, which made her a figure of modern French literature. Later French readers, from Georges Bernanos to Georges Bataille, quoted her writings. The etching belongs to the same world of French curiosity for Italy and its saints. It shows the place where Angela lived, prayed and was buried.
+### A Portrait That Is Not of Angela
 
-The church of the etching is very different from the neoclassical building of today. The low porch, the plain walls and the square tower recall the simple architecture of the mendicant orders. The present apse and dome belong to a different taste. Comparing this plate with the photograph of the present church shows the scale of the nineteenth-century rebuilding. Only the site and the tomb link the two buildings.
+A fresco by Pierantonio Mezzastris at Sant'Anna in Foligno was published in 1909 as an image of Angela. The Italian state catalogue identifies the woman as Angelina of Montegiove, who founded a congregation of tertiaries at Foligno.
 
-The image is a scan of a printed page from a copy of *L'Italie* digitized by the Internet Archive. It has been released into the public domain. The margins of the page show the edges of the plate and the caption. The lines of the etching are sharp, and the zoom shows the figures and the details of the buildings. The image closes this catalogue with the place where Angela's story began and ended.
+## Sources
+
+**Documents and early sources**
+
+*Angela de Fulgineo*, Latin text of the Assisi manuscript with French translation, in Ferré, Martin-Jean, and Baudry, *Sainte Angèle de Foligno. Le livre de l'expérience des vrais fidèles*, Paris, Droz, 1927.
+
+*Libellus spiritualis doctrinae*, Venice, Giovanni Antonio Nicolini da Sabbio and brothers for Lorenzo Lorio, 1521; *Libro utile et devoto*, Genoa, Antonio Bellone, 1536; *Opera utile et divota*, Rome, Baldassarre Cartolari, 1542 (records in the census of Italian sixteenth-century editions, EDIT16, CNCE 1750, 1752 and 1753; title pages of 1521 and 1542 consulted on the Internet Archive).
+
+*B. Angela de Fulginio*, Paris, Guillaume Chaudière, 1598; Cologne, Johann Gymnich, 1601; *Vita, e conversione maravigliosa della B. Angela da Fuligno*, translated by Girolamo Capugnano, Venice, Sessa, 1604 (title pages consulted on the Internet Archive).
+
+Ubertino da Casale, *Arbor vitae crucifixae Iesu*, Venice, Andreas de Bonetis, 1485, prologue.
+
+Mecocci, Vincenzo, *Vita della beata Angela da Foligno*, 1870, pp. 210–217, with the decree of 30 April 1701.
+
+Francis, Decretal Letter *Cum sanctus*, 9 October 2013, in *Acta Apostolicae Sedis*, 111, 2019, pp. 477–482.
+
+Benedict XVI, General Audience on Angela of Foligno, 2010.
+
+**Modern studies**
+
+Alberzoni, Maria Pia, "L'approbatio: curia romana, Ordine minoritico e Liber", in *Angèle de Foligno. Le dossier*, ed. Giulia Barone and Jacques Dalarun, Rome, École française de Rome, 1999, pp. 293–318 (first page only).
+
+Bartoli Langeli, Attilio, "Il codice di Assisi, ovvero il Liber sororis Lelle", in *Angèle de Foligno. Le dossier*, 1999, pp. 7–27 (abstract only).
+
+Bartolomei Romagnoli, Alessandra, and Vedova, Massimo (eds), *Il Libro di Angela da Foligno e le sue traduzioni*, Spoleto, Centro italiano di studi sull'alto medioevo, 2019 (not consulted directly; table of contents only).
+
+Bassetti, Massimiliano, and Toscano, Bruno (eds), *Dal visibile all'indicibile. Crocifissi ed esperienza mistica in Angela da Foligno*, Spoleto, 2012 (cited by García Acosta).
+
+Bischetti, Sara, and Lodone, Michele, "Chominciasi il libro della vera experientia delle chose divine", *Aevum*, 2018, p. 394 and notes.
+
+Bisogni, Fabio, "L'iconografia della Beata Angela da Foligno", in *Sante e beate umbre tra il XIII e il XIV secolo*, Foligno, 1986, p. 144 (cited by Lachance).
+
+Boquet, Damien, "L'impossible anonymat du Liber Lelle (Assisi, Biblioteca comunale, ms. 342). Réflexions sur la question angélienne", in *L'Anonymat dans les arts et les lettres au Moyen Âge*, Aix-en-Provence, 2016, pp. 119–128.
+
+Cecconelli, Emanuela, "Ippolito Lemmi e il ciclo pittorico sulla Beata Angela nel convento di San Bartolomeo a Marano", in *Angela da Foligno. Da figlia del popolo a maestra dei teologi*, Foligno, 2009, pp. 57–73 (not consulted directly; cited in the review by Luca Dalvit).
+
+Chiellini Nari, Monica, "La contemplazione e le immagini: il ruolo dell'iconografia nel pensiero della beata Angela da Foligno", in *Angela da Foligno terziaria francescana*, ed. Enrico Menestò, Spoleto, Centro italiano di studi sull'alto medioevo, 1992, pp. 227–250 (not consulted directly; cited by García Acosta and by Luca Fuso).
+
+Dalarun, Jacques, "Angèle de Foligno a-t-elle existé?", in *Alla signorina. Mélanges offerts à Noëlle de La Blanchardière*, Rome, École française de Rome, 1995, pp. 59–97 (cited by Boquet and by Bischetti and Lodone); "Introduction", in *Angèle de Foligno. Le dossier*, 1999, pp. 1–6 (first page only).
+
+Dalvit, Luca, review of *Angela da Foligno. Da figlia del popolo a maestra dei teologi*, Foligno, 2009.
+
+Faloci Pulignani, Michele, *Foligno, con 165 illustrazioni*, Bergamo, Istituto Italiano d'Arti Grafiche, 1907, pp. 28–30 and 141–142.
+
+Ferré, Martin-Jean, "Les principales dates de la vie d'Angèle de Foligno", *Revue d'histoire franciscaine*, 2, 1925, pp. 21–34 (cited by Petrocchi and Lachance).
+
+Frugoni, Chiara, "La mistica femminile nell'iconografia delle visioni", in *Temi e problemi nella mistica femminile trecentesca*, Todi, 1983, pp. 139–179 (cited by Lachance).
+
+Fuso, Luca, *Il lessico dell'esperienza mistica nel Memoriale di Angela da Foligno*, licentiate thesis, Istituto Teologico di Assisi, 2003–2004, with passages from the Latin text of Thier and Calufetti.
+
+García Acosta, Pablo, "Shouting at the Angels: Visual Experience in Angela of Foligno's *Memoriale*", *Mirabilia*, 17, 2013/2, pp. 115–139.
+
+Giusto, Egidio Maria, *Le vetrate di S. Francesco in Assisi*, Milan, Alfieri e Lacroix, 1911, pp. 234–237.
+
+Guarnieri, Romana, "Santa Angela? Angela, Ubertino e lo spiritualismo francescano", in *Angèle de Foligno. Le dossier*, 1999, pp. 203–265 (not consulted directly).
+
+Kleinschmidt, Beda, *Die Basilika San Francesco in Assisi*, II, Berlin (cited in the *Enciclopedia dell'Arte Medievale*).
+
+Lachance, Paul (trans.), *Angela of Foligno: Complete Works*, preface by Romana Guarnieri, New York, Paulist Press, 1993, pp. 15–25, 42–55, 109–218 and 308–361 in part.
+
+McGinn, Bernard, *The Flowering of Mysticism*, New York, 1998 (not consulted directly).
+
+Menestò, Enrico (ed.), *Il Liber della beata Angela da Foligno*, facsimile of ms. 342, Spoleto, 2009; Angela da Foligno, *Memoriale*, Florence, SISMEL, 2013 (both cited by García Acosta and by Bischetti and Lodone).
+
+Miles, Margaret, *Image as Insight*, Boston, 1985, p. 73 (cited by Lachance).
+
+Mooney, Catherine M., "The Authorial Role of Brother A. in the Composition of Angela of Foligno's Revelations", in *Creative Women in Medieval and Early Modern Italy*, Philadelphia, 1994, pp. 34–63 (not consulted directly).
+
+Paoli, Emore, "Le due redazioni del Liber: il perché di una riscrittura", in *Angèle de Foligno. Le dossier*, 1999, pp. 29–70 (abstract only).
+
+Petrocchi, Giorgio, "Angela da Foligno, beata", in *Dizionario Biografico degli Italiani*, 3, Rome, 1961.
+
+Politano, Cristina, "Angela da Foligno: The Path to Spiritual Authority and the Severing of Family Bonds", *Carte Italiane*, 12, 2019, pp. 1–15.
+
+Poulenc, Jérôme, study of Saint Francis in the window of the angels, *Archivum Franciscanum Historicum*, 76, 1983, pp. 701–713 (cited by García Acosta).
+
+Santi, Francesco (ed.), *Memoriale*, Latin and Italian, in *La letteratura francescana*, V, *La mistica*, Fondazione Lorenzo Valla and Mondadori, 2016 (not consulted directly).
+
+Sensi, Mario, on the name of the scribe (cited by Lachance).
+
+Steegmann, Mary (trans.), *The Book of Divine Consolation of the Blessed Angela of Foligno*, introduction by Algar Thorold, London, 1909.
+
+Thier, Ludger, and Calufetti, Abele (eds), *Il libro della beata Angela da Foligno*, Grottaferrata, 1985 (cited by Lachance and Boquet).
+
+Tomei, Alessandro, "Assisi", section on painting and stained glass, in *Enciclopedia dell'Arte Medievale*, 2, Rome, 1991.
+
+**Museum and catalogue records**
+
+Catalogo generale dei beni culturali, records ICCD3324389 (urn), ICCD3324391 (bust), ICCD3324481 (altarpiece by Cades), ICCD3325273 (fresco by Mezzastris) and ICCD10032405 (church of San Francesco).
+
+Digital Scriptorium, records of New Haven, Beinecke Library, MS 993 and Osborn a48, on the Internet Archive (consulted December 2026).
+
+Fondazione Federico Zeri, record 72604, Gaetano Gandolfi, *Vision of the Blessed Angela*.
+
+Key to Umbria, pages on Foligno (San Francesco, Oratorio del Gonfalone, San Feliciano, Angela of Foligno), Assisi (windows of the upper church) and Gubbio (San Francesco) (consulted December 2026).
+
+Diocese of Foligno, pages on Angela, 2020–2023.

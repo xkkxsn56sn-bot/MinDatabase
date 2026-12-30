@@ -2068,6 +2068,97 @@
       "sha256": "fb6954df1ab2ac54df59f11c9d384e4dd09857b3df641f08671db684782705e6"
     },
     {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-18-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1463410,
+      "sha256": "523f2f5b2aea01a12001ed49b5de6c49d9750ee90c704c7b0e2755570fa8f60c"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-19-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1141918,
+      "sha256": "74168c70d144e9d053c570d53cbfb305283aab647e20a6de8688e6bde7cfb816"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-20-zoom.jpg",
+      "width": 3000,
+      "height": 1383,
+      "bytes": 1086085,
+      "sha256": "a3997577eed06cedaa457c21cb5642665c2fa5ba76234ea93920d8ea43fb178a"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-21-zoom.jpg",
+      "width": 1844,
+      "height": 2450,
+      "bytes": 1189854,
+      "sha256": "32e8d1ed555a235f9b7bb3160482bcf5628867f04fb7842335772f62118802a2"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-22-zoom.jpg",
+      "width": 3000,
+      "height": 2434,
+      "bytes": 1934719,
+      "sha256": "67e7cd54d78a366a12e1f4de3ebcd54d89991a12fc37dcd397e0d717d2f6f51e"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-24-zoom.jpg",
+      "width": 2150,
+      "height": 3000,
+      "bytes": 1771841,
+      "sha256": "bcdc13c15dce43cdf89f4b28a543170d326caebda91a85c4e19e368ff5e775c8"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-26-zoom.jpg",
+      "width": 1702,
+      "height": 2500,
+      "bytes": 573101,
+      "sha256": "bf8fe11832f404a19b4b1bbb2232510d9fb9c9ce7cf1cfa6456d4a9b9a101db4"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-27-zoom.jpg",
+      "width": 1634,
+      "height": 2500,
+      "bytes": 514259,
+      "sha256": "cdaaff2c508b9b0b98fc7c24a8ced547cd29a9802a746d9738811fc0359f4d10"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-28-zoom.jpg",
+      "width": 1343,
+      "height": 2500,
+      "bytes": 476853,
+      "sha256": "64843520d5d8fb3d7789978025b9fb0ab895f989e3af901404357ab414c08bdd"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-29-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 755188,
+      "sha256": "86835e1c8ef3927a48fea9c332c93ced2412112560d8b95d7e89d3656745c14b"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-30-zoom.jpg",
+      "width": 1285,
+      "height": 2500,
+      "bytes": 452587,
+      "sha256": "70cd52a7516f5e2a69cb909107eff2ecbb9a8c00a9b28534ca195e4861d5c47e"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-31-zoom.jpg",
+      "width": 3000,
+      "height": 3000,
+      "bytes": 2396331,
+      "sha256": "bb9cbf1c8c6f6cbfbda9e93a8a04822908a5d289f727f5dacb5f96e5650a5433"
+    },
+    {
+      "path": "Images/Angela-da-Foligno/angela-da-foligno-32-zoom.jpg",
+      "width": 2592,
+      "height": 1952,
+      "bytes": 1248389,
+      "sha256": "1b9e9825343c49abeac79153944e7fa8ba56ada8c5ce26c677502c935463f582"
+    },
+    {
       "path": "Images/Anselmo-da-Campione/anselmo-da-campione-01-zoom.jpg",
       "width": 2923,
       "height": 1028,
