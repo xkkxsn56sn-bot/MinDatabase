@@ -880,7 +880,7 @@ The Virgin and Child of the Galleria Sabauda in Turin has been claimed for both 
 
 ### The mosaics of the Florence Baptistery
 
-The mosaics of the dome were made between 1271 and about 1312, and many painters gave designs for them. No document names Cimabue. The first to do so was <a href="/scholars.html#venturi-adolfo">Adolfo Venturi</a>, when he saw the mosaics from the scaffold of the restoration of 1898–1907. Four scenes are discussed most often. The restorations have changed all of them.
+The mosaics of the dome were made over several decades, and many painters gave designs for them. The documents about them begin in 1271, according to Bellosi's catalogue. Tartuferi, in 1990, placed the end of the work in the early fourteenth century. No document names Cimabue. The first to do so was <a href="/scholars.html#venturi-adolfo">Adolfo Venturi</a>, when he saw the mosaics from the scaffold of the restoration of 1898–1907. Four scenes are discussed most often. The restorations have changed all of them.
 
 <figure>
   <img src="/Images/Cimabue/cimabue-76.jpg" data-zoom-src="/Images/Cimabue/cimabue-76-zoom.jpg" alt="Elizabeth lies on a bed on the left with a group of women and men behind her; a woman holds out the child to Zacharias, who sits and writes.">

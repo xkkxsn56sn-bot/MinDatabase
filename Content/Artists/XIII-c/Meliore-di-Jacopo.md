@@ -179,9 +179,9 @@ What can be said is limited and clear. The Montefioralle Madonna belongs to a gr
 
 ## The Mosaics of the Baptistery
 
-The dome of the Baptistery of Florence was decorated with mosaics from the 1220s to the end of the thirteenth century. Its western segments carry the Last Judgment, with the colossal Christ in a circle at the centre, the resurrection of the dead below and Paradise and Hell on either side.
+The dome of the Baptistery of Florence was decorated with mosaics in the course of the thirteenth century and in the early fourteenth. Its western segments carry the Last Judgment, with the colossal Christ in a circle at the centre, the resurrection of the dead below and Paradise and Hell on either side.
 
-The Opera di Santa Maria del Fiore dates the Last Judgment about 1260–1275 and gives it to Tuscan workshops, by one or more masters in the circle of Meliore and of Coppo di Marcovaldo. It does not divide the work among named artists.
+The Opera di Santa Maria del Fiore dates the Last Judgment about 1260–1275 and gives it to Tuscan workshops, by one or more masters in the circle of Meliore and of Coppo di Marcovaldo. It does not divide the work among named artists. Tartuferi, in 1990, placed the Last Judgment in a first campaign of about 1270.
 
 Some of the literature gives Meliore specific parts of the Paradise zone, the angels and apostles of the upper register. The attribution is a proposal, not a finding, and it rests on the comparison of mosaic heads with panel paintings, two techniques in which the same designer may look very different.
 

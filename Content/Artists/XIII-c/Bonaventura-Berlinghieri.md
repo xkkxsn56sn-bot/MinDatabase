@@ -429,7 +429,7 @@ Enrico Ridolfi was sure that this cross was by a son of Berlinghiero, but would 
 
 <figure>
   <img src="/Images/Andrea-Tafi/andrea-tafi-03.jpg" data-zoom-src="/Images/Andrea-Tafi/andrea-tafi-03-zoom.jpg" alt="Detail of the centre of a mosaic dome. Around a small octagonal lantern, a ring of green and gold scrolls; around it an octagonal band of pairs of winged angels on a gold ground, separated by columns, each pair with a name inscribed; at the bottom, Christ standing frontally between two dark multi-winged seraphim. Below, the upper edge of a great seated Christ in a circular frame, and at the sides the beginning of narrative scenes.">
-  <figcaption>The angelic hierarchies in the dome of San Giovanni, c. 1240–1260, given to a group of painters that includes Bonaventura Berlinghieri (Opera di Santa Maria del Fiore). Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Florence_baptistery_ceiling_mosaic_7247px.jpg">User:MatthiasKabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons; detail.</figcaption>
+  <figcaption>The angelic hierarchies in the dome of San Giovanni, c. 1240–1260, given to a group of painters that includes Bonaventura Berlinghieri (Opera di Santa Maria del Fiore). Florence, Baptistery of San Giovanni. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Florence_baptistery_ceiling_mosaic_7247px.jpg">User:MatthiasKabel</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The Opera di Santa Maria del Fiore gives the mosaics of the angelic hierarchies to a group of Tuscan painters, about 1240–1260: Bonaventura, the [Master of Santa Maria Primerana](/Content/Artists/XIII-c/Maestro-di-Santa-Maria-Primerana.html) and the [Master of the Bardi Saint Francis](/Content/Artists/XIII-c/Maestro-del-San-Francesco-Bardi.html). The dome is described in the entry on [Andrea Tafi](/Content/Artists/XIII-c/Andrea-Tafi.html).
@@ -522,7 +522,7 @@ Sirén, Osvald, *Toskanische Maler im XIII. Jahrhundert*, Berlin, 1922, pp. 38�
 
 Fondazione Federico Zeri, Catalogo Fototeca, records 641, 642, 1261, 1446, 1448, 1451, 1468, 1473, 1483 and 1496, https://catalogo.fondazionezeri.unibo.it/ (consulted 26 December 2026).
 
-Florence, Opera di Santa Maria del Fiore, attribution of the mosaics of the Baptistery dome (not consulted directly for this page; as reported in the entry on Andrea Tafi).
+Florence, Opera di Santa Maria del Fiore, page on the angelic hierarchies in the mosaics of the Baptistery dome, online (consulted 30 December 2026).
 
 Florence, Gallerie degli Uffizi, "Novello Cristo", online exhibition, no. 5, https://www.uffizi.it/en/online-exhibitions/st-francis, and Parenti, Daniela, "Stigmate di san Francesco", https://www.uffizi.it/opere/stigmate-di-san-francesco (consulted 26 December 2026).
 

@@ -369,7 +369,7 @@ Mather divided the series in 1932. He gave fifteen figures to Andrea Tafi and hi
 </figure>
 
 <figure>
-  <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-33.jpg" alt="Half-length mosaic of a young king with a crown and a halo, turned to the left, on a gold ground. He wears a green robe with jewelled bands, holds a sceptre that ends in a lily and an upright scroll that begins VENIAT DILECTUS.">
+  <img src="/Images/Gaddo-Gaddi/gaddo-gaddi-33.jpg" alt="Half-length mosaic of a young king with a crown and a halo, turned to the left, on a gold ground. He wears a green robe with jewelled bands, holds a sceptre that ends in a lily and an upright scroll that begins VENIAT DILETT.">
   <figcaption>King Solomon, mosaic, early fourteenth century, given by Mather to the school of Andrea Tafi. Florence, Baptistery of San Giovanni. Photo: <a href="https://commons.wikimedia.org/wiki/File:FlorenceBaptistery_Solomon.png">SuzzaneMcg</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
