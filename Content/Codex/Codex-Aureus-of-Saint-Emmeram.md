@@ -2,341 +2,243 @@
 layout: entry
 title: "Codex Aureus Sancti Emmerami, München, Bayerische Staatsbibliothek, Clm 14000"
 english_title: "Codex Aureus of Saint Emmeram"
-subtitle: "The Gospel book written in gold for Charles the Bald in 870 by the scribes Liuthard and Beringar, given by Arnulf of Carinthia to Saint Emmeram in Regensburg, with its original gold and jewelled cover"
-dates: "870, according to its colophon; at Saint Emmeram in Regensburg from the 890s, in Munich since 1811"
+subtitle: "A Gospel book written in gold for Charles the Bald in 870 by the brothers Liuthard and Beringar, renewed at Saint Emmeram in Regensburg under Abbot Ramwold"
+dates: "870, according to the colophon; restored at Regensburg under Abbot Ramwold (975–1000), in 1608 and in 1966"
 century: "IX"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Type"
-        value: "Gospel book (evangeliary) with prefaces, canon tables and full-page miniatures"
+        value: "Gospel book with prefaces, canon tables, full-page miniatures and a list of readings"
       - label: "Current location"
         value: "Munich, Bayerische Staatsbibliothek"
       - label: "Shelfmark"
         value: "Clm 14000"
       - label: "Origin"
-        value: "The court school of Charles the Bald; Saint-Denis is the most often proposed place, but no place is named in the book"
+        value: "Court school of Charles the Bald; the book does not name the place"
       - label: "Scribes"
         value: "Liuthard and Beringar, named in the colophon"
       - label: "Script"
-        value: "Uncial written entirely in gold, on ordinary parchment, every page framed"
+        value: "Gold uncial on white parchment; Caroline minuscule for the list of readings"
       - label: "Dimensions and extent"
-        value: "126 leaves, about 420 × 330 mm"
+        value: "126 leaves, 42 × 33 cm"
       - label: "Decoration"
-        value: "Seven full-page miniatures, twelve canon tables, decorated incipit and initial pages"
+        value: "Seven full-page miniatures of 870 and one painted under Ramwold; twelve canon tables; title and initial pages"
       - label: "Binding"
-        value: "Original gold cover with repoussé reliefs, sapphires, emeralds and pearls, recorded already in the eleventh century"
+        value: "Front cover of gold with stones and pearls, about 870; leather back cover of 1608"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "The book was not given by Charles the Bald to Arnulf of Carinthia: Charles died in 877, Arnulf became king only in 887"
-      - "The text is written in gold on ordinary parchment, not on purple vellum; only some painted pages have coloured grounds"
-      - "The stones of the cover are sapphires, emeralds and pearls with other coloured stones; there is no lapis lazuli"
-      - "The seven miniatures are the ruler portrait, the Adoration of the Lamb, Christ in Majesty and the four evangelists"
-      - "Readings of the theology of the images through John Scottus Eriugena are hypotheses, not facts documented by the book"
-      - "Liuthard and Beringar were brothers by blood and both priests, according to the colophon on fol. 126"
-      - "The verses of the book are edited by Ludwig Traube in MGH, Poetae Latini aevi Carolini III, pp. 252-254; several lines are adapted from poems of Alcuin"
+      - "A Gospel book with a list of readings for the year, not a lectionary"
+      - "The name refers to the gold script; the text pages are of white parchment, and purple is used for strips and panels"
+      - "The seven miniatures of 870 are the king, the Lamb, Christ in Majesty and the four evangelists; the page of Ramwold is the eighth"
+      - "Some of the Carolingian pictures were repainted in Regensburg, most of all the portrait of John on fol. 97r"
+      - "The colophon says that the brothers wrote the book, and it does not name the painters"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "870"
-        value: "The book is completed for Charles the Bald in the thirty-first year of his reign, according to the colophon"
-      - label: "875"
-        value: "Charles the Bald crowned emperor in Rome; he dies in 877"
-      - label: "887-899"
-        value: "Arnulf of Carinthia, king of East Francia from 887 and emperor from 896; the book comes into his possession by an unknown route"
-      - label: "890s"
-        value: "Arnulf gives the book to the abbey of Saint Emmeram in Regensburg, according to eleventh-century sources"
+        value: "The book is made at the command of Charles the Bald, according to the colophon"
+      - label: "c. 893"
+        value: "Gift of Arnulf of Carinthia to Saint Emmeram, told by Arnold of Saint Emmeram; the date is that proposed by his editor"
       - label: "975-1000"
-        value: "Restoration of the book at Saint Emmeram under Abbot Ramwold"
-      - label: "c. 1030s"
-        value: "Arnold of Saint Emmeram describes the cover in his book of the miracles of the saint"
+        value: "Ramwold is abbot; Aripo and Adalpertus renew the book"
+      - label: "1036-1037"
+        value: "Arnold finishes his book on the miracles of the saint, with a description of the cover"
+      - label: "1608"
+        value: "Second restoration and new binding by Melchior Baßmann"
       - label: "1786"
-        value: "Colomann Sanftl publishes his monograph on the codex"
-      - label: "1811"
-        value: "After the secularisation, the book enters the court library in Munich, now the Bayerische Staatsbibliothek"
+        value: "Colomann Sanftl publishes his study of the codex"
       - label: "1921-1925"
-        value: "Facsimile edition by Georg Leidinger"
+        value: "Facsimile and commentary by Georg Leidinger"
+      - label: "1966"
+        value: "Restoration in Munich"
 
   - title: "KEY WORKS"
     list:
-      - "Front cover: Christ in Majesty, the four evangelists and four Gospel scenes in gold repoussé, set with gems and pearls"
-      - "Fol. 1v and fol. 2r: the opening of Jerome's preface, with Franco-Saxon interlace initials"
-      - "Fol. 126: the verse colophon of Beringar and Liuthard, dated 870"
-      - "Fol. 5v: Charles the Bald enthroned; fol. 6r: the Adoration of the Lamb"
-      - "Fol. 6v: Christ in Majesty with the evangelists and the four major prophets"
-      - "Fol. 7r: the first canon table"
-      - "Fol. 16r, 46r, 65r and 97r: the four evangelist portraits"
-      - "Fol. 16v and fol. 17r: the opening of the Gospel of Matthew"
+      - "Front cover: Christ in Majesty, the evangelists and four Gospel scenes"
+      - "Fol. 1r: Abbot Ramwold, painted in Regensburg"
+      - "Fol. 5v: Charles the Bald enthroned; fol. 6r: the adoration of the Lamb; fol. 6v: Christ in Majesty"
+      - "Fols. 7r–12v: the canon tables"
+      - "Fols. 16r, 46r, 65r and 97r: the four evangelists"
+      - "Fols. 16v, 46v, 65v and 97v: the title pages, with the lion, Christ, the Lamb and the hand of God"
+      - "Fol. 126r: the colophon and the note of the restorers"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Place of production: Saint-Denis, of which Charles was lay abbot from 867, against Compiègne, Soissons or a travelling court workshop"
-      - "The route from Charles the Bald to Arnulf: through the treasury of Saint-Denis, through Charles the Fat, or as a gift or booty; no source records it"
-      - "The cover: made with the book in 870 according to most scholars, against later reworking of parts of it"
-      - "The workshop of the cover: the same as the upper cover of the Lindau Gospels and the ciborium of Arnulf, according to a widely shared view"
-      - "Rejected: a gift of Charles the Bald to Arnulf; purple vellum; lapis lazuli in the binding"
+      - "Place of production: Corbie (Swarzenski, 1901); the region of Compiègne, Soissons and Laon (Koehler and Mütherich, 1982); Saint-Médard in Soissons (Pizzinato, 2018)"
+      - "Painters: the two scribes themselves (Pistilli, 1991; Pizzinato, 2018); the colophon speaks only of writing"
+      - "Author of the verses: John Scottus Eriugena (Dutton and Jeauneau, 1983); placed by Herren (1993, 2020) in the appendix among the texts without explicit attribution; against, Staubach (1993)"
+      - "First place of fol. 6: the opening leaf, moved by Ramwold (Swarzenski, 1901); a planned pair with fol. 5v (Pizzinato, 2018)"
+      - "Cover: a West Frankish workshop, perhaps Reims, about 870 (Boeckler, 1950)"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "A synthesis of the earlier Carolingian schools: the nervous, agitated figures of Reims, the large compositions of Tours and the acanthus ornament of Metz"
-      - "Interlace initials of Franco-Saxon type on the incipit pages"
-      - "Gold uncial script on framed pages, after the model of late antique luxury books"
-      - "Painted architecture, jewelled thrones and speckled grounds that imitate goldsmiths' work"
+      - "The pictures of four canon tables match those of the Gospel book of Soissons, Paris, lat. 8850 (Swarzenski, 1901)"
+      - "The mosaic of the dome at Aachen was proposed as the model of the Lamb page (Schnitzler, Schrade, Koehler and Mütherich, Diebold) and doubted (von Euw, McClendon, Garrison)"
+      - "Great initials filled with interlace, and painted frames around the text"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Charles the Bald, king of West Francia from 843 and emperor from 875, patron of books, goldsmiths' work and scholars"
-      - "The court school associated with the scribe Liuthard, which produced also the Psalter of Charles the Bald (Paris, BnF lat. 1152)"
-      - "Arnulf of Carinthia and the royal residence of Regensburg"
-      - "The abbey of Saint Emmeram, under the bishop-abbot Tuto and later Abbot Ramwold"
+      - "Charles the Bald, king of the West Franks from 843 and emperor from 875"
+      - "The scribe Liuthard, who also wrote the Psalter of Charles the Bald (Paris, lat. 1152)"
+      - "The abbey of Saint Emmeram in Regensburg, under Abbot Ramwold"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "A model for Ottonian book painting at Regensburg, in the Uta Codex and the Sacramentary of Henry II"
-      - "Described by Arnold of Saint Emmeram in the eleventh century and by Colomann Sanftl in 1786"
-      - "One of the principal treasures of the Bayerische Staatsbibliothek since 1811"
+      - "Model for several pages of the Sacramentary of Henry II (Munich, Clm 4456)"
+      - "The gifts of Arnulf shown in the Uta Codex (Munich, Clm 13601), fol. 4r"
+      - "Studied by Sanftl (1786), Leitschuh (1894), Swarzenski (1901), Leidinger (1921–1925) and Koehler and Mütherich (1982)"
 
 scholars:
-  - title: "Bischoff, Bernhard"
-    url: "/scholars.html#bischoff-bernhard"
   - title: "Diebold, William J."
     url: "/scholars.html#diebold-william"
-  - title: "Kessler, Herbert L."
-    url: "/scholars.html#kessler-herbert-leon"
   - title: "Koehler, Wilhelm"
     url: "/scholars.html#koehler-wilhelm"
   - title: "Mütherich, Florentine"
     url: "/scholars.html#mutherich-florentine"
-  - title: "Nees, Lawrence"
-    url: "/scholars.html#nees-lawrence"
-  - title: "Nordenfalk, Carl"
-    url: "/scholars.html#nordenfalk-carl"
   - title: "Werckmeister, Otto Karl"
     url: "/scholars.html#werckmeister-otto-karl"
 ---
 
-## The Book
+## Introduction
 
-The *Codex Aureus of Saint Emmeram* is a Gospel book made for Charles the Bald, king of the West Franks, and completed in 870 according to its colophon. It contains the four Gospels in Latin, preceded by the prefaces of Jerome and the canon tables of Eusebius, and it is written from beginning to end in gold. Its 126 leaves measure about 420 × 330 mm, and every page of text is enclosed in a painted frame. It is one of the largest and richest books of the Carolingian age, and it still has its original cover of gold, gems and pearls.
+The *Codex Aureus of Saint Emmeram* is a Gospel book written in gold for Charles the Bald, king of the West Franks. Its colophon gives the year 870 and names two brothers, Beringar and Liuthard, as its scribes. The book is now in Munich, in the Bayerische Staatsbibliothek, as Clm 14000. It takes its name from the abbey of Saint Emmeram in Regensburg, which owned it for some nine centuries.
 
-The name "Codex Aureus", the golden book, refers to its script. The text is written in uncial letters in gold ink on ordinary parchment. The book is often described as written on purple vellum, but this is wrong: purple appears only as painted grounds on some decorated pages, such as the panels of verse on the page of Charles the Bald. The effect of gold on white parchment, framed by bands of ornament on every page, is lighter and brighter than that of the purple codices of late antiquity and the court of Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>1</sup></a>.
+Two periods left their mark on the book. The first is that of Charles, with the text, the gold cover and seven full-page miniatures. The second is that of Ramwold, abbot of Saint Emmeram in the last quarter of the tenth century. He had the old book renewed, and he had his own portrait painted on its first page. That portrait is the eighth full-page miniature. This page describes the book in the order of its leaves, and it says where the later painters have changed what the first ones made. In the descriptions, left and right are those of the viewer.
 
-The decoration consists of seven full-page miniatures, twelve canon tables and a series of decorated incipit and initial pages. The miniatures are the portrait of Charles the Bald enthroned, the Adoration of the Lamb, Christ in Majesty, and the four evangelists. The incipit pages open the prefaces and the Gospels with great initials and lines of display capitals in gold. The book thus follows the sequence of a Carolingian Gospel book, but with a prefatory cycle that places the ruler before the heavenly court.
+## The book
 
-The book takes its name from the abbey of Saint Emmeram in Regensburg, in Bavaria, which owned it for more than nine centuries. It came there in the 890s as a gift of Arnulf of Carinthia, king of East Francia and later emperor. After the secularisation of the Bavarian monasteries, it entered the court library in Munich in 1811, and it is now in the Bayerische Staatsbibliothek as Clm 14000, the first number of the series of manuscripts from Saint Emmeram.
+The codex has 126 leaves of parchment. The catalogue of the library gives their size as 42 × 33 cm. Georg Swarzenski measured the painted page of Ramwold in 1901 and gave 40.3 × 30.4 cm. The text stands in two columns of 39 to 43 lines, while the decorated pages have a single column (Elisabeth Wunderle, 1995).
 
-The colophon at the end of the book names its scribes, Liuthard and Beringar, and gives the year of its completion. The same Liuthard wrote the Psalter of Charles the Bald, now in Paris, and the books associated with him are grouped by modern scholars as the court school of Charles the Bald. The Codex Aureus is the most ambitious work of this group, and its decoration gathers motifs from all the earlier schools of Carolingian painting.
+The Gospels are written in gold uncials. The list of readings at the end is in a much smaller Caroline minuscule<a href="/endnotes.html#fn-caroline-minuscule" class="footnote"><sup>1</sup></a>, also in gold. The parchment of the text pages is white. Reddish purple is used only for strips and panels, which carry titles, verses and chapter numbers. Painted borders surround the columns of the text.
 
-The book has been discussed above all for three reasons: the portrait of the king, one of the principal images of Carolingian kingship; the cover, one of the few surviving treasure bindings of the ninth century; and its history after Charles the Bald, which made it a model for the painters of Ottonian Regensburg. Each of these has its own literature, from the monograph of Colomann Sanftl in 1786 to the volumes of [Wilhelm Koehler](/scholars.html#koehler-wilhelm) and [Florentine Mütherich](/scholars.html#mutherich-florentine) on the court school of Charles the Bald.
+The contents were listed leaf by leaf by Colomann Sanftl in 1786 and again by Wunderle. Prefaces and letters by Jerome and Eusebius come first, on fols. 1v–5r. Three full-page miniatures follow on fols. 5v–6v, and then twelve canon tables on fols. 7r–12v. Each Gospel has a prologue, a list of chapters called *breviarium*, some verses, a portrait of the evangelist, a page with the title and a page with a great initial. The list of Gospel readings for the year, the *Capitulare evangeliorum*, fills fols. 120v–126r. The codex is therefore a Gospel book with a list of readings, not a lectionary.
 
-## Charles the Bald and His Court School
+Many of the leaves are single sheets and not halves of a folded sheet. Wunderle thinks that this was planned from the start, probably because parchment large enough for double leaves was scarce.
 
-Charles the Bald was born in 823, the son of the emperor Louis the Pious<a href="/endnotes.html#fn-louis-pious" class="footnote"><sup>2</sup></a> and of his second wife, Judith. After the civil wars between the sons of Louis, the treaty of Verdun of 843 gave him the western part of the Frankish empire. He ruled as king of West Francia until 875, when he was crowned emperor in Rome; he died in 877, on his return from a second expedition to Italy. The year in which the Codex Aureus was finished, 870, is also the year of the treaty of Meerssen, by which Charles and his brother Louis the German divided the kingdom of their nephew Lothar II.
+## Charles the Bald, Liuthard and Beringar
 
-Charles was a patron of learning and of luxury art on a large scale. Scholars such as John Scottus Eriugena and Hincmar of Reims wrote for him; manuscripts were dedicated to him from the abbeys of Tours, Reims and Saint-Amand; and he commissioned books, ivories and goldsmiths' work for his own chapel and for the churches he favoured. The First Bible of Charles the Bald, made at Tours about 845, and the Bible of San Paolo fuori le Mura, made later in his reign, both include a portrait of him enthroned.
+Charles was born at Frankfurt in 823, the son of the emperor Louis the Pious<a href="/endnotes.html#fn-louis-pious" class="footnote"><sup>2</sup></a> and a grandson of Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>3</sup></a>. The treaty of Verdun gave him the kingdom of the West Franks in 843, and Pope John VIII made him emperor in 875, two years before his death. A considerable group of books made for him survives.
 
-The books made for Charles in the last decade of his reign are grouped as the court school of Charles the Bald, or the Liuthard group, after the scribe named in two of them. Besides the Codex Aureus, the group includes the Psalter of Charles the Bald (Paris, Bibliothèque nationale de France, lat. 1152), written by Liuthard, and the fragment of a sacramentary (Paris, BnF lat. 1141), with related ivories and goldsmiths' works. The upper cover of the Lindau Gospels in New York and the ciborium of Arnulf in Munich are usually assigned to the same circle.
+The colophon stands on fol. 126r and is translated below with that page. It says that the book was made at the command of Charles when he had reigned for thirty-one years. Paul Edward Dutton and Édouard Jeauneau concluded in 1983 that the work was finished between 20 June and Christmas 870 (cited by Riccardo Pizzinato). The two scribes say that they were sons of the same father and mother and that both were priests.
 
-The place where these books were made is not recorded. Saint-Denis, near Paris, of which Charles became lay abbot in 867 and where he chose to be buried, is the most often proposed. Other scholars have suggested Compiègne, the palace Charles rebuilt as his principal residence, or the abbey of Saint-Médard at Soissons, or a workshop that followed the court. The Codex Aureus itself names no place.
+Wunderle divides the work between them. Liuthard wrote the text as far as fol. 48v, and Beringar wrote the rest and a few lines on fol. 19v. The same Liuthard wrote the Psalter of Charles the Bald in Paris (Bibliothèque nationale de France, lat. 1152) and a Gospel book in Darmstadt (Cod. 746).
 
-The style of the court school is a synthesis. The figures, with their nervous, flickering outlines and agitated drapery, come from the school of Reims, of the Ebbo Gospels and the Utrecht Psalter. The large compositions with many figures recall the Bibles of Tours, and the acanthus borders the school of Metz. The great interlace initials of the incipit pages come from the Franco-Saxon books of northern France, which continued Insular ornament. The painters of Charles the Bald brought these traditions together in a deliberate display of the full range of Carolingian art.
+Whether the brothers also painted the book is a matter of opinion. The colophon says only that they wrote it. Pio Francesco Pistilli, in 1991, and Pizzinato, in 2018, make them the illuminators as well. Pizzinato also thinks that the same painters probably worked on a sacramentary in Paris (lat. 1141) of about 869.
 
-The result has been described as a court art in the strict sense: a style created for the king, using the resources of the whole kingdom. The Codex Aureus is the summit of this art. Its scale, its gold script, its seven miniatures and its jewelled cover make it a royal object, and its images place the king at the centre of a vision that runs from his throne to the throne of God.
+The book belongs to the court school of Charles the Bald, a group of twelve manuscripts (Wunderle). No page of it names the place where it was made. Swarzenski decided for Corbie in 1901. [Wilhelm Koehler](/scholars.html#koehler-wilhelm) and [Florentine Mütherich](/scholars.html#mutherich-florentine), in 1982, placed the school in the region of the royal residences on the Aisne and the Oise, around Compiègne, Soissons and Laon (cited by Wunderle). Pizzinato writes that the school was probably at the abbey of Saint-Médard in Soissons, and he refers to Koehler and Mütherich, to Dutton and Jeauneau, and to [William Diebold](/scholars.html#diebold-william) (1993).
 
-## Liuthard, Beringar and the Making of the Book
+The reason for the commission is also open. Nikolaus Staubach argued in 1993 that Charles gave the book at Easter 870 to his new chapel of Sainte-Marie at Compiègne. Pizzinato does not accept this, because in his view no text supports it.
 
-The colophon, written on the last leaf of the book, fol. 126, is a poem of twelve lines in elegiac couplets. It gives the date, names the king and the scribes, and asks the reader for a prayer. It is edited by Ludwig Traube in the third volume of the *Poetae Latini aevi Carolini* of the Monumenta Germaniae Historica:
+## The verses
 
-Bis quadringenti volitant et septuaginta<br>
-Anni, quo deus est virgine natus homo.<br>
-Ter denis annis Karolus regnabat et uno,<br>
-Cum codex actus illius imperio.<br>
-Hactenus undosum calamo descripsimus aequor,<br>
-Litoris ad finem nostra carina manet.<br>
-Sanguine nos uno patris matrisque creati,<br>
-Atque sacerdotis servat uterque gradum.<br>
-En Beringarius, Liuthardus nomine dicti,<br>
-Quis fuerat sudor difficilisque nimis.<br>
-Hic tibimet, lector, succedant verba precantis,<br>
-Ut dicas: capiant regna beata dei.
+Short Latin poems accompany the pictures. They name the persons, explain the symbols and speak for the king. Ludwig Traube edited them in 1896 as eleven pieces, and Dutton and Jeauneau published a critical edition in 1983.
+
+No manuscript names the author. Traube derived several of the poems from verses that a manuscript in Paris (lat. 5577) gives under the name of Alcuin<a href="/endnotes.html#fn-alcuin" class="footnote"><sup>4</sup></a>. Swarzenski reversed this in 1901: the Paris verses are extracts copied from the Codex Aureus itself. He adds that Traube had come to agree with him.
+
+Dutton and Jeauneau gave the poems to John Scottus Eriugena, the Irish scholar at the court of Charles. They compared them with his poem *Aulae sidereae*. Michael Herren rejected this in 1987. In his edition of Eriugena's poems of 1993 he printed the verses of the codex, but in the appendix, among the texts without an explicit attribution (Olivier Szerwiniack, 1996). Pizzinato describes this as an acceptance of Eriugena's authorship. Herren edited the poems again in 2020. The appendix now holds seventeen texts, and he finds the attribution plausible for most of them (Paolo Chiesa, 2021). For Isabelle Moulin, in 2022, the texts of the appendix are of more doubtful authenticity than the main poems. Staubach was against the attribution in 1993: for him an unknown writer took the verses from *Aulae sidereae* (cited by Pizzinato).
+
+The Latin below follows the edition of Traube. The English of a few short pieces is cited from Pizzinato, who adapted some of it from Herren. All the other translations are our own. We could not consult the translations in Herren's edition of 1993.
+
+## The gold cover
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-cover-front.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-cover-front-zoom.jpg" alt="A gold book cover seen from the front. At the centre, inside two joined ovals, Christ sits on a globe and holds an open book. Four panels around him show evangelists writing, and four wider panels above and below show groups of figures. A broad outer frame is crowded with green and blue stones and pearls in raised gold settings.">
+  <figcaption>Christ in Majesty, the four evangelists and four scenes from the Gospels, in gold with sapphires, emeralds and pearls. Codex Aureus of Saint Emmeram, c. 870, front cover. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=1">Bayerische Staatsbibliothek München, Clm 14000, front cover, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The front cover is of gold on a wooden board. Christ sits at the centre on a globe, inside two joined ovals, with small stars in the corners of the panel. He raises his right hand and holds an open book with the words *Ego sum via et veritas et vita*, "I am the way, and the truth, and the life" (John 14:6). A frame of stones surrounds him, and four large stones join this frame to the outer border, so that the whole forms a cross. Sanftl counted eighty large stones, almost one hundred and sixty small ones and one hundred and six pearls. Wunderle identifies the coloured stones as emeralds and sapphires.
+
+The four evangelists sit and write in the panels beside Christ. In the upper right panel is John, whose book opens with *In principio*. Mark, at the lower left, is trimming his pen. Matthew is at the upper left and Luke at the lower right.
+
+Four scenes from the Gospels fill the panels above and below. At the upper left Christ writes on the ground before the woman taken in adultery, and an inscription begins with the words *Si quis sine peccato*. At the upper right he drives the traders from the temple. At the lower right he touches the eyes of the man born blind, who then washes them at a well. The scene at the lower left has been read in two ways. Franz Friedrich Leitschuh, in 1894, saw the centurion of Capernaum. Sanftl and Wunderle see the healing of a leper, and the bare limbs of the man are indeed covered with small raised dots. Leitschuh also linked each scene with the evangelist beside it.
+
+Arnold of Saint Emmeram described this cover in the eleventh century. He says that the stones reach the number of one hundred. Four of them are so large that they cover sixteen small chalices, four under each, in the form of a cross. The inner row has thirty-two chalices, each with a smaller stone. In the outer row the larger stones are set on little castles and the pearls on ramparts. The settings can still be seen in this form.
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-01.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-01-zoom.jpg" alt="The gold cover seen at a steep angle from one corner. Green and violet stones stand on small gold buildings with arches and on rows of little columns, high above the gold reliefs. Below lies the thick block of brown leaves, held by an engraved gold clasp.">
+  <figcaption>The cover seen from one corner, with the raised settings of the stones. Codex Aureus of Saint Emmeram, c. 870, front cover. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=2">Bayerische Staatsbibliothek München, Clm 14000, front cover, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-binding.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-binding-zoom.jpg" alt="The gold book cover seen at an angle, lying on a pale surface. The thick block of leaves is visible below it, with two metal clasps. Large green and blue stones and pearls rise above the gold on settings with small arches.">
+  <figcaption>The front cover seen at an angle, with the leaves and the clasps. Codex Aureus of Saint Emmeram, c. 870, front cover. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=3">Bayerische Staatsbibliothek München, Clm 14000, front cover, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Leitschuh and Wunderle date the cover to about the same time as the book. Albert Boeckler compared it in 1950 with the ciborium of Arnulf, now in the Residenz in Munich. He gave both to a workshop in West Francia that served Charles the Bald, perhaps at Reims, about 870. The relief work has also been connected with a cover from Lindau, now in New York (Morgan Library & Museum, M.1). Hans Thoma accepted the stylistic links in 1958, but he dated the ciborium between 887 and 896 (all cited by Ghisalberti, 1991). [Otto Karl Werckmeister](/scholars.html#werckmeister-otto-karl) devoted a book to the cover in 1963.
+
+The cover has been altered. The leaves were trimmed, probably in 1608, and the board became too small for its gold plates. The plates were pushed together, so that some reliefs now overlap (Wunderle). The back cover, in dark brown leather, belongs to the same repair. Two older guesses have not been confirmed: that the front cover was once part of a box, and that an ivory now on a book of Henry II (Clm 4452) was the first back cover (Wunderle).
+
+## The pages
+
+### Abbot Ramwold (fol. 1r)
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f001r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f001r-zoom.jpg" alt="A full-page painting framed by a coloured meander. In a lozenge at the centre a bearded, tonsured abbot stands facing forward on a chequered ground of blue and green, in a reddish mantle over a blue tunic, with a gold band over his shoulders and both hands open. Four roundels at the points of the lozenge hold busts of women. A winged man, an eagle, a lion and an ox fill the corners. Gold capitals above and below read RAMVOLDVS and INDIGN ABBAS.">
+  <figcaption>Abbot Ramwold with four Virtues and the symbols of the evangelists. Codex Aureus of Saint Emmeram, Regensburg, under Abbot Ramwold, 975–1000, fol. 1r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=4">Bayerische Staatsbibliothek München, Clm 14000, fol. 1r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The first page was left empty in 870 and was painted in Regensburg under Ramwold. The abbot stands in a lozenge at the centre, on a chequered ground of blue and green. He is shown from the front, with a tonsure, a beard, a reddish mantle and a gold band over his shoulders. Between his open hands is a gold panel with dark stones, which Swarzenski took for a richly decorated Gospel book. His name and title stand above and below: *Ramvoldus indignus abbas*, "Ramwold, unworthy abbot".
+
+Four roundels at the points of the lozenge hold busts of women. Swarzenski names them as Wisdom at the top, Prudence at the bottom, Mercy at the right and Justice at the left. The symbols of the evangelists sit in the corners: the winged man, the eagle, the lion and the ox. Two gold hexameters run along the band of the lozenge:
+
+Hunc librum Karolus quondam perfecit honorus,<br>
+Quem nunc Hemrammo Ramvold renovaverat almo.
 {: .quote-latin}
 
-Twice four hundred and seventy years have flown by<br>
-since God was born a man of the Virgin.<br>
-For thrice ten years and one Charles had been reigning<br>
-when this codex was made at his command.<br>
-Thus far with the pen we have written our way across the billowy sea;<br>
-our ship now rests at the end of the shore.<br>
-Born of one blood, of the same father and mother,<br>
-each of us holds the rank of priest.<br>
-Behold, Beringar and Liuthard by name,<br>
-whose labour it was, and exceedingly hard.<br>
-Here, reader, may the words of one who prays come to you,<br>
-so that you say: may they gain the blessed kingdoms of God.
+Charles, honoured in his day, once completed this book,<br>
+which Ramwold has now renewed for the kindly Emmeram.
 {: .quote-translation}
 
-The two scribes were therefore brothers by blood, sons of the same father and mother, and both were priests. Liuthard is known also from the colophon of the Psalter of Charles the Bald, which he wrote in gold; nothing else is known of Beringar. The image of the scribe as a sailor who reaches the shore at the end of his voyage is a commonplace of medieval colophons, and the request for the prayers of the reader is the usual close of such texts.
+The ornament follows the older pages of the book. Swarzenski calls the picture the first monument of the new painting of Regensburg.
 
-The colophon gives the year of the completion of the book as 870, *bis quadringenti et septuaginta*, and the thirty-first year of the reign of Charles, counted from the death of his father Louis the Pious in 840. It was five years before his imperial coronation. The date is one of the reasons why the codex is the anchor of the chronology of the court school: the other books of the group are dated in relation to it.
+### Prefaces and letters (fols. 1v–5r)
 
-The colophon is one of a series of poems written in the book. Traube edited eleven of them together, from the verses around the portrait of the king on fol. 5v to the colophon on fol. 126, under the title *Bibliothecarum et psalteriorum versus IV*. They accompany the miniatures, the verse pages that precede each Gospel and the emblems of the incipit pages. As Traube showed, several lines are taken or adapted from poems written by Alcuin<a href="/endnotes.html#fn-alcuin" class="footnote"><sup>3</sup></a> for a Bible of the court of Charlemagne, among them the opening of the colophon and parts of the verses of the Lamb and of Christ in Majesty: the poets of Charles the Bald borrowed the words of the court of his grandfather as his painters borrowed its images.
-
-The script is a large, regular uncial written in gold, the script of the luxury books of late antiquity. In the Carolingian period uncial and capital scripts were reserved for titles, headings and the most solemn books, while the ordinary script was the Caroline minuscule<a href="/endnotes.html#fn-caroline-minuscule" class="footnote"><sup>4</sup></a>. The choice of uncial for the whole text of the Gospels, and of gold for every letter, placed the book in the tradition of the imperial manuscripts of Rome and Byzantium, and of the Gospel books of the court of Charlemagne.
-
-Every page of text is framed by a painted border, and the borders vary from page to page: acanthus, palmettes, meanders, rosettes and bands of jewels. This continuous framing is one of the features that distinguish the book. It turns each opening into a decorated object and makes the reading of the whole book a passage through ornament.
-
-The miniatures and the decorated pages were painted by artists whose names are not recorded. The colophon names the scribes only. The relationship between the scribes and the painters, and the number of painters involved, have been discussed in the scholarship, and the attribution of the painting to Liuthard himself is not supported by any source.
-
-The materials of the book were costly: a large number of skins of good parchment, a great quantity of gold for the script and the painting, and pigments that include blues, greens, reds and purples. The analysis of the pigments has not been published in a form that allows specific statements; the claim, repeated in some descriptions, that lapis lazuli was used in the book or its cover, is not supported by the published evidence.
-
-## The Gold Cover
-
-The book still has its original front cover of gold. At the centre, in a raised frame of gems and pearls, Christ sits in Majesty, holding an open book, in repoussé relief. Around him four panels show the four evangelists writing, and four further panels show scenes from the Gospels: Christ and the woman taken in adultery, the expulsion of the money-changers from the Temple, the healing of a blind man and the healing of a leper. The outer frame is set with large sapphires and emeralds and with pearls, in settings raised on small arcades.
-
-The cover is one of the very few treasure bindings of the ninth century to survive. It is usually attributed to the same workshop as the upper cover of the Lindau Gospels in the Morgan Library and the ciborium of Arnulf in the Schatzkammer of the Munich Residenz, and with them it forms the principal group of the goldsmiths' work of the court of Charles the Bald. [Otto Karl Werckmeister](/scholars.html#werckmeister-otto-karl) devoted a monograph to it in 1963.
-
-In the eleventh century the cover was described by Arnold, a monk of Saint Emmeram, in his book on the miracles of the patron saint. He mentions the hundreds of stones, the four large stones raised on chalice-shaped settings to form a cross, the inner frame of thirty-two settings and the outer frame of larger stones in settings shaped like castles. According to Karl-Georg Pfändtner, the number of settings still corresponds to this description, and the cover has changed only marginally since the eleventh century.
-
-The cover belongs to the meaning of the book. Christ in Majesty on the outside corresponds to Christ in Majesty inside, on fol. 6v, and the evangelists of the cover to the evangelists of the miniatures. The four scenes on the cover, all of them encounters between Christ and the sinful or the sick, show his mercy and his authority, and they have been related by some scholars to the duties of the Christian king. The gold and the gems made the book a relic-like object, displayed on the altar on feast days.
-
-## From Charles the Bald to Arnulf and Saint Emmeram
-
-Charles the Bald cannot have given the book to Arnulf of Carinthia. Charles died in 877; Arnulf, an illegitimate son of King Carloman of Bavaria, became king of East Francia only in 887, after the deposition of Charles the Fat, and emperor in 896. The two men were never in a position to exchange royal gifts, and no source suggests that they did.
-
-How the book left the West Frankish kingdom is not known. It may have remained at Saint-Denis after the death of Charles and been removed from the treasury in the troubled years of the Viking invasions; it may have passed to Charles the Fat, who briefly reunited the empire between 884 and 887, and then to Arnulf; or it may have come to Arnulf as a gift or as booty. The ciborium of Arnulf, which belongs to the same circle of goldsmiths' work, came to Regensburg by a similar unknown route.
-
-According to sources of the eleventh century, Arnulf gave the book to the abbey of Saint Emmeram in Regensburg, where he had his principal residence. The gift is placed in the 890s, under Tuto, bishop of Regensburg and abbot of Saint Emmeram. Arnulf died in 899 and was buried at Saint Emmeram, and the book and the ciborium were remembered there as gifts of the emperor.
-
-At Saint Emmeram the book became part of the treasure of the abbey and of the cult of its patron, the seventh-century bishop and martyr Emmeram. Arnold's description of the cover is part of a miracle story, in which the book is presented as a precious possession of the saint. It was preserved as a royal and sacred object, displayed and used on solemn occasions.
-
-## Ramwold and the Regensburg Restoration
-
-In the last quarter of the tenth century, under Abbot Ramwold (975–1000), the book was restored at Saint Emmeram. Ramwold was the first abbot of the reformed community after its separation from the bishopric of Regensburg, and he made the abbey a centre of learning and book production. The restoration of the codex is recorded in verses added to the book, which name the monks who carried it out.
-
-The restoration made the Codex Aureus a model for the painters of Regensburg. The Uta Codex, made for the abbess Uta of Niedermünster in the early eleventh century, and the Sacramentary of Henry II, made at Regensburg between 1002 and 1014, adopt motifs from it. The portrait of Henry II in the sacramentary in particular follows the scheme of the throne image of Charles the Bald. The Carolingian book thus entered the formation of Ottonian art in Bavaria.
-
-Florentine Mütherich and other scholars have shown how closely the Regensburg painters studied the codex. The borders, the jewelled frames and the arrangement of the prefatory pages were reused, and the image of the Carolingian king became a model for the image of the Ottonian and Salian emperors. The book given by Arnulf thus served as a link between the court art of Charles the Bald and the imperial art of the eleventh century.
-
-## Sanftl, Munich and Modern Scholarship
-
-In 1786 Colomann Sanftl, librarian of Saint Emmeram, published a *Dissertatio* on the codex, with engravings of its miniatures. It is one of the earliest monographs devoted to a single medieval manuscript, and it shows how the book was valued as a monument of the history of the abbey and of the empire before the secularisation.
-
-In 1803 the Bavarian monasteries were dissolved, and the libraries of Saint Emmeram passed to the state. The Codex Aureus entered the court library in Munich in 1811 and received the shelfmark Clm 14000. It has been one of the principal treasures of the Bayerische Staatsbibliothek ever since, shown in its exhibitions of the history of the library and of luxury bindings.
-
-Georg Leidinger published a facsimile in six volumes between 1921 and 1925, and later facsimiles and the digital copy of the library have made the book widely accessible. Wilhelm Koehler and Florentine Mütherich treated it in the fifth volume of *Die karolingischen Miniaturen*, devoted to the court school of Charles the Bald (1982), and Mütherich and Joachim Gaehde included it in their survey of Carolingian painting (1976). Elisabeth Wunderle described it in the catalogue of the Latin manuscripts of Saint Emmeram (1995). The verses of the book were edited by Ludwig Traube in 1896 in the third volume of the *Poetae Latini aevi Carolini*, pp. 252–254, with the indication of their place in the codex and of their sources in Alcuin and Sedulius.
-
-The portrait of Charles has a literature of its own, in studies of Carolingian kingship and its images by [William Diebold](/scholars.html#diebold-william), [Herbert Kessler](/scholars.html#kessler-herbert-leon), Paul Dutton and others, which compare it with the portraits of the king in the Bibles of Tours and of San Paolo. Readings that relate the images to the theology of John Scottus Eriugena, or interpret the book as an expression of a doctrine of the king as image of Christ, are hypotheses, discussed in the scholarship but not documented by the book itself.
-
-## Catalogue Entry
-
-The figures that follow are taken from the digital copy of the Bayerische Staatsbibliothek. Folio numbers follow the foliation written in the upper right corner of the rectos.
-
-### The Front Cover
+The book of Charles begins on the back of this leaf with the words "Here begins the preface of Saint Jerome the priest". Purple strips carry the gold capitals, and the letter I rises beside them to almost the full height of the page. The lozenge and the chequered ground of the Ramwold page show through the parchment.
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-cover-front.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-cover-front-zoom.jpg" alt="A book cover of gold seen from the front. At the centre, in a frame of green and blue stones and pearls, a seated figure of Christ with a halo, in gold relief, holds an open book on his knee inside an oval. Around him four gold panels show seated figures writing, and four wider panels above and below show groups of standing figures before buildings. A broad outer frame is crowded with large green emeralds, blue sapphires and pearls in raised gold settings with filigree.">
-  <figcaption>Front cover with Christ in Majesty, the four evangelists and four scenes from the Gospels, gold repoussé, sapphires, emeralds and pearls, court workshop of Charles the Bald, c. 870. Codex Aureus of Saint Emmeram, Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=1">Bayerische Staatsbibliothek München, Clm 14000, front cover, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f001v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f001v-zoom.jpg" alt="A page framed by red-orange acanthus on gold. A tall gold letter I filled with interlace stands at the left. Four dark red bands beside it carry gold capitals reading NCIPIT, PRAEFATIO, SCI HIERONIMI and PBRI. Between the bands the design of the other side of the leaf shows through. An oval library stamp reads BIBLIOTHECA REGIA MONACENSIS.">
+  <figcaption>The beginning of the preface of Saint Jerome, with a great initial I. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 1v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=5">Bayerische Staatsbibliothek München, Clm 14000, fol. 1v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The front cover of the Codex Aureus is a panel of gold over a wooden board, worked in repoussé, that is, hammered from the back so that the figures rise from the surface. It is divided into a central field and an outer frame. The central field holds the image of Christ in a raised frame of stones and pearls, surrounded by eight panels in relief; the outer frame is a broad band of gems in raised settings. The whole is about the size of the book itself, some 42 by 33 cm.
-
-At the centre, Christ sits in Majesty inside an oval mandorla, with a cross-shaped halo. He raises his right hand and holds an open book on his left knee, and his feet rest on a smaller circle, the image of the earth as his footstool. According to the descriptions of the cover, the open book carries the words of John 14:6, *Ego sum via, veritas et vita*, "I am the way, the truth and the life". The relief is high, and the drapery is worked in fine, deep folds that catch the light.
-
-Around the central frame, four panels show the four evangelists seated and writing, each with a book or desk, in the same agitated drapery as the miniatures of the book. Above and below them, four wider panels show scenes from the Gospels with several figures before buildings: Christ and the woman taken in adultery, the expulsion of the money-changers from the Temple, the healing of a blind man and the healing of a leper. The scenes are arranged in two pairs, two above and two below the central field.
-
-The outer frame is filled with large stones set in high, box-like settings. The green stones are emeralds and the blue ones sapphires, with pearls threaded on gold wires between them and smaller stones in the gaps. Many settings are raised on tiny arcades, like small buildings, and their claws are shaped as acanthus leaves. The four largest stones, at the middle of each side, are set on taller settings, so that they form a cross around the figure of Christ.
-
-The cover has been discussed above all in relation to two other works of goldsmiths' art, the upper cover of the Lindau Gospels in the Morgan Library in New York and the ciborium of Arnulf in the treasury of the Munich Residenz. The three works share the same type of raised settings on arcades, the same filigree and the same handling of figures in repoussé, and they are generally attributed to a single court workshop of Charles the Bald. The monograph of Otto Karl Werckmeister, published in 1963, remains the basic study of the cover.
-
-The date of the cover has been debated. Most scholars consider it contemporary with the book, made for Charles the Bald about 870; some have argued that parts of it were reworked later, at Saint Emmeram. The description of the cover by Arnold of Saint Emmeram in the eleventh century, with its count of settings and its mention of the four great stones forming a cross, shows that its present form already existed at that date.
-
-The programme of the cover anticipates the programme of the book. Christ in Majesty with the evangelists appears again on fol. 6v, and the evangelists of the four panels prepare the four portraits that open the Gospels. The scenes of the adulteress, the money-changers, the blind man and the leper show Christ forgiving, cleansing and healing, and they present the Gospel as a book of mercy and judgment.
-
-The cover is one of the few treasure bindings of the Carolingian period that still covers the book for which it was made. Most early medieval covers of gold were stripped, melted or separated from their manuscripts over the centuries. That the Codex Aureus kept its cover is due to the continuous possession of the book by Saint Emmeram from the 890s to 1811, and to the veneration it received there as a gift of the emperor and a treasure of the saint.
-
-### The Cover in Raking View
+Jerome's letter to Pope Damasus about his revision of the Latin Gospels opens on fol. 2r. The great B belongs to the address, *Beatissimo papae Damaso Hieronimus*, and the N to the first words of the letter, *Novum opus*.
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-binding.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-binding-zoom.jpg" alt="The same gold book cover photographed at an angle from one corner, lying on a pale surface. The thick block of the book's brown leaves is visible below the cover, with two metal clasps on one side. Large green and blue stones and pearls rise high above the gold surface on box-like settings with small arches and filigree; the gold relief panels in the centre catch the light.">
-  <figcaption>The front cover seen at an angle, showing the depth of the raised settings and the thickness of the book block. Codex Aureus of Saint Emmeram, c. 870, Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=3">Bayerische Staatsbibliothek München, Clm 14000, front cover, oblique view, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f002r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f002r-zoom.jpg" alt="A page framed by red and gold acanthus. A huge gold letter B filled with interlace takes up the upper left, beside gold capitals on dark red bands reading BEATISSIMO PAPAE DAMASO HIERONIMUS. Below stands a gold letter N with leaves on blue and green, followed by more lines of gold capitals on red bands.">
+  <figcaption>The opening of Jerome's letter to Pope Damasus, with the initials B and N. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 2r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=6">Bayerische Staatsbibliothek München, Clm 14000, fol. 2r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Seen at an angle, the cover shows what a frontal photograph hides: its depth. The stones of the outer frame do not lie on the surface but rise several centimetres above it, on settings built up from sheets of gold, rows of tiny arches, filigree and beaded wire. The central frame around the figure of Christ is a second raised wall of stones and pearls. The gold relief panels between the two frames lie in a hollow, like the floor of a jewelled enclosure.
-
-The view also shows the book itself. Under the cover, the block of 126 leaves of parchment forms a thick volume, its edges darkened by use and age. Two metal clasps, on the side opposite the spine, close the book. The cover is attached to a wooden board, and the book was meant to lie flat, on an altar or a lectern, with the cover facing upward.
-
-The settings of the stones are the most characteristic feature of the goldsmiths' work. Many are shaped as small buildings, with rows of arcades around their sides and a stone on top like a roof; others are circular, with a ring of acanthus claws holding a large cabochon. Arnold of Saint Emmeram, in the eleventh century, described the settings of the outer frame as shaped like castles, a description that fits these arcaded boxes. The same type appears on the ciborium of Arnulf.
-
-The stones are polished but not faceted, in the manner of the early Middle Ages. The emeralds vary from pale to deep green, the sapphires from pale blue to dark violet, and many are irregular in shape, set according to their natural form. Some may be glass. The pearls, small and irregular, are threaded in rows and fill the spaces between the larger settings. The effect was not that of a modern jewel but of a field of coloured light.
-
-The raking view shows the hierarchy of the design. The highest settings stand at the corners and the middle of each side, the lower ones between them, and the gold reliefs lie lowest of all, protected by the walls of stones. When the book was carried or displayed, light fell first on the stones and then, inside, on the gold figures. The cover was designed to be seen in movement and by candlelight.
-
-The thickness of the settings also explains their survival and their losses. Some settings are empty, their stones lost, and a few have been replaced. Pfändtner has compared the present state of the cover with the eleventh-century description and concluded that the number of settings has remained the same and that the changes have been marginal. The cover has never been dismantled and remounted on another book.
-
-In the Middle Ages, the cover was the part of the book that most people saw. At Saint Emmeram, the codex was shown on feast days and in processions, closed, as a treasure of the saint and a gift of the emperor. Few could read its gold text or see its miniatures; many could see the gold and gems of its cover. Its fame in the eleventh century, recorded by Arnold, rested on this outward splendour.
-
-The raking view, finally, reminds us that the book is an object in three dimensions, not a series of flat images. The photographs of the pages, taken one at a time, separate what was conceived as a whole: a heavy volume, bound in gold, whose cover announces the Christ, the evangelists and the jewelled splendour that the reader finds again inside.
-
-### The Opening of Jerome's Preface (fol. 1v)
+Jerome's preface *Plures fuisse*, on those who wrote Gospels, follows on fol. 3v. The letter of Eusebius to Carpianus, which explains the canon tables, begins on fol. 4v. A further short text on the tables stands on fol. 5r as a letter of Jerome to Damasus. Sanftl already noted that it is not by Jerome.
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f001v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f001v-zoom.jpg" alt="A manuscript page framed by a border of red-orange acanthus on gold. At the left a tall initial letter I filled with gold interlace and coloured knotwork, with interlaced terminals in red, green, blue and yellow at top and bottom. To the right, four broad dark red bands carry gold capital letters reading NCIPIT, PRAEFATIO, SCI HIERONIMI and PBRI. Between the bands, a faint pale design of roundels with busts, a checkerboard and leaves shows through from the other side of the leaf. An oval library stamp reads BIBLIOTHECA REGIA MONACENSIS.">
-  <figcaption>Incipit of the preface of Saint Jerome, with a great initial I of Franco-Saxon type. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 1v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=5">Bayerische Staatsbibliothek München, Clm 14000, fol. 1v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f003v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f003v-zoom.jpg" alt="A page with two columns of gold writing in a border of brown and grey-green leaves. A large gold letter P filled with interlace and small fields of blue, pink and white opens the left column. A strip of red and pink leaves on gold divides the columns.">
+  <figcaption>Jerome's preface Plures fuisse, with the initial P. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 3v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=7">Bayerische Staatsbibliothek München, Clm 14000, fol. 3v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
-
-The first decorated page of the book opens the preface of Jerome. Its text is a title in four lines: *Incipit praefatio sancti Hieronimi presbiteri*, "Here begins the preface of Saint Jerome the priest". The first letter, I, is formed by a tall initial that runs the whole height of the text field on the left, and the rest of the words are written in gold capitals on four broad bands of dark red, like strips of purple cloth laid across the page.
-
-The initial I is made of a long shaft filled with gold and with panels of fine interlace on a dotted ground, ending at top and bottom in large knots of interlaced bands, with leaves and small animal heads in red, green, blue and yellow. This type of initial, with its interlace and its knotted terminals, belongs to the Franco-Saxon school of northern France, especially of the abbey of Saint-Amand, which continued in the ninth century the ornament of Insular books. Its presence here shows the variety of sources drawn upon by the court school.
-
-The border that frames the page is a band of red-orange acanthus leaves on gold, of the type of the school of Metz. The frame runs around all four sides and encloses both the initial and the text. Throughout the book, every page has a border of this kind, varied from page to page in its motifs and colours, so that the decorated pages and the pages of text form a continuous sequence of framed fields.
-
-Between the red bands, the parchment shows a faint design that does not belong to this page: roundels with busts and lettering, a checkerboard, leaves and twisted bands. It appears to be the decoration painted on the other side of the leaf, showing through the parchment, and its letters seem reversed. The effect, visible in the digital photograph, reminds us that the leaves of the book are thin and that the decorated pages were painted on both sides.
-
-In the lower part of the page, an oval stamp reads *Bibliotheca Regia Monacensis*, "Royal Library of Munich". It was placed on the book after it entered the court library in Munich, following the secularisation of the Bavarian monasteries. The stamp, applied on one of the first pages as on many manuscripts from the monasteries, is a record of the transfer of the book from the abbey to the state in the early nineteenth century.
-
-The opening with the prefaces belongs to the standard order of Carolingian Gospel books. Jerome's letter to Pope Damasus, the prologue *Plures fuisse*, the letter of Eusebius to Carpianus and the canon tables usually precede the Gospels, followed for each Gospel by its prologue and its chapter list. The Codex Aureus gives these texts the same splendour as the Gospels themselves, with decorated incipits in gold.
-
-The foliation of this page as fol. 1v, is deduced from the position of the spine in the photograph and from the facing page. The recto of the first leaf, if it carries the decoration that shows through here, would be one of the pages not included in the present selection.
-
-The page, finally, sets the tone for the book. Its colours are strong but limited, red, gold and the pale parchment; its forms are bold and its letters large. The reader who opened the codex met first an initial of Insular ancestry, a frame of Metz acanthus and gold capitals on red, the meeting of traditions that characterises the whole manuscript.
-
-### Jerome to Pope Damasus (fol. 2r)
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f002r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f002r-zoom.jpg" alt="A manuscript page framed by a border of red and gold acanthus. A huge gold letter B, its shaft and bowls filled with interlace and knots in gold, blue, green and red, fills the upper left. To its right, gold capitals on dark red bands read BEATISSIMO PAPAE DAMASO HIERONIMUS. Below, a large gold letter N filled with interlace and leaves on blue and green, followed by further lines in gold on red bands reading NOVUM OPUS ME FACERE COGIS EX VETERE. Faint lines of writing show through between the bands.">
-  <figcaption>The opening of Jerome's letter to Pope Damasus, Novum opus, with the initials B and N. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 2r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=6">Bayerische Staatsbibliothek München, Clm 14000, fol. 2r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f004v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f004v-zoom.jpg" alt="A page with two columns of gold writing in a border of pink and orange fans on gold. A large gold letter E with interlace stands beside a dark red panel with lines of gold capitals. A strip of curling pink leaves divides the columns.">
+  <figcaption>The letter of Eusebius to Carpianus on the canon tables, with the initial E. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 4v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=8">Bayerische Staatsbibliothek München, Clm 14000, fol. 4v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
-
-The second page of the opening carries the beginning of the text announced on the facing page: Jerome's letter to Pope Damasus, which introduces his revision of the Latin Gospels. Its first words are written in gold capitals on red bands: *Beatissimo papae Damaso Hieronimus. Novum opus me facere cogis ex vetere*, "To the most blessed Pope Damasus, Jerome. You urge me to make a new work out of an old one". Two great initials, B and N, mark the address and the first word of the letter.
-
-The letter was written by Jerome in Rome in 383 or 384, at the request of Damasus, who had asked him to revise the existing Latin translations of the Gospels against the Greek. Jerome explains the difficulties of the task, the need to correct the errors of copyists, and the system of the canon tables of Eusebius, which follow in the book. The letter stood at the head of most medieval Gospel books as the authority for the Vulgate text.
-
-The initial B is the largest decorated letter of the opening. Its shaft and its two bowls are made of gold bands filled with interlace; the spaces inside and around the letter are filled with knots and scrolls of gold on blue, green and red, with leaves of acanthus emerging from the knots. The initial N below is a smaller version of the same design, its diagonal filled with interlace and its spaces with gold leaves on green and blue.
-
-The style is again that of the Franco-Saxon books, with its interlace descended from Insular art, combined with Carolingian acanthus. The court painters used the Franco-Saxon initial for the incipit pages and reserved the figural style of Reims for the miniatures. The two traditions remain distinct within the book, each applied to its own kind of page.
-
-The red bands on which the capitals are written imitate purple. In the luxury books of late antiquity and in some Carolingian manuscripts, whole pages were dyed or painted purple and written in gold or silver. In the Codex Aureus the purple is reduced to painted bands on the incipit pages and to panels on a few miniatures, while the main text is written in gold on the natural colour of the parchment.
-
-Between the bands, the photograph shows faint lines of uncial script and the traces of further text, written on the other side of the leaf and visible through the parchment. They show the density of the gold script, which on the pages of text fills the whole framed field in two columns.
-
-The border of the page is a broad band of acanthus in red, pink and gold, framed by thin lines of colour. Its leaves turn alternately inward and outward around the four sides, and its corners are marked by larger leaves. The border is related to that of the facing page but not identical: the variation of borders across each opening is a deliberate feature of the book.
-
-Together, fol. 1v and fol. 2r form a double opening, the first of the book. The great initial I on the left and the great initial B on the right stand face to face, with their gold capitals on red bands. The reader saw them as a single display of letters, the entrance to the book through the words of Jerome, its translator.
-
-### Charles the Bald Enthroned (fol. 5v)
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v-zoom.jpg" alt="A full-page painting. A crowned king with a moustache, in a gold mantle over a blue tunic with gold flowers, sits on a jewelled throne under a red and gold dome on columns, with a green and red curtain behind him and a hand reaching down from a circle of sky above. Two angels fly towards him at the top. Beside him stand two young men, one holding a sword in a sheath, the other a spear and a round shield; at the outer edges two crowned women hold up horns of plenty. Golden crowns hang under the side arches. Above and below the picture, panels of purple-red carry lines of gold capital letters.">
-  <figcaption>Charles the Bald enthroned, with armour-bearers, personifications of his lands and the hand of God. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 5v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=10">Bayerische Staatsbibliothek München, Clm 14000, fol. 5v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005r-zoom.jpg" alt="A page with two columns of gold writing in a border of curling leaves. A gold letter S that ends in the heads of beasts stands on blue and green in the left column, with short dark red bands beside it. The right column is written only in its upper third. Below, the arches, columns and verses of the picture on the other side show through.">
+  <figcaption>The end of the letter of Eusebius and a further text on the canon tables, with the initial S. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 5r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=9">Bayerische Staatsbibliothek München, Clm 14000, fol. 5r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The portrait of Charles the Bald is the most famous page of the book and one of the principal images of Carolingian kingship. The king sits frontally on a jewelled throne under a domed canopy, wearing a crown, a gold mantle over a blue tunic and jewelled shoes; he holds an orb on his left knee and raises his right hand to his breast. From the circle of heaven at the top of the dome, the hand of God reaches down over his head. Two angels fly towards him from the upper corners, pointing to him with their staffs.
+### Charles the Bald enthroned (fol. 5v)
 
-At his sides stand two young armour-bearers, one holding a sheathed sword, the other a spear and a round shield. Beyond the columns, at the outer edges, two crowned women hold up horns of plenty; the verses written in the margins beside them identify them as Francia and Gotia, the lands of the king, Gotia being the southern province of Septimania. Golden votive crowns hang under the side arches. The whole scene takes place in an architecture of columns and arches that recalls a palace hall or the apse of a church.
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v-zoom.jpg" alt="A full-page painting. A crowned king with a moustache, in a purple mantle shot with gold over a blue tunic with gold flowers, sits on a jewelled throne under a dome on columns. His right hand is raised to his breast and his left lies open on his knee. A hand reaches down from the sky above him, and two angels with staffs fly at the top. Two young men stand beside him, one with a sheathed sword, the other with a lance and a round shield. At the outer edges two women with crowns like city walls hold horns of flowers. Purple panels above and below carry gold capitals.">
+  <figcaption>Charles the Bald enthroned, with armour-bearers, Francia and Gotia, angels and the hand of God. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 5v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=10">Bayerische Staatsbibliothek München, Clm 14000, fol. 5v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
-Above and below the picture, panels of purple-red carry twelve lines of verse in gold capitals, four above and eight below, in the text edited by Ludwig Traube:
+The king sits on a jewelled throne under a dome on columns. He wears a crown, a blue tunic with gold flowers and a purple mantle shot with gold. His right hand is raised to his breast, and his left hand lies open on his knee. The round red shapes beside him are the ends of the cushion. The hand of God reaches down from an arc of sky, and two angels with staffs fly above the arches.
+
+An armour-bearer with a sheathed sword stands at the left, and another with a lance and a round shield at the right. Two women with crowns like city walls stand at the outer edges and carry horns filled with flowers. The verses name them Francia and Gotia. Sanftl identified Gotia as Septimania, the coastal land between the Rhône and the Pyrenees that is now Languedoc, and Traube followed him.
+
+The poem is written on purple panels, four lines above the king and eight below:
 
 Hic residet Karolus divino munere fultus,<br>
 Ornat quem pietas et bonitatis amor.<br>
@@ -358,38 +260,62 @@ Louis was just (no other king was more just than he),<br>
 who by the grace of God begot this offspring.<br>
 Gracious Judith, of illustrious blood, bore him to her husband<br>
 while his father was giving laws to his own kingdoms.<br>
-He took his name from the name of Charles the Great,<br>
+From the name of Charles the Great he took his name,<br>
 the name and its token, holding his sceptre.<br>
-Here he shines with the many-coloured crown of King David<br>
+Here he shines as David in the many-coloured crown of a king<br>
 and holds the laws of Solomon the teacher.<br>
-By the command of this man this codex shines with gold,<br>
+By his command this codex shines with gold as well,<br>
 he who with the favour of God has built many good things.
 {: .quote-translation}
 
-Four more lines are written inside the picture. Above the armour-bearer with the sword, at the right of the king, and above the one with the shield, at his left, a couplet asks for the protection of Christ: *Arma tibi faveant Christi stabilita per aevum, / Muniat et clipeus semper ab hoste suus*, "May the arms of Christ, established for ever, favour you, and may his shield always guard you from the enemy". In the margins, beside the two crowned women, are the lines *Francia grata tibi, rex inclite, munera defert*, "Francia brings you welcome gifts, illustrious king", and *Gotia te pariter cum regnis inchoat altis*, "Gotia likewise, with the lofty kingdoms, begins with you". The poem names the father and mother of the king, compares him with Charlemagne, David and Solomon, and ends with the making of the book itself.
+This is our translation, compared with the English version printed by Pizzinato. One couplet belongs to the two armour-bearers, with one line above each:
 
-The type of the image comes from late antique and Byzantine images of the enthroned emperor, surrounded by guards and personified provinces. Charles had been portrayed enthroned before, in the First Bible made at Tours about 845, where he receives the book from the monks, and he would be portrayed again in the Bible of San Paolo fuori le Mura. In the Codex Aureus the image is not a presentation scene: the king sits alone in majesty, under the hand of God, and the angels point to him.
+Arma tibi faveant Christi stabilita per aevum,<br>
+Muniat et clipeus semper ab hoste suus.
+{: .quote-latin}
 
-The painting is in the agitated style of the court school. The drapery of the armour-bearers and of the angels is drawn with quick, broken lines and highlights in white and gold; the faces are lively, with large eyes; the gold of the throne, the mantle and the dome is applied in thick layers that glitter in the light. The painter combined the solemn frontality of the king with the movement of the figures around him.
+May the arms of Christ, firm through a lifetime, favor you for eternity,<br>
+And may his shield always defend you from the enemy.
+{: .quote-translation}
 
-The portrait faces the Adoration of the Lamb on fol. 6r, and the two pages form a single opening. On the left, the earthly king sits enthroned; on the right, the Lamb of God is adored by the twenty-four elders of the Apocalypse, who offer him their crowns. The verses of the facing page say that Charles gazes towards the Lamb, and the opening has been read as an image of the king in prayer before the heavenly throne, his crown and his rule received from God.
+Francia and Gotia each speak one line, written in the margin beside them:
 
-The image had a long life after Charles. At Regensburg in the early eleventh century, the painters of the Sacramentary of Henry II adopted the scheme for the portrait of the Ottonian emperor, and the throne image of the Codex Aureus became a model for the representation of the ruler in Bavarian book painting. The portrait of a West Frankish king thus became part of the imagery of the German emperors.
+Francia grata tibi, rex inclite, munera defert.<br>
+Gotia te pariter cum regnis inchoat altis.
+{: .quote-latin}
 
-### The Adoration of the Lamb (fol. 6r)
+Grateful Francia bears gifts to you, O distinguished king.<br>
+Gotia equally begins to honor you with lofty kingdoms.
+{: .quote-translation}
+
+The English of the first couplet was adapted from Michael Herren and is cited by Riccardo Pizzinato. The two lines of Francia and Gotia are also cited from Pizzinato, who does not name the translator.
+
+Other books show the same king enthroned. Pizzinato compares the First Bible of Charles the Bald of about 845 (Paris, lat. 1, fol. 423r) and the Bible of San Paolo fuori le mura in Rome of about 869 (fol. 1r). In the Codex Aureus Swarzenski found only insignificant repainting on this page.
+
+### The adoration of the Lamb (fol. 6r)
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f006r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f006r-zoom.jpg" alt="A full-page painting. At the top, in a red and gold circle, a gold lamb with a cross halo stands on a scroll beside a chalice, against a dark blue sky with gold stars. Below, a great curved band of old men with white beards in pale robes, arranged in two crowded rows like the sides of a bowl, all lift gold crowns towards the lamb. A large gold star shines in the dark blue space between them. At the bottom left a half-naked man sits by blue water, and at the bottom right a dark-skinned woman with a horn of plenty sits on rocks. Below the picture, lines of gold capitals on a red panel.">
-  <figcaption>The Adoration of the Lamb by the twenty-four elders (Revelation 4–5), with the Earth and the Sea. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 6r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=11">Bayerische Staatsbibliothek München, Clm 14000, fol. 6r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f006r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f006r-zoom.jpg" alt="A full-page painting. At the top a gold lamb with a cross halo stands on a scroll beside a chalice, in a round frame with writing. Below, old men with white or grey hair rise from their seats in two curved rows and lift gold crowns. At the bottom left a half-naked bearded man with claws on his head rests one hand on an overturned jar and holds a long staff. At the bottom right a half-naked, dark-skinned woman holds two horns with flowers. Lines of gold capitals fill a red panel at the foot.">
+  <figcaption>The Adoration of the Lamb by the twenty-four elders (Revelation 4–5), with the Sea and the Earth. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 6r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=11">Bayerische Staatsbibliothek München, Clm 14000, fol. 6r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The page faces the portrait of Charles the Bald and shows the vision of the Book of Revelation, in which the twenty-four elders cast their crowns before the throne of God and worship the Lamb that was slain. At the top, in a circle framed in red and gold, the Lamb stands with a cross halo, beside a chalice, on a scroll that represents the sealed book of the vision. Below, the elders, white-haired and bearded, fill a great curved band like the sides of a bowl, and all of them raise their gold crowns towards the Lamb.
+The Lamb of the Apocalypse stands on a scroll in a round frame, with a chalice at the right that receives its blood. Stars shine in the sky around the frame. The twenty-four elders rise from their seats in two curved rows and hold out their crowns (Revelation 4 and 5). Pizzinato counts them as twelve prophets and twelve apostles, as the poem does.
 
-The space inside the curve is a deep blue night sky, scattered with gold stars, with a single large star at the centre. Above the circle of the Lamb, bands of pink, green and blue form the arc of heaven. The composition is circular: the eye moves from the elders upward along the curve to the Lamb, and back down to the star at the centre. The painter organised a crowd of twenty-four figures into a single movement of adoration.
+The Sea sits at the lower left. He is a bearded, half-naked man with red claws on his head. His hand rests on an overturned jar, and he holds a staff that Sanftl and Leitschuh call a trident and Pizzinato an oar. The Earth sits at the lower right, a dark-skinned woman with two horns of flowers.
 
-At the bottom, at the two ends of the curve, sit two personifications. On the left, a half-naked man sits beside blue waters; on the right, a dark-skinned woman with a horn of plenty sits on rocks with plants. They represent the Sea and the Earth, the *tellus* and the *maris facies* of the verses below, the whole of creation joining in the worship of the Lamb, as in the vision: "every creature which is in heaven, and on the earth, and under the earth, and such as are in the sea" (Revelation 5:13).
+A couplet runs around the Lamb:
 
-Two lines surround the Lamb in the ring of its medallion: *Suscipit, agne, tuum, populus, venerande, cruorem / Et synagoga suo fuscata colore recessit*, "The people receive your blood, O venerable Lamb, and the synagogue, darkened with its own colour, has withdrawn", a couplet adapted from Sedulius. Below the picture, eight lines of gold capitals on a red panel explain the scene, in the text edited by Traube:
+Suscipit, agne, tuum populus venerande cruorem,<br>
+Et synagoga suo fuscata colore recessit.
+{: .quote-latin}
+
+O venerable Lamb, the people receive your blood,<br>
+And the synagogue, darkened by its color, recedes.
+{: .quote-translation}
+
+The English was adapted from Michael Herren and is cited by Riccardo Pizzinato. Traube compared the second line with a verse of Sedulius, a Christian poet of the fifth century. It sets the Christian people, who receive the blood of the Lamb, against the synagogue, which withdraws. No synagogue is painted on the page.
+
+The poem below the picture has eight lines:
 
 Omnia, quae praesens tellus producit alendo<br>
 Et maris haec facies limbo circumvenit amplo,<br>
@@ -405,32 +331,30 @@ All that this present earth brings forth and nourishes,<br>
 and all that this face of the sea encircles with its wide border,<br>
 venerate you, O Lamb, as God on the high throne.<br>
 The renowned white-haired throng, the venerable order of the prophets,<br>
-the company of the apostles, pressing on with heavenly crowns,<br>
-praise, adore and love you with devoted hearts;<br>
-and Prince Charles beholds you with open face,<br>
+and the company of the apostles, pressing on with heavenly crowns,<br>
+praise you, worship you and love you with devout heart;<br>
+and Prince Charles gazes with open face,<br>
 praying that he may live long with you for ever.
 {: .quote-translation}
 
-The verses read the twenty-four elders as the prophets and the apostles, the witnesses of the two Testaments, and the first lines, which Traube traced to a poem of Alcuin written for a picture of the Lamb with the elders, the earth and the sea, name the two figures at the base of the page. In his description of 1786, Colomann Sanftl identified the male figure as Neptune with an urn and a trident. The image of the elders adoring the Lamb has a long history in Early Christian art, especially in the apse and triumphal arch mosaics of Rome, such as that of Santi Cosma e Damiano. It was also associated with the imperial ceremonial of the *aurum coronarium*, the offering of crowns to the emperor. In the Codex Aureus, the offering of crowns to the Lamb, on the page facing the crowned king, makes the point that every earthly crown is received from God and must be offered back to him.
+This too is our translation, compared with that of Herren.
 
-The style is that of the court school at its most dynamic. The elders are drawn with quick strokes, with white highlights on their hair and garments, and the crowns are painted in thick gold that catches the light. Their faces, turned upward, vary in expression; their bodies lean towards the Lamb. The repetition of the same gesture by many figures gives the page the rhythm of a liturgical chant.
+**One opening or two pages?** Today Charles sits on the left page of an opening and the Lamb appears on the right. Two scholars give very different accounts of this. For Swarzenski the opening is the work of Ramwold. He thinks that the leaf with the Lamb was at first the opening leaf of the whole book, with Christ in Majesty on its front and the Lamb on its back. His evidence is the extract from the verses in Paris, made while the codex was still in its first state. It places the Majesty "at the front of the codex" and the Lamb "on the other page". In his account Ramwold moved the leaf behind the portrait of the king and turned it round. The empty front of the next leaf, the present fol. 1r, then became the first page and was free for his own portrait. Swarzenski adds that fols. 1 and 6 are single leaves, so that the change was easy.
 
-The opening of fol. 5v and fol. 6r must be read together. Charles, on the left, looks out from his throne; the Lamb, on the right, receives the worship of heaven and earth. The verses on the right page name Charles as one who beholds the Lamb *vultu aperto*, with open face, and prays to live with him for ever. The king is shown in majesty but also in devotion, as a member of the worshipping community before the throne of God.
+Pizzinato reads the two pages as a pair that was planned from the start. In his view the king looks across at the Lamb, as the last lines of the poem say, and the two pages set an earthly court beside a heavenly one. He compares them to the two halves of a diptych. The prayer book of Charles in Munich has a similar pair, with the king kneeling before the crucified Christ (fols. 38v–39r). Pizzinato relates the pictures to Eriugena's teaching on the vision of God. The two accounts cannot both be right about the first place of the leaf, and Pizzinato's article does not discuss Swarzenski's argument.
 
-The page is one of the rare full-page images of the Adoration of the Lamb in Carolingian painting. Its composition, with the curved crowd of elders and the personifications at the base, has been compared with lost apse decorations of the Carolingian period. Whatever its model, it is one of the most powerful images of the court school of Charles the Bald.
+The model of the Lamb page is debated as well. Hermann Schnitzler (1964), Hubert Schrade (1965), Koehler and Mütherich (1982) and Diebold (1993) thought of the mosaic in the dome of Charlemagne's chapel at Aachen. Anton von Euw (2004), Charles McClendon (2005) and Eliza Garrison (2012) had doubts (all cited by Pizzinato). Swarzenski found repainting here of the same kind as in the portraits of John and Mark, though less easy to grasp.
 
 ### Christ in Majesty (fol. 6v)
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f006v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f006v-zoom.jpg" alt="A full-page painting within a border of gold and pink leaves. At the centre, in a pointed oval of blue, green and red, Christ with a cross halo sits on a globe, holding a disc in his raised right hand and a red book on his knee. Four round medallions above, below and at the sides contain half-length bearded men holding scrolls. In the four corners, between curved bands of colour, four seated men write or hold scrolls, and small creatures appear between them: a winged man, an eagle, a lion and an ox. Gold capitals run across the top and bottom of the page.">
-  <figcaption>Christ in Majesty with the four evangelists, their symbols and the four major prophets. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 6v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=12">Bayerische Staatsbibliothek München, Clm 14000, fol. 6v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f006v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f006v-zoom.jpg" alt="A full-page painting in a border of gold and pink leaves. At the centre, in a pointed oval, Christ with a cross halo sits on a globe, with a small gold disc in his raised right hand and a closed red book on his knee. Four roundels hold half-length prophets with scrolls, the lowest of them young and beardless. Four seated evangelists write in the corners, each with his symbol. Gold capitals run across the page.">
+  <figcaption>Christ in Majesty with the four prophets, the four evangelists and their symbols. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 6v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=12">Bayerische Staatsbibliothek München, Clm 14000, fol. 6v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The third full-page miniature shows Christ in Majesty. Christ sits at the centre of the page in a pointed oval, a mandorla, with a cross halo, enthroned on a globe. He holds a small disc, the sphere of heaven, in his raised right hand and a closed red book on his left knee. The mandorla is formed by concentric bands of blue, green and red, and it is the centre of a geometric design that organises the whole page.
+Christ sits on a globe within a pointed oval. He holds a small gold disc in his raised right hand and a closed red book on his knee. Half-length prophets with scrolls appear in four roundels: Isaiah at the top, Jeremiah at the left, Ezekiel at the right and Daniel, young and beardless, at the bottom. The evangelists write in the corners. Matthew is at the upper left, John at the upper right, Mark at the lower left and Luke at the lower right, each with his symbol.
 
-From the mandorla, four circles project like the arms of a cross: one above, one below and one at each side. Each contains a half-length bearded man holding a scroll. They are the four major prophets of the Old Testament, Isaiah above Christ, Daniel below him, Jeremiah and Ezekiel at the sides, each identified by a line of verse written in the band of his circle. In the four corners of the page, between curved bands of colour, the four evangelists sit writing or holding scrolls, Matthew and John above, Mark and Luke below, and their symbols, the winged man, the lion, the ox and the eagle, appear in the spaces between them.
-
-The design is explained by fourteen lines of verse, distributed over the page: two around the mandorla, two at the top, one in the band of each of the eight medallions and corner fields, and two at the bottom. In the text edited by Traube they read:
+Fourteen lines of verse are spread over the page. The first two surround Christ, and the next two are at the top. Each prophet and each evangelist then has one line beside him, and the last two lines are at the bottom:
 
 Christus, vita hominum, caelorum gloria summa,<br>
 Librat tetragonum miro discrimine mundum.<br>
@@ -449,7 +373,7 @@ Quae proceres octo ore pio reboant.
 {: .quote-latin}
 
 Christ, the life of men, the highest glory of the heavens,<br>
-holds the four-square world in balance with wondrous order.<br>
+holds the four-square world in balance with wondrous distinction.<br>
 Painted in square order with various figures,<br>
 the hosts of the saints behold great joys.<br>
 Of these, Isaiah, filled with the divine gift,<br>
@@ -457,180 +381,493 @@ and Jeremiah likewise sing the wonders of the Lord;<br>
 Ezekiel describes the throne of God and these things,<br>
 and Daniel tells of Christ, the stone cut from the mountain.<br>
 Matthew describes the human birth of Christ;<br>
-you, John, penetrate heaven with your mind as you write;<br>
+you, John, reach into heaven with your mind as you write;<br>
 Mark roars after the manner of a lion with gnashing voice;<br>
 Luke lows with pious love in the song of Christ.<br>
 This present page holds in lovely splendour<br>
 what the eight princes proclaim with pious voice.
 {: .quote-translation}
 
-The eight princes, *proceres octo*, are the four prophets and the four evangelists, arranged around Christ in a square. Lines 3 to 8 are adapted, according to Traube, from a poem of Alcuin written for the frontispiece of a codex with Christ, the four evangelists and the four prophets, a sign that the scheme of the page goes back to a model of the court of Charlemagne. The arrangement expresses the agreement of the Old and New Testaments. The prophets foretold Christ, the evangelists recorded his life, and both are gathered around him as witnesses. The same idea governs other Carolingian images of Christ in Majesty, such as the frontispieces of the Bibles of Tours, where the prophets and the evangelists surround the enthroned Christ. In the Codex Aureus, it opens the sequence of the Gospels with a vision of their unity.
+The translation is our own. Swarzenski saw little repainting here. He suggested, as a very doubtful guess, that the head of Matthew was retouched in the second restoration.
 
-The page also corresponds to the front cover of the book. On the cover, Christ in Majesty sits in the centre, surrounded by the evangelists; on fol. 6v, he sits again in the centre, surrounded by evangelists and prophets. The reader who opened the gold cover found inside the same image painted, with the addition of the prophets. Cover and page form a frame around the beginning of the book.
+### The canon tables (fols. 7r–12v)
 
-The style of the evangelists in the corners is close to that of the full-page portraits that open each Gospel. They sit on blocky seats, with desks and book chests, in voluminous mantles drawn with quick lines; they turn to look upward or bend over their writing. The prophets in the medallions, holding open scrolls, are shown in half figure, in the manner of portrait busts.
+Eusebius of Caesarea drew up ten lists, or canons, that show which passages the Gospels share. The first canon has the passages found in all four, and the tenth those found in only one. The twelve tables of the codex set the numbers in gold between painted columns, under small arches and one large arch. Birds, plants and bands of coloured sky fill the space outside the arch.
 
-The colours are richer here than on the incipit pages: deep blue, green, red, purple and gold, with white highlights. The background is divided into curved bands of colour that suggest the spheres of heaven. The painter combined the abstract geometry of the design with lively figures, a combination characteristic of the court school of Charles the Bald.
-
-Christ in Majesty on fol. 6v closes the prefatory cycle of three miniatures. After the king enthroned and the Lamb adored by heaven and earth, the reader sees Christ himself enthroned among the witnesses of both Testaments. The sequence moves from the earthly ruler to the heavenly ruler, and only then, after the canon tables, to the Gospels themselves.
-
-### The First Canon Table (fol. 7r)
+The symbols of the evangelists appear on a blue ground under the great arch, and they hold up the title of each canon. As a rule, only the Gospels compared in the table are represented. On fol. 9v, for example, the winged man, the ox and the eagle carry the scroll of the third canon, for Matthew, Luke and John.
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f007r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f007r-zoom.jpg" alt="A manuscript page with a large round arch on five painted columns. Inside the arch, on a dark blue ground, four winged creatures with gold halos hold an open book reading CANON PRIMUS IN QUO QUATTUOR: a winged man, a lion, an ox and an eagle. Two grey birds stand on a red band above the arch. Below, four small arches over the columns carry red labels with the names MATH, MARC, LUC, IOH, above four columns of Roman numerals written in gold. The columns are painted with marbling and zigzags, with gold capitals and bases. A broad border of gold rosettes on red frames the page.">
-  <figcaption>The first canon table, with the symbols of the four evangelists holding a book inscribed CANON PRIMUS IN QUO QUATTUOR. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 7r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=13">Bayerische Staatsbibliothek München, Clm 14000, fol. 7r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f007r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f007r-zoom.jpg" alt="A page with a large round arch on five painted columns. Inside it, on dark blue, a winged man, a lion, an ox and an eagle hold an open book reading CANON PRIMUS IN QUO QUATTUOR. Two grey birds stand on a red band above. Under four small arches are columns of gold numerals. A border of gold rosettes on red frames the page.">
+  <figcaption>The first canon table, with the symbols of the four evangelists. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 7r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=13">Bayerische Staatsbibliothek München, Clm 14000, fol. 7r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The canon tables are the system devised by Eusebius of Caesarea in the fourth century to show which passages the four Gospels have in common. Each Gospel is divided into numbered sections, and the tables list in parallel columns the numbers of the corresponding sections. The first canon lists the passages common to all four Gospels, and is therefore headed *Canon primus in quo quattuor*, "The first canon, in which the four". The Codex Aureus has twelve pages of canon tables.
-
-The tables are set under painted arcades, as in most Gospel books from late antiquity onwards. On fol. 7r, a great round arch rests on the two outer columns, and four smaller arches on five columns frame the four columns of numbers. The labels at the top of the columns, in red, give the abbreviated names of the evangelists: *Math*, *Marc*, *Luc*, *Ioh*. The numbers are written in gold, in Roman numerals, and the corresponding groups are separated by thin red lines.
-
-Inside the great arch, on a dark blue ground, the four symbols of the evangelists, all winged and with gold halos, hold together an open book inscribed *Canon primus / in quo quattuor*. The winged man is at the left, the lion at the top, the eagle at the right and the ox below. The symbols, gathered around a single book, express the content of the first canon: the four Gospels agreeing in one text.
-
-Above the arch, on a red band, two grey birds stand facing each other, a motif of the canon tables of late antique and Carolingian Gospel books that recalls the birds of paradise. Between the arch and the frame, scrolls of acanthus fill the corners. The columns are painted to imitate precious stones and marble, with marbled and zigzag patterns, gold capitals of foliate type and round gold bases.
-
-The broad border of the page, with gold rosettes on a red ground and green centres, frames the arcade like a jewelled setting. The rosettes recall the stones of the cover, and the arcade, with its painted marbles, recalls architecture. The canon table is both a tool for the reader and a decorated monument.
-
-The canon tables of the Codex Aureus draw on several models. The great arch enclosing smaller arches comes from the canon tables of the court of Charlemagne and of Tours, while the symbols holding a book in the lunette are a motif of the court school. The variation of columns, arches and lunettes from page to page across the twelve tables makes them a sequence of architectural images.
-
-The canon tables were not only decorative. A reader who wanted to find a parallel passage could look up the section number in the margin of the Gospel text, find it in the tables and then find the corresponding numbers in the other Gospels. In a book of this size and splendour, used chiefly in the liturgy, the tables were perhaps consulted less than in study books, but they were an indispensable part of a complete Gospel book.
-
-The foliation, written in the upper right corner as 7, places this page immediately after Christ in Majesty. The canon tables thus follow the three prefatory miniatures and lead to the Gospel of Matthew, whose portrait is on fol. 16r.
-
-### Saint Matthew (fol. 16r)
-
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016r-zoom.jpg" alt="A full-page painting under a round arch with a meander pattern, on columns. A bearded saint with a gold halo, in a purple-pink mantle, sits on a large jewelled throne set with white pearls, holding a pen near his chin and a scroll in his left hand, his eyes turned upward. On either side stands a tall tower-like building with open doors revealing scrolls, and a round box of scrolls stands at the right. Above, on a red band of sky with plants, a small winged angel points towards him. Below the throne lies a strip of green with white flowers and a large field speckled with gold and red.">
-  <figcaption>Saint Matthew with his symbol, the angel. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 16r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=28">Bayerische Staatsbibliothek München, Clm 14000, fol. 16r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f007v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f007v-zoom.jpg" alt="A page with a large arch on five painted columns. On the blue ground under the arch a winged man, a lion, an ox and an eagle hold an open book. Two peacocks spread their tails on either side of the arch. Gold numerals fill four columns under small arches.">
+  <figcaption>The canon tables: the first canon, continued. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 7v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=14">Bayerische Staatsbibliothek München, Clm 14000, fol. 7v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The portrait of Matthew opens the first Gospel. The evangelist sits on a great throne, its frame set with rows of pearls, under a round arch on columns. He holds a pen raised to his chin and a scroll in his left hand, and he turns his eyes upward, towards the source of his inspiration. His mantle, purple and pink, is drawn in broad folds with white highlights.
-
-Above him, beyond a band of blue waves, a red strip of sky with small plants and trees forms a heavenly landscape. In it flies his symbol, the winged man or angel, who stretches out a hand towards him. The angel is small and almost hidden in the upper part of the picture, but the gaze of Matthew connects the two figures across the space of the page.
-
-On either side of the throne stands a tall building like a tower, with a pitched roof and open doors through which rolled scrolls can be seen. At the right, a round box, a *capsa*, holds more scrolls. These buildings have been read as libraries or as the cities of the Old and New Testaments; they place the evangelist among the books and documents from which his Gospel is drawn.
-
-The lower part of the page is occupied by a large rectangular field speckled with gold, red and white dots, below a strip of green ground with white flowers. This speckled field, which recurs in all four portraits, has been compared with mosaic or with a jewelled textile; it is a purely ornamental ground on which the throne and the buildings stand.
-
-The type of the portrait, an evangelist seated and writing, looking up to his symbol, comes from the Gospel books of the Carolingian schools, especially those of Reims, where the evangelists are shown in a state of inspired excitement. The upward gaze and the raised pen of Matthew belong to this tradition. The architecture around him recalls instead the portraits of the court school of Charlemagne and their late antique models.
-
-The style of the figure is lively and nervous. The outlines are drawn with quick strokes, the highlights are laid in white over the purple, and the face, with its dark beard and wide eyes, expresses intense attention. The pearls of the throne, painted as raised white dots, imitate the work of the goldsmiths who made the cover.
-
-The arch that frames the scene is decorated with a meander pattern in perspective, a motif of classical origin, and rests on columns with foliate capitals. The corners outside the arch are filled with scrolls of acanthus in gold on dark red, and the outer border of the page with gold and pink acanthus. The whole page is conceived as a jewelled frame around a scene of inspiration.
-
-The page carries the folio number 16 in the upper right corner. It is followed on the verso by the incipit page of the Gospel of Matthew, and on fol. 17r by the opening words of the Gospel, *Liber generationis*. Portrait, incipit and initial page thus form the sequence that opens each of the four Gospels in the book. On the verso facing the portrait, fol. 15v, after the chapter list of the Gospel, six lines of verse introduce the evangelist: *Christus ut humanam traxit de virgine vestem, / Mattheus ter iuncto componit in ordine patrum*, "How Christ took a human garment from the Virgin, Matthew sets out in the threefold order of the fathers", a reference to the three series of fourteen generations of his genealogy.
-
-### The Incipit of Matthew (fol. 16v)
-
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016v-zoom.jpg" alt="A manuscript page covered with gold ornament on red within a border of meander and pearls. At the centre, a large circle with a dark blue ground shows a golden lion with a shaggy mane standing on flames and waves, framed by a red ring with gold lettering. Above the circle, a panel reads INCIPIT EVANGELIUM in gold capitals; below it, another panel reads SECUNDUM MATTHEUM. In the four corners, small green roundels hold a winged man, an eagle, a lion and an ox. The rest of the page is filled with gold scrolls, rosettes and leaves.">
-  <figcaption>Incipit page of the Gospel of Matthew, with the lion in a central roundel and the four evangelist symbols in the corners. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 16v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=29">Bayerische Staatsbibliothek München, Clm 14000, fol. 16v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f008r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f008r-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground a lion seen from the front holds up a great sheet reading CANON SECUNDUS, with a winged man at the left and an ox at the right. Two peacocks fly outside the arch. Gold numerals stand between the columns, and there is a hole in the parchment at the lower left.">
+  <figcaption>The canon tables: the second canon. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 8r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=15">Bayerische Staatsbibliothek München, Clm 14000, fol. 8r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The verso of the portrait of Matthew carries the title of his Gospel: *Incipit evangelium secundum Mattheum*, "Here begins the Gospel according to Matthew". The words are written in gold capitals in two rectangular panels, one above and one below a central roundel. They are so closely interwoven with the gold scrolls of the ground that they are difficult to read, and the page reads first as a field of ornament and only then as a title.
-
-At the centre of the page, in a roundel with a deep blue ground, stands a golden lion with a shaggy mane, on a base of red flames and white waves. Around the roundel, a red ring carries a couplet in gold letters: *Hic leo surgendo portas confregit Averni, / Qui numquam dormit, nusquam dormitat in aevum*, "Here the lion, rising, broke the gates of Avernus; he who never sleeps nowhere slumbers for ever". The lion is not the symbol of Matthew but an image of Christ, the lion of the tribe of Judah of the Book of Revelation, who rose from the dead and broke the gates of hell.
-
-The lion belongs to a series of emblems placed at the centre of the incipit pages. According to the verses edited by Traube, the incipit of Luke, on fol. 65v, has the image of a lamb, inscribed *Hunc Moyses agnum monstravit lege futurum*, "This lamb Moses showed in the Law as one to come", and the incipit of John, on fol. 97v, a hand painted in gold, the right hand of the Father, with a prayer for the protection of Charles. The idea that the symbols of the Gospels also signify moments of the work of Christ, Incarnation, Passion, Resurrection and Ascension, was widespread in the Carolingian period, and the lion of the first Gospel announces the Resurrection.
-
-In the four corners of the page, small green roundels hold the four symbols, each winged and haloed: the man at the upper left, the eagle at the upper right, the lion at the lower left and the ox at the lower right. They frame the page as the evangelists frame Christ on the cover and on fol. 6v, and they remind the reader that the Gospel that begins here is one of four.
-
-The ornament of the page is extraordinarily dense. The ground is filled with scrolls of gold on red, with rosettes, leaves and small flowers; the main lines of the design, forming a lozenge around the roundel, are drawn in broad bands of gold with oblique hatching. The border is a meander in perspective in blue, orange and white, framed by rows of white pearls and by a band of gold.
-
-The painted surface imitates goldsmiths' work. The pearls of the border, the gold bands of the lozenge and the medallions in the corners recall the settings and stones of the cover, and the whole page has been compared to an enamelled or jewelled panel. In this sense the incipit pages continue inside the book the splendour of its binding.
-
-The page is the left half of an opening whose right half, fol. 17r, carries the first words of the Gospel in a design of similar structure. The two pages share the same border, the same lozenge framework and the same density of gold, and they were meant to be seen together, as a double title page for the Gospel of Matthew.
-
-The verses around the lion, like those on the other decorated pages, show the care of the makers of the book for the meaning of its images. Each picture is accompanied by words that explain it, and each word is set in the decoration. Text and ornament are not separate in the Codex Aureus; they form a single surface of gold.
-
-### Liber Generationis (fol. 17r)
-
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f017r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f017r-zoom.jpg" alt="A manuscript page covered with gold ornament within a border of meander and pearls. In the upper part, the large interlaced gold letters LIB, filled with dense knotwork in gold, blue and green, with the smaller letters ER beside them. Below, a red panel filled with gold scrolls carries three lines of gold capitals reading GENERATIONIS, IHU XPI FILII DAVID, FILII ABRAHAM. Gold bands form a lozenge around the letters, ending at the sides in roundels filled with leaf scrolls.">
-  <figcaption>Initial page of the Gospel of Matthew, Liber generationis Iesu Christi filii David filii Abraham (Matthew 1:1). Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 17r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=30">Bayerische Staatsbibliothek München, Clm 14000, fol. 17r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f008v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f008v-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground a lion dives from above towards a scroll, between a winged man and an ox. Pairs of cocks fight outside the arch, with two small birds. Gold numerals stand between the columns, and there is a hole in the parchment at the lower right.">
+  <figcaption>The canon tables: the second canon, continued. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 8v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=16">Bayerische Staatsbibliothek München, Clm 14000, fol. 8v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The first words of the Gospel of Matthew, *Liber generationis Iesu Christi filii David filii Abraham*, "The book of the generation of Jesus Christ, the son of David, the son of Abraham", fill the whole of this page. The first word, *Liber*, is formed by a monogram of large letters in the upper half, and the rest of the verse is written in three lines of gold capitals in a red panel below. The name of Christ is abbreviated in the Greek manner as IHU XPI.
-
-The monogram is the most complex piece of ornament in the book. The letters L, I and B are joined into a single design, with the smaller letters E and R beside them; their shafts and bowls are filled with interlace in gold, blue and green, and the spaces between them are packed with knots and scrolls. As on the incipit pages of the prefaces, the interlace is of Franco-Saxon type, descended from the great initial pages of Insular Gospel books such as the Book of Kells and the Lindisfarne Gospels.
-
-The opening of Matthew was the most important initial page of a Gospel book. In Insular books, the first words of Matthew and the monogram of Christ at Matthew 1:18 received the most elaborate decoration. The Codex Aureus follows the Carolingian practice of giving the first words of each Gospel a full page, and it gives to *Liber generationis* the richest design of all.
-
-The page shares its structure with the facing incipit page. Bands of gold form a lozenge whose points touch the sides of the frame, ending in roundels filled with leaf scrolls; inside the lozenge, the monogram and the panel of text replace the central roundel of the lion. The border is the same meander in perspective, framed by pearls and by a band of gold.
-
-The capitals of the panel are written in gold on a red ground covered with gold scrolls, so that the letters almost merge with the ornament. Their reading requires attention, and it has been suggested that such pages were meant less to be read than to be contemplated, as images of the sacred word. The text was known by heart to those who used the book; the page presented it as a treasure.
-
-The genealogy of Christ at the beginning of Matthew had a particular meaning in a book made for a king. It presents Christ as the son of David, the king, and of Abraham, the father of the chosen people. On fol. 5v, the verses beneath the portrait of Charles compare him with David and Solomon. The beginning of the Gospel and the image of the king are connected by the theme of the royal lineage.
-
-The opening of fol. 16v and fol. 17r shows the full splendour of the incipit pages of the Codex Aureus. Decorated pages open the other Gospels too, after their portraits, and mark with them the great divisions of the book. Their density of gold and ornament distinguishes them from the incipit pages of the other books of the court school.
-
-The folio number 17, written in the upper right corner, confirms the sequence of the opening: portrait of Matthew on fol. 16r, incipit on fol. 16v, first words on fol. 17r. The text of the Gospel continues on the following pages in two columns of gold uncials, each page within its own border.
-
-### Saint Mark (fol. 46r)
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f009r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f009r-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground a lion stands between a winged man and an ox and holds a scroll reading CANON SECUNDUS IN QUO TRES. Two birds of prey sit outside the arch. Gold numerals stand between the columns.">
+  <figcaption>The canon tables: the second canon, continued. The library's scan is reversed and is shown here the right way round. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 9r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=17">Bayerische Staatsbibliothek München, Clm 14000, fol. 9r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f046r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f046r-zoom.jpg" alt="A full-page painting under a round arch decorated with a cable pattern and gold scrolls on dark red. A grey-haired saint with a gold halo sits on a throne whose sides end in lion heads, resting his cheek on his right hand, with a pen in his left. To the right, an open book stands on a tall lectern. Behind the throne, a curved building of many coloured storeys with windows fills the background against a blue sky. Above, beyond a band of blue waves, a small winged lion with a halo flies in an orange sky. Below, a band of waves and a large field speckled with red, gold and white.">
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f009v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f009v-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground a winged man, an ox and an eagle hold a scroll. Two tall, long-legged birds stand on green ground outside the arch. Gold numerals stand between the columns.">
+  <figcaption>The canon tables: the third canon. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 9v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=18">Bayerische Staatsbibliothek München, Clm 14000, fol. 9v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f010r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f010r-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground a lion rises above a sheet reading CANON QUARTUS IN QUO TRES, between a winged man and an eagle. Two ducks stand outside the arch. Gold numerals stand between the columns.">
+  <figcaption>The canon tables: the fourth canon. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 10r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=19">Bayerische Staatsbibliothek München, Clm 14000, fol. 10r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Two tables have a different picture. On fol. 10v two angels hold up a green disc with the standing figure of Christ, who shows an open book. On fol. 11r a small round temple with a pointed roof stands in the middle, with an angel and a lion on each side. The *Enciclopedia dell'arte medievale* explains it as the fountain of life.
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f010v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f010v-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground two flying angels hold a green disc with a young Christ, who stands with an open book and stretches out his right hand. An inscription reads CANON QUINTUS IN QUO DUO. Two peacocks stand outside the arch, and dense gold numerals fill the space between the columns.">
+  <figcaption>The canon tables: the fifth canon, with Christ between angels. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 10v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=20">Bayerische Staatsbibliothek München, Clm 14000, fol. 10v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f011r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f011r-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground stands a small round building with a red pointed roof on columns. An angel with an unrolled sheet and a lion are on each side of it. Two pale birds stand above the arch. Lozenges on the columns below hold an ox, a lion, a second ox and an eagle, each with an open book, among gold numerals.">
+  <figcaption>The canon tables: the sixth, seventh and eighth canons, with the fountain of life. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 11r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=21">Bayerische Staatsbibliothek München, Clm 14000, fol. 11r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f011v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f011v-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground an ox and an eagle hold a scroll reading CANON VIIII IN QUO DUO, and a seated winged man holds another reading CANON X MATH. Two dark birds stand outside the arch. Lozenges from the other side of the leaf show through among the gold numerals.">
+  <figcaption>The canon tables: the ninth canon and the beginning of the tenth. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 11v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=22">Bayerische Staatsbibliothek München, Clm 14000, fol. 11v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f012r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f012r-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground a lion at the left and an ox at the right each hold a scroll. Two ducks stand outside the arch. Gold numerals stand between the columns.">
+  <figcaption>The canon tables: the tenth canon, for Mark and Luke. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 12r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=23">Bayerische Staatsbibliothek München, Clm 14000, fol. 12r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f012v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f012v-zoom.jpg" alt="A page with a large arch on painted columns. On the blue ground an eagle stands on a scroll reading CANON DECIMUS IN QUO IOH PROPRIE. Two cocks stand on small columns outside the arch. Gold numerals stand between the columns, and a border of rosettes frames the page.">
+  <figcaption>The canon tables: the tenth canon, for John. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 12v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=24">Bayerische Staatsbibliothek München, Clm 14000, fol. 12v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Swarzenski noticed that the pictures in the arches of fols. 7v, 8r, 10v and 11r match those of the Gospel book of Soissons (Paris, lat. 8850) leaf by leaf. He concluded that they were copied from a work of the court school of Charlemagne. He found repainting in some of the symbols, above all on fols. 8r, 8v and 9v.
+
+### The Gospel of Matthew (fols. 13r–44r)
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f013r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f013r-zoom.jpg" alt="A page framed by palmettes on gold. Five broad dark red bands on white parchment carry large gold capitals reading INCIPIT, ARGUMENTU, EVANGELII, SECUNDUM and MATTHEUM. Dark stains mark the parchment at the top.">
+  <figcaption>The title of the prologue to Matthew. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 13r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=25">Bayerische Staatsbibliothek München, Clm 14000, fol. 13r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f013v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f013v-zoom.jpg" alt="A page with two columns of gold writing in a border of red and pink leaves and gold tufts on green. A large gold letter M with interlace and scrolls stands at the upper left. A dark red panel in the right column carries the title of the list of chapters, and small red fields between the columns hold numbers.">
+  <figcaption>The prologue to Matthew, with the initial M, and the beginning of the list of chapters. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 13v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=26">Bayerische Staatsbibliothek München, Clm 14000, fol. 13v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Six lines on Matthew stand alone on fol. 15v. They are written on purple strips between panels sprinkled with coloured dots:
+
+Christus ut humanam traxit de virgine vestem,<br>
+Mattheus ter iuncto componit in ordine patrum.<br>
+Hic, deitate potens actus quos gessit Iesus,<br>
+Pandit: et in hominis speciem depingitur idem.<br>
+Multa legenda sibi genti descripsit Hebreae,<br>
+Quo nunquam legis sese succumbat in umbris.
+{: .quote-latin}
+
+How Christ put on a human garment from the Virgin,<br>
+Matthew sets out in the threefold order of the fathers.<br>
+Here he unfolds the deeds that Jesus did, mighty in godhead,<br>
+and he himself is painted in the likeness of a man.<br>
+Many things he wrote for the Hebrew people to read,<br>
+so that they should never sink down in the shadows of the Law.
+{: .quote-translation}
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f015v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f015v-zoom.jpg" alt="A page in a wide gold border. Six lines of gold letters stand on dark red strips, which alternate with bare parchment and with panels sprinkled with red, white, gold and blue dots.">
+  <figcaption>The verses on Matthew. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 15v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=27">Bayerische Staatsbibliothek München, Clm 14000, fol. 15v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+This translation and those of the verses on the other evangelists are our own. The threefold order is the family tree of Christ at the start of the Gospel, which Matthew divides into three groups of fourteen generations (Matthew 1:17).
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016r-zoom.jpg" alt="A full-page painting under a round arch on columns. A bearded saint with a gold halo, in a purple-pink mantle, sits on a large jewelled throne, with a pen near his chin and a scroll in his left hand. He looks up. On either side stands a tall building with open doors and scrolls inside. A small winged man in the sky points towards him.">
+  <figcaption>Saint Matthew with his symbol, the winged man. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 16r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=28">Bayerische Staatsbibliothek München, Clm 14000, fol. 16r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Matthew sits on a jewelled throne between two tall buildings full of scrolls. He holds his pen near his chin and looks up, while a small winged man points down at him from the sky. The title page follows on the back of the leaf. A golden lion stands on flames in a blue disc, with the symbols of the evangelists in the corners, and two lines run around him:
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016v-zoom.jpg" alt="A page covered with gold ornament on red in a border of meander. In a blue disc at the centre a golden lion with a shaggy mane stands on flames, inside a red ring with gold letters. Panels above and below read INCIPIT EVANGELIUM and SECUNDUM MATTHEUM. Small green roundels in the corners hold a winged man, an eagle, a lion and an ox.">
+  <figcaption>The title page of the Gospel of Matthew, with the lion. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 16v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=29">Bayerische Staatsbibliothek München, Clm 14000, fol. 16v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Hic leo surgendo portas confregit Averni,<br>
+Qui numquam dormit, nusquam dormitat in aevum.
+{: .quote-latin}
+
+Here the lion, by rising, broke the gates of hell,<br>
+he who never sleeps and nowhere slumbers for ever.
+{: .quote-translation}
+
+The lion of this page is therefore the risen Christ and not the symbol of Mark. The Gospel itself opens on fol. 17r with the letters LIB of *Liber generationis*, filled with interlace.
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f017r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f017r-zoom.jpg" alt="A page covered with gold ornament in a border of meander. The large gold letters LIB, filled with interlace in gold, blue and green, stand in the upper part with ER beside them. A red panel below carries three lines of gold capitals reading GENERATIONIS, IHU XPI FILII DAVID, FILII ABRAHAM.">
+  <figcaption>The beginning of the Gospel of Matthew, Liber generationis (Matthew 1:1). Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 17r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=30">Bayerische Staatsbibliothek München, Clm 14000, fol. 17r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f017v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f017v-zoom.jpg" alt="A page with two columns of gold writing in a double border of gold vine scrolls and pink and green leaves. The names of the ancestors of Christ are set in a list, with the word GENUIT aligned. Dark red fields between the columns carry numbers, and a dark red strip at the top reads SECUNDUM.">
+  <figcaption>The family tree of Christ and the beginning of the story of his birth (Matthew 1:2–24). Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 17v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=31">Bayerische Staatsbibliothek München, Clm 14000, fol. 17v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f018v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f018v-zoom.jpg" alt="A page with two columns of gold writing in a dark red border with gold vine scrolls on white. The strip between the columns alternates scrolls and dark red fields with numbers. The word SECUNDUM stands in the upper border.">
+  <figcaption>A page of text from the Gospel of Matthew (Matthew 2:21–4:3). Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 18v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=32">Bayerische Staatsbibliothek München, Clm 14000, fol. 18v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+### The Gospel of Mark (fols. 44v–62v)
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f044v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f044v-zoom.jpg" alt="A page with two columns of gold writing in a border of dark and pink fans on gold. A dark red panel with gold capitals stands at the top of the left column, above a large gold letter M with interlace and fields of blue and green. A double row of round leaves on red divides the columns.">
+  <figcaption>The prologue to Mark, with the initial M. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 44v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=33">Bayerische Staatsbibliothek München, Clm 14000, fol. 44v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f045r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f045r-zoom.jpg" alt="A page with two columns of gold writing in a border of orange, pink and green leaves with panels of blue and gold. A dark red panel at the top left carries the title of the list. Dark red fields with numbers stand between the columns and in the left border.">
+  <figcaption>The list of chapters of the Gospel of Mark. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 45r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=34">Bayerische Staatsbibliothek München, Clm 14000, fol. 45r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The verses on Mark fill the right column of fol. 45v, after the end of the list of chapters:
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f045v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f045v-zoom.jpg" alt="A page in a painted border, divided by a strip of acanthus. The left column holds the end of a list in gold. In the right column six lines of gold capitals stand on dark red strips with bare parchment between them.">
+  <figcaption>The end of the list of chapters of Mark and the verses on the evangelist. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 45v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=35">Bayerische Staatsbibliothek München, Clm 14000, fol. 45v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Filius hic Petri Marcus, quia fonte renatus<br>
+Famine praepulchro perstringit gaudia verbi,<br>
+Quae didicit sollers ipso monstrante magistro<br>
+Pervigil Italicam fecit cognoscere plebem.<br>
+Terribili specie formaris rite leonis<br>
+Tu, quia terribilem fingis rugire leonem.
+{: .quote-latin}
+
+This Mark, son of Peter because he was reborn at the font,<br>
+touches on the joys of the Word in most beautiful speech.<br>
+What he had skilfully learned, as the master himself showed him,<br>
+he watchfully made known to the people of Italy.<br>
+Rightly are you shaped in the fearful likeness of a lion,<br>
+because you make a fearful lion roar.
+{: .quote-translation}
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f046r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f046r-zoom.jpg" alt="A full-page painting under a round arch on columns. A grey-haired saint with a gold halo sits on a throne with lion heads, his cheek on his left hand and a pen in his right hand on his lap. An open book stands on a tall lectern at the right. A curved building of many coloured storeys rises behind him, and a small winged lion flies in an orange sky.">
   <figcaption>Saint Mark with his symbol, the lion. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 46r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=36">Bayerische Staatsbibliothek München, Clm 14000, fol. 46r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Mark is shown in a pose different from that of Matthew. He sits on a throne whose arms end in the heads of lions, resting his cheek on his right hand in the gesture of thought, and holds a pen in his left hand, lowered to his lap. His eyes look out of the picture, not upward. To his right, an open book lies on a tall lectern with a twisted stem. The evangelist is shown meditating before writing.
+Mark rests his cheek on his left hand and holds the pen on his lap in his right. An open book lies on the lectern beside him, and the winged lion flies in the sky. Swarzenski found repainting in this portrait of the same kind as in that of John.
 
-The gesture of the hand at the cheek was a classical image of reflection and melancholy, used for philosophers and poets. In Carolingian evangelist portraits it alternates with the gestures of writing and of inspiration, so that the four portraits of a Gospel book show different moments of the work of the evangelist. Mark's meditation follows Matthew's upward gaze.
-
-His symbol, the winged lion with a halo, flies in the sky above, in an orange band beyond a line of blue waves that form the edge of heaven. As in the other portraits, the symbol is small and placed in the upper part of the picture, as a sign from heaven rather than a companion in the room.
-
-Behind the throne, a curved architecture of several storeys, in bands of blue, green, white, red and gold, with rows of windows, fills the background. It curves around the evangelist like an exedra or the hemicycle of a theatre, and its top is decorated with a row of small knobs. The building turns the portrait into a scene set in a monumental space, but the space is ambiguous, more ornamental than real.
-
-The throne with lion heads belongs to the type of the late antique folding seat, the *sella curulis*, the chair of the Roman magistrates, here transformed into a jewelled throne. Its legs end in lion paws, and its frame is decorated with coloured stones and pearls. The lions of the throne repeat the symbol of the evangelist flying above.
-
-Below the throne lies a band of blue and white waves, and below this the speckled field of red, gold and white that recurs in all four portraits. The arch that frames the scene is decorated with a cable pattern and with scrolls of gold on dark red in the spandrels; the border of the page is of pink and gold acanthus.
-
-The figure is drawn with the nervous, broken lines of the court school, with abundant white highlights on the mantle and on the architecture. The face, with its grey hair and beard, its large eyes and its frown, gives the figure a grave expression. The painter of Mark may be the same as the painter of Matthew; the differences in pose and setting are part of a deliberate variation.
-
-The folio number 46, written at the upper right, shows the length of the Gospel of Matthew in the book: from fol. 17r to about fol. 45, nearly thirty leaves of gold script. On the verso before the portrait, fol. 45v, six lines of verse present Mark as the son of Peter, *Filius hic Petri Marcus*, who made the people of Italy know what he had learned from his master, and explain his symbol as the terrible lion. The Gospel of Mark then opens with its first words, *Initium evangelii Iesu Christi filii Dei*, "The beginning of the Gospel of Jesus Christ, the Son of God".
-
-### Saint Luke (fol. 65r)
+The title page, fol. 46v, has no verses. A young Christ with a scroll stands in a green field with stars, among the four symbols. Swarzenski judged the repainting insignificant, and he wondered whether the outlines of the symbols were sharpened in the second restoration. The great I of *Initium evangelii* fills fol. 47r.
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f065r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f065r-zoom.jpg" alt="A full-page painting under a round arch with gold scrolls and pink feathered bands. A bearded saint with a gold halo, in a grey-white mantle, sits frontally on a throne whose sides end in the heads of beasts, holding a pen in his right hand and an open book on a lectern at his left, his eyes raised. Behind him rise walls and towers of blue and purple masonry with windows and doors; scrolls lie on the walls. Above, in an orange sky with blue mountains, a winged ox with a halo flies at the left. Below, a band of speckled panels and a large field speckled with gold, pink and white.">
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f046v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f046v-zoom.jpg" alt="A page covered with gold ornament on dark red. At the centre a young, beardless Christ stands with a scroll in a green six-sided field with stars. Roundels in the corners hold a lion, an eagle, a winged man and an ox. Gold capitals read INCIPIT EVANGELIUM SECUNDUM MARCUM.">
+  <figcaption>The title page of the Gospel of Mark, with Christ. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 46v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=37">Bayerische Staatsbibliothek München, Clm 14000, fol. 46v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f047r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f047r-zoom.jpg" alt="A page with a great gold letter I of dense interlace that ends in two heads like those of lions. Gold capitals beside it continue the first words of the Gospel. Roundels with blue and gold stars and a frame of gold vines on dark red surround the page.">
+  <figcaption>The beginning of the Gospel of Mark, Initium evangelii (Mark 1:1). Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 47r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=38">Bayerische Staatsbibliothek München, Clm 14000, fol. 47r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f059r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f059r-zoom.jpg" alt="A page with two columns of gold writing. The strip between the columns and the inner border are sprinkled with white and red dots, and dark red fields hold numbers. The outer border has pink and green leaves on gold.">
+  <figcaption>A page of text from the Gospel of Mark (Mark 12:28–13:4). Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 59r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=39">Bayerische Staatsbibliothek München, Clm 14000, fol. 59r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+### The Gospel of Luke (fols. 63r–94v)
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f063r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f063r-zoom.jpg" alt="A page with two columns of gold writing in a border of gold leaves. At the upper left a large gold letter L with interlace is followed by the large plain capitals V and CAS. A dark red panel beside it carries the title. A strip of white and gold leaves divides the columns.">
+  <figcaption>The prologue to Luke, with the initial L. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 63r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=40">Bayerische Staatsbibliothek München, Clm 14000, fol. 63r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The verses on Luke follow the list of chapters on fol. 64v:
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f064v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f064v-zoom.jpg" alt="A page in a painted border with two columns. The left column ends with gold capitals reading EXPLICIT ELENCUS SECUNDUM LUCAM. The verses stand in the right column in gold capitals. A dark red strip between the columns carries numbers, and the word SECUNDUM stands in the upper border.">
+  <figcaption>The end of the list of chapters of Luke and the verses on the evangelist. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 64v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=41">Bayerische Staatsbibliothek München, Clm 14000, fol. 64v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Lucas Achaicis calamo describit honesto,<br>
+Quae tanti sedulus Pauli per verba secutus<br>
+Audierat docilis, peregrina veste decorus.<br>
+Nec pelagi fluctus potuit compescere verbis,<br>
+Iura sacerdotis quin scriberet themate primo:<br>
+Haec ideo facies vituli depingitur illi.
+{: .quote-latin}
+
+With a noble pen Luke describes for the Achaeans<br>
+what he had heard, eagerly following the words of the great Paul,<br>
+ready to learn, and comely in a pilgrim's dress.<br>
+Nor could the swell of the sea keep him from writing<br>
+in words of the rights of the priest in his first theme:<br>
+for this reason the face of a calf is painted for him.
+{: .quote-translation}
+
+The Latin of the fourth and fifth lines is difficult, and our reading of them is not certain. The first theme is the priest Zechariah in the temple, with whom the Gospel of Luke begins (Luke 1:5–9).
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f065r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f065r-zoom.jpg" alt="A full-page painting under a round arch with gold scrolls. A bearded saint with a gold halo, in a grey-white mantle, sits on a throne with the heads of beasts, a pen in his raised right hand and his left hand on an open book on a lectern. Walls and towers of blue and purple stone rise behind him, with scrolls on them. A winged ox flies in the orange sky at the left.">
   <figcaption>Saint Luke with his symbol, the ox. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 65r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=42">Bayerische Staatsbibliothek München, Clm 14000, fol. 65r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-Luke sits frontally on a throne whose arms end in the heads of fantastic beasts, with long necks and open beaks. He holds a pen in his raised right hand and turns his eyes upward, towards his symbol; at his left, on a lectern, lies an open book. His mantle, grey and white with silver highlights, falls in broad folds over his knees, and his bare feet rest on a footstool.
-
-Behind him rises a complex architecture of walls and towers in blue and purple masonry, drawn brick by brick, with dark windows, doors and crenellations. The walls enclose the evangelist on three sides like the walls of a city or a fortress. On the tops of the walls, at left and right, lie rolled scrolls, perhaps the documents from which, according to his prologue, Luke composed his account.
-
-His symbol, the winged ox with a halo, flies in the upper left corner, in an orange sky above a row of blue and white mountains or clouds. The sky above the arch is dark blue. The landscape of the upper part of the picture, more developed than in the other portraits, places the vision of the symbol in a celestial world above the city.
-
-The throne with its beast heads, the lectern with its twisted stem and the footstool are painted in gold, with coloured stones, so that the furniture of the evangelist looks like goldsmiths' work. The painters of the court school repeatedly translated the furniture of the classical evangelist portrait into jewelled objects, in harmony with the gold script and the cover.
-
-The lower part of the page is occupied, as in the other portraits, by a row of panels speckled with colour and by a large field of dots in gold, pink, white and green. The arch is decorated with gold scrolls on red and with pink and blue feathered bands; the border of the page with leaves in many colours, red, blue, green and gold, around pearl-studded bands.
-
-The frontal pose of Luke, with his raised eyes, has been compared with the portraits of the evangelists in the Gospel books of Reims, and the architecture behind him with the cityscapes of late antique painting. The painter combined a classical model with the jewelled ornament of the court and with a palette of unusual richness, in which the blues and purples of the walls dominate.
-
-The page shows signs of use and age: a slight unevenness of the surface, small losses of paint and a cockling of the parchment visible in the raking light of the photograph. They are a reminder that the book, now kept under controlled conditions, was used for centuries in the liturgy of Saint Emmeram and handled by generations of monks.
-
-The folio number 65, written at the upper right, places the portrait at the beginning of the third Gospel. Luke's Gospel, the longest of the four, runs from about fol. 66 to the portrait of John on fol. 97r. On the verso before the portrait, fol. 64v, six lines present Luke as the disciple of Paul who wrote in Achaia and explain his symbol, the calf, by the priesthood with which his Gospel begins. The Gospel then opens with its first words, *Quoniam quidem multi conati sunt*, "Forasmuch as many have taken in hand".
-
-### Saint John (fol. 97r)
+Luke sits before walls and towers. He raises his pen in his right hand and lays his left on an open book, and the winged ox flies in the sky at the left. The title page shows a golden Lamb on a scroll in a blue disc, with the four symbols in the corners. The verses run around the disc:
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f097r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f097r-zoom.jpg" alt="A full-page painting under a round arch with gold leaves on green. An old saint with white hair and beard and a gold halo, in a purple mantle, sits on a throne whose arms end in lion heads, holding a closed white book on his knee and raising his right hand to his breast as he looks upward. Behind him, on a green ground with gold stars, rises a curved wall with arched windows and a row of knobs, with doorways at left and right showing rolled scrolls. Above, in a sky of blue clouds, orange and yellow, a winged eagle with a halo flies at the right. Below, a band of coloured jewels and a large field speckled with gold, pink and white with gold roundels.">
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f065v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f065v-zoom.jpg" alt="A page in a frame of painted stones and pearls. A golden lamb with a green cross halo stands on a scroll in a blue disc, inside a ring with gold letters. Roundels in the corners hold a winged man, an eagle, a lion and an ox. Gold capitals above read INCIPIT EVANGELIUM.">
+  <figcaption>The title page of the Gospel of Luke, with the Lamb. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 65v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=43">Bayerische Staatsbibliothek München, Clm 14000, fol. 65v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Hunc Moyses agnum monstravit lege futurum:<br>
+Cunctis pro populis sufferri vulnera mortis.
+{: .quote-latin}
+
+Moses showed in the Law that this Lamb was to come,<br>
+that the wounds of death should be suffered for all peoples.
+{: .quote-translation}
+
+The opposite page, fol. 66r, completes the title with *secundum Lucam* and gives the first words of the Gospel, *Quoniam quidem*. Painted stones and pearls imitate a jewelled frame on both pages.
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f066r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f066r-zoom.jpg" alt="A page in a frame of painted stones and pearls. A great gold letter Q with interlace fills the centre, with the letters of QUONIAM QUIDEM in and around it. Panels carry the words SECUNDUM LUCAM, and four gold rosettes stand in roundels.">
+  <figcaption>The beginning of the Gospel of Luke, Quoniam quidem (Luke 1:1). Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 66r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=44">Bayerische Staatsbibliothek München, Clm 14000, fol. 66r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+### The Gospel of John (fols. 94v–120r)
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f094v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f094v-zoom.jpg" alt="A page in a border of curling red, green and pale pink leaves on gold. The last lines of the Gospel of Luke stand at the top of the left column, above narrow dark red strips with gold capitals. In the right column wider strips read INCIPIT, PROLOGUS, EUANGELII, SECUNDUM and IOHANNEM. A strip of leaves and pearls divides the columns.">
+  <figcaption>The end of the Gospel of Luke and the title of the prologue to John. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 94v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=45">Bayerische Staatsbibliothek München, Clm 14000, fol. 94v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f095r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f095r-zoom.jpg" alt="A page with two columns of gold writing. A large gold letter H with interlace stands at the upper left, with small dark red strips and blue squares inside it. The strip between the columns has red, gold and violet leaves between rows of coloured dots. The border has dark speckled fields with gold stars at the corners.">
+  <figcaption>The prologue to John, with the initial H. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 95r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=46">Bayerische Staatsbibliothek München, Clm 14000, fol. 95r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The verses on John run across both columns of fol. 96v, on two purple panels:
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f096v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f096v-zoom.jpg" alt="A page with two empty columns of parchment in a painted border. Six lines of gold capitals run across both columns on two dark red bands. The writing of the other side of the leaf shows through.">
+  <figcaption>The verses on John. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 96v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=47">Bayerische Staatsbibliothek München, Clm 14000, fol. 96v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+Cum sancto penitras arcana labore, Iohannes,<br>
+Quae nullus potuit hominum nec mentis acumen,<br>
+Alta sophya nitens unquam penitrare legendo:<br>
+Ut deus aeternus factus caro virgine natus.<br>
+Et quia verborum pennis super astra petisti,<br>
+Te species aquilae sequitur, quae pervolat ethra.
+{: .quote-latin}
+
+With holy labour, John, you reach the secrets<br>
+that no man and no keenness of mind<br>
+could ever reach by reading, for all its striving with high wisdom:<br>
+how the eternal God was made flesh, born of the Virgin.<br>
+And because on the wings of words you made for the stars and beyond,<br>
+the likeness of the eagle follows you, which flies through the heavens.
+{: .quote-translation}
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f097r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f097r-zoom.jpg" alt="A full-page painting under a round arch with gold leaves on green. An old saint with thick white hair and beard and a gold halo, in a purple mantle, sits on a throne with lion heads. He holds an open book upright on his knee and a reed pen in his right hand, and he looks up. A curved wall with arched windows stands behind him, and a winged eagle flies in the sky at the right.">
   <figcaption>Saint John with his symbol, the eagle. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 97r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=48">Bayerische Staatsbibliothek München, Clm 14000, fol. 97r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-John, the last of the evangelists, is shown as an old man with white hair and a white beard, in accordance with the tradition that he lived to a great age and wrote his Gospel last. He sits on a throne with arms ending in lion heads, holds a closed book on his knee and raises his right hand to his breast, while he turns his eyes upward with an intense expression. He neither writes nor meditates: he looks at the vision above him. The verses on the verso before the portrait, fol. 96v, address him as the one who penetrated mysteries that no human mind could reach, and explain his eagle: *Et quia verborum pennis super astra petisti, / Te species aquilae sequitur, quae pervolat ethra*, "And because on the wings of words you sought the heights above the stars, the likeness of the eagle follows you, which flies through the heavens".
+John sits before a curved wall. He holds an open book upright on his knee and a reed pen in his right hand. This is the page that the painters of Ramwold changed most. Swarzenski describes thick, woolly hair and beard in a yellowish white, and the same tone over the neck, the hands and the feet. The nails and joints of the fingers and toes were added too, and a row of black dots marks the edge of the beard on the cheeks. Nothing of the first hand can be recognised any longer in the hair and beard. Swarzenski took the row of dots as a sign of the restoration at the end of the tenth century.
 
-His symbol, the eagle with a halo, flies in the upper right, its wings spread, against a sky of dark blue clouds edged in white, an orange band and a yellow upper zone in which faint traces of further figures can be seen. The eagle, which according to tradition looks directly into the sun, was the symbol of the evangelist who saw most deeply into the divinity of Christ, and whose Gospel begins *In principio erat Verbum*.
+The golden hand of God rises from a green cloud on the title page, fol. 97v. The verses in the ring around it are a prayer for the king:
 
-Behind the throne, on a green ground scattered with gold stars, rises a curved wall with arched windows, crowned by a row of knobs, like those in the portrait of Mark. At left and right, the wall opens into two doorways with curtains, through which rolled scrolls can be seen on shelves. The architecture frames John in a hemicycle, like the apse of a church.
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f097v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f097v-zoom.jpg" alt="A page covered with gold ornament. A golden hand rises from a green cloud in a blue lozenge at the centre, inside a ring with gold letters. Panels above and below read INCIPIT EVANGELIUM and SECUNDUM IOHANNEM.">
+  <figcaption>The title page of the Gospel of John, with the hand of God. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 97v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=49">Bayerische Staatsbibliothek München, Clm 14000, fol. 97v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
-The gesture of the hand at the breast, the closed book and the upward gaze present John as the visionary evangelist. In Carolingian Gospel books, John is often distinguished from the other three by his pose, as the one who received his Gospel by revelation. The image of the four evangelists culminates in this portrait of contemplation.
+Dextera haec patris mundum dicione gubernans<br>
+Protegat et Karolum semper ab hoste suum.
+{: .quote-latin}
 
-The throne, the footstool and the base of the architecture are painted as jewelled objects, with coloured stones and pearls. Below the throne, a broad band of jewels in many colours, blue, green, red and white, separates the scene from the speckled field of the lower part of the page, here organised into a lattice of gold roundels on a ground of pink and gold dots.
+May this right hand of the Father, governing the world by his authority,<br>
+Protect his Charles always from the enemy.
+{: .quote-translation}
 
-The arch is decorated with gold acanthus on green, with pearled bands, and the border of the page with leaves in blue, red and gold. The colour scheme of the page, dominated by green, purple and gold, differs from that of the other portraits; each evangelist has his own palette, within a common structure of arch, throne, architecture, sky and speckled field.
+The English was adapted from Michael Herren and is cited by Riccardo Pizzinato. The Gospel opens on fol. 98r with *In principio erat verbum*, in which the letters I and N are joined in one great sign.
 
-The foliation of this page as fol. 97r, read in the upper right corner of the photograph, places it at the beginning of the last Gospel. The Gospel of John runs from here to the end of the text, followed on fol. 126 by the colophon of the brothers Beringar and Liuthard, which gives the year 870 and the thirty-first year of the reign of the king for whom the book was made.
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f098r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f098r-zoom.jpg" alt="A page filled with fine gold interlace from which large gold letters stand out, with I and N joined at the top and the rest of IN PRINCIPIO ERAT VERBUM below. The frame has roundels with gold rosettes and an outer row of painted green and purple stones.">
+  <figcaption>The beginning of the Gospel of John, In principio erat verbum (John 1:1). Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 98r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=50">Bayerische Staatsbibliothek München, Clm 14000, fol. 98r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
 
-With the portrait of John, the sequence of the evangelists closes. The four portraits, with their different poses, inspiration, meditation, writing and vision, and their different settings, towers, hemicycles and city walls, form a cycle of images of the making of the Gospel. They correspond to the four evangelists of the cover and of Christ in Majesty, and they show the court school of Charles the Bald at the height of its art.
+### The list of readings and the colophon (fols. 120v–126r)
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f125r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f125r-zoom.jpg" alt="A page with two columns of small, slender gold letters on white parchment, with wide spaces between the lines. Many entries begin with a larger letter. A border of orange, violet and grey leaves between red bands with pearls surrounds the columns and divides them.">
+  <figcaption>The list of Gospel readings, in Caroline minuscule. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 125r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=51">Bayerische Staatsbibliothek München, Clm 14000, fol. 125r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The list gives the Gospel passages for the Sundays, weekdays and feasts of the year. Each entry has the number of the chapter and the first and last words of the passage. The lines are small and close, and they too are written in gold.
+
+<figure>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f126r.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f126r-zoom.jpg" alt="A page with two columns of small gold writing in a painted border. In the lower part of the right column verses in gold capitals stand on two dark red strips and on a larger dark red panel. Small lines of gold writing, some of them with dots in place of letters, fill the white strips between them.">
+  <figcaption>The end of the list of readings, the colophon of Beringar and Liuthard and the note of the restorers. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 126r. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=52">Bayerische Staatsbibliothek München, Clm 14000, fol. 126r, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
+</figure>
+
+The list ends in the right column of fol. 126r. The colophon follows in six couplets, on two purple strips and a larger purple panel:
+
+Bis quadringenti volitant et septuaginta<br>
+Anni, quo deus est virgine natus homo.<br>
+Ter denis annis Karolus regnabat et uno,<br>
+Cum codex actus illius imperio.<br>
+Hactenus undosum calamo descripsimus aequor,<br>
+Litoris ad finem nostra carina manet.<br>
+Sanguine nos uno patris matrisque creati,<br>
+Atque sacerdotis servat uterque gradum.<br>
+En Beringarius, Liuthardus nomine dicti,<br>
+Quis fuerat sudor difficilisque nimis.<br>
+Hic tibimet, lector, succedant verba precantis,<br>
+Ut dicas: capiant regna beata dei.
+{: .quote-latin}
+
+Twice four hundred years and seventy have flown by<br>
+since God was born of a virgin as a man.<br>
+Charles was king for three times ten years and one<br>
+when the codex was made by his order.<br>
+Thus far with the pen we have written our way across the billowy sea;<br>
+our ship now rests at the end of the shore.<br>
+We are two, sprung from the one blood of a father and a mother,<br>
+and both of us hold the rank of priest.<br>
+See, Beringar and Liuthard are the names we bear;<br>
+the labour was ours, and it was very hard.<br>
+Here, reader, may the words of one who prays come to you,<br>
+so that you say: may they gain the blessed kingdoms of God.
+{: .quote-translation}
+
+The translation is our own.
+
+The white strips between the purple ones carry more writing in small gold letters. One note records the restoration under Ramwold and is discussed below. Another, in shorthand signs, asks Saint Peter to pray for the writer or his community: *Sancte Petre intercede pro nobis* (Wunderle). The back of the leaf has notes on stones and gold, perhaps of the tenth century.
+
+## From Charles to Regensburg
+
+How the book left the West Frankish kingdom is not known. Arnulf of Carinthia, king of the East Franks from 887 and emperor from 896, owned it later. Wunderle states that there is no sure evidence of when or how he obtained it. Swarzenski thought that it most probably passed from Charles through Saint-Denis and King Odo to Arnulf.
+
+Arnold of Saint Emmeram tells of Arnulf's gift in his book on the miracles of the saint, finished in 1036 or 1037 (Wunderle). After a victory over the Moravians, he says, Arnulf thanked Saint Emmeram, his patron, by giving him all the ornament of his palace. Among the gifts were a square ciborium with a roof of gold and Gospel books covered with gold and gems. One of these books was a cubit long, and its equal could not easily be found. The editor of Arnold's text dated the gift to 893, with a question mark. The Uta Codex, a Gospel lectionary from Regensburg (Munich, Clm 13601), shows the same gifts in a picture on fol. 4r, and Wunderle counts it as an earlier witness than Arnold.
+
+Arnold also tells how the abbey nearly lost the book. King Conrad I visited the tombs in the church, and his chaplains told him that he could claim the precious Gospels of his forerunners. Tuto, the bishop, refused to hand the book over for fear of the saint. When he was threatened, he laid it on the altar before the king and said that whoever took it from the service of Emmeram should be the saint's debtor on the Day of Judgement. The king had it carried off. As he mounted his horse near the monastery he was struck by dysentery, and he gave the book back at once.
+
+A later text from the abbey, the *Translatio sancti Dionysii*, has another story. Arnulf took the body of Saint Denis from the abbey near Paris, and the abbot gave him the Gospel book to recover a part of the relics. Rudolf Köpke, who edited the text in 1854, called the tale a fable and pointed out that Arnulf was never in Paris. Sanftl told the story in 1786 and set beside it a different version by the historian Aventinus. He left the question open.
+
+## Ramwold's restoration
+
+Ramwold became abbot of Saint Emmeram in 975. He died on 17 June 1000 according to Karl Uhlirz, while Pistilli gives his years as 975–1001. A short note in gold on fol. 126r names the two monks who worked for him:
+
+Domni abbatis Ramvoldi iussione hunc librum Aripo et Adalpertus renovaverunt. Sis memor eorum.
+{: .quote-latin}
+
+At the command of the lord abbot Ramwold, Aripo and Adalpertus renewed this book. Remember them.
+{: .quote-translation}
+
+The translation is our own. The note is written in a simple cipher, with groups of dots in place of the vowels: one for *a*, two for *e*, three for *i*, and so on. Sanftl explained the system. Swarzenski found an Aripo and an Adalbert as witnesses in charters of the abbey.
+
+Sanftl described the work in 1786. He believed that the restorers whitened the parchment between the lines and in the margins, went over faded letters with gold and repainted the old pictures, not always with success. Swarzenski studied the pictures one by one in 1901, and his results are given above with each page. He distinguished two hands among the restorers. He would not guess where they came from, but he found them conceivable within the school of Trier. Whether the abbot also had the cover repaired is uncertain. Sanftl thought so, and Wunderle considers small changes probable.
+
+The old book then became a model for the painters of Regensburg. The Sacramentary of Henry II (Munich, Clm 4456) repeats several of its pages. The emperor sits enthroned on fol. 11v in the manner of Charles on fol. 5v. Swarzenski also compared fol. 21r with the hand of God on fol. 97v, and fol. 21v with the Lamb on fol. 65v.
+
+A second restoration followed in the early seventeenth century. A paper slip inside the front cover, transcribed by Wunderle, says that the book was bound and renewed on 18 April 1608 by Melchior Baßmann, a bookbinder and citizen of Regensburg. The year 1608 is also stamped on the back cover, with the saints Emmeram, Denis and Wolfgang. Swarzenski had given the year as 1607.
+
+## Sanftl, Munich and later studies
+
+Colomann Sanftl, a monk, professor of theology and librarian of Saint Emmeram, published the first full study of the codex in 1786. His *Dissertatio* has engravings of the cover, the portrait of the king and the script. In his day the book was set out on the high altar once a year, on the feast of the relics. He also reports that pieces of silk lay between the leaves to protect the paintings. A French traveller, Jacques Esprinchard, had already mentioned purple silk there in 1597 (Wunderle).
+
+The codex later passed from Saint Emmeram to the library in Munich. Karl Halm described it there in the catalogue of 1876. Leitschuh in 1894 and Swarzenski in 1901 studied its pictures, and Traube edited its verses in 1896. Georg Leidinger published a facsimile in colour with five volumes of plates in 1921 and a volume of commentary in 1925 (Pizzinato).
+
+The book was restored again in 1966. The cover was cleaned, some lost pearls were replaced, the spine was renewed and the leaves were bound anew. Remains of the purple silk were found, and sheets of red cotton now lie between the leaves (Wunderle). Koehler and Mütherich published the full description of the codex in 1982, in their volume on the court school of Charles the Bald.
+
+## Sources
+
+**The manuscript**
+
+Munich, Bayerische Staatsbibliothek, Clm 14000. Fifty-two images. Online: [Digitale Sammlungen](https://www.digitale-sammlungen.de/en/view/bsb00096095).
+
+Paris, Bibliothèque nationale de France, lat. 5577, extracts from the verses. Cited by Traube and Swarzenski.
+
+**Medieval texts and their editions**
+
+Arnold of Saint Emmeram, *De miraculis beati Emmerammi*, in *Monumenta Germaniae Historica, Scriptores*, IV, Hanover, 1841, pp. 550–551.
+
+*Translatio sancti Dionysii*, edited by Rudolf Köpke, in *Monumenta Germaniae Historica, Scriptores*, XI, Hanover, 1854, pp. 343–350.
+
+Traube, Ludwig (ed.), *Poetae Latini aevi Carolini*, III, *Monumenta Germaniae Historica*, Berlin, 1896, pp. 241–242 and 252–254. Online: [Internet Archive](https://archive.org/details/poetaelatiniaevi03trau).
+
+Dutton, Paul Edward, and Édouard Jeauneau, "The Verses of the *Codex Aureus* of Saint-Emmeram", *Studi medievali*, third series, 24, 1983, pp. 75–120. Cited by Pizzinato and Wunderle.
+
+Herren, Michael W. (ed.), *Iohannis Scotti Eriugenae Carmina*, Dublin, 1993. Cited by Pizzinato and Szerwiniack.
+
+Herren, Michael W., and Andrew Dunning (eds.), *Iohannis Scotti Eriugenae Carmina*, with *De imagine*, edited by Giovanni Mandolino, Turnhout, Brepols, 2020. Cited by Chiesa and Moulin.
+
+**Early literature and catalogues**
+
+Sanftl, Colomann, *Dissertatio in aureum, ac pervetustum SS. Evangeliorum codicem ms. Monasterii S. Emmerami Ratisbonae*, Regensburg, 1786. Read in extracts: pp. 25–60. Online: [Digitale Sammlungen](https://www.digitale-sammlungen.de/en/view/bsb11688585).
+
+Halm, Karl, *Catalogus codicum latinorum Bibliothecae Regiae Monacensis*, II, 2, Munich, 1876, Clm 14000.
+
+Uhlirz, Karl, "Ramuold", in *Allgemeine Deutsche Biographie*. Online: [Wikisource](https://de.wikisource.org/wiki/ADB:Ramuold).
+
+Leitschuh, Franz Friedrich, *Geschichte der karolingischen Malerei*, Berlin, 1894. Online: [Internet Archive](https://archive.org/details/geschichtederkar00leit).
+
+Swarzenski, Georg, *Die Regensburger Buchmalerei des X. und XI. Jahrhunderts*, Leipzig, 1901, pp. 29–36. Online: [Internet Archive](https://archive.org/details/dieregensburgerb00swaruoft).
+
+Wunderle, Elisabeth, *Katalog der lateinischen Handschriften der Bayerischen Staatsbibliothek München. Die Handschriften aus St. Emmeram in Regensburg*, I, *Clm 14000–14130*, Wiesbaden, Harrassowitz, 1995, pp. 3–7. Online: [Digitale Sammlungen](https://www.digitale-sammlungen.de/en/view/bsb00106327?page=33).
+
+**Studies**
+
+Leidinger, Georg (ed.), *Der Codex Aureus der Bayerischen Staatsbibliothek in München*, 6 vols., Munich, 1921–1925. Cited by Pizzinato and Wunderle.
+
+Boeckler, Albert, *Ars Sacra*, Munich, 1950. Cited by Ghisalberti and Wunderle.
+
+Thoma, Hans, and Brunner, *Schatzkammer der Residenz München*, Munich, 1958. Cited by Ghisalberti.
+
+Werckmeister, Otto Karl, *Der Deckel des Codex Aureus von St. Emmeram*, Baden-Baden and Strasbourg, 1963. Cited by Wunderle.
+
+Koehler, Wilhelm, and Florentine Mütherich, *Die karolingischen Miniaturen*, V, *Die Hofschule Karls des Kahlen*, Berlin, 1982, pp. 175–198. Cited by Pizzinato and Wunderle.
+
+Herren, Michael W., "Eriugena's 'Aulae Siderae', the 'Codex Aureus', and the Palatine Church of St. Mary at Compiègne", *Studi medievali*, third series, 28, 1987, pp. 593–608. Cited by Pizzinato.
+
+Diebold, William J., "'Nos quoque morem illius imitari cupientes': Charles the Bald's Evocation and Imitation of Charlemagne", *Archiv für Kulturgeschichte*, 75, 1993, pp. 271–300. Cited by Pizzinato.
+
+Staubach, Nikolaus, *Rex Christianus: Hofkultur und Herrschaftspropaganda im Reich Karls des Kahlen*, Cologne, 1993, pp. 261–281. Cited by Pizzinato.
+
+Schnitzler, 1964; Schrade, 1965; von Euw, 2004; McClendon, 2005; Garrison, 2012, on the mosaic at Aachen and the Lamb page. Cited by Pizzinato.
+
+Szerwiniack, Olivier, review of Herren 1993, *Études celtiques*, 32, 1996, pp. 285–288. Online: [Persée](https://www.persee.fr/doc/ecelt_0373-1928_1996_num_32_1_2261_t1_0285_0000_2).
+
+Pizzinato, Riccardo, "Vision and Christomimesis in the Ruler Portrait of the Codex Aureus of St. Emmeram", *Gesta*, 57, 2, 2018, pp. 145–170. Online: [ScholarWorks, University of Texas Rio Grande Valley](https://scholarworks.utrgv.edu/art_fac/8/).
+
+Chiesa, Paolo, review of Herren and Dunning 2020, *Filologia mediolatina*, 28, 2021, pp. 353–356.
+
+Moulin, Isabelle, review of Herren and Dunning 2020, *Cahiers de civilisation médiévale*, 258, 2022, pp. 198–200. Online: [OpenEdition](https://journals.openedition.org/ccm/9635).
+
+**Encyclopaedias**
+
+Ghisalberti, "Arnolfo di Carinzia, Ciborio di", in *Enciclopedia dell'arte medievale*, Rome, Istituto della Enciclopedia Italiana, 1991. Online: [Treccani](https://www.treccani.it/enciclopedia/arnolfo-di-carinzia-ciborio-di_(Enciclopedia-dell'-Arte-Medievale)/).
+
+Pistilli, Pio Francesco, "Adalpert e Aripo di St. Emmeram", in *Enciclopedia dell'arte medievale*, Rome, Istituto della Enciclopedia Italiana, 1991. Online: [Treccani](https://www.treccani.it/enciclopedia/adalpert-e-aripo-di-st-emmeram_(Enciclopedia-dell'-Arte-Medievale)/).
+
+"Carlo II il Calvo, imperatore", "Ratisbona" and "Tavole dei canoni", in *Enciclopedia dell'arte medievale*, Rome, Istituto della Enciclopedia Italiana. Online: [Treccani, Carlo II](https://www.treccani.it/enciclopedia/carlo-ii-il-calvo-imperatore_(Enciclopedia-dell'-Arte-Medievale)/), [Treccani, Ratisbona](https://www.treccani.it/enciclopedia/ratisbona_(Enciclopedia-dell'-Arte-Medievale)/) and [Treccani, Tavole dei canoni](https://www.treccani.it/enciclopedia/tavole-dei-canoni_(Enciclopedia-dell'-Arte-Medievale)/).

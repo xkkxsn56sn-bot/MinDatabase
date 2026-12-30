@@ -6716,6 +6716,13 @@
       "sha256": "eda963701f8d2b323a933975cf2c51cf1694987dad883abc261a4671e51c0d51"
     },
     {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-01-zoom.jpg",
+      "width": 2129,
+      "height": 3000,
+      "bytes": 1517954,
+      "sha256": "04ae6e1d66f89ae0086d2b63553a431ee203c88a6e8121b2a245d510fb0773a3"
+    },
+    {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-binding-zoom.jpg",
       "width": 2803,
       "height": 1998,
@@ -6730,6 +6737,13 @@
       "sha256": "5cd28248cf42f9c444c3e9e0534ec869880f3ca460f242b07f95e8a382090cf1"
     },
     {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f001r-zoom.jpg",
+      "width": 2286,
+      "height": 3000,
+      "bytes": 2925338,
+      "sha256": "e856b2abb212dbb92ec727ae5f0e1238858de8044328cde8e53f900154fa1341"
+    },
+    {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f001v-zoom.jpg",
       "width": 1901,
       "height": 2576,
@@ -6742,6 +6756,27 @@
       "height": 2576,
       "bytes": 1254610,
       "sha256": "ef863159851af3a382a852bfeaadcc40144e00929f8d4079bc64a89f163122b7"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f003v-zoom.jpg",
+      "width": 2293,
+      "height": 3000,
+      "bytes": 2389888,
+      "sha256": "e99a9a2a19501c847df2a6f8d4d13d9526b72228ad8967eb3f6ce7605f4455bd"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f004v-zoom.jpg",
+      "width": 2307,
+      "height": 3000,
+      "bytes": 2337832,
+      "sha256": "c7722ba74e11d92686ca9be0f37ec4007403c0b6288d96e6d977727b462b466b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005r-zoom.jpg",
+      "width": 2260,
+      "height": 3000,
+      "bytes": 1724719,
+      "sha256": "7795830e0cb3a24b14e3720537e2008873dc874ee994b15f4c340ee3728a940e"
     },
     {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v-zoom.jpg",
@@ -6772,6 +6807,104 @@
       "sha256": "7e9568d81656fce00e91e34c8cc56c794d07971d63359a618e4d3003f1eb9290"
     },
     {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f007v-zoom.jpg",
+      "width": 2309,
+      "height": 3000,
+      "bytes": 2281791,
+      "sha256": "0425140751b75bc0d8e9f97b789d967fcb4b84e8e96ef76285c82806f117d9db"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f008r-zoom.jpg",
+      "width": 2320,
+      "height": 3000,
+      "bytes": 2170923,
+      "sha256": "0a3f2b0dc9ebd5a3b7abe2bbb4fb0c2fc7f6e3fc936a24068b6a8c88ee41a5e5"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f008v-zoom.jpg",
+      "width": 2316,
+      "height": 3000,
+      "bytes": 2272015,
+      "sha256": "50eb7deb29a6e84a6ac62ffc84f141086de9e53f5b84f395e632e22c94e9b669"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f009r-zoom.jpg",
+      "width": 2287,
+      "height": 3000,
+      "bytes": 2073176,
+      "sha256": "b136501e935d0b77f50ef8f87383c95eecab7e19d23b286fb9d65df924d808d1"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f009v-zoom.jpg",
+      "width": 2281,
+      "height": 3000,
+      "bytes": 2002196,
+      "sha256": "5d53558687a1934dd432ca8f8b7feb29ed70af2fe0820d8b84008361b09eafd3"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f010r-zoom.jpg",
+      "width": 2287,
+      "height": 3000,
+      "bytes": 1911976,
+      "sha256": "c32a15b2d3cae58291765a6b98171a3977287338e14ff758d28106ebfb17be12"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f010v-zoom.jpg",
+      "width": 2278,
+      "height": 3000,
+      "bytes": 2071775,
+      "sha256": "16aa68a5d635c31bf2406856d3a93a8e318929edf389f26bd4007434ae72144b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f011r-zoom.jpg",
+      "width": 2301,
+      "height": 3000,
+      "bytes": 1818474,
+      "sha256": "50109b5f38032a64fb40076326f80c0e16fe48af943f16906c80cd6b94fe36e4"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f011v-zoom.jpg",
+      "width": 2288,
+      "height": 3000,
+      "bytes": 2244531,
+      "sha256": "509b2522a05414c92effb9bccb04e3116961486032efece42b5c6622e062f1a6"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f012r-zoom.jpg",
+      "width": 2325,
+      "height": 3000,
+      "bytes": 2379418,
+      "sha256": "fd516b2de8b125eb5b2a4875126bdb28440708951daa34e421eac2ed84298f61"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f012v-zoom.jpg",
+      "width": 2312,
+      "height": 3000,
+      "bytes": 2386988,
+      "sha256": "49a53662f346075aeff940fd5e8f42ce417a2b59b10daedbc0640ac92937e19a"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f013r-zoom.jpg",
+      "width": 2318,
+      "height": 3000,
+      "bytes": 1785937,
+      "sha256": "3930d1ccc653cb71f9e45aa8f8ab3ebbad22cb3c7fb92723918a9e7ead52ff52"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f013v-zoom.jpg",
+      "width": 2242,
+      "height": 3000,
+      "bytes": 2558298,
+      "sha256": "db4991f17ea1b91b36654337c8368d2d78eccf6497c719cb000c8a001327c42d"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f015v-zoom.jpg",
+      "width": 2269,
+      "height": 3000,
+      "bytes": 2513211,
+      "sha256": "a632f9b447a9b239751894a49f6de5e32f631d80acba8c3f36f28cc22a07633d"
+    },
+    {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f016r-zoom.jpg",
       "width": 1950,
       "height": 2576,
@@ -6793,11 +6926,81 @@
       "sha256": "7f8e85b358c59b58f7bdad60bcfa5ba3aaf9abf8ded0469ba22c672a9b3cbd08"
     },
     {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f017v-zoom.jpg",
+      "width": 2275,
+      "height": 3000,
+      "bytes": 2439008,
+      "sha256": "fd659c06c78e0f0e4b3e5d65b2e87e2ce1db77db4447d459f2c76db746a02dd2"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f018v-zoom.jpg",
+      "width": 2332,
+      "height": 3000,
+      "bytes": 2699519,
+      "sha256": "652188e2026fae079ce2fc9041e670f7f7e83c16b4641b8ea80ea9f69e16098b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f044v-zoom.jpg",
+      "width": 2260,
+      "height": 3000,
+      "bytes": 2569819,
+      "sha256": "b00c3d1eff736b0ba4de4cb163a9b323fd0c4477df6bb6cb94e3bcca1f55fbf1"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f045r-zoom.jpg",
+      "width": 2313,
+      "height": 3000,
+      "bytes": 1990774,
+      "sha256": "6757f4f86ac8b41e0ccc71ae11d544cac4962ea9694ff56b5e4b93e108744415"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f045v-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 2048491,
+      "sha256": "e7cbf3077aae4dd550bc8a45b1b4506ea2900762adf1eb1e7841c4c9c9e4c50c"
+    },
+    {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f046r-zoom.jpg",
       "width": 1953,
       "height": 2576,
       "bytes": 1615973,
       "sha256": "a9fb97d3f51b60411c243fc9c6383aaf7cf5549ce4f43d373704c32987b486a3"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f046v-zoom.jpg",
+      "width": 2241,
+      "height": 3000,
+      "bytes": 2843138,
+      "sha256": "036dda8bea82191049066c1de9c1569259e082e33391c6fc27f489e22fb8145c"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f047r-zoom.jpg",
+      "width": 2218,
+      "height": 3000,
+      "bytes": 2816276,
+      "sha256": "586164516b013bc7ad018091e3d0655aa6e7d46c68097a278491fa74c0e9bec0"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f059r-zoom.jpg",
+      "width": 2375,
+      "height": 3000,
+      "bytes": 2456944,
+      "sha256": "5f2a06e3ffce7b92f65b72eed27a4b1ae908c868b43b8127e821f2b636eeef9c"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f063r-zoom.jpg",
+      "width": 2292,
+      "height": 3000,
+      "bytes": 2396033,
+      "sha256": "28039febbb86beb9798b96a45de4da949f654e1f2f75d9a175457adcd12df381"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f064v-zoom.jpg",
+      "width": 2266,
+      "height": 3000,
+      "bytes": 2393367,
+      "sha256": "8c677ebfbae608a909bc254e5125b2df1a239d5e33cff8a403b1d4aa64cc2d82"
     },
     {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f065r-zoom.jpg",
@@ -6807,11 +7010,74 @@
       "sha256": "f8871a68b029640d73a6bfe5f66273e399d84ac2252d7689740bf7bf4762ab58"
     },
     {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f065v-zoom.jpg",
+      "width": 2255,
+      "height": 3000,
+      "bytes": 2379928,
+      "sha256": "c0e3654d03d87d9bdc12d84cc8a2f614ff133778a76c3bb78803bf19f130f013"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f066r-zoom.jpg",
+      "width": 2283,
+      "height": 3000,
+      "bytes": 2676595,
+      "sha256": "bde8b02c634fb8548478b2a10dece5efac45782909001ff794487f625b83266d"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f094v-zoom.jpg",
+      "width": 2270,
+      "height": 3000,
+      "bytes": 1861063,
+      "sha256": "415bbe27d5596a673a10e2372be222e6ed0bb2967fa94b33d28b4bbea016c3a5"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f095r-zoom.jpg",
+      "width": 2227,
+      "height": 3000,
+      "bytes": 2438885,
+      "sha256": "611d0bd6d6b1c1a0c42d528d0709f6d54149e436f4f89e86509b9a151e5318ec"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f096v-zoom.jpg",
+      "width": 2261,
+      "height": 3000,
+      "bytes": 1565093,
+      "sha256": "74906e00e248a465e8483a632dd5aaf1a8d5785d3e8283d858df8398b71bfaff"
+    },
+    {
       "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f097r-zoom.jpg",
       "width": 1899,
       "height": 2576,
       "bytes": 1542936,
       "sha256": "03166518ae738f8d494b8ab4eb40fc48bee9c7c2f76f0a75b99ff8ed55ed84b2"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f097v-zoom.jpg",
+      "width": 2256,
+      "height": 3000,
+      "bytes": 2122884,
+      "sha256": "1c9a7ad7fb62bb7dad3e6c7ec928c18396d176eb6c4f3096c742f20f100ebd2c"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f098r-zoom.jpg",
+      "width": 2235,
+      "height": 3000,
+      "bytes": 2728477,
+      "sha256": "adf4cbfda1be9e5b7ef6aff5b13907f44dd98fd35f83bf34c156afa6f58dba5e"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f125r-zoom.jpg",
+      "width": 2200,
+      "height": 3000,
+      "bytes": 1916264,
+      "sha256": "cb798b815da7b28c006117684fc64ac8052af802549025a77262360ac616581c"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f126r-zoom.jpg",
+      "width": 2205,
+      "height": 3000,
+      "bytes": 1986613,
+      "sha256": "a215572163b9a577f2cee1879ea3faefb6d6c35c96d4d596bc0cc6e6900eb999"
     },
     {
       "path": "Images/Codex-Egberti/codex-egberti-f002r-zoom.jpg",
