@@ -398,7 +398,7 @@ which may be rendered as "Here lies the prelate Guidotto, wholly a worshipper of
 
 > Magister Gregorius de Senis fecit.
 
-This means "Master Gregorio of Siena made it".
+This means "Master Gregorio of Siena made it". The English translations of these texts were made for this page.
 
 The *Enciclopedia dell'Arte Medievale* gives the signature as *M(a)g(iste)r Gregor(ius) de Gregorio de Senis fecit* and the date without the day of the month. The two reference works therefore disagree on the wording of the signature and on the presence of the day. The date of 5 March 1333 for the archbishop's death, given in the most recent literature, is consistent with the reading of the *Dizionario Biografico*, and the same literature notes that the inscriptions are now in part lost. On either reading, however, the sculptor signs as *Gregorius*, the Latin form of his name, and on either reading the date is that of the archbishop's death and not of the carving.
 

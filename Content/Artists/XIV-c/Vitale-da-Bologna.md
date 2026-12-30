@@ -546,7 +546,7 @@ The whole transcription follows:
 > in three times nine lustra … on the feast of the Magi.
 {: .quote-translation}
 
-The question marks and dots stand where the letters are worn or the reading is uncertain. A *lustrum* is a period of five years.
+The question marks and dots stand where the letters are worn or the reading is uncertain. A *lustrum* is a period of five years. The English translation was made for this page.
 
 What survives of the painting is enough to show why Gnudi gave it to Vitale. The head hangs to Christ's right, the eyes closed, the long hair falling forward; the face is drawn with the gentle, elongated features of the late Madonnas, the grief of the subject expressed not by contortion but by the weight of the inclined head. The halo is large and richly worked, its cross-arms ornamented; behind it the brown beam of the cross runs across the field against a darker ground. The fragment's rough edges, cut from the plaster that held the rest of the Crucifixion, make it a relic in the literal sense, preserved for the sake of the face alone.
 

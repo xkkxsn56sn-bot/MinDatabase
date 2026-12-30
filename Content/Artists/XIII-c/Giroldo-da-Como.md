@@ -213,7 +213,7 @@ The inscription is the font's key document. An 1897 transcription gives "Anno Do
 > In the year of the Lord 1267, in the fourteenth indiction, when Master Ferruccio, son of the late Master Mictrino of Torniella, was *operaio*, this work was carved by Master Giroldo, son of the late Iacopo of Como, in honour of God and of the blessed John the Baptist, and of the most blessed Cerbone, our patron, and of the other saints of God.
 {: .quote-translation}
 
-It names the cathedral's *operaio*, Master Ferruccio of Torniella, and places the work under the Baptist and the city's patron saint.
+The English translation was made for this page. The inscription names the cathedral's *operaio*, Master Ferruccio of Torniella, and places the work under the Baptist and the city's patron saint.
 
 The programme unfolds on all four sides beneath a continuous arcade of trilobed arches carrying a classical entablature. One side presents Christ enthroned between the Virgin and the Baptist in supplication, a Deesis, together with the city's patron saints Cerbone and Regolo. Stories of these saints share the other sides with a Life of the Baptist centred on the Baptism of Christ. The choice is coherent. The Baptist is the patron of baptism. Cerbone, sixth-century bishop of Populonia, gave Massa its episcopal legitimacy. Regolo, the African bishop of the legend, binds the local cult to the diocese's origins.
 
@@ -244,6 +244,8 @@ Seven years after Massa, Giroldo signed his most refined surviving work. For the
 
 > This work was made during the term of office of the noble lord Dego de' Cancellieri of Pistoia, podestà of the commune of San Miniato by the grace of God and of the king, by Master Giroldo, son of the late Iacopo of Como, in the year of the Lord 1274.
 {: .quote-translation}
+
+The English translation was made for this page.
 
 <figure>
   <img src="/Images/Giroldo-da-Como/giroldo-da-como-08.jpg" data-zoom-src="/Images/Giroldo-da-Como/giroldo-da-como-08-zoom.jpg" alt="Slab with the Cancellieri arms and the dedicatory inscription of 1274">

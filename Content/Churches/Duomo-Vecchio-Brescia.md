@@ -805,6 +805,8 @@ The inscription has five lines. With its abbreviations written out, it reads:
 > The tomb of the reverend father and lord in Christ, the lord Lambertino of Bologna, of good memory, once bishop of Brescia, who died on the third day of September 1349.
 {: .quote-translation}
 
+The English translation was made for this page.
+
 The front shows the Virgin on a throne with the Child on her knee. The bishop kneels before them. Saint Lawrence stands behind him with his gridiron and presents him. Bishops and two men with swords and belts fill the two sides, and the last bishop on the right holds a scourge. The guide of 2009 names him as Saint Ambrose. Saints Peter and Paul look out from square blocks at the ends.
 
 On the lid the dead bishop lies under a curtain, which opens like a tent. At the top stands a small half-length Christ, dead and with crossed hands: the image known as the Christ of Pity. It is missing in the engraving by Giuseppe Barberis.

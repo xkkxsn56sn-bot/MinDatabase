@@ -85,6 +85,8 @@ scholars:
     url: "/scholars.html#hulsen-esch-andrea-von"
   - title: "Natoli, Barbara"
     url: "/scholars.html#natoli-barbara"
+  - title: "Porter, Arthur Kingsley"
+    url: "/scholars.html#porter-arthur-kingsley"
   - title: "Romanini, Angiola Maria"
     url: "/scholars.html#romanini-angiola-maria"
 ---
@@ -246,13 +248,17 @@ Another gate of the city, the Porta Tosa, had a mocking figure of a woman, now i
   <figcaption>Pulpit of Sant'Ambrogio, recomposed by Guglielmo da Pomo after 1196, above the sarcophagus called of Stilicho. Milan, Sant'Ambrogio. The relief of the Last Supper or Agape cannot be made out in this view. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_bazylika_Sant_Ambrogio_3.jpg">Andrzej Otrębski</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The inscription on the upper part names the man who had the pulpit put together again. With its abbreviations written out, it reads:
+The inscription on the upper part names the man who had the pulpit put together again. With its abbreviations written out, as Forcella printed it, it reads:
 
 > Guilielmus de Pomo superstes huius ecclesie hoc opus multaque alia fieri fecit.
 {: .quote-latin}
 
-> Guglielmo da Pomo, overseer of this church, had this work and many others made.
+[Arthur Kingsley Porter](/scholars.html#porter-arthur-kingsley) translated it in 1916:
+
+> Guglielmo de Pomo, superstans of this church, caused this work and many others to be executed.
 {: .quote-translation}
+
+The *superstans*, or *superstes*, was the overseer in charge of the building.
 
 On the pulpit is a relief known as the Last Supper or Agape. Natoli attributes it to Anselmus "albeit doubtfully". Her reasons are the will of 1166 and the likeness she sees to the return of the soldiers. For her it shows the *Prandium in festivitate sancti Satyri*, the meal that the abbot offered to the canons and other religious of the city on the feast of Saint Satyrus. It would have been added in a possible reworking of 1174, under Archbishop Galdino della Sala.
 
@@ -294,11 +300,13 @@ The scourge later became the sign by which Ambrose is known in Milan. Giulini co
 
 **Inscriptions and older studies**
 
-Forcella, Vincenzo, *Iscrizioni delle chiese e degli altri edifici di Milano dal secolo VIII ai giorni nostri*, X, Milan 1892, pp. 4–12.
+Forcella, Vincenzo, *Iscrizioni delle chiese e degli altri edifici di Milano dal secolo VIII ai giorni nostri*, III, Milan 1890, p. 219, no. 279; X, Milan 1892, pp. 4–12.
 
 Giulini, Giorgio, *Memorie spettanti alla storia, al governo ed alla descrizione della città e campagna di Milano ne' secoli bassi*, new edition, III, Milan 1855, pp. 706–718.
 
 *Notizie sul Museo patrio archeologico in Milano*, Milan 1883, nos 10 and 15.
+
+Porter, Arthur Kingsley, *Lombard Architecture*, II, New Haven 1916, p. 573.
 
 Romussi, Carlo, *Milano ne' suoi monumenti*, II, Milan 1912, pp. 104–110.
 

@@ -498,13 +498,17 @@ The altar, the ciborium and the mosaic form a single ensemble around the tomb. T
 
 The pulpit of Sant'Ambrogio is the only medieval pulpit preserved in a church of Milan. The regional catalogue describes its unusual structure: the upper chest, made of smooth marble slabs joined by plain marble pilasters, does not stand on the ground but on a richly carved portico, carried by seven columns with decorated capitals.
 
-An inscription on one of the slabs, on the left side of the pulpit, records that the work was carried out by Guglielmo da Pomo. With its abbreviations written out, it reads:
+An inscription on one of the slabs, on the left side of the pulpit, records that the work was carried out by Guglielmo da Pomo. With its abbreviations written out, as Forcella printed it (vol. III, 1890, p. 219, no. 279), it reads:
 
 > Guilielmus de Pomo superstes huius ecclesie hoc opus multaque alia fieri fecit.
 {: .quote-latin}
 
-> Guglielmo da Pomo, overseer of this church, had this work and many others made.
+Porter translated it in the second volume of *Lombard Architecture* (1916, p. 573):
+
+> Guglielmo de Pomo, superstans of this church, caused this work and many others to be executed.
 {: .quote-translation}
+
+The *superstans*, or *superstes*, was the overseer in charge of the building.
 
 According to the regional catalogue, the earlier pulpit collapsed in 1196, and the new one was finished by 1201. The *Enciclopedia dell'Arte Medievale* says instead that the pulpit was recomposed and altered between 1202 and 1212.
 
@@ -586,4 +590,4 @@ From the late 1980s the restorations moved to the centre of attention. Roberto C
 
 **Furnishings:** golden altar of Wolvinius, 824–859; ciborium with porphyry columns of the fourth to sixth century and stucco gables of the ninth century (regional catalogue) or the late tenth (*Enciclopedia dell'Arte Medievale*); apse mosaic, Carolingian with later remakings; pulpit of Guglielmo da Pomo over the sarcophagus called of Stilicho; mosaics of San Vittore in Ciel d'Oro, fifth century.
 
-**Bibliography:** C. Torre, *Il ritratto di Milano*, 1674; V. Forcella, *Iscrizioni delle chiese e degli altri edifici di Milano dal secolo VIII ai giorni nostri*, III, Milano 1890, p. 276; S. Latuada, *Descrizione di Milano*, 1737; G. Allegranza, 1757; F. De Dartein, *Étude sur l'architecture lombarde*, 1865–1882; R. Cattaneo, 1888; G. T. Rivoira, 1908; A. K. Porter, *Lombard Architecture*, 1915–1917; P. Toesca, 1927; F. Reggiori, *La basilica di Sant'Ambrogio a Milano*, 1945 and 1966; E. Arslan, "La scultura romanica", in *Storia di Milano*, III, 1954; A. Peroni, on the stuccoes, 1972; C. Bertelli et al., on the ciborium, 1981; J. E. McKinne, 1985; R. Cassanelli, 1988; A. Peroni, 1988; C. Bertelli (ed.), *La basilica di S. Ambrogio: il tempio ininterrotto*, 1995; A. Summa, "La decorazione medievale di Sant'Ambrogio", 1995; C. Capponi, *La basilica di Sant'Ambrogio a Milano: guida storico-artistica*, 2003; L. Riva, *Alle porte del paradiso. Le sculture del vestibolo di Sant'Ambrogio a Milano*, Milano 2006; B. A. Natoli, "Precisazioni sugli scultori Anselmus e Girardus, la porta Romana di Milano di età comunale e il pulpito di Sant'Ambrogio", *Arte Lombarda*, 2020 (abstract only); "Milano", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana; Lombardia Beni Culturali, catalogue records LMD80-00028 (basilica), 3o210-01282 (pulpit), 3o210-01283 (apse mosaic), 3o210-01284 (ciborium), 3o210-01285 (golden altar).
+**Bibliography:** C. Torre, *Il ritratto di Milano*, 1674; V. Forcella, *Iscrizioni delle chiese e degli altri edifici di Milano dal secolo VIII ai giorni nostri*, III, Milano 1890, pp. 219 and 276; S. Latuada, *Descrizione di Milano*, 1737; G. Allegranza, 1757; F. De Dartein, *Étude sur l'architecture lombarde*, 1865–1882; R. Cattaneo, 1888; G. T. Rivoira, 1908; A. K. Porter, *Lombard Architecture*, 1915–1917; P. Toesca, 1927; F. Reggiori, *La basilica di Sant'Ambrogio a Milano*, 1945 and 1966; E. Arslan, "La scultura romanica", in *Storia di Milano*, III, 1954; A. Peroni, on the stuccoes, 1972; C. Bertelli et al., on the ciborium, 1981; J. E. McKinne, 1985; R. Cassanelli, 1988; A. Peroni, 1988; C. Bertelli (ed.), *La basilica di S. Ambrogio: il tempio ininterrotto*, 1995; A. Summa, "La decorazione medievale di Sant'Ambrogio", 1995; C. Capponi, *La basilica di Sant'Ambrogio a Milano: guida storico-artistica*, 2003; L. Riva, *Alle porte del paradiso. Le sculture del vestibolo di Sant'Ambrogio a Milano*, Milano 2006; B. A. Natoli, "Precisazioni sugli scultori Anselmus e Girardus, la porta Romana di Milano di età comunale e il pulpito di Sant'Ambrogio", *Arte Lombarda*, 2020 (abstract only); "Milano", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana; Lombardia Beni Culturali, catalogue records LMD80-00028 (basilica), 3o210-01282 (pulpit), 3o210-01283 (apse mosaic), 3o210-01284 (ciborium), 3o210-01285 (golden altar).

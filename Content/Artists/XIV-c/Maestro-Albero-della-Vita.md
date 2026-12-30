@@ -170,7 +170,7 @@ And it ends:
 > The lord Guidius de Suardis, a noble man adorned with singular piety, had it painted here, out of his devotion and at his own expense, in the year 1347 from the birth of the Lord.
 {: .quote-translation}
 
-The patron named here as *Guidius* is Guidino de' Suardi.
+The patron named here as *Guidius* is Guidino de' Suardi. The English translation of the three parts was made for this page.
 
 The lettering is not that of the fourteenth century. It is a classicising capital of the early modern period, and the regional catalogue judges the plaque to be a seventeenth-century repainting of an older text. The repainting introduced errors: *de Baiario Romanus* for Bonaventure's birthplace, Bagnoregio, is one of them.
 

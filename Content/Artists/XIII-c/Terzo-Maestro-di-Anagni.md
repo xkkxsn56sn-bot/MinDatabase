@@ -444,8 +444,12 @@ Christ among four saints, on the wall of bay IV, is by the Ornatista, now the Se
 > Anno Domini millesimo ducentesimo tricesimo primo, undecimo die exeunte Aprilis, pontificatus domini Gregorii noni pape anno eius quinto, venerabili Alberto episcopo residente in ecclesia Anagnina, per manus magistri Cosme civis Romani fuit amotum altare gloriosissimi martyris presulis Magni, infra quod fuit inventum in quodam pilo marmoreo rudi pretiosum corpus ipsius martyris. Quo kalendis Maii sequentibus toti populo publice ostenso, eodem die cum ympnis et laudibus in eodem pilo sub altari in hoc oratorio in ipsius honore condito profunditus est reconditum cum honore.
 {: .quote-latin}
 
-> In the year of the Lord 1231, on the eleventh day from the end of April [20 April], in the fifth year of the pontificate of the lord Pope Gregory IX, when the venerable Bishop Albert was resident in the church of Anagni, the altar of the most glorious martyr and bishop Magnus was moved by the hands of Master Cosmas, citizen of Rome. Beneath it, in a rough marble sarcophagus, was found the precious body of the same martyr. On the following first of May it was shown publicly to all the people. On the same day, with hymns and praises, it was laid to rest again with honour, deep down, in the same sarcophagus, under the altar in this oratory founded in his honour.
+The English translation is by Joyce Reynolds and was printed by Smith in 1965:
+
+> In the year of our Lord 1231, on the 20th day of April, in the fifth year of the papacy of the Lord Pontifex Gregory IX, when the venerable Albert, bishop, was resident (officiating) in the church of Anagni, the altar of the glorious martyr, bishop Magnus, was moved by the hands of Master Cosmas, citizen of Rome, and below it was found, in a certain rough marble sarcophagus, the precious body of the martyr Ipolitus. On May 1st following, this was displayed publicly to the whole people and on the same day, with hymns and praises, was completely (?) and honourably reburied in the same sarcophagus below the altar in this oratory which was established in honour of Ipolitus.
 {: .quote-translation}
+
+Reynolds took the abbreviation IPI for the name of Hippolytus, and so her translation has "the martyr Ipolitus" and "in honour of Ipolitus". At this point the Latin text above follows Xavier Barbier de Montault, who in 1857 read *ipsius*, "of the same". With his reading the body is that of the same martyr, Magnus, and the oratory was founded in his honour. Barbier de Montault also read *profunditus*, "deep down", where Reynolds has "completely (?)".
 
 Vault XI, also by the Ornatista, shows two cows drawing the Ark away from the Philistine city of Azotus, back towards Israel, before the story continues in vault X.
 
@@ -474,6 +478,8 @@ Mirzio, Cherubino, *Cronaca sublacense*, 1628 (cited by Tomei and Mari).
 **Modern studies**
 
 Anthony, *Romanesque Frescoes*, Princeton, 1951 (quoted by Smith).
+
+Barbier de Montault, Xavier, "La cathédrale d'Anagni", *Annales archéologiques*, 17, 1857, pp. 32–33.
 
 Bertelli, Carlo, 1970 (cited by Bianchi, "Anagni").
 
