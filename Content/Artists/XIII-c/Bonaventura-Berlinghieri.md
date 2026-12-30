@@ -36,9 +36,9 @@ meta:
       - label: "1235"
         value: "Signs and dates the panel of Saint Francis at Pescia"
       - label: "1243"
-        value: "Payment of 20 soldi from an archdeacon for a painting: to Bonaventura (Michele Ridolfi) or to Barone (Sirén)"
-      - label: "26 November 1244"
-        value: "Contract to paint a room of the canons of Lucca: Bonaventura (Sirén, Caleca) or Barone (Michele Ridolfi)"
+        value: "Payment of 20 soldi from an archdeacon for a painting: to Bonaventura (Michele Ridolfi, 1845) or to Barone (Ridolfi, edition of 1879; Sirén)"
+      - label: "26 November or 6 December 1244"
+        value: "Contract to paint a room of the canons of Lucca: Bonaventura (Ridolfi, edition of 1879; Sirén, Caleca) or Barone (Michele Ridolfi, 1845)"
       - label: "April 1250"
         value: "Surety for his brother Marco, who is to illuminate a Bible (Sirén)"
       - label: "26 September 1266"
@@ -149,9 +149,13 @@ Bonaventura was the son of [Berlinghiero](/Content/Artists/XIII-c/Berlinghiero-d
 
 He first appears in 1228, when he swore the peace between Lucca and Pisa together with his father and Barone. Belli Barsali gives the date as 22 March and Caleca as 25 March, while [Osvald Sirén](/scholars.html#siren-osvald) gave it as 11 April. The document is known only from a later copy, made in the seventeenth century by Father Marco Grossi (Belli Barsali); Caleca speaks of eighteenth-century copies. Caleca concluded that Bonaventura was already of age and was born in the first decade of the century. Sirén placed his birth between about 1210 and 1215, because in 1266 the painter declared that he was a little over fifty.
 
-A document published by Enzo Maria Angiola in 1980 records him in Lucca in 1232 (Caleca). The signature at Pescia follows in 1235.
+A document published by E.M. Angiola in 1980 records him in Lucca in 1232 (Caleca). The signature at Pescia follows in 1235.
 
-Two documents of the 1240s are reported in different ways. The first is a contract of 1244 to paint a whole room of the canons of Lucca with birds and other motifs, in agreement with a master Lombardo. Caleca identified him as the sculptor then at work on the cathedral. Sirén and Caleca name Bonaventura as the painter; Michele Ridolfi, who published the contract in 1845, named Barone. The second is a payment of 20 soldi from an archdeacon for a painting, in 1243. Ridolfi gave it to Bonaventura, Sirén to Barone. In 1864 [Joseph Archer Crowe](/scholars.html#crowe-joseph-archer) and [Giovanni Battista Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) gave both to Bonaventura. From Ridolfi's letter of 1857 they also reported a Madonna for Sant'Alessandro in Lucca, which Bonaventura and Barone had begun together and which Barone was summoned to finish. None of these paintings survives.
+Two documents of the 1240s are reported in different ways. The first is a contract of 1244 to paint a whole room of the canons of Lucca with birds and other motifs, in agreement with a master Lombardo. Caleca identified him as the sculptor then at work on the cathedral. Sirén and Caleca name Bonaventura as the painter. The second is a payment of 20 soldi from an archdeacon for a painting, in 1243. Sirén gives it to Barone.
+
+The two printed editions of Michele Ridolfi's work on these documents do not agree. The article of 1845 has Barone in the contract, dated 6 December 1244, and Bonaventura in the payment, dated 14 March 1243. The edition of 1879, prepared by his son Enrico, has the two names the other way round. Its dates are 26 November 1244 for the contract and the eleventh day before the calends of March 1243 for the payment.
+
+In 1864 [Joseph Archer Crowe](/scholars.html#crowe-joseph-archer) and [Giovanni Battista Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) gave both to Bonaventura. From Ridolfi's letter of 1857 they also reported a Madonna for Sant'Alessandro in Lucca, which Bonaventura and Barone had begun together and which Barone was summoned to finish. The letter, as printed in 1879, names only Barone in this summons, and speaks of images of the Crucified Christ, the Virgin and Saint Andrew. None of these paintings survives.
 
 In April 1250 Bonaventura stood surety for Marco, who had undertaken to illuminate a Bible (Sirén).
 
@@ -460,7 +464,7 @@ The study of the painter began with copies, in the writings of Tiraboschi and La
 
 Pescia, church of San Francesco, panel of Saint Francis, inscription: transcribed from the photograph of the detail; readings in Crowe and Cavalcaselle 1864, Sirén 1922, Belli Barsali 1967, Pelegrinelli 2017 and ICCD record 0900077310.
 
-Lucca, documents of 1228, 1243 and 1244: Ridolfi 1845; Sirén 1922, pp. 38–41.
+Lucca, documents of 1228, 1243 and 1244: Ridolfi 1845, pp. 365–366, and 1879, pp. 276–277 and 306; Crowe and Cavalcaselle 1864, p. 158; Sirén 1922, pp. 38–41.
 
 Lucca, documents of 1232, 1250, 1266 and 1274: Sirén 1922, pp. 39–41; Lazzareschi 1908 and Angiola 1980 (cited by Caleca).
 
@@ -474,7 +478,7 @@ Tiraboschi, Girolamo, *Storia della letteratura italiana*, IV (quoted by Ridolfi
 
 **Modern studies**
 
-Angiola, Enzo Maria, "Nuovi documenti su Bonaventura e Marco di Berlinghiero", *Prospettiva*, 21, 1980, pp. 82–84 (cited by Caleca).
+Angiola, E.M., "Nuovi documenti su Bonaventura e Marco di Berlinghiero", *Prospettiva*, 21, 1980, pp. 82–84 (cited by Caleca).
 
 Belli Barsali, Isa, "Berlinghieri, Bonaventura" and "Berlinghiero", in *Dizionario Biografico degli Italiani*, 9, Rome, Istituto della Enciclopedia Italiana, 1967, https://www.treccani.it/enciclopedia/bonaventura-berlinghieri_(Dizionario-Biografico)/ and https://www.treccani.it/enciclopedia/berlinghiero_(Dizionario-Biografico)/ (consulted 26 December 2026).
 
@@ -512,7 +516,9 @@ Ridolfi, Enrico, "Diporti artistici", *Atti della R. Accademia lucchese*, 19, 18
 
 Ridolfi, Michele, "Sopra i tre più antichi dipintori lucchesi", *Atti della R. Accademia lucchese*, 13, 1845, pp. 355–370.
 
-Ridolfi, Michele, "Lettera al Marchese Pietro Selvatico", *Atti della R. Accademia lucchese*, 16, 1857 (cited by Caleca).
+Ridolfi, Michele, "Lettera al Marchese Pietro Selvatico", *Atti della R. Accademia lucchese*, 16, 1857 (cited by Caleca; read in the edition of 1879).
+
+Ridolfi, Michele, *Scritti d'arte e d'antichità*, edited by Enrico Ridolfi, Florence, Successori Le Monnier, 1879, pp. 265–317, https://archive.org/details/gri_33125009560042 (consulted 30 December 2026).
 
 Scarpellini, Pietro, "Iconografia francescana nei secoli XIII e XIV", 1982, p. 116 (cited by Pelegrinelli).
 
