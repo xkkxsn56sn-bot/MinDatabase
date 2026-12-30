@@ -117,6 +117,8 @@ scholars:
     url: "/scholars.html#offner-richard"
   - title: "Previtali, Giovanni"
     url: "/scholars.html#previtali-giovanni"
+  - title: "Ravalli, Gaia"
+    url: "/scholars.html#ravalli-gaia"
 ---
 
 ## Introduction: a painter without a name
@@ -570,7 +572,7 @@ Illumination forms a further chapter. Gradual D, written for the Cistercians of 
 
 In 2024 she added a Dominican antiphonary sold at auction in Cologne in 2015, with ten historiated initials assigned to the painter's earliest Florentine years. In the same article she reconstructed a polyptych from a privately owned *Virgin and Child* and two panels in the Museo diocesano of Livorno, a Saint Nicholas of Tolentino and a deacon saint, previously given to the Horne Triptych Master. She proposed a date before the 1325 canonisation process of Nicholas and a possible provenance from Santo Spirito in Florence. These proposals have not yet been tested by the wider scholarly community.
 
-Mural painting rounds out the catalogue. Besides the Santa Maria Novella frescoes already mentioned, there are fragmentary remains in the Rucellai chapel, documented as executed between 1303 and 1325. There is also a large fresco of *Saint Thomas Aquinas Enthroned*, discovered behind the fourth altar of the left aisle of Santa Maria Novella and published in 2020 with an attribution to the master; it is dated at or shortly before Thomas's canonisation in 1323. Chiodo also gives him the Michael scenes in the heavily repainted Velluti chapel in Santa Croce, which Boskovits had given to the Master of the Corsi Crucifix, and moves their date to the mid-1310s on a rereading of Donato Velluti's chronicle. She further assigns him, under Giotto's supervision, a painted architectural system in the upper walls of Ognissanti. Each of these is a hypothesis of varying strength; none is documented.
+Mural painting rounds out the catalogue. Besides the Santa Maria Novella frescoes already mentioned, there are fragmentary remains in the Rucellai chapel, documented as executed between 1303 and 1325. There is also a large fresco of *Saint Thomas Aquinas Enthroned*, discovered behind the fourth altar of the left aisle of Santa Maria Novella and published in 2020 by [Gaia Ravalli](/scholars.html#ravalli-gaia), in the journal *Kermes*, with an attribution to the master. Chiodo accepts it and dates the fresco at or shortly before Thomas's canonisation in 1323. Chiodo also gives him the Michael scenes in the heavily repainted Velluti chapel in Santa Croce, which Boskovits had given to the Master of the Corsi Crucifix, and moves their date to the mid-1310s on a rereading of Donato Velluti's chronicle. She further assigns him, under Giotto's supervision, a painted architectural system in the upper walls of Ognissanti. Each of these is a hypothesis of varying strength; none is documented.
 
 Some attributions are superseded or isolated. A *Madonna* in the oratory of Santa Maria delle Grazie was proposed in 1972. The Roman frescoes depend on the hypothesis of a Roman formation: a share in Cavallini's work at Santa Cecilia in Trastevere, and the Saint Catherine cycle from Sant'Agnese fuori le mura now in the Vatican Pinacoteca. The Enciclopedia dell'Arte Medievale notes that their "Cavallinian derivation" must be understood "in a rather broad sense". Chiodo has removed a painted cross at San Donato in Val di Botte from the catalogue.
 

@@ -60,7 +60,8 @@ meta:
       - "Mystic Marriage of Saint Catherine, Ajaccio, Palais Fesch: listed among his works until 1961, now catalogued under Niccolò di Tommaso"
       - "Resurrection and Ascension from Ognissanti, Florence: given by the national catalogue to Pietro Nelli, about 1390"
       - "Tabernacle with the Virgin and Child and saints, Via San Gallo, Florence: an attribution of the local tradition"
-      - "Rejected: the design of the rose window of Santa Maria Novella and a lost panel of Saint Luke, for which no source is known"
+      - "Design of the rose window of Santa Maria Novella: an attribution that Serena Romano, in the Enciclopedia dell'Arte Medievale, calls practically unanimous"
+      - "Rejected: a lost panel of Saint Luke, for which no source is known"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -185,7 +186,7 @@ Andrea's chapter house is the meeting point of these forces: the Orcagnesque sty
 
 ## The Commission and the Programme
 
-The chapter house of Santa Maria Novella stands on the north side of the Chiostro Verde. It was built by the Dominican architect fra Jacopo Talenti, usually between about 1343 and 1355, as a large square hall covered by a single four-celled rib vault, with a small chapel opening off its north side.
+The chapter house of Santa Maria Novella stands on the north side of the Chiostro Verde. The death register of the convent names the lay brother fra Jacopo Talenti as its builder. The date is disputed. Simone Caldano believes that work began before 1348, Marcucci gives 1348–1350, and James Wood Brown thought in 1902 that the site was granted in 1350 and the work finished before 1355. It is a large hall covered by a single four-celled rib vault, with a small chapel opening off its north side.
 
 It owed its existence to Buonamico di Lapo Guidalotti, called Mico, a wealthy merchant who financed the building and, in his will of 2 August 1355, left the friars 325 gold florins for its decoration with paintings. He was buried in the room, which thus served at once as the meeting hall of the community, as the funerary chapel of its benefactor and, through the small chapel on its axis, as a chapel of the Corpus Domini.
 
