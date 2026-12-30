@@ -244,7 +244,7 @@ Cardinal Giacomo Colonna, who approved the Memorial, was portrayed at Rome in 12
   <figcaption>Saints John the Baptist, John the Evangelist and Anthony of Padua with Cardinal Giacomo Colonna, Jacopo Torriti, 1295 or 1296, mosaic. Rome, Santa Maria Maggiore, apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti,_Santi_e_il_cardinale_Giacomo_Colonna,_mosaici_dell'abside_di_Santa_Maria_Maggiore_a_Roma,_datati_1296_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Ubertino da Casale, a leader of the Spiritual Franciscans, met Angela probably in 1298. He tells of it in the prologue of his *Arbor vitae crucifixae Iesu*. She revealed to him the faults of his heart, he writes, so that he could not doubt that Christ spoke in her, and from then on he was no longer the man he had been. He wrote the work at La Verna. Lachance, after Callaey and [Gian Luca Potestà](/scholars.html#potesta-gian-luca), gives 1304–1307; other accounts give 1305. Outside the prologue he never names her.
+Ubertino da Casale, a leader of the Spiritual Franciscans, met Angela probably in 1298. He tells of it in the prologue of his *Arbor vitae crucifixae Iesu*. Jesus revealed to her the faults of his heart, he writes, so that he could not doubt that it was Jesus who spoke in her, and from then on he was no longer the man he had been. He wrote the work at La Verna. Lachance, after Callaey and [Gian Luca Potestà](/scholars.html#potesta-gian-luca), gives 1304–1307; other accounts give 1305. Outside the prologue he never names her.
 
 The *Arbor vitae* was printed at Venice by Andreas de Bonetis in 1485. The passage on Angela stands in the left column of the second leaf.
 
@@ -257,6 +257,24 @@ The *Arbor vitae* was printed at Venice by Andreas de Bonetis in 1485. The passa
   <img src="/Images/Angela-da-Foligno/angela-da-foligno-25.jpg" alt="Part of a column of dark roman type on cream paper. In the fourth line stand the words angele de fulgineo uere angelice uite.">
   <figcaption>The lines on Angela in the prologue of the <em>Arbor vitae crucifixae Iesu</em>, Venice, 1485. Detail. Image: <a href="https://archive.org/details/arborvitaecrucif00uber">Internet Archive</a>, public domain.</figcaption>
 </figure>
+
+The passage reads, in English:
+
+> [Jesus, who] always finds and makes reasons to have mercy on me. In the twenty-fifth year of my age, and in a manner that I pass over, he brought me to know the reverend and most holy mother Angela of Foligno, whose life on earth was truly angelic. To her Jesus so revealed the faults of my heart and his own secret favours that I could not doubt that it was he who spoke in her. All my own gifts, lost through my wickedness, he gave back multiplied beyond measure, so that from then on I was no longer the man I had been. With the splendours of his inflaming power, which I had not known before, he changed the whole face of my mind. He so drove weakness and weariness from soul and body, and so renewed what had been scattered in me, that no one of sound mind who had known me before can doubt that the spirit of Christ was born anew in me.
+>
+> And so, whether they like it or not, those rivals who disparage the holiness of the blameless life of that most holy soul, and the divine change that arises through her word and merit in the lives of many spiritual children, she becomes the mother of fair love, of fear, of greatness and of holy hope. For all good things come to them together with her, and honour beyond number [through her hands, even to many who in earlier times had led loose lives].
+
+The words in square brackets are not in the detail. The last ones stand at the top of the right column of the same page. Ubertino uses two verses of the Bible on Wisdom here, Ecclesiasticus 24:24 and Wisdom 7:11, and applies them to Angela.
+
+The print has *etatis mee*, "of my age". The *Catholic Encyclopedia* gives 1259 for his birth and 1273 for his entry into the order. The twenty-fifth year of his age would then fall about 1284, and the twenty-fifth year in the order about 1298, the usual date of the meeting.
+
+The Latin of the print, with the abbreviations written out and modern punctuation:
+
+> *semper inuenit et facit causas miserendi mihi. Vigesimoquinto autem anno etatis mee, et modo quem pretereo, ad reuerende matris et sanctissime Angele de Fulgineo, uere angelice uite in terris, me adduxit noticiam. Cui sic cordis mei defectus et sua secreta beneficia reuelauit Iesus, ut dubitare non possem ipsum esse qui loquebatur in illa; et sic omnia dona propria per meam malitiam perdita in immensum multiplicata restituit, ut iam ex tunc non fuerim ille qui fui. Et inexpertis prius sue uirtutis inflamantis splendoribus totam mentis mee faciem immutauit, et infirmitates et languores ab anima et corpore sic repulit, et priores distractiones renouauit, ut nullus sane mentis qui me prius cognouerit habeat dubitare quin spiritus Christi in me sit de nouo genitus.*
+>
+> *Ac per hoc, uelint nolint emuli detrahentes sanctitati irreprehensibilis uite illius sanctissime anime et mutationi diuine que ad eius uerbum et meritum oritur in uita multorum spiritualium filiorum, fit mater pulchre dilectionis, timoris et magnitudinis et sancte spei, quia ueniunt eis omnia bona pariter cum illa, et innumerabilis ho*[*nestas per manus illius, etiam multis qui fuerant prioribus temporibus dissoluti*].
+
+The print has *in exptis*, read here as *inexpertis*, and *maguitudinis*, a misprint for *magnitudinis*.
 
 ## Manuscripts and Editions
 
@@ -450,8 +468,8 @@ In the entrance of the convent of San Bartolomeo di Marano, near Foligno, Ippoli
 Francesco Mancini received the commission for the apse of the cathedral of Foligno in 1719 and painted the fresco in 1722–1723. Religion, in white, stands beside a large cross. Key to Umbria names the local saints at the left as Angela, Angelina of Montegiove and Pietro Crisci. Two women in white head-cloths kneel there behind a bare-shouldered man. The source does not say which of the two is Angela.
 
 <figure>
-  <img src="/Images/Angela-da-Foligno/angela-da-foligno-33.jpg" alt="The left part of the painting. A bearded man in a dark cloak holds a long staff; below him a bare-shouldered man bows his head. Two women in white head-cloths and dark habits kneel beside them. Other saints turn towards a woman in white who stands by a cross.">
-  <figcaption>Francesco Mancini, <em>Saint Felician Entrusting Foligno to Religion</em>, 1722–1723: the saints at the left. Foligno, cathedral of San Feliciano, apse. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Foligno088.jpg">JoJan</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-34.jpg" alt="The left end of the apse fresco, partly hidden by a gilded angel on the baldachin of the altar. A bare-shouldered man kneels with his hands on his breast. Behind him two women in white head-cloths kneel, the nearer one in a wide brown cloak. An old man in a dark cloak and other heads stand behind them.">
+  <figcaption>Francesco Mancini, <em>Saint Felician Entrusting Foligno to Religion</em>, 1722–1723: the saints at the left, seen past the baldachin of the altar. Foligno, cathedral of San Feliciano, apse. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cathedral_(Foligno)_-_Interior.jpg">Livioandronico2013</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 ### Gaetano Gandolfi, Vision of the Blessed Angela
@@ -495,6 +513,8 @@ A fresco by Pierantonio Mezzastris at Sant'Anna in Foligno was published in 1909
 Ubertino da Casale, *Arbor vitae crucifixae Iesu*, Venice, Andreas de Bonetis, 1485, prologue.
 
 Mecocci, Vincenzo, *Vita della beata Angela da Foligno*, 1870, pp. 210–217, with the decree of 30 April 1701.
+
+"Ubertino of Casale", *The Catholic Encyclopedia*, online edition, New Advent (consulted December 2026).
 
 Francis, Decretal Letter *Cum sanctus*, 9 October 2013, in *Acta Apostolicae Sedis*, 111, 2019, pp. 477–482.
 

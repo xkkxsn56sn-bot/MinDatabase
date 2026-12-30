@@ -501,7 +501,7 @@ The photograph was taken in 2016. It shows only the upper part of the façade, w
 ### Maestro di San Francesco, Painted Cross of 1272
 
 <figure>
-  <img src="/Images/Angela-da-Foligno/angela-da-foligno-15.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-15-zoom.jpg" alt="A large painted cross against a black background: the dead Christ bends to the left, his head on his shoulder, wearing a red loincloth; behind him a blue panel with a patterned border; at the ends of the arms full-length figures of the Virgin and Saint John on gold; at the top a medallion with Christ blessing and a panel with a figure between two angels; at the foot a small friar with a halo kneels and kisses the feet of Christ.">
+  <img src="/Images/Angela-da-Foligno/angela-da-foligno-15.jpg" data-zoom-src="/Images/Angela-da-Foligno/angela-da-foligno-15-zoom.jpg" alt="A large painted cross against a black background: the dead Christ bends to the left, his head on his shoulder, wearing a red loincloth; behind him a blue panel with a patterned border; at the ends of the arms full-length figures of the Virgin and Saint John on gold; at the top a medallion with Christ blessing and a panel with a figure between two angels; at the foot a small friar with a halo kneels with bent head and stretches his hands towards the feet of Christ.">
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Detail cropped for this page. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -509,7 +509,7 @@ The photograph was taken in 2016. It shows only the upper part of the façade, w
 
 The dead Christ hangs on the cross, his body bent to the left. His head falls on his shoulder. His body is pale and thin, with a red loincloth. Behind him the panel is blue, with a patterned border. At the ends of the arms stand the Virgin and Saint John in full figure on gold.
 
-At the top, a medallion shows Christ blessing, and a panel below shows a figure with raised hands between two angels. The scheme is the same as that of the cross of Santa Chiara. At the foot, a small Francis kneels and kisses the feet of Christ. The next entry shows this detail. The cross is one of the few dated works of the period in Umbria.
+At the top, a medallion shows Christ blessing, and a panel below shows a figure with raised hands between two angels. The scheme is the same as that of the cross of Santa Chiara. At the foot, a small Francis kneels with bent head and stretches his hands towards the feet of Christ. The next entry shows this detail. The cross is one of the few dated works of the period in Umbria. Its colours are well preserved.
 
 Garrison described the painter of the Santa Chiara panels as influenced by the Maestro di San Francesco. Zappasodi went further and saw in the cross of 1272 the most direct precedent of the cross of Santa Chiara, in style and in type. In his view the cross of Santa Chiara must be later than 1272. This argument supports his dating of the cross to the early 1280s. The comparison is therefore central to the chronology of the master.
 
@@ -519,12 +519,10 @@ The differences are also clear. The body of Christ in the cross of 1272 is more 
 
 Aubert had already noted points of contact between the Master of Santa Chiara and the Maestro di San Francesco. He thought, however, that they were not enough to identify the two painters. Thode had attributed the dossal, perhaps, to the Maestro di San Francesco. Aubert rejected this view. Today the two painters are generally kept apart.
 
-The photograph was taken in the Galleria Nazionale in 2020. For this page the background has been darkened, so that the cross stands out as a shaped panel. The same image appears on the page of Angela of Foligno. The zoom shows the face of Christ and the figures at the ends of the arms. The colours are well preserved.
-
 ### Saint Francis at the Foot of the Cross of 1272
 
 <figure>
-  <img src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22.jpg" data-zoom-src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22-zoom.jpg" alt="Detail of the foot of a painted cross: the large pale feet of Christ, crossed and nailed, with blood running down; at the left a small friar in a brown habit with a gold halo kneels and kisses the feet; the background is dark with a gold lattice pattern; red and gold frame.">
+  <img src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22.jpg" data-zoom-src="/Images/Maestro-di-Santa-Chiara/maestro-di-santa-chiara-22-zoom.jpg" alt="Detail of the foot of a painted cross: the large pale feet of Christ, crossed and nailed, with blood running down; at the left a small friar in a brown habit with a gold halo kneels with bent head and stretches both hands towards the feet; the background is dark with a gold lattice pattern; red and gold frame.">
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, detail with Saint Francis. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_07_francesco.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
@@ -532,11 +530,11 @@ The photograph was taken in the Galleria Nazionale in 2020. For this page the ba
 
 The feet of Christ are large and pale. They are crossed and pierced by a single nail. Blood flows from the wound in thin red streams. The feet rest on a small ledge. The painter has modelled them with soft shading.
 
-Francis kneels with his body bent forward. His face touches the feet of Christ. His hands are raised towards the wound. His habit falls in simple folds. The small figure expresses humility and love.
+Francis kneels with his body bent forward. His head is bent, but his face does not touch the feet of Christ. His hands are stretched out towards the wound of the nearer foot. His habit falls in simple folds. The small figure expresses humility and love.
 
 The background behind the feet is dark, with a gold lattice pattern. The pattern recalls a precious cloth. The red and gold frame encloses the scene. The detail is small within the great cross. It invites the viewer to come close.
 
-The motif of Francis at the foot of the cross appears in all three crosses shown in this catalogue. In the cross of Gualdo Tadino Francis kneels alone. In the cross of Santa Chiara he is joined by Clare and Benedetta. In the cross of 1272 he kisses the feet of Christ. The comparison shows how the motif was adapted for different communities.
+The motif of Francis at the foot of the cross appears in all three crosses shown in this catalogue. In the cross of Gualdo Tadino Francis kneels alone. In the cross of Santa Chiara he is joined by Clare and Benedetta. In the cross of 1272 he stretches his hands towards the feet of Christ. The comparison shows how the motif was adapted for different communities.
 
 The detail also shows the quality of the Maestro di San Francesco. His figures are delicate and refined. His shading is soft and his colours subtle. The master of Santa Chiara learned from this art, according to Zappasodi. His own figures are bolder and more strongly coloured.
 
