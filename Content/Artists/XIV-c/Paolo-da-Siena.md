@@ -286,6 +286,42 @@ What survives of the tomb is a gisant, the recumbent effigy of the cardinal lyin
   <figcaption>Monument of the cardinals Latino Malabranca and Matteo Orsini in its present form, marble. The effigy comes from the tomb of Matteo Orsini, in which a share of Paolo da Siena is only possible. Rome, Santa Maria sopra Minerva. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santa_Maria_sopra_Minerva,_Grabmonument_Orsini.JPG">Peter1936F</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The line under the three shields reads (Forcella 1869, no. 1561):
+
+> Ven. mem. FF. Latini et Matthaei Vrsinorum Ord. Praed. S. R. E. Cardinalium
+{: .quote-latin}
+
+> Of the brothers of venerable memory Latino and Matteo Orsini, of the Order of Preachers, cardinals of the Holy Roman Church
+{: .quote-translation}
+
+The two slabs above and below do not belong to this tomb. The upper one is in Italian and lists the indulgences of the church, with a grant of Pius V of 1567. The lower one is the epitaph of Cardinal Luigi d'Aragona, set up in 1533 by Cardinal Franciotto Orsini (Forcella 1869, no. 1711):
+
+> D. O. M.<br>
+> Aloisio Car. Aragonio, regg. Neapolitann. Ferdinandi nepoti, Alfonsiq. prioris pronepoti, qui vix. annos XLIIII, m. IIII, d. XV, Franciottus Car. Vrsinus ex test. f. c. a. MDXXXIII.<br>
+> Ergo cuncta licent, Lachesis, tibi nec datur ulli<br>
+> evitare tuas, improba, posse manus?<br>
+> Regibus ille atavis Aloisius aeditus, ille<br>
+> cui roseus sacro vertice fulsit apex,<br>
+> ille, uni virtus omnis cui contigit, unus<br>
+> qui contra haec potuit vivere saecla, iacet.<br>
+> Heu quot nos mortale genus sperabimus annos,<br>
+> si vita est ipsis tantula numinibus?
+{: .quote-latin}
+
+> To God, the best and greatest.<br>
+> To Cardinal Luigi of Aragon, grandson of Ferdinand and great-grandson of the elder Alfonso, kings of Naples, who lived 44 years, 4 months and 15 days. Cardinal Franciotto Orsini had this made, as the will required, in the year 1533.<br>
+> So is everything allowed to you, Lachesis, and is no one granted<br>
+> the power to escape your hands, you wicked one?<br>
+> Luigi, born of a line of kings, he<br>
+> on whose sacred head the red hat shone,<br>
+> he who alone possessed every virtue, the one man<br>
+> who could have lived in defiance of this age, lies here.<br>
+> Alas, how many years shall we of mortal kind hope for,<br>
+> if life is so short even for the gods?
+{: .quote-translation}
+
+The English translations were made for this page. Lachesis is the Fate who measures the thread of life.
+
 <figure>
   <img src="/Images/Paolo-da-Siena/paolo-da-siena-08.jpg" data-zoom-src="/Images/Paolo-da-Siena/paolo-da-siena-08-zoom.jpg" alt="Black and white photograph of the effigy of a cardinal lying with a mitre on a bier draped with two layers of cloth, above a base with three carved shields.">
   <figcaption>The effigy of Matteo Orsini on its draped bier and the base with the shields, in an old photograph. Rome, Santa Maria sopra Minerva. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_funebre_dei_cardinali_Latino_Malabranca_Orsini_e_Matteo_Orsini.jpg">Anderson, Iconoteca dell'architettura, Mendrisio</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
@@ -395,6 +431,8 @@ Filippini, Francesco, "La tomba del cardinale Matteo Orsini nella chiesa della M
 Filippini, Laura, *La scultura nel Trecento in Roma*, Turin, 1908, pp. 101–107.
 
 Fondazione Ragghianti, Fototeca, record OA 853, "Ritratto funebre del Cardinale Matteo Orsini", online.
+
+Forcella, Vincenzo, *Iscrizioni delle chiese e d'altri edificii di Roma dal secolo XI fino ai giorni nostri*, I, Rome, 1869, nos. 1561 and 1711, <a href="https://archive.org/details/iscrizionidelle01forcgoog">archive.org</a>.
 
 Gardner, Julian, *The Tomb and the Tiara: Curial Tomb Sculpture in Rome and Avignon in the Later Middle Ages*, Oxford, 1992, p. 122 n. 100, cited by Bartalini 2011.
 

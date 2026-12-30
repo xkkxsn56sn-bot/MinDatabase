@@ -692,6 +692,35 @@ The altar in the photograph below stands against the bare rock in this upper chu
   <figcaption>The altar of the upper church of the Sacro Speco, Subiaco; at the right, fifteenth-century frescoes, not by Conxolus. Photo: <a href="https://commons.wikimedia.org/wiki/File:Subiaco_-_Monastero_di_San_Benedetto_(Subiaco)_-_2026-09-18_18-23-01_004.JPG">Vinicio62</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The marble inscription between the two angels gives the history of the church as it was told in 1856. It is read here from the photograph:
+
+> Quod conspicis templum<br>
+> veneranda varietate distinctum<br>
+> almus pater Benedictus<br>
+> DVI inchoavit,<br>
+> Petrus I abbas regularis<br>
+> DCCCLIII est prosecutus,<br>
+> Humbertus abb. reg. MLII perfecit,<br>
+> Ioannes V abb. reg. MCXVI ampliavit,<br>
+> Ioannes VI abb. reg. MCCXX<br>
+> picturis decoravit,<br>
+> Iulius abb. reg. a Mantua<br>
+> MDXCV ornavit,<br>
+> monachus ac episcopus Tedeschi<br>
+> MDCCXXXIX dotavit,<br>
+> ingentibus sumptibus ac labore<br>
+> Petrus Casaretto abb. reg.<br>
+> sodalitatiq. Cas. praefectus<br>
+> monast. provinc. Sublac. tantum adiuvant.<br>
+> instauravit, in integrum restituit<br>
+> MDCCCLVI.
+{: .quote-latin}
+
+> The church that you see, marked by a venerable variety, was begun by the kindly father Benedict in 506, continued by Peter I, regular abbot, in 853, completed by Humbert, regular abbot, in 1052, enlarged by John V, regular abbot, in 1116, decorated with paintings by John VI, regular abbot, in 1220, adorned by Giulio of Mantua, regular abbot, in 1595, and endowed by the monk and bishop Tedeschi in 1739. At great expense and with great labour Pietro Casaretto, regular abbot and head of the Cassinese congregation, with the help only of the monasteries of the province of Subiaco, restored it and made it whole again in 1856.
+{: .quote-translation}
+
+The English translation was made for this page. The dates are those of the inscription.
+
 ## The Drawings of Johann Anton Ramboux
 
 Ramboux copied paintings at Subiaco between 1818 and 1843, according to the Städel Museum in Frankfurt, which bought the sheets in 1868. They show details that are hard to see in photographs of the whole hall.

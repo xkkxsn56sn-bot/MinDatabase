@@ -661,7 +661,7 @@ A lunette in grey stone over a door at San Salvi belongs to the same years. The 
   <figcaption>Tabernacle for relics with marbles from the tomb of John Gualbert by Benedetto da Rovezzano. Florence, San Michele a San Salvi. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_salvi,_interno,_cappella_delle_reliquie_02_altare_con_tabernacolo_di_benedetto_da_rovezzano,_dal_monum._a_giovanni_gualberto,_1507-13_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-Other pieces of the tomb were built into a tabernacle for relics in the same church.
+Other pieces of the tomb were built into a tabernacle for relics in the same church. The panel below it reads *Reliquie plurimorum sanctorum*, "Relics of very many saints". The English translation was made for this page.
 
 ### XXVI. Baldassarre Carrari, Coronation of the Virgin
 
@@ -748,7 +748,7 @@ The trial by fire belongs to the predella (Inv. 1890, no. 8396). The state catal
   <figcaption>Saint John Gualbert, painted bust. Florence, San Michele a San Salvi. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_salvi,_interno,_busto_di_san_giovanni_gualberto,_xviii_secolo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This painted bust shows an old man with a long beard. The habit is dark grey. The Latin inscription on the base names the saint. No source used here gives its author or date.
+This painted bust shows an old man with a long beard. The habit is dark grey. The base reads *Effigies S. Joan. Gualberti Ab. institutoris Ab. Vallis Umbrosae*, "Image of Saint John Gualbert, abbot, founder of the abbey of Vallombrosa". The translation was made for this page. No source used here gives its author or date.
 
 ## Works without a free image
 

@@ -323,6 +323,25 @@ The fresco of the dome is also by Salimbeni and is dated 1605 by the parish guid
 
 The chapel was restored in 1929. An inscription below the altar records that Pietro Venerosi Pesciolini and his brothers Giovanni Battista and Giuseppe restored it, at the wish of their mother Eleonora. They acted with the help of the royal superintendents of monuments, who put the paintings back in place. The services in the chapel, long interrupted, were then resumed. The parish guide confuses the two phases and calls Pietro the builder of 1607.
 
+The stone is only partly legible in the photograph. Its first lines read:
+
+> Quod sacellum sibi suisque sepeliendis<br>
+> ab a. MDCVII maiores adhibuerant pieta-<br>
+> tisque suffragiis ditaverant, Petrus<br>
+> comes Venerosius Pesciolinius S. M. Ord.<br>
+> Hierosol. hon. et dev. eques fratresque<br>
+> Iohannes Baptista et Iosephus patricii<br>
+> Pisani, dilectae matris Eleonorae ex<br>
+> march. Lotharingiis de Stufa vota adim-<br>
+> plentes, monumentorum regiis praefec-<br>
+> tis adiuvantibus […]
+{: .quote-latin}
+
+> The chapel that their forebears had used since the year 1607 for their own burial and that of their family, and had enriched with works of piety, was restored by Count Pietro Venerosi Pesciolini, honorary and devoted knight of the Sacred Military Order of Jerusalem, and by his brothers Giovanni Battista and Giuseppe, patricians of Pisa. They fulfilled the wish of their beloved mother Eleonora, of the marquises Lotteringhi della Stufa, with the help of the royal superintendents of monuments, who set the paintings in place. They gathered money and saw to it that the rites, long interrupted, should be celebrated again every month and for ever, with the approval of the most eminent Cardinal Pietro Maffi, archbishop of Pisa. In the year 1929.
+{: .quote-translation}
+
+The English version covers the whole text and follows the Italian translation in the parish guide.
+
 The position of the chapel is described in two ways. The national catalogue of 1978 places it in the first bay of the right aisle, with the cross then in the chapel opposite. Da Morrona, van Marle and the parish guide place it first on the left as one enters. This page does not choose between the two descriptions, which may use different points of view. The guide records that the cross was moved for a time because of damp and returned to its chapel after 2007. Monciatti gives the date of its return as 26 May 2007 and places it in the first chapel on the left.
 
 The church itself is a basilica with a nave and two aisles, without a transept. Seven columns on each side carry round arches, and many of their capitals are Roman. The present vault of the nave was built after the fire of 1675. The façade has three doors in a lower order of blind arches, with a two-light window above. To the left of the central door a carved stone bears a sequence of crosses and letters, read by some scholars as an invocation of the archangel Michael.

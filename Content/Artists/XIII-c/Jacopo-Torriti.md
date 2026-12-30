@@ -389,6 +389,22 @@ What the visitor sees is therefore a nineteenth-century mosaic. It repeats the o
   <figcaption>Saint James, nineteenth-century remaking of the mosaic of 1291. Rome, San Giovanni in Laterano, apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_torriti,_jacopo_da_camerino_e_altri_aiuti,_cristo,_angeli,_croce_gemmata,_gregge_e_santi,_1291,_07_san_jacopo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The photographs of the apse show parts of the inscription of Leo XIII. Put together, they give the text below. The dots mark the words that cannot be seen:
+
+> Leo XIII cellam maximam vetustate fatiscentem ingenti molitione […]ndamque curavit,<br>
+> vetus musivum multis iam antea partibus instauratum ad […]titui<br>
+> et in novam […] magnifico exornatam […]<br>
+> […] expoliri iussit anno Ch(risti) […]
+{: .quote-latin}
+
+> Leo XIII took care that the great sanctuary, falling apart with age, should be […] with immense effort.<br>
+> The old mosaic, already repaired in many parts before, he ordered to be restored to […]<br>
+> and […] into the new […], adorned with magnificent […],<br>
+> […] to be finished, in the year of Christ […]
+{: .quote-translation}
+
+The English translation was made for this page.
+
 <figure>
   <img src="/Images/Jacopo-Torriti/jacopo-torriti-30.jpg" data-zoom-src="/Images/Jacopo-Torriti/jacopo-torriti-30-zoom.jpg" alt="A young beardless apostle in a pale mantle over a blue tunic stands on a gold ground between two slender trees. He raises one hand to his chest and holds a scroll in the other. The name Philip is written vertically at the right.">
   <figcaption>Saint Philip, nineteenth-century remaking of the mosaic of 1291. Rome, San Giovanni in Laterano, apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_torriti,_jacopo_da_camerino_e_altri_aiuti,_cristo,_angeli,_croce_gemmata,_gregge_e_santi,_1291,_08_san_filippo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>

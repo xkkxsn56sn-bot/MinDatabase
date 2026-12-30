@@ -180,6 +180,34 @@ The church of the monastery is older than the oratory. [Maria Andaloro](/scholar
 
 The ambo stands on four pieces of ancient column with ancient capitals. Its frieze has scrolls of acanthus that spring from the mouths of two lions, and its parapets carry large rosettes. A long inscription gives the date 1180 and names Pope Alexander III and King William. It also names the two men who dedicated the work to the Virgin, the sacristan Peter and Abbot John.
 
+Bertaux printed the text in 1904. He left a gap in the fifth line:
+
+> Annis M. C. octuagenis.<br>
+> Presule tunc magno curule sedente Alexandro<br>
+> regis precelsi sub temporibus Guilielmi<br>
+> hoc opus excelsum manibus cape, Maria virgo,<br>
+> quem […] custodia prima<br>
+> sacriste Petri simul abatisque Ioani,<br>
+> hic qui corde pio primis famulantur ab annis,<br>
+> qui Deus eternum tribuat conscendere regnum.<br>
+> Qui legit hoc tandem semper fateatur et amen.<br>
+> Ave Maria gratia plena, Dominus tecum.
+{: .quote-latin}
+
+> In the year 1180.<br>
+> While Alexander, then the great bishop, was sitting on the throne,<br>
+> in the times of the exalted King William,<br>
+> take in your hands, Virgin Mary, this lofty work,<br>
+> which […] the first care<br>
+> of the sacristan Peter and also of Abbot John,<br>
+> who have served here with devout hearts since their first years.<br>
+> May God grant them to climb to the eternal kingdom.<br>
+> Whoever reads this, let him always say Amen at the end.<br>
+> Hail Mary, full of grace, the Lord is with you.
+{: .quote-translation}
+
+The English translation was made for this page.
+
 <figure>
   <img src="/Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-21.jpg" data-zoom-src="/Images/Oratory-of-San-Pellegrino-in-Bominaco/oratory-of-san-pellegrino-in-bominaco-21-zoom.jpg" alt="A square stone pulpit on four columns with leafy capitals. A band of scrolling foliage runs below the parapets, which are carved with large rosettes; a small projecting lectern stands on the left.">
   <figcaption>The ambo of Santa Maria Assunta, dated 1180 by its inscription. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bominaco-AbbaziaDiSantaMariaAssunta_08.JPG">Pietro (Moto Itinerari)</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>

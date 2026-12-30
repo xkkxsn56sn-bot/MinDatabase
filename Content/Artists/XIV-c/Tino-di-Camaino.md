@@ -114,6 +114,8 @@ scholars:
     url: "/scholars.html#carli-enzo"
   - title: "Chelazzi Dini, Giulietta"
     url: "/scholars.html#chelazzi-dini-giulietta"
+  - title: "Da Morrona, Alessandro"
+    url: "/scholars.html#da-morrona-alessandro"
   - title: "Colucci, Silvia"
     url: "/scholars.html#colucci-silvia"
   - title: "Kreytenberg, Gert"
@@ -296,6 +298,20 @@ Henry VII<a href="/endnotes.html#fn-henry-vii" class="footnote"><sup>6</sup></a>
 </figure>
 
 A long list of expenses of 26 July 1315 shows the end of the work. It names Tino for five days, and the painters Vanne, Sardo, Feuccio, Siena, Piero and Matteo. It also pays for blue, gold leaf, glue, varnish and candles. For Aceto (2000) the tomb was then finished. Bardelloni sees in Tino's five days after 5 July a sign that it was perhaps still incomplete. The emperor's bones were placed in it on 25 August 1315, according to the inscription of 1494.
+
+The inscription can be read on the photograph. [Alessandro Da Morrona](/scholars.html#da-morrona-alessandro) printed it in 1812, with a few small differences. The abbreviations are written out here:
+
+> Hoc in sarcophago non quidem spernendo Henrici olim Lucenburgensis<br>
+> comitis et post hec septimi eius nominis Romanorum imperatoris ossa<br>
+> continentur, que secundo post eius fatum anno, videlicet MCCC<br>
+> XV, die vero XXV sextilis, Pisas translata, summo cum honore et<br>
+> funere hoc in phano adhuc usque diem collocata permansere.
+{: .quote-latin}
+
+> In this sarcophagus, by no means a poor one, are kept the bones of Henry, once count of Luxembourg and afterwards emperor of the Romans, the seventh of that name. In the second year after his death, that is in 1315, on the 25th day of August, they were brought to Pisa, and with the highest honour and funeral rites they were laid in this church, where they have remained to this day.
+{: .quote-translation}
+
+The English translation was made for this page.
 
 The tomb was taken down in 1494, moved again in 1727 and 1829, and put together in its present form by [Peleo Bacci](/scholars.html#bacci-peleo) in 1921. Only the effigy and the sarcophagus are left there. One apostle, the fifth from the right, was added in 1921. The cushion is not original either.
 
@@ -1103,6 +1119,30 @@ The Virgin above the main door of Naples Cathedral is 188 cm high. She holds out
 <figcaption>Tino di Camaino's Virgin of about 1326 with the statues and the inscription of 1407, marble. Naples, Cathedral, main door. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tino_di_camaino,_lunetta_centrale_del_duomo_di_napoli,_con_santi_e_cardinale_di_antonio_baboccio,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+The door itself speaks in the inscription, which is in verse. The photograph shows the first six lines. Cesare d'Engenio Caracciolo printed all eight in 1623, and the last two are given here from his book:
+
+> Nullius in longum et sine scemate tempus honoris<br>
+> porta fui, rutilans sum ianua plena decoris.<br>
+> Me meus et sacre quondam Minutulus aule<br>
+> excoluit propriis Henricus sumptibus huius<br>
+> presul, apostolice nunc constans cardo columne,<br>
+> cui precor incolumem vitam post fata perhennem.<br>
+> Hoc opus exactum mille currentibus annis<br>
+> quo quatercentum septem Verbum caro factum est.
+{: .quote-latin}
+
+> For a long time I was a door of no honour and without ornament;<br>
+> now I am a shining gate, full of beauty.<br>
+> My own Enrico Minutolo, once bishop of this sacred hall<br>
+> and now a firm hinge of the apostolic column,<br>
+> adorned me at his own expense.<br>
+> I pray that he may have unharmed, everlasting life after death.<br>
+> This work was finished when a thousand years were passing<br>
+> and four hundred and seven, since the Word was made flesh.
+{: .quote-translation}
+
+The English translation was made for this page. The "hinge" is a play on words, because *cardo*, the Latin for hinge, is the root of the word cardinal.
+
 Antonio Baboccio made the present door in 1407 and used older pieces. Two lions under the columns are also by Tino, says Aceto.
 
 ### Tombs in Naples
@@ -1302,6 +1342,10 @@ Agnolo di Tura del Grasso, chronicle, in *Cronache senesi*, ed. Alessandro Lisin
 Vasari, Giorgio, *Le vite de' più eccellenti pittori, scultori e architettori*, Florence, 1568 (cited by Bardelloni and Bartalini).
 
 Gigli, Girolamo, *Diario sanese*, Lucca, 1723, pp. 83–86 (cited by Bardelloni).
+
+Engenio Caracciolo, Cesare d', *Napoli sacra*, Naples, 1623 (for the inscription of 1407), <a href="https://archive.org/details/bub_gb_VCjNfuxDe9QC">archive.org</a> (consulted 30 December 2026).
+
+Da Morrona, Alessandro, *Pisa illustrata nelle arti del disegno*, 2nd ed., I, Livorno, 1812 (for the inscription of 1494), <a href="https://archive.org/details/pisaillustratane01damo">archive.org</a> (consulted 30 December 2026).
 
 Ciampi, Sebastiano, *Notizie inedite della sagrestia pistoiese de' belli arredi, del Campo Santo pisano e di altre opere di disegno dal secolo XII al XV*, Florence, 1810, p. 126 (cited by Pisani).
 
