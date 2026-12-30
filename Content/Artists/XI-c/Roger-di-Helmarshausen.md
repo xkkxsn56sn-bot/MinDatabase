@@ -49,7 +49,7 @@ meta:
       - "Cover of a Gospel book with the symbols of the evangelists in repoussé. Trier, Domschatz, 139"
       - "Plaque with Christ holding the winnowing fan (ventilabrum). Cologne, Museum Schnütgen"
       - "Processional cross. Frankfurt am Main, Museum Angewandte Kunst (formerly Museum für Kunsthandwerk)"
-      - "Cross of Enger. Berlin, Staatliche Museen, Kunstgewerbemuseum"
+      - "Cross of Enger, Westphalia or Lower Saxony, 1120–1130. Berlin, Staatliche Museen, Kunstgewerbemuseum, inv. 1888,635 (in von Euw's list; Richter rejects the attribution to Roger's workshop)"
       - "De diversis artibus (Diversarum artium schedula), treatise in three books on painting, glass and metalwork (probable authorship)"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
@@ -57,6 +57,7 @@ meta:
       - "Identification with Theophilus: proposed by Ilg (1874), opposed by Degering (1928), taken up again by Freise (1981, 1985) and reaffirmed by Davis-Weyer (1994)"
       - "The attributed metalwork: the share of Roger, of his workshop and of his followers cannot be established"
       - "Abdinghof altar: placed by the Diözesanmuseum in Westphalia or the Weser region, with Helmarshausen given with a question mark"
+      - "Cross of Enger: listed by von Euw, rejected by Richter (catalogue of Corvey und das Erbe der Antike), who places it in Westphalia or Lower Saxony, 1120–1130"
 
   - title: "STYLE AND FORMATION"
     list:
@@ -159,7 +160,7 @@ The altar later served other purposes. Its lock and hinges, added by the sevente
 
 ## Works attributed to Roger and his workshop
 
-Von Euw lists a small group of works that share the style of the Paderborn altar. He calls this style "parcelled" (*parcellizzato*). It cannot be established how far these works were made in Roger's workshop and how far they are the work of his followers.
+Von Euw lists a small group of works that share the style of the Paderborn altar. He calls this style "parcelled" (*parcellizzato*). It cannot be established how far these works were made in Roger's workshop and how far they are the work of his followers. Jan Friedrich Richter rejects the attribution of the last of them, the cross of Enger.
 
 ### The portable altar from Abdinghof
 
@@ -222,9 +223,23 @@ The same style is found in a processional cross in Frankfurt am Main, in the mus
 
 ### The cross of Enger
 
-The last work in von Euw's list is the cross of Enger, now in Berlin, in the Kunstgewerbemuseum of the Staatliche Museen.
+The last work in von Euw's list is the cross of Enger, now in Berlin, in the Kunstgewerbemuseum of the Staatliche Museen (inv. 1888,635). It is a reliquary cross from the treasury of the collegiate church of Enger, near Herford. Gold sheet, gold filigree, pearls, stones and niello cover a core of oak. Some of the stones and pearls have been renewed. The cross is 22.4 cm high and 18.5 cm wide, and it stands on a foot of the early fifteenth century.
 
-The work is not reproduced here; no free reproduction is available.
+<figure data-no-download>
+  <img src="/Images/Roger-di-Helm/roger-di-helm-35.jpg" alt="Colour photograph of the front of a gold cross with broad square ends, on a grey ground. Filigree, pearls and coloured stones in pearl borders cover the whole surface. At the centre, a large round rock crystal carved with a winged figure lies over a ring of dark letters. A banded brown and white gem is set in the left end, a large dark red stone in the top end, and a cameo with a wreathed head in profile in the bottom end. The top of a plain metal foot shows below.">
+  <figcaption>Reliquary cross from the treasury of Enger, front. Westphalia or Lower Saxony, 1120–1130; foot early fifteenth century. Gold sheet, filigree, pearls and stones over an oak core, cross 22.4 × 18.5 cm. Berlin, Staatliche Museen, Kunstgewerbemuseum, inv. 1888,635. Staatliche Museen zu Berlin, Kunstgewerbemuseum. Photo: Arne Psille.</figcaption>
+</figure>
+
+On the front, stones, pearls and filigree are set in concentric rings around the crossing and at the ends of the arms. The centre is a Carolingian rock crystal carved with a standing angel. It covered a relic of the Cross, now lost; the niello inscription behind it reads DE LIGNO D(omi)NI, "of the wood of the Lord". An antique gem of the second or first century BC is set in the left arm. The lower arm holds a slightly later cameo with an imperial portrait, which Antje Krug showed to be a medieval reworking of a portrait of an empress.
+
+<figure data-no-download>
+  <img src="/Images/Roger-di-Helm/roger-di-helm-36.jpg" alt="Colour photograph of the back of the same cross, on a grey ground. Gold plates engraved with dark lines cover the centre and the four ends. In the central roundel, the Lamb of God, with a cross halo, bleeds into a chalice, and a hand reaches towards it from the left. Winged figures in long robes, with haloes and scrolls, fill the ends: one with an eagle's head at the top, one with a human head at the left, one with an ox's head at the right and one with a lion's head at the bottom. Filigree scrolls cover the short pieces of the cross arm; on the upright the brown wood is bare.">
+  <figcaption>Reliquary cross from the treasury of Enger, back, with engraved and nielloed plates. Berlin, Staatliche Museen, Kunstgewerbemuseum, inv. 1888,635. Staatliche Museen zu Berlin, Kunstgewerbemuseum. Photo: Arne Psille.</figcaption>
+</figure>
+
+The back has engraved plates with niello: the Lamb of God at the centre and the four evangelist symbols, with human bodies, at the ends of the arms, separated by symmetrical filigree scrolls. Only the scrolls on the cross arm survive; those on the upright, above and below the centre, are lost.
+
+Richter, in the catalogue *Corvey und das Erbe der Antike*, places the cross in Westphalia or Lower Saxony and dates it 1120–1130. He rejects the older attribution to the workshop of Roger, because detailed comparison shows how isolated the engravings are, and he says the same of the front. Its concentric setting of stones is already found in Ottonian works, such as the mount on top of the Imperial Crown in Vienna. Among crosses of this shape he finds parallels in the twelfth century, the great Bernward cross in Hildesheim and the cross of Saint Peter in Fritzlar, but he agrees with Michael Peter that the relation of stones, filigree and gold ground on the Enger cross stands much closer to its Ottonian predecessors.
 
 ## Other objects shown on this page
 
@@ -316,6 +331,8 @@ Klemm, Elisabeth, "Helmarshausen und das Evangeliar Heinrichs des Löwen", in Di
 Klemm, Elisabeth, "Beobachtungen zur Buchmalerei von Helmarshausen. Am Beispiel des Evangelistenbildes", in Martin Gosebruch and F. N. Steigerwald (eds), *Helmarshausen und das Evangeliar Heinrichs des Löwen*, Göttingen, 1992, pp. 133–164.
 
 Ludwig, K. H., "Theophilus Presbyter", in *Lexikon des Mittelalters*, VIII, 1996, cols 666–667.
+
+Richter, Jan Friedrich, "Reliquienkreuz aus dem Schatz von Enger bei Herford", in *Corvey und das Erbe der Antike. Kaiser, Klöster und Kulturtransfer im Mittelalter*, Michael Imhof Verlag, 2024, cat. V.13, pp. 501–504.
 
 Tosatti, S. B., "Teofilo", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 2000.
 

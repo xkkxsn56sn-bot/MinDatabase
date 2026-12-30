@@ -322,7 +322,7 @@ The oldest Gospel book from Helmarshausen, described below, kept its precious co
 
 ### Related works
 
-Von Euw added three works to the group: a processional cross in Frankfurt, a plaque with Christ holding the winnowing fan in the Museum Schnütgen, and the cross from Enger in Berlin. Albrecht saw the influence of Roger in the bronze crucifix of Minden Cathedral. These works are described on the page on Roger of Helmarshausen.
+Von Euw added three works to the group: a processional cross in Frankfurt, a plaque with Christ holding the winnowing fan in the Museum Schnütgen, and the cross from Enger in Berlin. Jan Friedrich Richter rejects the attribution of the Enger cross to Roger's workshop and places it in Westphalia or Lower Saxony, 1120–1130. Albrecht saw the influence of Roger in the bronze crucifix of Minden Cathedral. These works are described on the page on Roger of Helmarshausen.
 
 The art of the abbey was soon known in Hildesheim. Brandt stressed this link, and Di Flumeri Vatielli describes the shrine of Saint Godehard, of about 1132, and its companion, the shrine of Saint Epiphanius, as early examples of the reliquary shrines of the twelfth century. They were made in Hildesheim and are mentioned here only for comparison.
 
@@ -868,6 +868,8 @@ Klemm, Elisabeth, "Beobachtungen zur Buchmalerei von Helmarshausen. Am Beispiel 
 Krüger, Ekkehard, *Die Schreib- und Malwerkstatt der Abtei Helmarshausen bis in die Zeit Heinrichs des Löwen*, Darmstadt and Marburg, 1972, cited by the Geschichtsquellen des deutschen Mittelalters.
 
 Pfaff, Friedrich, "Die Abtei Helmarshausen", *Zeitschrift des Vereins für Hessische Geschichte und Landeskunde*, 44, 1910, pp. 188–286, and 45, 1911, pp. 1–80, cited by Biermann and Fahlbusch.
+
+Richter, Jan Friedrich, "Reliquienkreuz aus dem Schatz von Enger bei Herford", in *Corvey und das Erbe der Antike. Kaiser, Klöster und Kulturtransfer im Mittelalter*, Michael Imhof Verlag, 2024, cat. V.13, pp. 501–504.
 
 Speer, Andreas, "Theophilus Presbyter", in *Neue Deutsche Biographie*, 26, 2016, pp. 100–101, online.
 
