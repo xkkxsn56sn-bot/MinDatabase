@@ -78,6 +78,10 @@ p. Check 12 legge ogni <figure>, anche con attributi: fino al 24 novembre
    2026 il pattern pretendeva '<figure>' nudo, e tre immagini di contesto in
    figure con classe (dimma-08, lorsch-01, usserianus-secundus-03) sono
    rimaste fuori forma senza che il check le vedesse.
+q. Saints ha una pagina elenco dal 30 dicembre 2026: una scheda di santo senza
+   voce in saints-directory.json e' rossa (check 1), una voce fuori ordine
+   pure (check 4), e la voce in elenco non basta al check 6: il santo dev'essere
+   linkato da un'altra scheda.
 """
 import sys
 from pathlib import Path
@@ -357,7 +361,9 @@ check("l. nessun orfano: verde",
       v.zoom_orphans({f"{D}-06-zoom.jpg"}, [f"{D}-06-zoom.jpg"]) == [])
 
 # --- m. 9b contro il manifest, e la verifica di R2 ----------------------
+import contextlib  # noqa: E402
 import hashlib  # noqa: E402
+import io  # noqa: E402
 import json  # noqa: E402
 import tempfile  # noqa: E402
 from collections import defaultdict  # noqa: E402
@@ -759,6 +765,55 @@ check("p. figure con data-no-download e nome giusto: verde",
                   f'  <img src="/Images/Codex-Prova/codex-prova-f012r.jpg" alt="x">\n  {CAP12}\n</figure>\n'))
 check("p. figure nuda e nome giusto: verde (controllo del caso base)",
       not codex12(f'<figure>\n  <img src="/Images/Codex-Prova/codex-prova-f012r.jpg" alt="x">\n  {CAP12}\n</figure>\n'))
+
+# --- q. Saints: pagina elenco e link da un'altra scheda -------------------
+def saints_run(names, linked):
+    """Esegue main() su un repository finto con due santi; ritorna il rapporto.
+
+    names: le voci di saints-directory.json; linked: i santi che la scheda di
+    chiesa linka. Il resto del repository finto e' vuoto e produce altre
+    anomalie, che qui non si guardano.
+    """
+    saved = (v.REPO_ROOT, v.CONTENT_DIR, v.DATA_DIR, v.SECTION_JSON)
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp).resolve()
+        try:
+            v.REPO_ROOT, v.CONTENT_DIR = root, root / "Content"
+            v.DATA_DIR = root / "assets" / "data"
+            v.SECTION_JSON = {k: v.DATA_DIR / p.name for k, p in saved[3].items()}
+            v.DATA_DIR.mkdir(parents=True)
+            for folder in ("Saints", "Churches"):
+                (v.CONTENT_DIR / folder).mkdir(parents=True)
+            for s in ("Saint-A", "Saint-B"):
+                (v.CONTENT_DIR / "Saints" / f"{s}.md").write_text(
+                    f"---\nlayout: entry\ntitle: {s}\n---\n", encoding="utf-8")
+            (v.CONTENT_DIR / "Churches" / "C.md").write_text(
+                "---\nlayout: entry\ntitle: C\n---\n"
+                + "".join(f"[x](/Content/Saints/{s}.html)\n" for s in linked), encoding="utf-8")
+            entries = [{"name": n, "href": f"/Content/Saints/{n}.html"} for n in names]
+            (v.DATA_DIR / "saints-directory.json").write_text(
+                json.dumps({"Saints": entries}), encoding="utf-8")
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                v.main()
+            return out.getvalue()
+        finally:
+            v.REPO_ROOT, v.CONTENT_DIR, v.DATA_DIR, v.SECTION_JSON = saved
+BOTH = ["Saint-A", "Saint-B"]
+NO_ENTRY = "  - Content/Saints/Saint-B.md"
+NOT_LINKED = "=== Scheda in Saints/ non linkata da nessun'altra scheda"
+report = saints_run(BOTH, BOTH)
+check("q. santi in elenco e linkati: verde",
+      "Content/Saints/" not in report and "saints-directory" not in report, report)
+report = saints_run(["Saint-A"], BOTH)
+check("q. santo senza voce nell'elenco: rosso",
+      "=== File .md senza voce nel JSON di sezione" in report and NO_ENTRY in report
+      and NOT_LINKED not in report, report)
+report = saints_run(BOTH, ["Saint-A"])
+check("q. santo in elenco ma non linkato da una scheda: rosso",
+      NOT_LINKED in report and NO_ENTRY in report, report)
+check("q. santi fuori ordine alfabetico: rosso",
+      "Ordine alfabetico non rispettato" in saints_run(BOTH[::-1], BOTH))
 
 print()
 if FAILURES:

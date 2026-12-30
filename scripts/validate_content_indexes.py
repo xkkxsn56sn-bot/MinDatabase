@@ -3,11 +3,10 @@
 
 Sola lettura: non modifica alcun file. Controlli eseguiti:
 
-1. Ogni .md sotto Content/ (esclusa prompts/ e Saints/, vedi NO_INDEX_DIRS
-   sotto) ha una voce nel JSON della sua sezione (Artists ->
-   artists-directory.json per "<secolo> Century"; Churches/Codex/Papers ->
-   il rispettivo JSON mono-sezione).
-2. Ogni href nei quattro JSON risolve a un .md esistente (gestendo %20 e le
+1. Ogni .md sotto Content/ (esclusa prompts/) ha una voce nel JSON della
+   sua sezione (Artists -> artists-directory.json per "<secolo> Century";
+   Churches/Codex/Papers/Saints -> il rispettivo JSON mono-sezione).
+2. Ogni href nei cinque JSON risolve a un .md esistente (gestendo %20 e le
    forme Unicode composte/decomposte, NFC/NFD).
 3. Ogni .md (Saints/ inclusa) ha un frontmatter delimitato da "---" chiuso,
    con "layout" e "title" non vuoti. Non essendo disponibile un parser YAML
@@ -21,9 +20,9 @@ Sola lettura: non modifica alcun file. Controlli eseguiti:
 5. Nessun basename di file .md (Saints/ inclusa) contiene spazi.
 6. Ogni .md in Content/Saints/ è linkato (via href "Content/...html", in
    markdown o in frontmatter) da almeno un'altra scheda sotto Content/.
-   Saints/ non ha una pagina elenco: le schede dei santi sono raggiungibili
-   solo per link da altre schede, quindi una scheda non linkata da nessuno
-   è di fatto irraggiungibile.
+   Dal 30 dicembre 2026 i santi hanno una pagina elenco (saints.html), ma
+   il controllo resta: la pagina carica i link da un JSON, e una scheda di
+   santo che nessun'altra nomina è isolata dal resto del database.
 
 7. Ogni link che punta sotto /Content/ scritto dentro un .md risolve a una
    scheda esistente, e nella forma che il sito serve davvero. Il check 2
@@ -130,16 +129,16 @@ SECTION_JSON = {
     "Churches": DATA_DIR / "churches-directory.json",
     "Codex": DATA_DIR / "codices-directory.json",
     "Papers": DATA_DIR / "papers-directory.json",
+    "Saints": DATA_DIR / "saints-directory.json",
 }
 
-# Content/Saints/ è, per scelta editoriale, una sezione senza pagina elenco:
-# le schede dei santi sono raggiungibili solo tramite link da altre schede,
-# non da un JSON di indice dedicato. Va quindi esclusa dal controllo 1
-# (presenza in un JSON di sezione) e non compare in SECTION_JSON; resta
-# invece soggetta a tutti gli altri controlli (frontmatter, layout/title,
-# basename senza spazi) e al controllo 6, che verifica che sia comunque
-# raggiungibile tramite almeno un link da un'altra scheda.
-NO_INDEX_DIRS = {"Saints"}
+# Cartelle senza pagina elenco, escluse dal controllo 1. Oggi nessuna: Saints/
+# ne e' uscita il 30 dicembre 2026, quando e' nata saints.html.
+NO_INDEX_DIRS = set()
+
+# Cartelle le cui schede devono essere linkate da almeno un'altra scheda
+# (controllo 6), che abbiano o no una pagina elenco.
+LINKED_DIRS = {"Saints"}
 
 # --- Check 7: i link interni alle altre schede --------------------------
 # Per mesi questo check ha guardato i soli link che finivano in '.html': la
@@ -1062,7 +1061,7 @@ def check_scholars_ordering(anomalies):
 def main():
     anomalies = defaultdict(list)
 
-    # --- Carica i quattro JSON e costruisce l'indice href -> percorso reale ---
+    # --- Carica i cinque JSON e costruisce l'indice href -> percorso reale ---
     json_data = {}
     href_index = {}  # percorso assoluto risolto -> (nome_json, chiave_sezione)
 
@@ -1146,7 +1145,7 @@ def main():
             anomalies["Campo 'title' mancante o vuoto"].append(rel)
 
     # --- Regola 1: ogni .md ha una voce nel JSON della sua sezione ---
-    # (Saints/ è esclusa di proposito: vedi commento su NO_INDEX_DIRS.)
+    # (Le cartelle senza pagina elenco sono in NO_INDEX_DIRS: oggi nessuna.)
     for p in all_md:
         rel_parts = p.relative_to(CONTENT_DIR).parts
         top = rel_parts[0]
@@ -1202,8 +1201,8 @@ def main():
                     )
 
     # --- Regola 6: ogni scheda in Saints/ è linkata da almeno un'altra scheda ---
-    # Saints/ non ha una pagina elenco (vedi NO_INDEX_DIRS): una scheda non
-    # referenziata da nessun href altrove sotto Content/ è irraggiungibile.
+    # Vale anche ora che saints.html esiste (vedi LINKED_DIRS): conta solo un
+    # href scritto in un'altra scheda sotto Content/.
     linked_from = defaultdict(set)
     for p in all_md:
         text = p.read_text(encoding="utf-8")
@@ -1221,7 +1220,7 @@ def main():
 
     for p in all_md:
         rel_parts = p.relative_to(CONTENT_DIR).parts
-        if rel_parts[0] not in NO_INDEX_DIRS:
+        if rel_parts[0] not in LINKED_DIRS:
             continue
         rel = str(p.relative_to(REPO_ROOT))
         if not linked_from.get(path_key(p.resolve())):

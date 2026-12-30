@@ -1,0 +1,56 @@
+{
+  "Saints": [
+    {
+      "name": "Angela of Foligno",
+      "href": "/Content/Saints/Angela-da-Foligno.html"
+    },
+    {
+      "name": "Chiara da Montefalco",
+      "href": "/Content/Saints/Chiara-da-Montefalco.html"
+    },
+    {
+      "name": "Margherita of Cortona",
+      "href": "/Content/Saints/Margherita-of-Cortona.html"
+    },
+    {
+      "name": "Saint Ambrose of Milan",
+      "href": "/Content/Saints/Saint-Ambrose.html"
+    },
+    {
+      "name": "Saint Augustine of Hippo",
+      "href": "/Content/Saints/Saint-Augustine-of-Hippo.html"
+    },
+    {
+      "name": "Saint Cuthbert",
+      "href": "/Content/Saints/Saint-Cuthbert.html"
+    },
+    {
+      "name": "Saint Humility (Umiltà da Faenza)",
+      "href": "/Content/Saints/Saint-Humility.html"
+    },
+    {
+      "name": "Saint John Gualbert",
+      "href": "/Content/Saints/Saint-John-Gualbert.html"
+    },
+    {
+      "name": "Saint Julia of Corsica",
+      "href": "/Content/Saints/Saint-Julia-of-Corsica.html"
+    },
+    {
+      "name": "Saint Leonard of Noblac",
+      "href": "/Content/Saints/Saint-Leonard.html"
+    },
+    {
+      "name": "Saint Patrick",
+      "href": "/Content/Saints/Saint-Patrick.html"
+    },
+    {
+      "name": "Saint Peter of Verona",
+      "href": "/Content/Saints/Saint-Peter-of-Verona.html"
+    },
+    {
+      "name": "San Zanobi",
+      "href": "/Content/Saints/San-Zanobi.html"
+    }
+  ]
+}

@@ -16,15 +16,23 @@
 #   scripts/publish.sh -m "messaggio"     prima committa le modifiche in sospeso
 #                                         con quel messaggio, poi pubblica
 #
+# Prima di committare una scheda NUOVA (ogni scheda nuova, sempre):
+#   python3 scripts/update_home_counts.py
+# cosi' il commit della scheda comprende index.html con i numeri aggiornati.
+# Altrimenti li committa il passo 4, con [skip notices]: quel tag sopprime
+# notizie e newsletter di tutto il push, anche quelle della scheda nuova.
+#
 # Ordine dei passi (e perche' non e' a-b-c-d alla lettera del mandato):
 #    1 zoom nuovi su R2     prima dei controlli: il check 9b vuole nel manifest
 #                           ogni data-zoom-src, quindi lo zoom va caricato prima
 #    2 indice galleria      prima dei controlli: il check 13 legge
-#                           assets/data/gallery-index.json
-#    3 controlli            i sette di validate.yml, validate_asset_versions
-#                           e il suo test + npm ci / npm test; il
+#      e numeri della home  assets/data/gallery-index.json; i numeri di schede in
+#                           index.html li riscrive update_home_counts.py
+#    3 controlli            i sette di validate.yml, validate_asset_versions,
+#                           i numeri della home e i loro test + npm ci / npm test; il
 #                           primo errore ferma tutto (check_zoom_r2 deve dare N/N)
-#    4 commit dei contenuti senza trailer
+#    4 commit dei contenuti senza trailer; ogni commit automatico con
+#                           index.html porta [skip notices]
 #    5 notizie              update_push_notices.py sul range del push, con la
 #                           stessa logica di Actions ([skip notices], New contro
 #                           modified). Sta PRIMA della build perche' la homepage
@@ -71,7 +79,7 @@ while [ "$#" -gt 0 ]; do
     -m|--message)
       [ "$#" -ge 2 ] || { echo "-m vuole un messaggio" >&2; exit 2; }
       MSG="$2"; shift ;;
-    -h|--help) sed -n '2,59p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
+    -h|--help) sed -n '2,67p' "$0" | sed 's/^# \{0,1\}//'; exit 0 ;;
     *) echo "Opzione sconosciuta: $1" >&2; exit 2 ;;
   esac
   shift
@@ -88,6 +96,10 @@ STATE="$REPO/.git/publish-state"
 LOCK="$REPO/.git/publish.lock"
 WRANGLER="$REPO/node_modules/.bin/wrangler"
 GENERATED="assets/data/gallery-index.json assets/data/zoom-manifest.json assets/data/push_notices.json assets/data/newsletter_last_notified.json"
+# index.html NON sta in GENERATED: e' una pagina scritta a mano in cui
+# update_home_counts.py cambia solo i numeri. Vale come file generato soltanto
+# se differisce da HEAD nei soli numeri (home_counts_only).
+HOME_PAGE="index.html"
 FORBIDDEN_RE='^(drafts/|Autorizzazioni/|My-Site-Docs/|\.claude/settings\.local\.json$|newsletter_subscribers\.csv$|.*subscribers.*\.csv$)'
 TRAILER_RE='^(Co-Authored-By|Claude-Session):'
 # File temporanei di client di sincronizzazione (Google Drive: .tmp.driveupload/,
@@ -114,6 +126,11 @@ cleanup() {
     for f in $GENERATED; do
       if [ -f "$TMPD/saved/$f" ]; then cp -p "$TMPD/saved/$f" "$f"; fi
     done
+    # La home torna com'era solo se nessuno l'ha toccata durante la prova.
+    if [ -f "$TMPD/home-after" ]; then
+      if cmp -s "$HOME_PAGE" "$TMPD/home-after"; then cp -p "$TMPD/saved/$HOME_PAGE" "$HOME_PAGE"
+      else echo "AVVISO $HOME_PAGE e' cambiato durante la prova: lasciato com'e'"; fi
+    fi
   fi
   rm -rf "$TMPD"          # contiene la copia temporanea degli iscritti
   [ "$HAVE_LOCK" -eq 1 ] && rmdir "$LOCK" 2>/dev/null
@@ -141,6 +158,7 @@ fail()  {
 }
 mask()  { sed -E 's/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/<indirizzo>/g'; }
 kc()    { security find-generic-password -s "$1" -a "$2" -w 2>/dev/null; }
+home_counts_only() { python3 scripts/update_home_counts.py --counts-only >/dev/null 2>&1; }
 kc_has(){ security find-generic-password -s "$1" -a "$2" >/dev/null 2>&1; }
 
 wrangler_session() {
@@ -216,6 +234,11 @@ fi
 # Modifiche in sospeso: i file generati da questo script non contano.
 dirty="$(git status --porcelain --untracked-files=all | sed -E 's/^.. //; s/^"(.*)"$/\1/; s/.* -> //')"
 for f in $GENERATED; do dirty="$(printf '%s\n' "$dirty" | grep -v -x -F "$f")"; done
+# Numeri della home rimasti da un giro interrotto: generati anche quelli. Se in
+# index.html c'e' altro, resta fra le modifiche da committare a mano o con -m.
+if grep -q -x -F "$HOME_PAGE" <<<"$dirty" && home_counts_only; then
+  dirty="$(printf '%s\n' "$dirty" | grep -v -x -F "$HOME_PAGE")"
+fi
 dirty="$(printf '%s\n' "$dirty" | sed '/^$/d')"
 bad="$(printf '%s\n' "$dirty" | grep -E "$FORBIDDEN_RE")"
 [ -z "$bad" ] || fail "fra le modifiche ci sono percorsi da non committare mai: $(echo $bad)"
@@ -235,9 +258,13 @@ done
 grep -q -i -E "$TRAILER_RE" <<<"$MSG" && fail "il messaggio passato con -m contiene un trailer"
 
 # Con le Actions ancora attive, solo push [skip notices].
-subjects="$(git log --format=%s "$BEFORE..HEAD"; printf '%s\n' "$MSG")"
-SKIP_TAG=0
-grep -q -i -E '\[skip[ _-]?notices\]' <<<"$subjects" && SKIP_TAG=1
+# Si ricalcola dopo il passo 4, che puo' aggiungere un commit con il tag.
+set_skip_tag() {
+  local subjects; subjects="$(git log --format=%s "$BEFORE..HEAD"; printf '%s\n' "$MSG")"
+  SKIP_TAG=0
+  if grep -q -i -E '\[skip[ _-]?notices\]' <<<"$subjects"; then SKIP_TAG=1; fi
+}
+set_skip_tag
 if [ -f .github/workflows/update-push-notices.yml ] && [ "$DRY" -eq 0 ] && [ "$SKIP_TAG" -eq 0 ]; then
   fail "le Actions sono ancora attive: senza [skip notices] la newsletter partirebbe due volte. Aggiungere il tag all'oggetto o disattivare prima i workflow"
 fi
@@ -255,7 +282,7 @@ fi
 
 # Copie dei file generati: in dry-run tornano com'erano alla fine.
 if [ "$DRY" -eq 1 ]; then
-  for f in $GENERATED; do mkdir -p "$TMPD/saved/$(dirname "$f")"; cp -p "$f" "$TMPD/saved/$f"; done
+  for f in $GENERATED "$HOME_PAGE"; do mkdir -p "$TMPD/saved/$(dirname "$f")"; cp -p "$f" "$TMPD/saved/$f"; done
 fi
 ok "main allineato a GitHub; $(printf '%s\n' "$pending" | sed '/^$/d' | wc -l | tr -d ' ') commit da pubblicare; Cloudflare via $CF_VIA"
 
@@ -291,11 +318,14 @@ else
   fi
 fi
 
-# --- 2 indice della galleria -------------------------------------------------
-step "2 indice della galleria"
+# --- 2 indice della galleria e numeri della home ------------------------------
+step "2 indice della galleria e numeri della home"
 python3 scripts/build_gallery_index.py > "$TMPD/gallery.log" 2>&1 || { sed 's/^/     /' "$TMPD/gallery.log"; fail "build_gallery_index.py"; }
 tail -2 "$TMPD/gallery.log" | sed 's/^/     /'
 if git diff --quiet -- assets/data/gallery-index.json; then ok "indice invariato"; else ok "indice aggiornato"; fi
+python3 scripts/update_home_counts.py > "$TMPD/home.log" 2>&1 || { sed 's/^/     /' "$TMPD/home.log"; fail "update_home_counts.py"; }
+[ "$DRY" -eq 1 ] && cp -p "$HOME_PAGE" "$TMPD/home-after"
+ok "numeri della home: $(tail -1 "$TMPD/home.log")"
 
 # --- 3 controlli -------------------------------------------------------------
 step "3 controlli (validate.yml)"
@@ -313,6 +343,7 @@ run_check validate_scholars_frontmatter python3 scripts/validate_scholars_frontm
 run_check validate_reachability         python3 scripts/validate_reachability.py
 run_check validate_nav_consistency      python3 scripts/validate_nav_consistency.py
 run_check validate_asset_versions       python3 scripts/validate_asset_versions.py
+run_check update_home_counts            python3 scripts/update_home_counts.py --check
 run_check check_zoom_r2                 python3 scripts/check_zoom_r2.py
 zl="$(grep -E '^[0-9]+/[0-9]+ zoom ok' "$TMPD/check.log" | head -1)"
 za="${zl%%/*}"; zb="${zl#*/}"; zb="${zb%% *}"
@@ -320,9 +351,10 @@ za="${zl%%/*}"; zb="${zl#*/}"; zb="${zb%% *}"
 run_check test_update_push_notices      python3 scripts/test_update_push_notices.py
 run_check test_validate_content_indexes python3 scripts/test_validate_content_indexes.py
 run_check test_validate_asset_versions  python3 scripts/test_validate_asset_versions.py
+run_check test_update_home_counts       python3 scripts/test_update_home_counts.py
 run_check "npm ci"                      npm ci --no-audit --no-fund
 run_check "npm test"                    npm test
-ok "9 controlli Python + npm test passati; zoom $za/$zb"
+ok "11 controlli Python + npm test passati; zoom $za/$zb"
 
 # --- 4 commit dei contenuti ----------------------------------------------------
 step "4 commit"
@@ -348,23 +380,48 @@ gen_changed=""
 for f in assets/data/gallery-index.json assets/data/zoom-manifest.json; do
   git diff --quiet -- "$f" || gen_changed="$gen_changed $f"
 done
+git diff --quiet HEAD -- "$HOME_PAGE" || gen_changed="$gen_changed $HOME_PAGE"
 if [ "$DRY" -eq 1 ]; then
   if [ -n "$dirty$gen_changed" ]; then
     # $gen_changed resta senza virgolette: un file per parola (vedi sotto).
     # shellcheck disable=SC2086
-    skip "dry-run: sarebbero committati $( { printf '%s\n' "$dirty"; printf '%s\n' $gen_changed; } | sed '/^$/d' | wc -l | tr -d ' ') file"
+    skip "dry-run: sarebbero committati $( { printf '%s\n' "$dirty"; printf '%s\n' $gen_changed; } | sed '/^$/d' | sort -u | wc -l | tr -d ' ') file"
   else ok "niente da committare"; fi
 elif [ -n "$MSG" ] && [ -n "$dirty$gen_changed" ]; then
   commit_paths "$MSG"
   ok "contenuti committati"
 elif [ -n "$gen_changed" ]; then
+  # Con altre modifiche in index.html non si arriva qui (il passo 0 le vuole
+  # committate): il controllo copre chi lo modifica mentre lo script gira.
+  case "$gen_changed" in *"$HOME_PAGE"*)
+    home_counts_only || fail "$HOME_PAGE e' cambiato durante la pubblicazione, non solo nei numeri: committarlo a mano e rilanciare" ;;
+  esac
+  # Con index.html dentro, il messaggio porta sempre [skip notices] (regola di
+  # Alberto, 30 dicembre 2026, senza eccezioni). Il tag vale per tutto il push:
+  # per annunciare una scheda nuova i numeri vanno nel commit della scheda.
   m="chore: update gallery index"
-  case "$gen_changed" in *zoom-manifest*) m="chore: update zoom manifest and gallery index" ;; esac
+  case "$gen_changed" in
+    " $HOME_PAGE") m="chore: update home page counts [skip notices]" ;;
+    *zoom-manifest*"$HOME_PAGE") m="chore: update zoom manifest, gallery index and home page counts [skip notices]" ;;
+    *"$HOME_PAGE") m="chore: update gallery index and home page counts [skip notices]" ;;
+    *zoom-manifest*) m="chore: update zoom manifest and gallery index" ;;
+  esac
   # shellcheck disable=SC2086
   commit_paths "$m" $gen_changed
   ok "file generati committati"
 else
   ok "niente da committare"
+fi
+
+# Il commit automatico dei numeri puo' aver portato il tag: il passo 10 deve
+# saperlo. In prova quel commit non c'e': si dice che cosa succederebbe.
+tag_before="$SKIP_TAG"
+set_skip_tag
+if [ "$DRY" -eq 1 ] && [ -z "$MSG" ]; then
+  case "$gen_changed" in *"$HOME_PAGE"*) grep -q -x -F "$HOME_PAGE" <<<"$dirty" || SKIP_TAG=1 ;; esac
+fi
+if [ "$tag_before" -eq 0 ] && [ "$SKIP_TAG" -eq 1 ]; then
+  echo "${Y}AVVISO${N} il commit automatico dei numeri porta [skip notices]: nessuna notizia ne' newsletter per tutto il push"
 fi
 
 # --- 5 notizie in homepage -------------------------------------------------------

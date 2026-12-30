@@ -63,184 +63,16 @@
         border-bottom: 3px solid var(--gold);
       }
 
-      /* La traccia flessibile sta al centro, non a sinistra. Prima la prima
-         colonna era "quel che avanza" dopo 800px di testata e 320px di card
-         delle notizie, con pavimento zero: si restringeva al calare della
-         finestra e collassava in due bande - 34px a 1280 e a 768. Ora i due
-         fianchi hanno una misura propria e il restringimento lo assorbe la
-         testata, che e' testo e puo' permetterselo. */
-      .header-shell {
-        display: grid;
-        grid-template-columns: minmax(240px, 300px) minmax(0, 1fr) minmax(
-            260px,
-            320px
-          );
-        gap: 2rem;
-        align-items: start;
-        max-width: 1440px;
-        margin: 0 auto;
-      }
-
+      /* Testata: titolo, citazione e ricerca in una sola colonna. */
       .header-copy {
-        grid-column: 2;
         max-width: 800px;
         margin: 0 auto;
-        text-align: center;
-      }
-
-      .julian-date-panel {
-        grid-column: 1;
-        justify-self: center;
-        align-self: start;
-        width: 100%;
-        max-width: 260px;
-        background: rgba(244, 241, 232, 0.12);
-        border: 1px solid rgba(201, 169, 97, 0.45);
-        border-radius: 12px;
-        padding: 0.95rem 1rem;
-        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16);
-        -webkit-backdrop-filter: blur(8px);
-        backdrop-filter: blur(8px);
-        text-align: center;
-      }
-
-      .julian-date-panel__label {
-        font-size: 0.72rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: var(--gold);
-        margin-bottom: 0.35rem;
-      }
-
-      .julian-date-panel__value {
-        font-size: 1rem;
-        line-height: 1.35;
-        color: rgba(244, 241, 232, 0.96);
-      }
-
-      .julian-date-panel__phase-label {
-        margin-top: 0.8rem;
-        font-size: 0.68rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: rgba(201, 169, 97, 0.88);
-      }
-
-      .julian-date-panel__phase-value {
-        margin-top: 0.2rem;
-        font-size: 0.92rem;
-        line-height: 1.35;
-        color: rgba(244, 241, 232, 0.92);
-      }
-
-      /* Il blocco del mese pareggia l'altezza della card con "Latest Files",
-         che le sta accanto solo nel layout a tre colonne. Sotto i 1440px la
-         prima colonna della griglia si stringe fino a collassare (34px a 1280
-         e a 768: e' un difetto preesistente della griglia dell'header), e li'
-         la figura diventerebbe una striscia illeggibile. Quindi: nascosto per
-         difetto, mostrato da 1280 in su e nella fascia 601-1279, dove le due
-         card stanno affiancate a 420px (regola nella media query di quella
-         fascia). L'attributo hidden, tolto dallo script solo quando il mese
-         ha i suoi dati, lo tiene spento anche li'. */
-      .julian-date-panel__month {
-        display: none;
-        margin-top: 0.9rem;
-        padding-top: 0.75rem;
-        border-top: 1px solid rgba(201, 169, 97, 0.25);
-      }
-
-      @media (min-width: 1280px) {
-        /* Le due card si pareggiano da sole: la riga si stira sull'elemento
-           piu' alto invece di inseguire l'altezza con la lunghezza del testo.
-           Serve scavalcare anche align-self: start della card, altrimenti
-           resta l'unica a non stirarsi. Tutto dentro questa media query:
-           sotto i 1280 vale la media query della fascia intermedia. */
-        .header-shell {
-          align-items: stretch;
-        }
-
-        .julian-date-panel {
-          align-self: stretch;
-        }
-
-        .julian-date-panel__month {
-          display: block;
-        }
-
-        .julian-date-panel__month[hidden] {
-          display: none;
-        }
-      }
-
-      .julian-date-panel__month-label {
-        font-size: 0.68rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: rgba(201, 169, 97, 0.88);
-        margin-bottom: 0.5rem;
-      }
-
-      .julian-date-panel__month-figure {
-        margin: 0;
-      }
-
-      /* Le foto hanno proporzioni diverse (lastre strette, cavaliere largo):
-         la cornice ha altezza fissa e l'immagine ci sta dentro intera, cosi'
-         il riquadro non cambia altezza da un mese all'altro. 200px e non di
-         piu': con 300 il riquadro superava di 240px la card accanto. */
-      .julian-date-panel__month-frame {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        height: 200px;
-      }
-
-      .julian-date-panel__month-frame img {
-        display: block;
-        max-width: 100%;
-        max-height: 100%;
-        width: auto;
-        height: auto;
-        border: 1px solid rgba(201, 169, 97, 0.45);
-      }
-
-      .julian-date-panel__month-text {
-        margin-top: 0.55rem;
-        font-size: 0.7rem;
-        line-height: 1.5;
-        color: rgba(244, 241, 232, 0.82);
-        text-align: left;
-        -webkit-hyphens: auto;
-        hyphens: auto;
-      }
-
-      .julian-date-panel__month-cycle,
-      .julian-date-panel__month-credit {
-        margin-top: 0.45rem;
-        font-size: 0.6rem;
-        line-height: 1.45;
-        color: rgba(244, 241, 232, 0.62);
-        text-align: left;
-      }
-
-      .julian-date-panel__month-credit {
-        margin-top: 0.25rem;
-      }
-
-      .julian-date-panel__month-cycle a,
-      .julian-date-panel__month-credit a {
-        color: rgba(201, 169, 97, 0.95);
-        text-decoration: none;
-      }
-
-      .julian-date-panel__month-cycle a:hover,
-      .julian-date-panel__month-credit a:hover {
-        text-decoration: underline;
       }
 
       header h1 {
         font-size: 2.8rem;
-        margin-bottom: 0.5rem;
+        line-height: 1.2;
+        margin-bottom: 1rem;
         letter-spacing: 2px;
         text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
       }
@@ -248,8 +80,8 @@
       header .subtitle {
         font-size: 1.1rem;
         font-style: italic;
-        color: var(--gold);
-        margin-bottom: 1rem;
+        /* Piu' chiaro di --gold, che su --burgundy si ferma a 4,29:1. */
+        color: #e0c687;
         text-wrap: balance;
       }
 
@@ -261,7 +93,7 @@
 
       header .subtitle .quote-translation {
         display: block;
-        margin-top: 0.35rem;
+        margin-top: 0.6rem;
         font-style: normal;
         color: var(--dark-parchment);
         text-wrap: balance;
@@ -273,10 +105,7 @@
       }
 
       header .tagline {
-        font-size: 0.95rem;
-        opacity: 0.9;
-        max-width: 800px;
-        margin: 0 auto;
+        margin-bottom: 1.1rem;
       }
 
       .apsis-flag {
@@ -307,196 +136,22 @@
         color: #edf2ff;
       }
 
-      .push-notice-card {
-        grid-column: 3;
-        justify-self: end;
-        width: 100%;
-        background: rgba(244, 241, 232, 0.12);
-        border: 1px solid rgba(201, 169, 97, 0.55);
-        border-radius: 12px;
-        padding: 1rem 1.1rem;
-        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.16);
-        -webkit-backdrop-filter: blur(8px);
-        backdrop-filter: blur(8px);
-        text-align: left;
-      }
-
-      .push-notice-card__label {
-        font-size: 0.72rem;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: var(--gold);
-        margin-bottom: 0.35rem;
-        text-align: center;
-      }
-
-      .push-notice-card__title {
-        font-size: 1.15rem;
-        line-height: 1.2;
-        margin-bottom: 0.45rem;
-        text-align: center;
-      }
-
-      .push-notice-card__list {
-        list-style: none;
-        margin: 0.3rem 0 0;
-        padding: 0;
-        display: grid;
-        gap: 0.55rem;
-      }
-
-      .push-notice-card__item {
-        border: 1px solid rgba(201, 169, 97, 0.26);
-        border-radius: 8px;
-        padding: 0.52rem 0.58rem;
-        background: rgba(244, 241, 232, 0.08);
-      }
-
-      .push-notice-card__item-head {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 0.5rem;
-      }
-
-      .push-notice-card__item-title {
-        font-size: 0.92rem;
-        color: #fff7df;
-        font-weight: 700;
-        line-height: 1.25;
-      }
-
-      .push-notice-card__title-row {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.35rem;
-        flex-wrap: wrap;
-      }
-
-      .push-notice-card__change-badge {
-        display: inline-flex;
-        align-items: center;
-        border-radius: 999px;
-        padding: 0.08rem 0.38rem;
-        font-size: 0.58rem;
-        letter-spacing: 0.08em;
-        font-weight: 800;
-        text-transform: uppercase;
-        white-space: nowrap;
-        border: 1px solid transparent;
-      }
-
-      .push-notice-card__change-badge--new {
-        background: rgba(170, 222, 187, 0.26);
-        color: #e5fff0;
-        border-color: rgba(170, 222, 187, 0.58);
-      }
-
-      .push-notice-card__change-badge--updated {
-        background: rgba(255, 229, 170, 0.2);
-        color: #fff2cf;
-        border-color: rgba(255, 229, 170, 0.55);
-      }
-
-      .push-notice-card__badge {
-        display: inline-flex;
-        align-items: center;
-        border-radius: 999px;
-        padding: 0.15rem 0.55rem;
-        font-size: 0.68rem;
-        letter-spacing: 0.05em;
-        font-weight: 700;
-        text-transform: uppercase;
-        white-space: nowrap;
-        border: 1px solid transparent;
-      }
-
-      .push-notice-card__badge--artists {
-        background: rgba(201, 169, 97, 0.2);
-        color: #fff0cb;
-        border-color: rgba(201, 169, 97, 0.55);
-      }
-
-      .push-notice-card__badge--churches {
-        background: rgba(165, 209, 191, 0.18);
-        color: #dcfff2;
-        border-color: rgba(165, 209, 191, 0.55);
-      }
-
-      .push-notice-card__badge--codices {
-        background: rgba(168, 189, 233, 0.2);
-        color: #e7eeff;
-        border-color: rgba(168, 189, 233, 0.52);
-      }
-
-      .push-notice-card__badge--papers {
-        background: rgba(225, 175, 160, 0.2);
-        color: #ffe7de;
-        border-color: rgba(225, 175, 160, 0.5);
-      }
-
-      .push-notice-card__badge--saints {
-        background: rgba(196, 176, 226, 0.2);
-        color: #f1e9ff;
-        border-color: rgba(196, 176, 226, 0.52);
-      }
-
-      .push-notice-card__badge--other {
-        background: rgba(218, 208, 182, 0.2);
-        color: #fff7df;
-        border-color: rgba(218, 208, 182, 0.45);
-      }
-
-      .push-notice-card__item-date {
-        margin-top: 0.2rem;
-        font-size: 0.8rem;
-        color: rgba(244, 241, 232, 0.88);
-      }
-
-      .push-notice-card__item-link {
-        color: rgba(201, 169, 97, 0.95);
-        text-decoration: none;
-      }
-
-      .push-notice-card__item-link:hover {
-        text-decoration: underline;
-      }
-
-      .push-notice-card__status,
-      .push-notice-card__empty {
-        margin-top: 0.35rem;
-        font-size: 0.85rem;
-        color: rgba(244, 241, 232, 0.92);
-      }
-
-      .push-notice-card__status[data-state="error"] {
-        color: #ffd9cf;
-      }
-
-      /* ── SITE SEARCH ── */
+      /* ── SITE SEARCH (nella testata, su fondo bordeaux) ── */
       .site-search {
-        background: white;
-        padding: 2rem;
-        margin-bottom: 3rem;
-        border-radius: 8px;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-        border-left: 4px solid var(--gold);
+        margin-top: 1.6rem;
+        text-align: left;
       }
 
       .site-search__label {
         display: block;
-        font-size: 1.7rem;
-        color: var(--burgundy);
         font-weight: bold;
-        margin-bottom: 0.65rem;
-        border-bottom: 2px solid var(--gold);
-        padding-bottom: 0.45rem;
+        margin-bottom: 0.4rem;
       }
 
       .site-search__input {
         width: 100%;
-        min-height: 44px;
-        padding: 0.72rem 0.85rem;
+        min-height: 48px;
+        padding: 0.7rem 0.9rem;
         font: inherit;
         color: var(--text);
         background: #fffdf8;
@@ -505,42 +160,46 @@
       }
 
       .site-search__input:focus {
-        outline: 2px solid rgba(114, 47, 55, 0.3);
-        border-color: var(--burgundy);
-        outline-offset: 1px;
-      }
-
-      .site-search__intro {
-        margin-bottom: 1rem;
-        color: var(--text-light);
+        outline: 3px solid var(--gold);
+        outline-offset: 2px;
       }
 
       .site-search__note {
-        margin: 0.75rem 0 0;
-        font-size: 0.86rem;
-        color: var(--text-light);
+        margin-top: 0.4rem;
+        font-size: 0.9rem;
+        color: var(--dark-parchment);
       }
 
-      .site-search__status {
-        margin: 0.6rem 0 0;
-        font-size: 0.86rem;
+      /* Stato e risultati formano un solo riquadro chiaro sotto il campo.
+         Compare quando lo script ci scrive dentro (:empty lo spegne senza
+         togliere la regione live dal documento) e sta nel flusso: con molti
+         risultati la testata si allunga e non copre nulla. */
+      .site-search__status:not(:empty),
+      .site-search__results:not(:empty) {
+        background: #fffdf8;
+        color: var(--text);
+        border-radius: 6px;
+        padding: 0.7rem 0.9rem;
+      }
+
+      .site-search__status:not(:empty) {
+        margin-top: 0.8rem;
+        font-size: 0.9rem;
         font-style: italic;
-        color: var(--text-light);
-        min-height: 1.2em;
+        overflow-wrap: anywhere;
       }
 
       .site-search__results {
         list-style: none;
-        margin: 0.5rem 0 0;
-        padding: 0;
+      }
+
+      .site-search__results:not(:empty) {
+        margin-top: -0.7rem;
+        padding: 0.3rem 0.5rem 0.4rem;
       }
 
       .site-search__results li {
-        border-bottom: 1px solid var(--dark-parchment);
-      }
-
-      .site-search__results li:last-child {
-        border-bottom: none;
+        border-top: 1px solid var(--dark-parchment);
       }
 
       .site-search__results a {
@@ -554,6 +213,10 @@
       .site-search__results a:hover,
       .site-search__results a:focus {
         background: var(--parchment);
+      }
+
+      .site-search__results a:focus-visible {
+        outline: 2px solid var(--burgundy);
       }
 
       .site-search__title {
@@ -578,9 +241,26 @@
       main {
         flex: 1;
         max-width: 1320px;
-        margin: 3rem auto;
+        margin: 2.5rem auto;
         padding: 0 2rem;
         width: 100%;
+      }
+
+      main a:not(.btn) {
+        color: var(--burgundy);
+        text-decoration: underline;
+        text-decoration-color: var(--gold);
+        text-underline-offset: 3px;
+      }
+
+      main a:not(.btn):hover {
+        color: var(--dark-burgundy);
+        text-decoration-color: currentColor;
+      }
+
+      main a:focus-visible {
+        outline: 2px solid var(--burgundy);
+        outline-offset: 2px;
       }
 
       .quote-section {
@@ -606,146 +286,119 @@
         font-weight: bold;
       }
 
-      .intro {
-        background: white;
-        padding: 2.5rem;
-        margin-bottom: 3rem;
-        border-radius: 8px;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-      }
-
-      .intro h2 {
-        color: var(--burgundy);
-        margin-bottom: 1rem;
-        font-size: 2rem;
-        border-bottom: 2px solid var(--gold);
-        padding-bottom: 0.5rem;
-      }
-
-      .intro p {
-        font-size: 1.1rem;
-        margin-bottom: 1rem;
-        color: var(--text);
-      }
-
-      .content-grid {
-        display: grid;
-        grid-template-columns: repeat(4, minmax(240px, 280px));
-        grid-auto-rows: 1fr;
-        justify-content: center;
-        gap: 2rem;
-        margin-bottom: 3rem;
-      }
-
+      /* ── SCHEDE DELLE SEZIONI ── */
       .card {
         background: white;
-        width: 100%;
-        padding: 2rem;
+        padding: 1.75rem;
         border-radius: 8px;
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-        transition:
-          transform 0.3s ease,
-          box-shadow 0.3s ease;
         border-top: 4px solid var(--gold);
         display: flex;
         flex-direction: column;
       }
 
-      @media (max-width: 1200px) {
-        .header-shell {
-          grid-template-columns: minmax(240px, 280px) minmax(0, 1fr);
-        }
-
-
-        .julian-date-panel {
-          grid-column: 1;
-          max-width: 240px;
-        }
-
-        .header-copy {
-          grid-column: 2;
-        }
-
-        .push-notice-card {
-          grid-column: 2;
-          justify-self: end;
-          max-width: 320px;
-        }
-
-        .content-grid {
-          grid-template-columns: repeat(2, minmax(240px, 320px));
-        }
+      .card h2 {
+        color: var(--burgundy);
+        font-size: 1.4rem;
+        line-height: 1.25;
       }
 
-      .card:hover {
+      .card__count {
+        color: var(--text-light);
+      }
+
+      .card__intro {
+        color: var(--text-light);
+        font-size: 0.95rem;
+        margin: 0.9rem 0;
+      }
+
+      .card__links {
+        list-style: none;
+        margin-bottom: 1.25rem;
+      }
+
+      .card__links li {
+        padding: 0.45rem 0;
+        border-bottom: 1px solid var(--dark-parchment);
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+
+      /* Artists, a tutta larghezza: ogni sezione col suo numero. */
+      .card--artists {
+        margin-bottom: 2rem;
+      }
+
+      .card__head {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 0.25rem 1rem;
+      }
+
+      .card--artists h2 {
+        font-size: 1.9rem;
+      }
+
+      .card--artists .card__count {
+        font-size: 1.15rem;
+      }
+
+      .card--artists .card__intro {
+        font-size: 1rem;
+      }
+
+      .card--artists .card__links {
+        columns: 2 340px;
+        column-gap: 3rem;
+      }
+
+      .card--artists .card__links li {
+        break-inside: avoid;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 1rem;
+        padding: 0.55rem 0;
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+
+      .card__links [data-count] {
+        color: var(--text-light);
+        font-variant-numeric: tabular-nums;
+      }
+
+      .content-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+      }
+
+      .content-grid .card {
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      .content-grid .card:hover {
         transform: translateY(-5px);
         box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
       }
 
-      .card h3 {
-        color: var(--burgundy);
-        margin-bottom: 1rem;
-        font-size: 1.5rem;
-      }
-
-      .card p {
-        color: var(--text-light);
-        margin-bottom: 1.5rem;
-        font-size: 0.95rem;
-      }
-
-      .card .collections {
-        list-style: none;
-        margin-bottom: 1rem;
-      }
-
-      .card .collections li {
-        padding: 0.4rem 0;
-        color: var(--text);
-        border-bottom: 1px solid var(--dark-parchment);
-        font-size: 0.9rem;
-        /* Hanging indent: a wrapped line starts under the first word, not
-           under the star. 1.0342em = width of "✦ " in this font, 0.5rem =
-           the star's margin; the negative text-indent keeps the first line
-           (star included) exactly where it was. */
-        padding-left: calc(1.0342em + 0.5rem);
-        text-indent: calc(-1.0342em - 0.5rem);
-      }
-
-      .card .collections li:last-child {
-        border-bottom: none;
-      }
-
-      .card .collections li::before {
-        content: "✦ ";
-        color: var(--gold);
-        margin-right: 0.5rem;
-      }
-
-      .card .collections a {
-        color: var(--burgundy);
-        text-decoration: underline;
-        text-decoration-color: var(--gold);
-        text-underline-offset: 3px;
-      }
-
-      .card .collections a:hover {
-        color: var(--dark-burgundy);
-        text-decoration-color: currentColor;
-      }
-
-      .card .collections a:focus-visible {
-        outline: 2px solid var(--burgundy);
-        outline-offset: 2px;
+      /* Da quattro a due colonne: con tre la quarta scheda resterebbe sola. */
+      @media (max-width: 1200px) {
+        .content-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
       }
 
       .btn {
         display: inline-block;
-        background: linear-gradient(
-          135deg,
-          var(--gold) 0%,
-          var(--dark-gold) 100%
-        );
+        background: var(--gold);
         color: var(--dark-burgundy);
         padding: 0.8rem 1.5rem;
         border-radius: 4px;
@@ -757,11 +410,6 @@
       }
 
       .btn:hover {
-        background: linear-gradient(
-          135deg,
-          var(--dark-gold) 0%,
-          var(--gold) 100%
-        );
         transform: scale(1.05);
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
       }
@@ -771,29 +419,103 @@
         align-self: flex-start;
       }
 
-      .newsletter-signup {
+      /* ── RIQUADRI AFFIANCATI: notizie e mesi, il sito e la newsletter ── */
+      .panel-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2rem;
+      }
+
+      .panel {
         background: white;
-        padding: 2rem;
-        margin-bottom: 3rem;
-        border-radius: 10px;
-        border: 1px solid var(--dark-parchment);
+        padding: 1.75rem;
+        border-radius: 8px;
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .panel h2 {
+        color: var(--burgundy);
+        font-size: 1.6rem;
+        line-height: 1.6;
+        border-bottom: 2px solid var(--gold);
+        padding-bottom: 0.4rem;
+        margin-bottom: 0.8rem;
+      }
+
+      .about p + p {
+        margin-top: 0.8rem;
+      }
+
+      .push-notice-card__list {
+        list-style: none;
+      }
+
+      .push-notice-card__item {
+        padding: 0.7rem 0;
+        border-bottom: 1px solid var(--dark-parchment);
+      }
+
+      .push-notice-card__item-date,
+      .push-notice-card__status,
+      .push-notice-card__empty {
+        font-size: 0.9rem;
+        color: var(--text-light);
+      }
+
+      .push-notice-card__status[data-state="error"] {
+        color: var(--burgundy);
+      }
+
+      /* Rilievo a sinistra, date e testo a destra. Il blocco del mese e la sua
+         figura non fanno riquadro (display: contents): l'immagine e la
+         didascalia stanno nella griglia insieme alle date, che restano
+         visibili anche quando il blocco e' spento da hidden. */
+      .julian-date-panel__body {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        grid-template-rows: auto 1fr;
+        column-gap: 1.25rem;
+        row-gap: 0.5rem;
+        font-size: 0.95rem;
+      }
+
+      .julian-date-panel__dates,
+      .julian-date-panel__month figcaption {
+        grid-column: 2;
+      }
+
+      .julian-date-panel__month,
+      .julian-date-panel__month-figure {
+        display: contents;
+      }
+
+      .julian-date-panel__month[hidden] {
+        display: none;
+      }
+
+      /* Le foto hanno proporzioni diverse (lastre strette, cavaliere largo):
+         due massimi invece di una misura fissa. */
+      .julian-date-panel__month img {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        align-self: start;
+        width: auto;
+        max-width: 170px;
+        max-height: 252px;
+        border: 1px solid var(--gold);
+      }
+
+      .julian-date-panel__month-credit {
+        margin-top: 0.5rem;
+        font-size: 0.82rem;
+        color: var(--text-light);
       }
 
       .newsletter-signup.is-hidden {
         display: none;
       }
 
-      .newsletter-signup h2 {
-        color: var(--burgundy);
-        margin-bottom: 0.65rem;
-        font-size: 1.7rem;
-        border-bottom: 2px solid var(--gold);
-        padding-bottom: 0.45rem;
-      }
-
       .newsletter-signup p {
-        color: var(--text-light);
         margin-bottom: 1rem;
       }
 
@@ -841,11 +563,7 @@
         font-weight: bold;
         color: var(--dark-burgundy);
         cursor: pointer;
-        background: linear-gradient(
-          135deg,
-          var(--gold) 0%,
-          var(--dark-gold) 100%
-        );
+        background: var(--gold);
         transition:
           transform 0.2s ease,
           box-shadow 0.2s ease;
@@ -856,7 +574,7 @@
         box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
       }
 
-      .newsletter-note {
+      .newsletter-signup .newsletter-note {
         margin: 0.75rem 0 0;
         font-size: 0.86rem;
         color: var(--text-light);
@@ -864,30 +582,6 @@
 
       .newsletter-honeypot {
         display: none;
-      }
-
-      /* ── SEARCH + NEWSLETTER, SIDE BY SIDE ── */
-      .home-tools {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 2rem;
-        margin-bottom: 3rem;
-      }
-
-      .home-tools > .site-search,
-      .home-tools > .newsletter-signup {
-        margin-bottom: 0;
-      }
-
-      /* Con molti risultati cresce solo il riquadro della ricerca. */
-      .home-tools:has(.site-search__results li) > .newsletter-signup {
-        align-self: start;
-      }
-
-      @media (max-width: 900px) {
-        .home-tools {
-          grid-template-columns: minmax(0, 1fr);
-        }
       }
 
       /* Riserva: se la libreria Formspree non carica, i messaggi restano
@@ -927,77 +621,15 @@
       }
 
       /* ── MOBILE ── */
-      /* Fascia intermedia. Prima "Latest Files" finiva in colonna 2 sotto la
-         testata, spinta in basso a destra, e lasciava un vuoto alto sotto la
-         card della data: le due card non si guardavano piu'. Qui la testata
-         sta in alto a tutta larghezza e le due card tornano affiancate sulla
-         stessa riga, della stessa altezza per align-items: stretch, con la
-         coppia centrata e lo spazio residuo diviso a meta' sui due lati.
-
-         La fascia arriva fino a 601 e non si impila prima: impilate, la card
-         della data finisce sopra il titolo del sito - e' l'ordine del DOM -
-         e stirata a tutta larghezza diventa una striscia vuota. Sotto i 600
-         l'impilamento resta quello di sempre. */
-      @media (min-width: 601px) and (max-width: 1279px) {
-        .header-shell {
-          grid-template-columns: repeat(2, minmax(0, 420px));
-          justify-content: center;
-          align-items: stretch;
-          row-gap: 1.5rem;
-        }
-
-        .header-copy {
-          grid-column: 1 / -1;
-          grid-row: 1;
-          max-width: 800px;
-          margin: 0 auto;
-        }
-
-        .julian-date-panel {
-          grid-column: 1;
-          grid-row: 2;
-          justify-self: stretch;
-          align-self: stretch;
-          max-width: none;
-        }
-
-        .push-notice-card {
-          grid-column: 2;
-          grid-row: 2;
-          justify-self: stretch;
-          align-self: stretch;
-          max-width: none;
-        }
-
-        .julian-date-panel__month {
-          display: block;
-        }
-
-        .julian-date-panel__month[hidden] {
-          display: none;
+      @media (max-width: 960px) {
+        .panel-grid {
+          grid-template-columns: minmax(0, 1fr);
         }
       }
 
       @media (max-width: 600px) {
         header {
           padding: 1.5rem 1rem;
-        }
-
-        .header-shell {
-          grid-template-columns: 1fr;
-          gap: 1.25rem;
-        }
-
-        .julian-date-panel,
-        .header-copy,
-        .push-notice-card {
-          grid-column: 1;
-        }
-
-        .julian-date-panel,
-        .push-notice-card {
-          justify-self: stretch;
-          max-width: none;
         }
 
         header h1 {
@@ -1010,8 +642,7 @@
         }
 
         .content-grid {
-          grid-template-columns: 1fr;
-          grid-auto-rows: auto;
+          grid-template-columns: minmax(0, 1fr);
         }
 
         main {
@@ -1019,36 +650,21 @@
           padding: 0 1rem;
         }
 
-        .intro {
-          padding: 1.5rem 1.2rem;
-        }
-
-        .intro h2 {
-          font-size: 1.5rem;
-        }
-
         .quote-section blockquote {
           font-size: 1rem;
         }
 
-        .card {
-          padding: 1.5rem 1.2rem;
-        }
-
-        .site-search {
+        .card,
+        .panel {
           padding: 1.4rem 1.2rem;
         }
 
-        .site-search__label {
+        .panel h2 {
           font-size: 1.35rem;
         }
 
-        .newsletter-signup {
-          padding: 1.4rem 1.2rem;
-        }
-
-        .newsletter-signup h2 {
-          font-size: 1.35rem;
+        .julian-date-panel__month img {
+          max-width: 110px;
         }
 
         .newsletter-form {
@@ -1057,6 +673,20 @@
 
         .newsletter-form button {
           width: 100%;
+        }
+      }
+
+      /* Sotto i 360px accanto al rilievo resterebbero 120px di testo. */
+      @media (max-width: 360px) {
+        .julian-date-panel__body {
+          grid-template-columns: minmax(0, 1fr);
+        }
+
+        .julian-date-panel__dates,
+        .julian-date-panel__month figcaption,
+        .julian-date-panel__month img {
+          grid-column: 1;
+          grid-row: auto;
         }
       }
 
@@ -1070,210 +700,76 @@
 
   <body>
     <header>
-      <div class="header-shell">
-        <aside class="julian-date-panel" aria-live="polite">
-          <p class="julian-date-panel__label">Julian Calendar Date</p>
-          <p class="julian-date-panel__value" id="julian-date-value">
-            Loading...
-          </p>
-          <p class="julian-date-panel__phase-label">Lunar Phase</p>
-          <p class="julian-date-panel__phase-value" id="lunar-phase-value">
-            Loading...
-          </p>
-
-          <div class="julian-date-panel__month" id="julian-month" hidden>
-            <p class="julian-date-panel__month-label">The Months of Ferrara</p>
-            <figure class="julian-date-panel__month-figure">
-              <div class="julian-date-panel__month-frame">
-                <img id="julian-month-image" src="" alt="" width="341" height="600" decoding="async">
-              </div>
-              <figcaption>
-                <p class="julian-date-panel__month-text" id="julian-month-text"></p>
-                <p class="julian-date-panel__month-cycle">
-                  <a href="/Content/Artists/XIII-c/Maestro-dei-Mesi.html">Maestro dei Mesi</a>,
-                  Months from the Porta dei Mesi of Ferrara Cathedral, c. 1225&ndash;1230,
-                  red Verona marble. Ferrara, Museo della Cattedrale.
-                </p>
-                <p class="julian-date-panel__month-credit" id="julian-month-credit"></p>
-              </figcaption>
-            </figure>
-          </div>
-        </aside>
-
-        <div class="header-copy">
-          <h1>Medieval Visions</h1>
-          <p class="subtitle" id="medieval-quote">
-            <span class="quote-original" lang="la">&ldquo;Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.&rdquo;</span>
-            <span class="quote-translation">What writing offers to those who read, a picture offers to the unlearned who look. <span class="quote-source">(Gregory the Great, letter to Serenus of Marseille, 600)</span></span>
-          </p>
-          <script>
-            (function () {
-              // [language, original, English translation, source]
-              var quotes = [
-                ["la", "Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.", "What writing offers to those who read, a picture offers to the unlearned who look.", "Gregory the Great, letter to Serenus of Marseille, 600"],
-                ["la", "Mater Sancta Dei, sis causa Senis requiei, sis Ducio vita, te quia pinxit ita.", "Holy Mother of God, be the cause of peace for Siena, and life for Duccio, because he painted you thus.", "Inscription on Duccio\u2019s Maest\u00e0, Siena, 1311"],
-                ["la", "Mens hebes ad verum per materialia surgit.", "The dull mind rises to truth through material things.", "Abbot Suger, inscription on the doors of Saint-Denis"],
-                ["la", "Hoc opus insigne sculpsit Nicola Pisanus. Laudetur digne tam bene docta manus.", "Nicola Pisano carved this noble work. May so learned a hand be praised as it deserves.", "Inscription on the pulpit of the Pisa Baptistery, 1260"],
-                ["it", "Credette Cimabue ne la pittura tener lo campo, e ora ha Giotto il grido, s\u00ec che la fama di colui \u00e8 scura.", "Cimabue thought he held the field in painting, and now Giotto has the cry, so that the other\u2019s fame is dim.", "Dante, Purgatorio XI, 94\u201396"],
-                ["la", "Intrantes ecclesiam omnes, etiam literarum ignari, quaquaversum intenderent, semper amabilem Christi sanctorumque ejus, quamvis in imagine, contemplarentur aspectum.", "All who entered the church, even those who could not read, wherever they looked, might contemplate the ever lovable face of Christ and of his saints, though only in an image.", "Bede, Historia abbatum 6, on the paintings at Wearmouth, early eighth century"],
-                ["la", "Inter scultores quanto sis dignus onore, claret scultura nunc, Wiligelme, tua.", "Among sculptors, how worthy you are of honour is now made clear by your sculpture, Wiligelmo.", "Inscription on the fa\u00e7ade of Modena Cathedral"],
-                ["it", "Conviene avere fantasia, con operazione di mano, di trovare cose non vedute.", "Painting calls for imagination, with skill of hand, to discover things not seen.", "Cennino Cennini, Il libro dell\u2019arte, c. 1400"],
-                ["la", "Nec enim perpendere valet humanus oculus, cui operi primum aciem infigat.", "The human eye cannot decide on which work to fix its gaze first.", "Theophilus, De diversis artibus, prologue to Book III, twelfth century"],
-                ["la", "Gislebertus hoc fecit.", "Gislebertus made this.", "Signature on the tympanum of Autun Cathedral"],
-                ["it", "Ma certo il mio Simon fu in paradiso (onde questa gentil donna si parte), ivi la vide, et la ritrasse in carte.", "But surely my Simone was in Paradise, whence this noble lady comes; there he saw her, and portrayed her on the page.", "Petrarch, Canzoniere 77, on Simone Martini"],
-                ["la", "Pictura autem est imago exprimens speciem rei alicuius, quae dum visa fuerit ad recordationem mentem reducit.", "A picture is an image expressing the appearance of something, which, when it is seen, leads the mind to remember.", "Isidore of Seville, Etymologiae XIX, 16, early seventh century"],
-                ["it", "Colui che mai non vide cosa nova produsse esto visibile parlare.", "He who never saw a new thing produced this visible speech.", "Dante, Purgatorio X, 94\u201395"],
-                ["la", "Quid facit illa ridicula monstruositas, mira quaedam deformis formositas, ac formosa deformitas?", "What is that ridiculous monstrosity doing, that strange misshapen beauty and beautiful misshapenness?", "Bernard of Clairvaux, Apologia to William of Saint-Thierry 29, c. 1125"],
-                ["la", "Aurea purpureis pinguntur grammata scedis.", "Golden letters are painted on purple pages.", "Godescalc, dedicatory poem of the Godescalc Evangelistary, 781\u2013783"],
-                ["it", "Li angelichi fiorecti, rose e gigli, onde s\u2019adorna lo celeste prato, non mi dilettan pi\u00f9 che i buon consigli.", "The little flowers of the angels, roses and lilies, with which the heavenly meadow is adorned, do not delight me more than good counsels.", "The Virgin\u2019s words on Simone Martini\u2019s Maest\u00e0, Palazzo Pubblico, Siena, 1315\u20131321"],
-                ["la", "Pictura est quaedam litteratura illitterato.", "A picture is a kind of writing for the unlettered.", "Walafrid Strabo, De exordiis et incrementis 8, c. 840"],
-                ["la", "Ingenio clarus Lanfrancus, doctus et aptus, est operis princeps huius rectorque magister.", "Lanfranco, famous for his genius, learned and skilled, is the chief, director and master of this work.", "Inscription on the apse of Modena Cathedral"],
-                ["la", "Vere haec omnia potius angelica quam humana diligentia jam asseveraveris esse composita.", "You would truly say that all this was made by angelic rather than human care.", "Gerald of Wales, Topographia Hibernica II, 38, c. 1188, on a Gospel book at Kildare"],
-                ["it", "Avendo egli quella arte ritornata in luce, che molti secoli [\u2026] era stata sepulta, meritamente una delle luci della fiorentina gloria dirsi puote.", "He brought back to light that art which had lain buried for many centuries, and so may rightly be called one of the lights of the glory of Florence.", "Boccaccio, Decameron VI, 5, on Giotto, c. 1350"],
-                ["la", "Erat enim instar ac si mundus ipse, excutiendo semet, rejecta vetustate, passim candidam ecclesiarum vestem indueret.", "It was as if the world itself, shaking itself and casting off its old age, were putting on everywhere a white robe of churches.", "Raoul Glaber, Historiae III, 4, 13, eleventh century"],
-                ["la", "Hoc opus sculpsit Iohannes, qui res non egit inanes.", "Giovanni carved this work, who made no empty things.", "Inscription on Giovanni Pisano\u2019s pulpit, Sant\u2019Andrea, Pistoia, 1301"],
-                ["la", "Omnia disce, videbis postea nihil esse superfluum.", "Learn everything; you will see afterwards that nothing is superfluous.", "Hugh of Saint-Victor, Didascalicon VI, 3, c. 1125"],
-                ["it", "Pi\u00f9 ridon le carte che pennelleggia Franco Bolognese.", "The pages that Franco of Bologna paints smile more.", "Dante, Purgatorio XI, 82\u201383"],
-                ["la", "Nobile claret opus, sed opus quod nobile claret clarificet mentes, ut eant per lumina vera ad verum lumen.", "The noble work shines, but may the work that shines nobly enlighten minds, so that they go through true lights to the true light.", "Abbot Suger, inscription on the doors of Saint-Denis"],
-                ["it", "Laudato sie, mi signore, cum tucte le tue creature, spetialmente messor lo frate sole.", "Praised be you, my Lord, with all your creatures, especially my lord Brother Sun.", "Francis of Assisi, Canticle of the Creatures, c. 1225"],
-                ["la", "Pulchra enim dicuntur quae visa placent.", "For those things are called beautiful which please when they are seen.", "Thomas Aquinas, Summa theologiae I, q. 5, a. 4"],
-                ["la", "Vos qui transitis sursum vel forte reditis, vos legite versus quos descripsit Nicholaus.", "You who pass by, going up or perhaps coming back, read the verses that Nicholaus wrote down.", "Inscription on the Porta dello Zodiaco, Sacra di San Michele, twelfth century"],
-                ["la", "Hi sunt magistri qui nos instruunt sine virgis et ferula, sine verbis et cholera.", "These are the masters who teach us without rods or cane, without words or anger.", "Richard de Bury, Philobiblon I, on books, c. 1345"],
-                ["it", "La natura la d\u00e0 sempre scema, similemente operando a l\u2019artista ch\u2019a l\u2019abito de l\u2019arte ha man che trema.", "Nature always gives it imperfectly, working like the artist who has the practice of the art and a hand that trembles.", "Dante, Paradiso XIII, 76\u201378"]
-              ];
-              var el = document.getElementById("medieval-quote");
-              if (!el) return;
-              var now = new Date();
-              // Days counted without a break, so the order does not jump at New Year.
-              var day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
-              var q = quotes[day % quotes.length];
-              var original = document.createElement("span");
-              original.className = "quote-original";
-              original.lang = q[0];
-              original.textContent = "\u201c" + q[1] + "\u201d";
-              var translation = document.createElement("span");
-              translation.className = "quote-translation";
-              translation.textContent = q[2] + " ";
-              var source = document.createElement("span");
-              source.className = "quote-source";
-              source.textContent = "(" + q[3] + ")";
-              translation.appendChild(source);
-              el.textContent = "";
-              el.appendChild(original);
-              el.appendChild(translation);
-            })();
-          </script>
-          <p class="tagline">A Database of Medieval Art & Artists</p>
-          <p id="apsis-flag" class="apsis-flag" aria-live="polite"></p>
-        </div>
-
-        <aside class="push-notice-card" aria-live="polite">
-          <p class="push-notice-card__label">Recent Repository Updates</p>
-          <h2 class="push-notice-card__title">Latest Files</h2>
-          <ul class="push-notice-card__list" id="push-notice-list">
-            <li class="push-notice-card__empty">Loading recent notices...</li>
-          </ul>
-          <p class="push-notice-card__status" id="push-notice-status"></p>
-        </aside>
-      </div>
-    </header>
-
-    <main>
-      <section class="intro">
-        <h2>About the site</h2>
-        <p>
-          Medieval Visions is a comprehensive database dedicated to documenting
-          the rich tapestry of medieval art and artists, spanning the 7th
-          through 14th centuries, with a particular focus on the Duecento and
-          Trecento periods (13th-14th centuries).
+      <div class="header-copy">
+        <h1>Medieval Visions</h1>
+        <p class="tagline">A Database of Medieval Art &amp; Artists</p>
+        <p class="subtitle" id="medieval-quote">
+          <span class="quote-original" lang="la">&ldquo;Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.&rdquo;</span>
+          <span class="quote-translation">What writing offers to those who read, a picture offers to the unlearned who look. <span class="quote-source">(Gregory the Great, letter to Serenus of Marseille, 600)</span></span>
         </p>
-        <p>
-          This collection features detailed essays, biographical studies, and
-          in-depth analyses of masterworks that shaped the transition from
-          Byzantine traditions to the flowering of early Italian art. From
-          illuminated manuscripts to monumental frescoes, from anonymous masters
-          to celebrated innovators, this site preserves and presents the visual
-          and spiritual heritage of medieval Italy.
-        </p>
-      </section>
+        <script>
+          (function () {
+            // [language, original, English translation, source]
+            var quotes = [
+              ["la", "Quod legentibus scriptura, hoc idiotis praestat pictura cernentibus.", "What writing offers to those who read, a picture offers to the unlearned who look.", "Gregory the Great, letter to Serenus of Marseille, 600"],
+              ["la", "Mater Sancta Dei, sis causa Senis requiei, sis Ducio vita, te quia pinxit ita.", "Holy Mother of God, be the cause of peace for Siena, and life for Duccio, because he painted you thus.", "Inscription on Duccio\u2019s Maest\u00e0, Siena, 1311"],
+              ["la", "Mens hebes ad verum per materialia surgit.", "The dull mind rises to truth through material things.", "Abbot Suger, inscription on the doors of Saint-Denis"],
+              ["la", "Hoc opus insigne sculpsit Nicola Pisanus. Laudetur digne tam bene docta manus.", "Nicola Pisano carved this noble work. May so learned a hand be praised as it deserves.", "Inscription on the pulpit of the Pisa Baptistery, 1260"],
+              ["it", "Credette Cimabue ne la pittura tener lo campo, e ora ha Giotto il grido, s\u00ec che la fama di colui \u00e8 scura.", "Cimabue thought he held the field in painting, and now Giotto has the cry, so that the other\u2019s fame is dim.", "Dante, Purgatorio XI, 94\u201396"],
+              ["la", "Intrantes ecclesiam omnes, etiam literarum ignari, quaquaversum intenderent, semper amabilem Christi sanctorumque ejus, quamvis in imagine, contemplarentur aspectum.", "All who entered the church, even those who could not read, wherever they looked, might contemplate the ever lovable face of Christ and of his saints, though only in an image.", "Bede, Historia abbatum 6, on the paintings at Wearmouth, early eighth century"],
+              ["la", "Inter scultores quanto sis dignus onore, claret scultura nunc, Wiligelme, tua.", "Among sculptors, how worthy you are of honour is now made clear by your sculpture, Wiligelmo.", "Inscription on the fa\u00e7ade of Modena Cathedral"],
+              ["it", "Conviene avere fantasia, con operazione di mano, di trovare cose non vedute.", "Painting calls for imagination, with skill of hand, to discover things not seen.", "Cennino Cennini, Il libro dell\u2019arte, c. 1400"],
+              ["la", "Nec enim perpendere valet humanus oculus, cui operi primum aciem infigat.", "The human eye cannot decide on which work to fix its gaze first.", "Theophilus, De diversis artibus, prologue to Book III, twelfth century"],
+              ["la", "Gislebertus hoc fecit.", "Gislebertus made this.", "Signature on the tympanum of Autun Cathedral"],
+              ["it", "Ma certo il mio Simon fu in paradiso (onde questa gentil donna si parte), ivi la vide, et la ritrasse in carte.", "But surely my Simone was in Paradise, whence this noble lady comes; there he saw her, and portrayed her on the page.", "Petrarch, Canzoniere 77, on Simone Martini"],
+              ["la", "Pictura autem est imago exprimens speciem rei alicuius, quae dum visa fuerit ad recordationem mentem reducit.", "A picture is an image expressing the appearance of something, which, when it is seen, leads the mind to remember.", "Isidore of Seville, Etymologiae XIX, 16, early seventh century"],
+              ["it", "Colui che mai non vide cosa nova produsse esto visibile parlare.", "He who never saw a new thing produced this visible speech.", "Dante, Purgatorio X, 94\u201395"],
+              ["la", "Quid facit illa ridicula monstruositas, mira quaedam deformis formositas, ac formosa deformitas?", "What is that ridiculous monstrosity doing, that strange misshapen beauty and beautiful misshapenness?", "Bernard of Clairvaux, Apologia to William of Saint-Thierry 29, c. 1125"],
+              ["la", "Aurea purpureis pinguntur grammata scedis.", "Golden letters are painted on purple pages.", "Godescalc, dedicatory poem of the Godescalc Evangelistary, 781\u2013783"],
+              ["it", "Li angelichi fiorecti, rose e gigli, onde s\u2019adorna lo celeste prato, non mi dilettan pi\u00f9 che i buon consigli.", "The little flowers of the angels, roses and lilies, with which the heavenly meadow is adorned, do not delight me more than good counsels.", "The Virgin\u2019s words on Simone Martini\u2019s Maest\u00e0, Palazzo Pubblico, Siena, 1315\u20131321"],
+              ["la", "Pictura est quaedam litteratura illitterato.", "A picture is a kind of writing for the unlettered.", "Walafrid Strabo, De exordiis et incrementis 8, c. 840"],
+              ["la", "Ingenio clarus Lanfrancus, doctus et aptus, est operis princeps huius rectorque magister.", "Lanfranco, famous for his genius, learned and skilled, is the chief, director and master of this work.", "Inscription on the apse of Modena Cathedral"],
+              ["la", "Vere haec omnia potius angelica quam humana diligentia jam asseveraveris esse composita.", "You would truly say that all this was made by angelic rather than human care.", "Gerald of Wales, Topographia Hibernica II, 38, c. 1188, on a Gospel book at Kildare"],
+              ["it", "Avendo egli quella arte ritornata in luce, che molti secoli [\u2026] era stata sepulta, meritamente una delle luci della fiorentina gloria dirsi puote.", "He brought back to light that art which had lain buried for many centuries, and so may rightly be called one of the lights of the glory of Florence.", "Boccaccio, Decameron VI, 5, on Giotto, c. 1350"],
+              ["la", "Erat enim instar ac si mundus ipse, excutiendo semet, rejecta vetustate, passim candidam ecclesiarum vestem indueret.", "It was as if the world itself, shaking itself and casting off its old age, were putting on everywhere a white robe of churches.", "Raoul Glaber, Historiae III, 4, 13, eleventh century"],
+              ["la", "Hoc opus sculpsit Iohannes, qui res non egit inanes.", "Giovanni carved this work, who made no empty things.", "Inscription on Giovanni Pisano\u2019s pulpit, Sant\u2019Andrea, Pistoia, 1301"],
+              ["la", "Omnia disce, videbis postea nihil esse superfluum.", "Learn everything; you will see afterwards that nothing is superfluous.", "Hugh of Saint-Victor, Didascalicon VI, 3, c. 1125"],
+              ["it", "Pi\u00f9 ridon le carte che pennelleggia Franco Bolognese.", "The pages that Franco of Bologna paints smile more.", "Dante, Purgatorio XI, 82\u201383"],
+              ["la", "Nobile claret opus, sed opus quod nobile claret clarificet mentes, ut eant per lumina vera ad verum lumen.", "The noble work shines, but may the work that shines nobly enlighten minds, so that they go through true lights to the true light.", "Abbot Suger, inscription on the doors of Saint-Denis"],
+              ["it", "Laudato sie, mi signore, cum tucte le tue creature, spetialmente messor lo frate sole.", "Praised be you, my Lord, with all your creatures, especially my lord Brother Sun.", "Francis of Assisi, Canticle of the Creatures, c. 1225"],
+              ["la", "Pulchra enim dicuntur quae visa placent.", "For those things are called beautiful which please when they are seen.", "Thomas Aquinas, Summa theologiae I, q. 5, a. 4"],
+              ["la", "Vos qui transitis sursum vel forte reditis, vos legite versus quos descripsit Nicholaus.", "You who pass by, going up or perhaps coming back, read the verses that Nicholaus wrote down.", "Inscription on the Porta dello Zodiaco, Sacra di San Michele, twelfth century"],
+              ["la", "Hi sunt magistri qui nos instruunt sine virgis et ferula, sine verbis et cholera.", "These are the masters who teach us without rods or cane, without words or anger.", "Richard de Bury, Philobiblon I, on books, c. 1345"],
+              ["it", "La natura la d\u00e0 sempre scema, similemente operando a l\u2019artista ch\u2019a l\u2019abito de l\u2019arte ha man che trema.", "Nature always gives it imperfectly, working like the artist who has the practice of the art and a hand that trembles.", "Dante, Paradiso XIII, 76\u201378"]
+            ];
+            var el = document.getElementById("medieval-quote");
+            if (!el) return;
+            var now = new Date();
+            // Days counted without a break, so the order does not jump at New Year.
+            var day = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+            var q = quotes[day % quotes.length];
+            var original = document.createElement("span");
+            original.className = "quote-original";
+            original.lang = q[0];
+            original.textContent = "\u201c" + q[1] + "\u201d";
+            var translation = document.createElement("span");
+            translation.className = "quote-translation";
+            translation.textContent = q[2] + " ";
+            var source = document.createElement("span");
+            source.className = "quote-source";
+            source.textContent = "(" + q[3] + ")";
+            translation.appendChild(source);
+            el.textContent = "";
+            el.appendChild(original);
+            el.appendChild(translation);
+          })();
+        </script>
+        <p id="apsis-flag" class="apsis-flag" aria-live="polite"></p>
 
-      <section class="content-grid">
-        <div class="card">
-          <h3>Artists</h3>
-          <p>
-            Biographies and scholarly essays on medieval artists organized by
-            period and tradition.
-          </p>
-          <ul class="collections">
-            <li><a href="artists.html#insular">Insular Art</a></li>
-            <li><a href="artists.html#carolingian">Carolingian Art</a></li>
-            <li><a href="artists.html#ottonian-mozarabic">Ottonian and Mozarabic Art</a></li>
-            <li><a href="artists.html#romanesque">Romanesque Art</a></li>
-            <li><a href="artists.html#byzantine">Byzantine Art</a></li>
-            <li><a href="artists.html#maniera-greca">From the <em>maniera&nbsp;greca</em> to Gothic</a></li>
-            <li><a href="artists.html#gothic">Gothic Art</a></li>
-          </ul>
-          <a href="artists.html" class="btn">Browse Artists</a>
-        </div>
-
-        <div class="card">
-          <h3>Churches & Sacred Spaces</h3>
-          <p>
-            Comprehensive art historical analyses of medieval churches, chapels,
-            and sacred architecture.
-          </p>
-          <ul class="collections">
-            <li>Abbey Churches</li>
-            <li>Oratories & Chapels</li>
-            <li>Architectural Studies</li>
-            <li>Fresco Cycles</li>
-          </ul>
-          <a href="churches.html" class="btn">Explore Churches</a>
-        </div>
-
-        <div class="card">
-          <h3>Illuminated Codices</h3>
-          <p>
-            Studies of precious illuminated manuscripts and historical documents
-            from the medieval period.
-          </p>
-          <ul class="collections">
-            <li>Codex Aureus Collections</li>
-            <li>Gospel Books</li>
-            <li>Religious Manuscripts</li>
-          </ul>
-          <a href="codices.html" class="btn">View Codices</a>
-        </div>
-
-        <div class="card">
-          <h3>Research Papers</h3>
-          <p>
-            In-depth scholarly papers and detailed studies of specific artworks
-            and artistic movements.
-          </p>
-          <ul class="collections">
-            <li>Crucifix Studies</li>
-            <li>Altarpiece Analyses</li>
-            <li>Iconographic Research</li>
-            <li>Interdisciplinary Studies</li>
-          </ul>
-          <a href="papers.html" class="btn">Read Papers</a>
-        </div>
-      </section>
-
-      <div class="home-tools">
-        <section class="site-search" aria-labelledby="site-search-label">
-          <label
-            class="site-search__label"
-            id="site-search-label"
-            for="site-search-input"
+        <div class="site-search" role="search">
+          <label class="site-search__label" for="site-search-input"
+            >Search the site</label
           >
-            Search the site
-          </label>
-          <p class="site-search__intro">
-            Look up artists, churches, codices, saints and papers by name, or
-            try a subject such as fresco, mosaic or Siena.
-          </p>
           <input
             type="search"
             id="site-search-input"
@@ -1281,11 +777,10 @@
             placeholder="Artist, church, codex, keyword…"
             autocomplete="off"
             spellcheck="false"
+            aria-describedby="site-search-note"
           />
-          <p class="site-search__note">
-            Results appear as you type. The search covers titles, short
-            descriptions and keywords, not the full text of the entries. Accents
-            can be left out: “niccolo” also finds Niccolò.
+          <p class="site-search__note" id="site-search-note">
+            Titles, short descriptions and keywords. Accents can be left out.
           </p>
           <p
             class="site-search__status"
@@ -1294,10 +789,174 @@
             aria-live="polite"
           ></p>
           <ul class="site-search__results" id="site-search-results"></ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- I numeri con data-count li riscrive scripts/update_home_counts.py
+           a ogni pubblicazione: non correggerli a mano. -->
+      <section class="card card--artists">
+        <div class="card__head">
+          <h2>Artists</h2>
+          <p class="card__count"><span data-count="artists">188</span> entries</p>
+        </div>
+        <p class="card__intro">
+          Biographies and scholarly essays on medieval artists, by period and
+          tradition.
+        </p>
+        <ul class="card__links">
+          <li>
+            <a href="artists.html#insular">Insular Art</a>
+            <span data-count="artists-insular">3</span>
+          </li>
+          <li>
+            <a href="artists.html#carolingian">Carolingian Art</a>
+            <span data-count="artists-carolingian">6</span>
+          </li>
+          <li>
+            <a href="artists.html#ottonian-mozarabic">Ottonian and Mozarabic Art</a>
+            <span data-count="artists-ottonian-mozarabic">3</span>
+          </li>
+          <li>
+            <a href="artists.html#romanesque">Romanesque Art</a>
+            <span data-count="artists-romanesque">17</span>
+          </li>
+          <li>
+            <a href="artists.html#byzantine">Byzantine Art</a>
+            <span data-count="artists-byzantine">3</span>
+          </li>
+          <li>
+            <a href="artists.html#maniera-greca">From the <em>maniera&nbsp;greca</em> to Gothic</a>
+            <span data-count="artists-maniera-greca">77</span>
+          </li>
+          <li>
+            <a href="artists.html#gothic">Gothic Art</a>
+            <span data-count="artists-gothic">79</span>
+          </li>
+        </ul>
+        <a href="artists.html" class="btn">Browse Artists</a>
+      </section>
+
+      <div class="content-grid">
+        <section class="card">
+          <h2>Churches &amp; Sacred Spaces</h2>
+          <p class="card__count"><span data-count="churches">23</span> entries</p>
+          <p class="card__intro">Studies of medieval churches, chapels and sacred architecture.</p>
+          <ul class="card__links">
+            <li><a href="/Content/Churches/Cappella-degli-Scrovegni.html">Cappella degli Scrovegni, Padova</a></li>
+            <li><a href="/Content/Churches/Cappella-Palatina.html">Cappella Palatina, Palermo</a></li>
+            <li><a href="/Content/Churches/Modena-Cathedral.html">Duomo di Modena</a></li>
+            <li><a href="/Content/Churches/San-Pietro-al-Monte-Civate.html">San Pietro al Monte, Civate</a></li>
+          </ul>
+          <a href="churches.html" class="btn">Explore Churches</a>
+        </section>
+
+        <section class="card">
+          <h2>Illuminated Codices</h2>
+          <p class="card__count"><span data-count="codices">20</span> entries</p>
+          <p class="card__intro">Studies of illuminated manuscripts from the medieval period.</p>
+          <ul class="card__links">
+            <li><a href="/Content/Codex/Codex-Amiatinus.html">Codex Amiatinus</a></li>
+            <li><a href="/Content/Codex/Book-of-Kells.html">Codex Cenannensis (Book of Kells)</a></li>
+            <li><a href="/Content/Codex/Codex-Egberti.html">Codex Egberti</a></li>
+            <li><a href="/Content/Codex/Lindisfarne-Gospels.html">Codex Lindisfarnensis (Lindisfarne Gospels)</a></li>
+          </ul>
+          <a href="codices.html" class="btn">View Codices</a>
+        </section>
+
+        <section class="card">
+          <h2>Research Papers</h2>
+          <p class="card__count"><span data-count="papers">11</span> entries</p>
+          <p class="card__intro">Detailed studies of single works and questions.</p>
+          <ul class="card__links">
+            <li><a href="/Content/Papers/Fontana-Maggiore-Perugia.html">Fontana Maggiore, Perugia</a></li>
+            <li><a href="/Content/Papers/San-Domenico-Crucifix.html">Giunta Pisano: San Domenico Crucifix</a></li>
+            <li><a href="/Content/Papers/The-Tavolette-di-Biccherna-of-Siena.html">The Tavolette di Biccherna of Siena</a></li>
+            <li><a href="/Content/Papers/The-Virgin-of-Damascus-in-Valletta.html">The Virgin of Damascus in Valletta</a></li>
+          </ul>
+          <a href="papers.html" class="btn">Read Papers</a>
+        </section>
+
+        <section class="card">
+          <h2>Saints</h2>
+          <p class="card__count"><span data-count="saints">13</span> entries</p>
+          <p class="card__intro">Lives, cults and images of medieval saints.</p>
+          <ul class="card__links">
+            <li><a href="/Content/Saints/Angela-da-Foligno.html">Angela of Foligno</a></li>
+            <li><a href="/Content/Saints/Saint-Augustine-of-Hippo.html">Saint Augustine of Hippo</a></li>
+            <li><a href="/Content/Saints/Saint-Cuthbert.html">Saint Cuthbert</a></li>
+            <li><a href="/Content/Saints/San-Zanobi.html">San Zanobi</a></li>
+          </ul>
+          <a href="saints.html" class="btn">Browse Saints</a>
+        </section>
+      </div>
+
+      <div class="panel-grid">
+        <section
+          class="panel push-notice-card"
+          aria-labelledby="latest-files-heading"
+          aria-live="polite"
+        >
+          <h2 id="latest-files-heading">Latest Files</h2>
+          <ul class="push-notice-card__list" id="push-notice-list">
+            <li class="push-notice-card__empty">Loading recent notices...</li>
+          </ul>
+          <p class="push-notice-card__status" id="push-notice-status"></p>
         </section>
 
         <section
-          class="newsletter-signup"
+          class="panel julian-date-panel"
+          aria-labelledby="months-heading"
+          aria-live="polite"
+        >
+          <h2 id="months-heading">The Months of Ferrara</h2>
+          <div class="julian-date-panel__body">
+            <div class="julian-date-panel__dates">
+              <p>
+                <strong>Julian calendar:</strong>
+                <span id="julian-date-value">Loading...</span>
+              </p>
+              <p>
+                <strong>Lunar phase:</strong>
+                <span id="lunar-phase-value">Loading...</span>
+              </p>
+            </div>
+            <div class="julian-date-panel__month" id="julian-month" hidden>
+              <figure class="julian-date-panel__month-figure">
+                <img id="julian-month-image" src="" alt="" width="341" height="600" decoding="async">
+                <figcaption>
+                  <p id="julian-month-text"></p>
+                  <p class="julian-date-panel__month-credit">
+                    <a href="/Content/Artists/XIII-c/Maestro-dei-Mesi.html">Maestro dei Mesi</a>,
+                    Months from the Porta dei Mesi of Ferrara Cathedral, c. 1225&ndash;1230,
+                    red Verona marble. Ferrara, Museo della Cattedrale.
+                    <span id="julian-month-credit"></span>
+                  </p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel about" aria-labelledby="about-heading">
+          <h2 id="about-heading">About the site</h2>
+          <p>
+            Medieval Visions documents medieval art and artists from the 7th to
+            the 14th century, with a particular focus on Italian art of the
+            Duecento and Trecento. It brings together essays, biographical
+            studies and analyses of single works, from illuminated manuscripts
+            to monumental frescoes.
+          </p>
+          <p>
+            The database continues to grow. It is meant for scholars, students
+            and enthusiasts of medieval art, and contributions from scholars and
+            researchers are welcome.
+          </p>
+        </section>
+
+        <section
+          class="panel newsletter-signup"
           aria-labelledby="newsletter-signup-heading"
         >
           <h2 id="newsletter-signup-heading">Newsletter</h2>
@@ -1354,26 +1013,6 @@
           </p>
         </section>
       </div>
-
-      <section class="intro">
-        <h2>Purpose & Scope</h2>
-        <p>
-          The database continues to grow, documenting the masters and
-          masterworks of the medieval world, illuminating the artistic
-          achievements that transformed Western art forever.
-        </p>
-        <p>
-          Our goal is to provide a comprehensive resource for scholars,
-          students, and enthusiasts of medieval art, offering insights into the
-          lives and works of artists who shaped the visual culture of their
-          time.
-        </p>
-        <p>
-          We welcome contributions from scholars and researchers who wish to
-          share their expertise and expand the collective knowledge of medieval
-          art.
-        </p>
-      </section>
     </main>
 
     <footer>
@@ -1507,17 +1146,6 @@
           : map.Other;
       }
 
-      function sectionBadgeClass(section) {
-        const normalized = String(section || "").toLowerCase();
-        if (normalized === "artists") return "push-notice-card__badge--artists";
-        if (normalized === "churches")
-          return "push-notice-card__badge--churches";
-        if (normalized === "codices") return "push-notice-card__badge--codices";
-        if (normalized === "papers") return "push-notice-card__badge--papers";
-        if (normalized === "saints") return "push-notice-card__badge--saints";
-        return "push-notice-card__badge--other";
-      }
-
       function normalizeNoticeLink(notice) {
         const rawUrl = String(notice.page_url || "").trim();
         if (rawUrl.startsWith("/")) {
@@ -1534,6 +1162,7 @@
           churches: "/churches.html",
           codices: "/codices.html",
           papers: "/papers.html",
+          saints: "/saints.html",
         };
         const sectionKey = String(notice.section || "other").toLowerCase();
         return sectionLanding[sectionKey] || "/";
@@ -1544,22 +1173,6 @@
           notice.change_type || "modified"
         ).toLowerCase();
         return changeType === "created" ? "Created on" : "Modified on";
-      }
-
-      function noticeChangeBadge(notice) {
-        const changeType = String(
-          notice.change_type || "modified"
-        ).toLowerCase();
-        if (changeType === "created") {
-          return {
-            text: "NEW",
-            className: "push-notice-card__change-badge--new",
-          };
-        }
-        return {
-          text: "UPDATED",
-          className: "push-notice-card__change-badge--updated",
-        };
       }
 
       // I Mesi del Maestro dei Mesi di Ferrara, uno per mese giuliano
@@ -1835,21 +1448,14 @@
             .map(function (notice) {
               const safeTitle = escapeHtml(notice.title || "Untitled file");
               const sectionName = escapeHtml(notice.section || "Other");
-              const badgeClass = sectionBadgeClass(notice.section);
               const linkHref = escapeHtml(normalizeNoticeLink(notice));
               const dateLabel = escapeHtml(noticeDateLabel(notice));
               const pushedDate = escapeHtml(formatPushedDate(notice.pushed_at));
-              const changeBadge = noticeChangeBadge(notice);
-              const changeBadgeText = escapeHtml(changeBadge.text);
-              const changeBadgeClass = escapeHtml(changeBadge.className);
 
               return `
                     <li class="push-notice-card__item">
-                        <div class="push-notice-card__item-head">
-                            <p class="push-notice-card__item-title"><span class="push-notice-card__title-row"><a class="push-notice-card__item-link" href="${linkHref}">${safeTitle}</a><span class="push-notice-card__change-badge ${changeBadgeClass}">${changeBadgeText}</span></span></p>
-                            <span class="push-notice-card__badge ${badgeClass}">${sectionName}</span>
-                        </div>
-                        <p class="push-notice-card__item-date">${dateLabel}: ${pushedDate}</p>
+                        <a class="push-notice-card__item-link" href="${linkHref}">${safeTitle}</a>
+                        <p class="push-notice-card__item-date">${sectionName} · ${dateLabel} ${pushedDate}</p>
                     </li>
                 `;
             })

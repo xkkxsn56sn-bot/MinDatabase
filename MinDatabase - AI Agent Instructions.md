@@ -1,6 +1,6 @@
 # MinDatabase - AI Agent Instructions
 
-**Version**: 4.15.0 | **Last Updated**: 29 November 2026
+**Version**: 4.16.0 | **Last Updated**: 30 December 2026
 
 ## Project Scope
 
@@ -219,7 +219,15 @@ Parte da sola, in background e in silenzio, dagli hook locali `post-commit`, `po
 
 `scripts/validate_content_indexes.py` runs the twelve content checks listed in its own docstring: matching entries, resolvable hrefs, valid front matter, alphabetical ordering, basename rules, Saints reachability, inter-page links, anchors into the two containers, case-exact image references (check 9; check 9b covers the zoom files against `assets/data/zoom-manifest.json`, see «Gli zoom ad alta risoluzione»), slug ordering inside the sections of `endnotes.html`, display-name ordering inside the sections of `scholars.html`, and the leaf-based names of the images in `Content/Codex/`. It runs read-only and is executed by `scripts/publish.sh` (step 3) alongside the other validators before every publication; until 29 November 2026 it ran in the `validate-content-indexes.yml` and `validate.yml` workflows, now disabled.
 
-`Content/Saints/` is, by editorial choice, an unindexed section: saint entries are reachable only via links from other entries, not from a listing page. The script excludes `Saints/` from the "has a JSON entry" check, but flags any Saints entry that isn't linked from any other entry, since such an entry would otherwise be unreachable.
+Since 30 December 2026 `Content/Saints/` has a listing page, `saints.html`, fed by `assets/data/saints-directory.json`: a new saint entry needs its entry there, like any other section, with `name` equal to the `title` of the entry. The page is linked from the navigation bar (between Papers and Gallery), from the home page and from the saint entries («Back to Saints»). It must keep its front matter: `_layouts/entry.html` looks for it among the Jekyll pages. The script still flags any Saints entry that isn't linked from any other entry (`LINKED_DIRS`): the listing page does not count.
+
+## Tooling Note: update_home_counts.py
+
+The numbers of entries on the home page («188 entries») are plain text in `index.html`, inside elements with `data-count`. `scripts/update_home_counts.py` rewrites them from `assets/data/*-directory.json`, never from the files in `Content/`, some of which are not listed. Do not correct them by hand. `scripts/publish.sh` runs it at step 2.
+
+**For every new entry, run `python3 scripts/update_home_counts.py` BEFORE committing the entry, so that the commit includes `index.html`** (together with `build_gallery_index.py`, as always). Otherwise `publish.sh` commits the new numbers on its own («chore: update home page counts [skip notices]»), and that tag suppresses the news and the newsletter of the whole push, those of the new entry included. This matters above all when Alberto asks for the newsletter for a new entry.
+
+ `--check` verifies without writing. The seven sections of Artists follow `SECTIONS` in `assets/js/artists-directory.js`: if one changes, change `ARTIST_SECTIONS` too, or `scripts/test_update_home_counts.py` fails.
 
 ## Quality Checklist Before Finalizing
 
@@ -264,13 +272,18 @@ riepilogo:
    manifest si caricano con `sync_zoom_r2.sh --apply --only`. Sta prima dei
    controlli perche' il check 9b vuole ogni zoom gia' nel manifest.
 2. **Indice della galleria** (`build_gallery_index.py`), prima dei controlli
-   perche' il check 13 lo legge.
-3. **Controlli**: i quattro validatori, `check_zoom_r2.py` (deve dare N/N),
-   le due batterie Python, `npm ci` e `npm test`.
+   perche' il check 13 lo legge, e **numeri della home**
+   (`update_home_counts.py`).
+3. **Controlli**: i cinque validatori, `update_home_counts.py --check`,
+   `check_zoom_r2.py` (deve dare N/N), le quattro batterie Python, `npm ci` e
+   `npm test`.
 4. **Commit** dei contenuti e dei file generati. Lo script rifiuta i commit
    con trailer `Co-Authored-By` o `Claude-Session`, e quelli che
    includerebbero `drafts/`, `Autorizzazioni/`, `My-Site-Docs/`,
-   `.claude/settings.local.json` o liste di iscritti.
+   `.claude/settings.local.json` o liste di iscritti. `index.html` entra da
+   solo in un commit automatico soltanto se differisce da `HEAD` nei soli
+   numeri di schede, e quel commit porta sempre `[skip notices]`, che vale
+   per tutto il push; ogni altra modifica va committata a mano o con `-m`.
 5. **Notizie**: `update_push_notices.py` gira su un evento sintetico con
    `before` = `origin/main` e `after` = `HEAD`, quindi sullo stesso range del
    push e con la stessa logica di prima (`[skip notices]` nell'oggetto di un
@@ -329,7 +342,7 @@ nel badge in homepage e nell'oggetto della newsletter.
 ignorava l'esistenza e le otto schede dei santi cadevano fra i non-contenuti:
 il difetto non si era mai visto perche' nessun santo era stato pubblicato da
 quando esistono le notizie, ma la prima pubblicazione sarebbe uscita
-etichettata «Other». Non indicizzata non vuol dire non contenuto.
+etichettata «Other».
 
 Tutto il resto non produce notizia, e viene saltato con una riga di log
 `skipping non-content file: <path>` perche' il salto resti osservabile: i
@@ -439,7 +452,7 @@ nell'oggetto di un commit qualsiasi del push e sopprime le notizie dell'intero
 push, comprese quelle delle schede aggiornate davvero.
 
 I quattro validatori — indici e contenuti, frontmatter degli studiosi,
-raggiungibilita' delle pagine non indicizzate, coerenza fra la nav condivisa e
+raggiungibilita' delle pagine fuori dalla barra di navigazione, coerenza fra la nav condivisa e
 le tre nav inline — girano in parallelo e non scrivono nulla. `validate.yml` li
 lancia tutti e quattro; `validate-content-indexes.yml` e
 `validate-scholars-frontmatter.yml` ne rilanciano due, con i propri filtri di

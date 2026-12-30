@@ -169,9 +169,10 @@
       {%- include last-updated.html %}
 
       {%- assign back_url = '/artists.html' -%} {%- assign back_label = 'Back to
-      Artists' -%} {%- comment -%} saints.html non esiste: Content/Saints/ è
-      volutamente non indicizzata (cfr. AI Agent Instructions). Il ramo resta
-      per attivarsi da solo se un giorno la pagina venisse creata. {%-
+      Artists' -%} {%- comment -%} saints.html deve restare una pagina
+      Jekyll (con front matter): questo ciclo la cerca in site.pages e solo
+      se la trova le schede dei santi rimandano a «Back to Saints»; altrimenti
+      ripiegano su «Back to Home». {%-
       endcomment -%} {%- assign has_saints_page = false -%} {%- for nav_page in
       site.pages -%} {%- if nav_page.url == '/saints.html' -%} {%- assign
       has_saints_page = true -%} {%- break -%} {%- endif -%} {%- endfor -%} {%-

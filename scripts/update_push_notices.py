@@ -107,9 +107,7 @@ ZERO_SHA_RE = re.compile(r"^0{40}$")
 DEEPEN_STEP = 50
 
 # Le cartelle di Content/ che contengono schede, e il nome con cui la sezione
-# compare in homepage e in newsletter. Saints e' non indicizzata per scelta
-# editoriale — le sue schede si raggiungono solo per link — ma resta contenuto
-# a tutti gli effetti e va annunciata come le altre.
+# compare in homepage e in newsletter.
 CONTENT_SECTIONS = {
     "Artists": "Artists",
     "Churches": "Churches",

@@ -1,0 +1,18 @@
+---
+layout: churches
+title: "Saints"
+---
+{%- comment -%}
+  Pagina elenco dei santi. Usa il layout di churches.html, con le sue classi
+  churches-*: e' lo stesso elenco a colonne, e una sola definizione tiene
+  uguali le due pagine. Il front matter e' necessario: _layouts/entry.html
+  cerca /saints.html fra le pagine Jekyll per scrivere «Back to Saints».
+  Il titolo sta in cima al riquadro, senza introduzione sopra: niente margine.
+{%- endcomment %}
+
+<section class="churches-catalog" aria-labelledby="saints-catalog-heading">
+  <h2 id="saints-catalog-heading" style="margin-top: 0">Saints</h2>
+  <ul class="churches-list" id="saints-list"></ul>
+</section>
+
+<script src="/assets/js/saints-directory.js?v=dba8b11b" defer></script>

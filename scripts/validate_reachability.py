@@ -2,13 +2,18 @@
 """
 validate_reachability.py
 
-Verifica che le pagine deliberatamente escluse dalla navigazione principale
-abbiano almeno un link entrante dal resto del sito.
+Verifica che le pagine assenti dalla barra di navigazione abbiano almeno un link entrante dal resto del sito.
 
-Contesto: alcune pagine sono raggiungibili solo per link contestuale, per
-scelta editoriale — le schede in Content/Saints/, piu' gli indici
-painters.html e scholars.html. Se l'ultimo link entrante sparisce durante
-una revisione, quelle pagine diventano invisibili senza che nulla lo segnali.
+Contesto: alcune pagine si raggiungono soprattutto per link contestuale — le
+schede in Content/Saints/, piu' gli indici painters.html e scholars.html. Se
+l'ultimo link entrante sparisce durante una revisione, quelle pagine diventano
+invisibili senza che nulla lo segnali.
+
+Le schede dei santi hanno una pagina elenco, saints.html, che non conta come
+link entrante: carica i link da assets/data/saints-directory.json, e questo
+controllo legge solo l'HTML scritto. Contano invece i quattro santi linkati
+dalla home. Che ogni santo sia linkato da un'altra scheda lo verifica il
+controllo 6 di validate_content_indexes.py, che guarda solo Content/.
 
 USCITA
     exit 0  ogni target ha almeno un link entrante
@@ -139,8 +144,8 @@ def main():
         for label, pattern in errors:
             print(f"  {label}  (cercato: {pattern})")
         print(
-            "\nQueste pagine sono escluse dalla navigazione per scelta editoriale,\n"
-            "quindi senza link contestuali non sono raggiungibili in alcun modo."
+            "\nQueste pagine non sono nella barra di navigazione: senza link\n"
+            "contestuali restano isolate dal resto del sito."
         )
         return 1
 
