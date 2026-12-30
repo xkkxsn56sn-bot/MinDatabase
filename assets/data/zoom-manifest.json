@@ -10510,6 +10510,55 @@
       "sha256": "ddc3f495ec7e7b2102b92e2b6bd4949adcdd4c022953d94a4bf2a556291b78b8"
     },
     {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-20-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1621840,
+      "sha256": "22526683556bcfc9fb8997179bd9c214d92386fb1c17c68f82c9ce6596936d12"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-24-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1622394,
+      "sha256": "038cd4c7e6eaeb3afbe72c3ab7e6b32a171cdaec9c5d6da6c2011b010746f5e8"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-26-zoom.jpg",
+      "width": 3000,
+      "height": 2001,
+      "bytes": 1702848,
+      "sha256": "28a7c5c9e408b7ba07a842d1c33c87056426489d5c967b940cbcb00f439b54bc"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-29-zoom.jpg",
+      "width": 1712,
+      "height": 2288,
+      "bytes": 997755,
+      "sha256": "0cc7ea5ea41f3131b76df38d658762d8557cc773e131338835df1923aa870243"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-31-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1150692,
+      "sha256": "0e74c883db43c9bc18e30af395c9eed7142cebdf973e07e53d5052ed634edce4"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-32-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1267707,
+      "sha256": "936cd319757c5a3842698b4b92f1a4a5af57c9375f7ac6e4632dcbd731705d51"
+    },
+    {
+      "path": "Images/Georgios-Kalliergis/georgios-kalliergis-33-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1233754,
+      "sha256": "3bcfb1085cecd07491214e9143fc45833cfe47a0f8e4d47cc4cf06b894632096"
+    },
+    {
       "path": "Images/Gilio-di-Pietro/gilio-di-pietro-02-zoom.jpg",
       "width": 1704,
       "height": 2576,
