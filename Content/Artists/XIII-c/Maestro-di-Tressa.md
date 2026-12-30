@@ -371,7 +371,7 @@ Two small angels lean towards the Virgin with their hands covered by a white clo
 
 Two saints stand below the angels. Weigelt, Garrison and Giorgi all identify them as Saint Peter and Saint Mary Magdalene. Peter, at the left, has a short grey beard and holds a red scroll. Mary Magdalene, at the right, wears a red mantle and holds a white jar. Giorgi suggests that the panel may have come from a church dedicated to these two saints.
 
-Garrison dated the panel to 1240–50. Giorgi also sees a late work, more modern than the earlier frontals: the panel is upright and the halo is raised. She finds in it the full effect of the art of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html), reached through [Gilio di Pietro](/Content/Artists/XIII-c/Gilio-di-Pietro.html), who is documented in Siena from 1249.
+Garrison dated the panel to 1240–50. Giorgi also sees a late work, more modern than the earlier frontals: the panel is upright and the halo is raised. She finds in it the full effect of the art of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html), reached through [Gilio di Pietro](/Content/Artists/XIII-c/Gilio-di-Pietro.html), who is documented in Siena from the late 1240s.
 
 An older story gave the panel a much earlier date. Garrison reports that Ugurgieri, in 1649, had read the year 1190 on the frame of a Madonna in the Casa Palmieri, and that [Giovanni Rosini](/scholars.html#rosini-giovanni) identified that work with this one. Garrison rejected the identification, because the style is much later.
 
