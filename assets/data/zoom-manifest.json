@@ -30537,6 +30537,363 @@
       "sha256": "72c70a50622b3ef0db90e4df6da7d30781f4ef21891f48e44266b60a8d101432"
     },
     {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-03-zoom.jpg",
+      "width": 1036,
+      "height": 3000,
+      "bytes": 503125,
+      "sha256": "721a32a72a53a42d9b2647a20ad9ce1b7fbf82e987f2b92387b5346416a76f87"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-04-zoom.jpg",
+      "width": 1993,
+      "height": 3000,
+      "bytes": 1222239,
+      "sha256": "c2e2119f9f2dd3ebfa7a6d20cb6ea56bd1e9cf0241723188c624eebe763cd0b1"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-05-zoom.jpg",
+      "width": 2847,
+      "height": 3000,
+      "bytes": 1044054,
+      "sha256": "8458664e9886d566462c51c5460fa8fdbcf27bcff841f45965f9b5cdd0a2c031"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-07-zoom.jpg",
+      "width": 3000,
+      "height": 2931,
+      "bytes": 1419016,
+      "sha256": "85ad330246ca8b332fe1bf1d493c0feca860c09ef548b5a0660c4f0877c946d5"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-08-zoom.jpg",
+      "width": 1758,
+      "height": 3000,
+      "bytes": 919843,
+      "sha256": "9080089f51a4a35fddb25ff46d2cb4946facdffeb0bddd27e5026db8416de69a"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-09-zoom.jpg",
+      "width": 1885,
+      "height": 1339,
+      "bytes": 528146,
+      "sha256": "2ec2f3e398d9085fd9369f50cf4f074df5f6e4c122f2a6569d9c583314a0fcad"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-10-zoom.jpg",
+      "width": 3000,
+      "height": 1653,
+      "bytes": 1139420,
+      "sha256": "6459c3181de13d7375fc7e47a1e0b1195d9cb7ba88bd3e05954fd521e524dbe3"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-11-zoom.jpg",
+      "width": 1178,
+      "height": 1943,
+      "bytes": 489205,
+      "sha256": "fe30c62a3359bd1c8dbb502f5ee81f4bc7d79638af4650a4603688bf868e056a"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-12-zoom.jpg",
+      "width": 2063,
+      "height": 2392,
+      "bytes": 1318952,
+      "sha256": "29b7d2b2b0b6a506033754ac31f772b2fd56586f21f2c814a4ada9b1bde6229b"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-13-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1579089,
+      "sha256": "648ae74efb458b232e4d3cf681d3b6e5ac072be7f3179f3cf3246538839c26a1"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-14-zoom.jpg",
+      "width": 1549,
+      "height": 3000,
+      "bytes": 1314635,
+      "sha256": "36e56deeea3f4938de11f43a567104208d6e7454a5eb57c2fdc9a293919c772f"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-15-zoom.jpg",
+      "width": 3000,
+      "height": 2541,
+      "bytes": 1654009,
+      "sha256": "a87213c4c22b88d3da656cde666f0d1aaa69da36905eae1377b47544a4c2670f"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-16-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1196771,
+      "sha256": "d54a8dfd3205c2975bdc578d9d5203ad099ecf60a2e65563d986c50039cded75"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-17-zoom.jpg",
+      "width": 3000,
+      "height": 1046,
+      "bytes": 957412,
+      "sha256": "91b669a09b83a6491ff1322fa07653287c2c0df551931641d809d60847a863ca"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-18-zoom.jpg",
+      "width": 2074,
+      "height": 3000,
+      "bytes": 1316230,
+      "sha256": "77c8a36af93a7e43e90c031a896974ccae61c07666524219b87bafc9ff01c02e"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-19-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1578719,
+      "sha256": "0ce99c23de2cf3003b108bd569994ffb7cb6d916762690530adc8631e36f5401"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-20-zoom.jpg",
+      "width": 1824,
+      "height": 2188,
+      "bytes": 686259,
+      "sha256": "d8e5e6be7ee3b9313904cc7e302b3799923a2a422a7aaf9d65afc5678295ffa7"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-21-zoom.jpg",
+      "width": 2104,
+      "height": 2440,
+      "bytes": 1345996,
+      "sha256": "d322228c0d72c3bc50245ba8edceb534e9a93cbfb0a27ce76eac554f62b03ca8"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-22-zoom.jpg",
+      "width": 3000,
+      "height": 2266,
+      "bytes": 1539902,
+      "sha256": "845f00d5d1c0fbf93835be2bf9bfe5c5e02106ad7c072aeadbb13a2e8fe745fe"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-23-zoom.jpg",
+      "width": 3000,
+      "height": 2264,
+      "bytes": 1384328,
+      "sha256": "8f20679c4c1ac64d5c3908c352d738163e95a311be8299fcff93f94d075f2b32"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-24-zoom.jpg",
+      "width": 1962,
+      "height": 3000,
+      "bytes": 1589622,
+      "sha256": "373b37ddea6f55a228c679573fdcde3aa8431ebd7547f6f2592bfa084ee8d4c1"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-25-zoom.jpg",
+      "width": 1970,
+      "height": 2627,
+      "bytes": 1235899,
+      "sha256": "d91e6d6c9a4eb3000d72ac5a6462c09b002d8f92884498a8149ea9e632bce7de"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-26-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1039000,
+      "sha256": "feb9bc6daed2e24be3f82ad8a490d03abbbfa0120a4ef0bc4639a9e4a59d7ffb"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-27-zoom.jpg",
+      "width": 3000,
+      "height": 2091,
+      "bytes": 1652299,
+      "sha256": "ba9861c29b8a8af386d11d0baa322d0ea2747ca9b1fc03932897d31f70c4f16e"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-28-zoom.jpg",
+      "width": 3000,
+      "height": 2041,
+      "bytes": 1334798,
+      "sha256": "713b27e9d18aa10815a113e0c91694faa9c8d46a3bcf6bd2977a83f2716ca4d3"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-29-zoom.jpg",
+      "width": 1447,
+      "height": 3000,
+      "bytes": 988541,
+      "sha256": "d8cddf26ca1a3108214e7275dc1a1b4834303bcf01ca17d7812928755a9f28d0"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-30-zoom.jpg",
+      "width": 3000,
+      "height": 912,
+      "bytes": 870680,
+      "sha256": "fc4653b93c3aea1ff9f3ef6527e9ed4742c50b928aa6a0b8c72c05037e1e074c"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-31-zoom.jpg",
+      "width": 2096,
+      "height": 2136,
+      "bytes": 874600,
+      "sha256": "e6d464c83c4100c392bb6f3a9e7928ffe341508c43a61571888241cc7fa9da97"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-32-zoom.jpg",
+      "width": 3000,
+      "height": 2804,
+      "bytes": 1861143,
+      "sha256": "5954a2d426eb5a963c7d774a085700a8036605b26f5e4214a3f8daed8b69b449"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-33-zoom.jpg",
+      "width": 3000,
+      "height": 1771,
+      "bytes": 1409769,
+      "sha256": "e53792b786271bc413c899e1304d655c0d40392579f61681ad64fc5d7d867618"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-34-zoom.jpg",
+      "width": 2630,
+      "height": 2053,
+      "bytes": 1367319,
+      "sha256": "ed4854af80e948b9a3d7454097f3cab3cc0d771f099bdd0fe62dbb66a2e3eb03"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-35-zoom.jpg",
+      "width": 1243,
+      "height": 3000,
+      "bytes": 1072439,
+      "sha256": "0d0abf19f1d33619da60d6611516fce0a57f749a9c0481d3f501913c6a9a2e61"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-36-zoom.jpg",
+      "width": 2313,
+      "height": 682,
+      "bytes": 273109,
+      "sha256": "14bb9dfd7d2cd0da899e3ac9b5c78294a9a4dce447d7811e4176952f23e54984"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-37-zoom.jpg",
+      "width": 1998,
+      "height": 3000,
+      "bytes": 767331,
+      "sha256": "64d7d89e228855ad57230be80d1e9032eecf5d032029399f2f54c3b36bd58046"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-38-zoom.jpg",
+      "width": 3000,
+      "height": 1501,
+      "bytes": 1364429,
+      "sha256": "7c1c96cfe4d82c267dd932bcc4bd446ede090c6ac9a67b32c193f2e305b422fc"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-39-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1529677,
+      "sha256": "071bb05375804b682e622a7c117a677d96cc1bc4d4c3559eec56638648269e9d"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-40-zoom.jpg",
+      "width": 2626,
+      "height": 2335,
+      "bytes": 1166635,
+      "sha256": "889473cc493f7d00495f15e065669bbf65d4e5b46df1f199dc12acefcaa34376"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-41-zoom.jpg",
+      "width": 3000,
+      "height": 1850,
+      "bytes": 1081597,
+      "sha256": "443131ddc7d5655284c502938b3b8f66555a304297b1ac3eb3fec7351c5cd933"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-42-zoom.jpg",
+      "width": 3000,
+      "height": 1980,
+      "bytes": 1291191,
+      "sha256": "9e723162266d051be6ab108ff43a44a7113ea2df539d1ce1fe593059285ee017"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-43-zoom.jpg",
+      "width": 3000,
+      "height": 2002,
+      "bytes": 1536983,
+      "sha256": "c7e1b70db7b7763de73a746bb40abaeca6ef6bac31f51ad65efa940a0531fe2b"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-44-zoom.jpg",
+      "width": 3000,
+      "height": 2057,
+      "bytes": 1293847,
+      "sha256": "12a556fb182cdf4ebd662581cfbe4063a0794b98e1c0e1789fb501ee867f47e5"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-45-zoom.jpg",
+      "width": 3000,
+      "height": 2190,
+      "bytes": 1732651,
+      "sha256": "5e8e37d77d37319d909679b37f161eaabfce34cd18e30448058a47d868bf5924"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-46-zoom.jpg",
+      "width": 3000,
+      "height": 2248,
+      "bytes": 1292617,
+      "sha256": "c201a9ab5538dd338182b4dd8778d700a90ec3b16f6f2f9de56033f8acee8025"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-48-zoom.jpg",
+      "width": 1678,
+      "height": 2407,
+      "bytes": 863784,
+      "sha256": "1767d7f0329109a361b5cccac7b5b10cddc212ea0d8e237c7221cd96133ab728"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-49-zoom.jpg",
+      "width": 3000,
+      "height": 2292,
+      "bytes": 1602243,
+      "sha256": "3c9079668909232f56e653dab87ec3ad3c76403d522c8c3ff380d090700988b2"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-50-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1481483,
+      "sha256": "10ca8d822816b5ab5f70305a7031c2229cf8982974701b57fcce40cae6252ef4"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-51-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1601988,
+      "sha256": "8bdc9a100e1c93749dd88f30d6846a60781d8d52edc6977f3e543bec0fc3454c"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-52-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1911006,
+      "sha256": "1fff57bd4b4a5a23277d98f7e0bf8bc078b291ceb5c2253b620062f1276fc538"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-53-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1605431,
+      "sha256": "949541116af7f500dc687e4f844f35c7b4d86b69312f7dd8835a1bd6baf533c6"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-54-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1949177,
+      "sha256": "e54a90c3cd6f708ad3db518c949bf19457ca72c4f68c6cbfd23195728c5e24f4"
+    },
+    {
+      "path": "Images/Santa-Maria-Novella/santa-maria-novella-55-zoom.jpg",
+      "width": 2946,
+      "height": 2274,
+      "bytes": 1935612,
+      "sha256": "45e163af6ac48a28c23c4baf2dafb0eab6db0f4eac74b41ab139e7f3db1c1941"
+    },
+    {
       "path": "Images/Scivias-of-Hildegard-of-Bingen/scivias-of-hildegard-of-bingen-cover-front-zoom.jpg",
       "width": 1000,
       "height": 1500,
