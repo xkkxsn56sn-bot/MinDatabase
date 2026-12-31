@@ -255,6 +255,146 @@
       "sha256": "304cece446c168d8a786a2ab4eaebe6857c25663f098fc4c95deae4ec637d38d"
     },
     {
+      "path": "Images/Adelricus/adelricus-31-zoom.jpg",
+      "width": 1330,
+      "height": 1855,
+      "bytes": 808566,
+      "sha256": "fa8b2a1ad8401c52fbc201ab388466bbe7e81b4020b93653d5db393e4d395d32"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-40-zoom.jpg",
+      "width": 1699,
+      "height": 1171,
+      "bytes": 317155,
+      "sha256": "2161da0af6d7a47b0c99a9d70165ebd78c5e5bce180cbb35c4bf4cc27068b18a"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-41-zoom.jpg",
+      "width": 1806,
+      "height": 1239,
+      "bytes": 368011,
+      "sha256": "feb0e33599fded856d256a92fd49bd02723563f504d64f7f228b78c495d89d76"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-42-zoom.jpg",
+      "width": 1780,
+      "height": 1483,
+      "bytes": 316755,
+      "sha256": "4495a3e3db9cc8bacca484062179127591d65aac7b68822736a9e4c47c095a20"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-44-zoom.jpg",
+      "width": 2543,
+      "height": 1348,
+      "bytes": 777772,
+      "sha256": "7ccc77754261515e5664c0f5b208781c5105832248535dab8f9f4472c9675023"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-45-zoom.jpg",
+      "width": 1712,
+      "height": 1312,
+      "bytes": 376287,
+      "sha256": "cfe23d282a8e2eb0a650891ed81c4fb20bbd0fcfa3d79f329fa49158baf61231"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-47-zoom.jpg",
+      "width": 1973,
+      "height": 1282,
+      "bytes": 491399,
+      "sha256": "de81c869c51a001cbe4bd256c1286dca3c90dde3895f81b7dbb49c26c453a7a9"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-48-zoom.jpg",
+      "width": 2798,
+      "height": 1186,
+      "bytes": 523463,
+      "sha256": "9c87d0b48b70da3d88a7b69ac3cd05723a63620bb90c025b929144c377defd59"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-49-zoom.jpg",
+      "width": 2199,
+      "height": 1585,
+      "bytes": 637502,
+      "sha256": "993db0596463805c1f67ae57ea0b6e98a6e532fe31d831881f0c1464ead0ade4"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-50-zoom.jpg",
+      "width": 2843,
+      "height": 1425,
+      "bytes": 1252892,
+      "sha256": "0be4d1ddd847358ef7701b7bec5743fbe5159eb796cef7c42b7270dc60f44081"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-51-zoom.jpg",
+      "width": 1701,
+      "height": 1207,
+      "bytes": 676062,
+      "sha256": "d47fa66cdc21769006c656a6719a42594fc9e62832ceebe29444689ee6468de8"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-52-zoom.jpg",
+      "width": 2450,
+      "height": 3000,
+      "bytes": 2708514,
+      "sha256": "6421a316b7a9b9748460383d8bab7f8c0cc07ca9f7e8444fede91ec91c5aeb6e"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-53-zoom.jpg",
+      "width": 3000,
+      "height": 1791,
+      "bytes": 1450368,
+      "sha256": "89931a4aef5fc4bd9d31eda6f47e38b13d6e83ec41a8be620dfbecc6649f2c30"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-54-zoom.jpg",
+      "width": 2503,
+      "height": 3000,
+      "bytes": 2927639,
+      "sha256": "a085fa4a7ff94cf6a1513ddf11a25e16cfcdc4f1c8a7a636140644fc62b334fb"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-55-zoom.jpg",
+      "width": 3000,
+      "height": 1800,
+      "bytes": 1813540,
+      "sha256": "8f11dab38a3f8b0817c6876686e31151fcd885a06ade19393ce953eca04f9f4c"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-56-zoom.jpg",
+      "width": 3000,
+      "height": 1760,
+      "bytes": 1657377,
+      "sha256": "ef3e4282f05fcee949907f94b061de952d97e692411ecc6e692b184a75d22ba7"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-57-zoom.jpg",
+      "width": 3000,
+      "height": 1774,
+      "bytes": 1596782,
+      "sha256": "6f758c38d6e7b027439fcc6adb2768d234a37211825b59d72eb6adc5e3d40140"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-58-zoom.jpg",
+      "width": 3000,
+      "height": 1736,
+      "bytes": 1542671,
+      "sha256": "06cba5246ee3d167346ea279daa7d7cdb6b02d2ad26dfd8ddddc11312950147e"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-59-zoom.jpg",
+      "width": 3000,
+      "height": 1755,
+      "bytes": 1598027,
+      "sha256": "684d6937b9d5a1a7b66d9e1099f9b8d78ea236f0c72d7941a2c0acd9ffc2814e"
+    },
+    {
+      "path": "Images/Adelricus/adelricus-60-zoom.jpg",
+      "width": 3000,
+      "height": 1778,
+      "bytes": 1743807,
+      "sha256": "79762cd70c1c450935117b4c66ef6562cf1edf4846c3caae093e66efaa1ad193"
+    },
+    {
       "path": "Images/Agnolo-di-Ventura/agnolo-di-ventura-01-zoom.jpg",
       "width": 2099,
       "height": 3000,
