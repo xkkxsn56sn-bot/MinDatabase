@@ -266,7 +266,7 @@ The anonymous *Vita Ceolfridi*, chapter 20, supplies the purpose:
 
 Chapter 37 of the same text describes the gift as a pandect
 
-> interpretatione beati Hieronimi presbiteri ex Hebreo et Greco fonte transfusus,
+> interpretatione beati Hieronimi presbiteri ex Hebreo et Greco fonte transfusus.
 {: .quote-latin}
 
 > translated by the blessed Jerome the priest into Latin from the Hebrew and Greek source.

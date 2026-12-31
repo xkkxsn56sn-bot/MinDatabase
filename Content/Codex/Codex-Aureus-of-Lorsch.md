@@ -239,7 +239,7 @@ The text is written throughout in gold uncial, the chrysography from which the c
 
 introduces not the Gospel itself but its ancient preface: the so-called Monarchian prologue, which begins
 
-> Lucas Syrus Antiochensis, arte medicus, discipulus apostolorum,
+> Lucas Syrus Antiochensis, arte medicus, discipulus apostolorum.
 {: .quote-latin}
 
 presenting Luke as a Syrian of Antioch, a physician by profession and disciple of the apostles who later followed Paul, and rehearsing the traditions of his celibate life, his death in Bithynia at seventy-four, and the circumstances under which he wrote after Matthew and Mark. An enlarged gold initial *L* marks the beginning of the prologue proper.
@@ -270,7 +270,7 @@ The recto facing the portrait of John completes the second of the two great open
 
 The text, again in the gold uncial that gives the manuscript its name, opens with the rubric
 
-> INCIPIT ARGUMENTUM SECUNDUM IOHANNEM,
+> INCIPIT ARGUMENTUM SECUNDUM IOHANNEM
 {: .quote-latin}
 
 followed by an enlarged initial *H* introducing the Monarchian prologue to the fourth Gospel:
@@ -296,7 +296,7 @@ With this opening the codex reaches the climax of its decorative programme for t
 
 On the verso, the announcement:
 
-> INCIPIT EVANGELIUM SECUNDUM IOHANNEM,
+> INCIPIT EVANGELIUM SECUNDUM IOHANNEM
 {: .quote-latin}
 
 disposed in four widely spaced lines of red-orange capitals across the gold ground. The lettering is a stately Roman capital, consciously epigraphic in spirit, its forms recalling the inscriptions of imperial monuments rather than the book scripts of the period; abbreviation strokes and the small superscript letters are handled with the same lapidary poise. The frame is among the richest in the manuscript: an inner band of gold lozenges set on purple-grey ground and studded with dark bosses like cabochon gems, an outer band of gold interlace and diapered panels, and at the four corners great splayed acanthus rosettes in gold and lavender. Fine gold hasps project beyond the frame at the corners, strengthening the impression that the page reproduces, in paint, an actual object of precious metalwork.

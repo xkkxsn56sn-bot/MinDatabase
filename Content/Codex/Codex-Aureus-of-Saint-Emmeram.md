@@ -96,6 +96,8 @@ scholars:
     url: "/scholars.html#diebold-william"
   - title: "Koehler, Wilhelm"
     url: "/scholars.html#koehler-wilhelm"
+  - title: "Mabillon, Jean"
+    url: "/scholars.html#mabillon-jean"
   - title: "Mütherich, Florentine"
     url: "/scholars.html#mutherich-florentine"
   - title: "Werckmeister, Otto Karl"
@@ -149,13 +151,15 @@ The Latin below follows the edition of Traube. The English of a few short pieces
   <figcaption>Christ in Majesty, the four evangelists and four scenes from the Gospels, in gold with sapphires, emeralds and pearls. Codex Aureus of Saint Emmeram, c. 870, front cover. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=1">Bayerische Staatsbibliothek München, Clm 14000, front cover, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The front cover is of gold on a wooden board. Christ sits at the centre on a globe, inside two joined ovals, with small stars in the corners of the panel. He raises his right hand and holds an open book with the words *Ego sum via et veritas et vita*, "I am the way, and the truth, and the life" (John 14:6). A frame of stones surrounds him, and four large stones join this frame to the outer border, so that the whole forms a cross. Sanftl counted eighty large stones, almost one hundred and sixty small ones and one hundred and six pearls. Wunderle identifies the coloured stones as emeralds and sapphires.
+The front cover is of gold on a wooden board. Christ sits at the centre on a globe, inside two joined ovals, with small stars in the corners of the panel. He raises his right hand and holds an open book with the words *Ego sum via et veritas et vita*, "I am the way, and the truth, and the life" (John 14:6). A frame of stones surrounds him, and four large stones join this frame to the outer border, so that the whole forms a cross. Sanftl counted eighty large stones, almost one hundred and sixty small ones and one hundred and six pearls. Six pearls and many stones were already lost in his day. Wunderle identifies the coloured stones as emeralds and sapphires.
 
 The four evangelists sit and write in the panels beside Christ. In the upper right panel is John, whose book opens with *In principio*. Mark, at the lower left, is trimming his pen. Matthew is at the upper left and Luke at the lower right.
 
 Four scenes from the Gospels fill the panels above and below. At the upper left Christ writes on the ground before the woman taken in adultery, and an inscription begins with the words *Si quis sine peccato*. At the upper right he drives the traders from the temple. At the lower right he touches the eyes of the man born blind, who then washes them at a well. The scene at the lower left has been read in two ways. Franz Friedrich Leitschuh, in 1894, saw the centurion of Capernaum. Sanftl and Wunderle see the healing of a leper, and the bare limbs of the man are indeed covered with small raised dots. Leitschuh also linked each scene with the evangelist beside it.
 
 Arnold of Saint Emmeram described this cover in the eleventh century. He says that the stones reach the number of one hundred. Four of them are so large that they cover sixteen small chalices, four under each, in the form of a cross. The inner row has thirty-two chalices, each with a smaller stone. In the outer row the larger stones are set on little castles and the pearls on ramparts. The settings can still be seen in this form.
+
+One sapphire has a monogram engraved on it. It is in the inner frame, just below Christ, and it can still be seen there. Sanftl discussed it at length. Johann Georg von Eckhart had read the name of Judith, the mother of Charles, and Abbot Johann Baptist Kraus that of Uta, the wife of Arnulf. Sanftl saw the letters of Uta clearly, but one more stroke looked to him like an E, which is in neither name. He admitted that he could not solve it. He also noticed that some other stones are pierced through the middle, and he concluded that they had been worn as jewellery before they came to the cover.
 
 <figure>
   <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-01.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-01-zoom.jpg" alt="The gold cover seen at a steep angle from one corner. Green and violet stones stand on small gold buildings with arches and on rows of little columns, high above the gold reliefs. Below lies the thick block of brown leaves, held by an engraved gold clasp.">
@@ -230,11 +234,11 @@ Jerome's preface *Plures fuisse*, on those who wrote Gospels, follows on fol. 3v
 ### Charles the Bald enthroned (fol. 5v)
 
 <figure>
-  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v-zoom.jpg" alt="A full-page painting. A crowned king with a moustache, in a purple mantle shot with gold over a blue tunic with gold flowers, sits on a jewelled throne under a dome on columns. His right hand is raised to his breast and his left lies open on his knee. A hand reaches down from the sky above him, and two angels with staffs fly at the top. Two young men stand beside him, one with a sheathed sword, the other with a lance and a round shield. At the outer edges two women with crowns like city walls hold horns of flowers. Purple panels above and below carry gold capitals.">
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v.jpg" data-zoom-src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v-zoom.jpg" alt="A full-page painting. A crowned king with a moustache, in a purple mantle shot with gold over a blue tunic with gold flowers, sits on a jewelled throne under a dome on columns. His right hand is raised to his breast and his left lies open on his knee. A jewelled sceptre with a head of three knobs rests against his right shoulder. A hand reaches down from the sky above him, and two angels with staffs fly at the top. Two young men stand beside him, one with a sheathed sword, the other with a lance and a round shield. At the outer edges two women with crowns like city walls hold horns of flowers. Purple panels above and below carry gold capitals.">
   <figcaption>Charles the Bald enthroned, with armour-bearers, Francia and Gotia, angels and the hand of God. Codex Aureus of Saint Emmeram, court school of Charles the Bald, 870, fol. 5v. Munich, Bayerische Staatsbibliothek, Clm 14000. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb00096095?page=10">Bayerische Staatsbibliothek München, Clm 14000, fol. 5v, urn:nbn:de:bvb:12-bsb00096095-8</a>, <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a>.</figcaption>
 </figure>
 
-The king sits on a jewelled throne under a dome on columns. He wears a crown, a blue tunic with gold flowers and a purple mantle shot with gold. His right hand is raised to his breast, and his left hand lies open on his knee. The round red shapes beside him are the ends of the cushion. The hand of God reaches down from an arc of sky, and two angels with staffs fly above the arches.
+The king sits on a jewelled throne under a dome on columns. He wears a crown, a blue tunic with gold flowers and a purple mantle shot with gold. His right hand is raised to his breast, and his left hand lies open on his knee. A jewelled sceptre with a head of three knobs rests against his right shoulder. Sanftl wrote that the king presses it to his breast. The round red shapes beside him are the ends of the cushion. The hand of God reaches down from an arc of sky, and two angels with staffs fly above the arches.
 
 An armour-bearer with a sheathed sword stands at the left, and another with a lance and a round shield at the right. Two women with crowns like city walls stand at the outer edges and carry horns filled with flowers. The verses name them Francia and Gotia. Sanftl identified Gotia as Septimania, the coastal land between the Rhône and the Pyrenees that is now Languedoc, and Traube followed him.
 
@@ -774,6 +778,8 @@ Arnold also tells how the abbey nearly lost the book. King Conrad I visited the 
 
 A later text from the abbey, the *Translatio sancti Dionysii*, has another story. Arnulf took the body of Saint Denis from the abbey near Paris, and the abbot gave him the Gospel book to recover a part of the relics. Rudolf Köpke, who edited the text in 1854, called the tale a fable and pointed out that Arnulf was never in Paris. Sanftl told the story in 1786 and set beside it a different version by the historian Aventinus. He left the question open.
 
+Sanftl was certain of the gift of Arnulf, and he believed that the book had been at Saint-Denis before. He found two accounts of how it came there. [Jean Mabillon](/scholars.html#mabillon-jean) and others wrote that Charles himself gave it to the abbey. A letter of the eleventh century from Saint Emmeram names a King Louis instead, and Sanftl took him to be Louis the Stammerer, the son of Charles. He tried to join the two: Charles left a part of his library to Saint-Denis in his will, and Louis may have handed the book over with the rest. The Bollandists, the editors of the *Acta Sanctorum*, had doubted that the abbey ever received it from Charles, and Sanftl disagreed with them.
+
 ## Ramwold's restoration
 
 Ramwold became abbot of Saint Emmeram in 975. He died on 17 June 1000 according to Karl Uhlirz, while Pistilli gives his years as 975–1001. A short note in gold on fol. 126r names the two monks who worked for him:
@@ -794,7 +800,28 @@ A second restoration followed in the early seventeenth century. A paper slip ins
 
 ## Sanftl, Munich and later studies
 
-Colomann Sanftl, a monk, professor of theology and librarian of Saint Emmeram, published the first full study of the codex in 1786. His *Dissertatio* has engravings of the cover, the portrait of the king and the script. In his day the book was set out on the high altar once a year, on the feast of the relics. He also reports that pieces of silk lay between the leaves to protect the paintings. A French traveller, Jacques Esprinchard, had already mentioned purple silk there in 1597 (Wunderle).
+Colomann Sanftl, a monk, professor of theology and librarian of Saint Emmeram, published the first full study of the codex in 1786. He dedicated it to Pope Pius VI. The book was already famous. In the preface Sanftl recalls that Mabillon stayed at the abbey for some days in 1683 and declared that he had never seen a more precious or more elegant codex. Eckhart thought that it hardly had an equal in Europe.
+
+The *Dissertatio* has four parts. The first is about the care of Charlemagne and Charles the Bald for learning and for books. The second tells the history of the codex and describes it. The third lists the readings that differ from the Vulgate, the common Latin Bible. The fourth prints the whole *Capitulare evangeliorum* with notes. Sanftl judged that the text of the Gospels keeps much of the older Latin versions, mixed with the revision of Jerome. His main example is a long addition after Matthew 20:28, which begins *Vos autem quaeritis de modico crescere*, "But you seek to grow from what is small".
+
+Three large plates show the cover, a page of the script and the portrait of the king. The first two were drawn by Hendschel in Regensburg and engraved by the Klauber brothers in Augsburg in 1786. The third is signed by Johann Salver and has no date. It shows the monogram of the sapphire beside the last verses, where the painted page has none. Sanftl writes that the portrait published by Eckhart also had the monogram at the bottom, so this plate may be an older one, used again.
+
+<figure data-no-download>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-02.jpg" alt="An engraving of a book cover. Christ sits on a globe inside two joined ovals and holds an open book. Four writing evangelists and four groups of figures surround him. A wide frame is filled with oval and square stones and pearls. An oval stone below Christ carries a small monogram.">
+  <figcaption>Klauber brothers after Hendschel, the front cover of the Codex Aureus, Plate I, engraving, 1786. From Colomann Sanftl, <em>Dissertatio</em>, Regensburg, 1786. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb11688585?page=52">Staatsbibliothek Bamberg, H.l.q.91, digitised by the Bayerische Staatsbibliothek (MDZ), urn:nbn:de:bvb:12-bsb11688585-6</a>, <a href="https://rightsstatements.org/vocab/NoC-NC/1.0/">No Copyright – Non-Commercial Use Only</a>.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f063r-sanftl1786.jpg" alt="An engraving of a page of script in a plain frame. The heading INCIPIT PROLOGUS EVANGELII SECUNDUM LUCAM stands above a large initial L of knotted bands with small beast heads. The letters V and CAS complete the name of Luke, and six lines of rounded capitals follow.">
+  <figcaption>Klauber brothers after Hendschel, the opening of the prologue to Luke, after fol. 63r, Plate II, engraving, 1786. From Colomann Sanftl, <em>Dissertatio</em>, Regensburg, 1786. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb11688585?page=64">Staatsbibliothek Bamberg, H.l.q.91, digitised by the Bayerische Staatsbibliothek (MDZ), urn:nbn:de:bvb:12-bsb11688585-6</a>, <a href="https://rightsstatements.org/vocab/NoC-NC/1.0/">No Copyright – Non-Commercial Use Only</a>.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Codex-Aureus-of-Saint-Emmeram/codex-aureus-of-saint-emmeram-f005v-sanftl1786.jpg" alt="An engraving of a crowned king with a moustache on a jewelled throne under a dome. A jewelled sceptre with a head of three knobs rests against his right shoulder. The hand of God, two angels, two armed men and two crowned women surround him. Latin verses in capitals fill panels above and below, and a small oval at the lower right shows a monogram.">
+  <figcaption>Johann Salver, Charles the Bald enthroned, after fol. 5v, Plate III, engraving, undated. From Colomann Sanftl, <em>Dissertatio</em>, Regensburg, 1786. Image: <a href="https://www.digitale-sammlungen.de/en/view/bsb11688585?page=69">Staatsbibliothek Bamberg, H.l.q.91, digitised by the Bayerische Staatsbibliothek (MDZ), urn:nbn:de:bvb:12-bsb11688585-6</a>, <a href="https://rightsstatements.org/vocab/NoC-NC/1.0/">No Copyright – Non-Commercial Use Only</a>.</figcaption>
+</figure>
+
+In Sanftl's day the book was set out on the high altar once a year, on the feast of the relics. He also reports that pieces of silk lay between the leaves to protect the paintings. A French traveller, Jacques Esprinchard, had already mentioned purple silk there in 1597 (Wunderle).
 
 The codex later passed from Saint Emmeram to the library in Munich. Karl Halm described it there in the catalogue of 1876. Leitschuh in 1894 and Swarzenski in 1901 studied its pictures, and Traube edited its verses in 1896. Georg Leidinger published a facsimile in colour with five volumes of plates in 1921 and a volume of commentary in 1925 (Pizzinato).
 
@@ -824,7 +851,7 @@ Herren, Michael W., and Andrew Dunning (eds.), *Iohannis Scotti Eriugenae Carmin
 
 **Early literature and catalogues**
 
-Sanftl, Colomann, *Dissertatio in aureum, ac pervetustum SS. Evangeliorum codicem ms. Monasterii S. Emmerami Ratisbonae*, Regensburg, 1786. Read in extracts: pp. 25–60. Online: [Digitale Sammlungen](https://www.digitale-sammlungen.de/en/view/bsb11688585).
+Sanftl, Colomann, *Dissertatio in aureum, ac pervetustum SS. Evangeliorum codicem ms. Monasterii S. Emmerami Ratisbonae*, Regensburg, 1786. Read: the preface, pp. 14–69 and 151–155. Online: [Digitale Sammlungen](https://www.digitale-sammlungen.de/en/view/bsb11688585).
 
 Halm, Karl, *Catalogus codicum latinorum Bibliothecae Regiae Monacensis*, II, 2, Munich, 1876, Clm 14000.
 

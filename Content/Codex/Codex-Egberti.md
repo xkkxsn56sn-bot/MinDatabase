@@ -421,12 +421,12 @@ The Visitation on fol. 10v of the Codex Egberti (Trier, Stadtbibliothek, Hs. 24)
 
 The page itself confirms their liturgical setting. The line above the miniature closes the preceding reading with the last words of the Annunciation, *fiat mihi secundum verbum tuum* (Luke 1:38). It then gives the rubric FERIA VI in gold capitals. Below the miniature, red Rustic Capitals announce
 
-> Sequentia sancti evangelii secundum Lucam,
+> Sequentia sancti evangelii secundum Lucam.
 {: .quote-latin}
 
 and a large gold initial I opens the new pericope at the left margin. This is the reading of Luke 1:39 and following,
 
-> Exsurgens autem Maria abiit in montana cum festinatione in civitatem Iuda,
+> Exsurgens autem Maria abiit in montana cum festinatione in civitatem Iuda.
 {: .quote-latin}
 
 appointed in the Roman tradition for the Friday of the Advent Ember days. The Annunciation and the Visitation are thus the Gospels of two successive Ember days, the Wednesday and the Friday. The miniatures follow the rhythm of that penitential week.
@@ -454,12 +454,12 @@ The Dream of Joseph on fol. 12r is the third narrative miniature of the Codex Eg
 
 Above the miniature a line closes the preceding reading with the words
 
-> trans Iordanem, ubi erat Iohannes baptizans (John 1:28),
+> trans Iordanem, ubi erat Iohannes baptizans (John 1:28).
 {: .quote-latin}
 
 the end of the Gospel of the fourth Sunday of Advent in the Roman tradition. Below the miniature, in red Rustic Capitals, stands the rubric
 
-> In vigilia natalis Domini. Secundum Mattheum,
+> In vigilia natalis Domini. Secundum Mattheum.
 {: .quote-latin}
 
 and a large gold initial I opens the new reading at the left margin. This is the Gospel of the Christmas vigil, Matthew 1:18 and following:
@@ -798,12 +798,12 @@ The miniature is one of the clearest examples in the cycle of continuous narrati
 
 At the right, in the prow, he stands awake and erect, raising his right hand with two fingers extended in the gesture of command. This is the moment in which he rebukes the winds and the sea and there follows a great calm
 
-> imperavit ventis et mari, et facta est tranquillitas magna, (8:26).
+> imperavit ventis et mari, et facta est tranquillitas magna (8:26).
 {: .quote-latin}
 
 Between the two figures of Christ the apostles fill the hull. A white-haired apostle, Peter by the convention used throughout the cycle, bends over the sleeping Christ and lays a hand on him. He gives visual form to the disciples' cry, "Lord, save us: we perish"
 
-> Domine, salva nos, perimus, (8:25).
+> Domine, salva nos, perimus (8:25).
 {: .quote-latin}
 
 Behind him the other apostles, one in a red mantle, a younger figure, and an older apostle in ochre, turn their heads towards the sleeper. Their bodies are compressed together in the boat, conveying both crowding and anxiety. A gold label above them identifies them as the apostles.
@@ -889,7 +889,7 @@ In the upper zone two walled towns stand on the hilltops at left and right, buil
 > URBES GERASENORUM
 {: .quote-latin}
 
-> the cities of the Gerasenes.
+> The cities of the Gerasenes.
 {: .quote-translation}
 
 The 1884 edition flags the plural URBES with a "sic", but it agrees with the painting, which shows two towns. It may also reflect the Gospel's statement that the herdsmen told it "in the city, and in the country" (*in civitatem et in agros*, Mark 5:14).
@@ -908,7 +908,7 @@ At the right, labelled
 > GREX PORCORUM
 {: .quote-latin}
 
-> the herd of swine,
+> The herd of swine.
 {: .quote-translation}
 
 four purple-violet pigs plunge headlong down a steep white slope towards the sea. The 1884 edition describes the sea as white and the swine as purple-violet. Above the topmost pig a further dark shape suggests the demons entering the animals. The swine's downward rush illustrates Mark 5:13:
@@ -962,7 +962,7 @@ The composition is divided into two parts. At the left, before a building with a
 > TELONEARIUS
 {: .quote-latin}
 
-> the toll-collector.
+> The toll-collector.
 {: .quote-translation}
 
 Placed on the building rather than over the man's head, the label identifies him by his office instead of his name. It also marks the building itself as the *telonium*, the custom house at which he sits.
@@ -973,7 +973,7 @@ At the right Christ approaches from the apostles' side, labelled IHC XPC and mar
 
 The gesture carries the words
 
-> Sequere me,
+> Sequere me.
 {: .quote-latin}
 
 the command and invitation that the whole scene illustrates.
@@ -1330,7 +1330,7 @@ The scene takes place beneath an architectural setting of four columns with cush
 
 At the left, labelled PETR, Peter sits on a red seat. He is white-haired and bearded and wears a white tunic beneath a blue mantle, the "blau (Petrus)" of the 1884 description. His right foot rests in a round basin of water at the foot of the seat. He stretches out both hands towards Christ in an emphatic gesture. It can be read as his protest,
 
-> Domine, tu mihi lavas pedes?,
+> Domine, tu mihi lavas pedes?
 {: .quote-latin}
 
 or as his final plea that Christ should wash "also my hands and my head". The painter does not specify which moment is intended; the gesture conveys Peter's agitation in the exchange as a whole. Behind him stand other apostles, labelled APLI, one of them in a red mantle, also as recorded in 1884. One raises his hands in prayer.
@@ -1388,7 +1388,7 @@ The band at the top bears the inscription transcribed in 1884 as
 > ANNAS QUEM DAMNAT
 {: .quote-latin}
 
-> Annas, whom he condemns, or whom Annas condemns,
+> Annas, whom he condemns, or whom Annas condemns.
 {: .quote-translation}
 
 depending on how the fragment is construed. Christ, labelled IHC XPC and nimbed in gold, wears a violet mantle, the colour recorded in 1884. He is led towards the right by men who hold his arms, in accordance with John 18:12–13: "they bound him, and led him away to Annas first".
@@ -1404,7 +1404,7 @@ The band reads
 > PETRUS HIC NEGAT
 {: .quote-latin}
 
-> here Peter denies.
+> Here Peter denies.
 {: .quote-translation}
 
 The 1884 edition notes that the band continues with an ornament or illegible letters, perhaps *Iesum* or *Dominum*. Peter, white-haired and in his blue mantle, is seated and raises his open hands in a gesture of refusal.
@@ -1420,7 +1420,7 @@ The band reads
 > ISTE FLAGELLATUR
 {: .quote-latin}
 
-> this man is scourged.
+> This man is scourged.
 {: .quote-translation}
 
 At the left stands Pilate, labelled PILATUS, in a white tunic and dark cloak. He raises his index finger in a gesture of command, the *apprehendit Pilatus Iesum et flagellavit* of John 19:1.
@@ -1558,7 +1558,7 @@ At the left stand the three women, labelled MULIERES, the number given by Mark. 
 > et obstupuerunt
 {: .quote-latin}
 
-> they were affrighted.
+> They were affrighted.
 {: .quote-translation}
 
 At the right the angel, labelled ANGELUS D(OMI)NI, "the angel of the Lord", sits on a large green slab drawn in steep perspective, the "Grab grün" of the 1884 description. He is nimbed in gold, has large yellow wings, and wears a white tunic and a green-yellow mantle, all colours recorded in 1884. He holds a long staff in his left hand and raises his right towards the women in the gesture of speech that carries his announcement,
@@ -1692,7 +1692,7 @@ Mark's text is brief and solemn: "Afterward he appeared unto the eleven as they 
 
 At the left Christ, labelled IHC XPC and nimbed with a gold cross-nimbus, stands alone on a strip of yellow-green earth. The sky above is lilac in the 1884 description. He wears a white tunic and a yellow-green mantle, the colour recorded in 1884. He raises his right hand with the index finger extended. The gesture can be read as the reproach of their unbelief,
 
-> exprobravit incredulitatem eorum,
+> exprobravit incredulitatem eorum.
 {: .quote-latin}
 
 or as the command to go and preach,
