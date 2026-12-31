@@ -438,6 +438,11 @@ The entries follow the wall. The upper row comes first, from left to right, then
   <figcaption>Master of Castelseprio, <em>The Journey to Bethlehem</em>, date disputed, sixth–tenth century. Fresco. Castelseprio, Santa Maria foris portas, eastern apse, south side, upper register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_castelseprio,_storie_dell%27infanzia_di_cristo,_datazione_incerta_tra_l%27830_e_il_950_dc_ca.,_14_viaggio_a_betlemme_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+<figure data-no-download>
+  <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-67.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-67-zoom.jpg" alt="Tall view of a fresco wall under dark wooden beams, with two scenes one above the other, divided by a red band. Above, an old man with a staff follows a woman with a golden halo who sits on a donkey walking to the right. Below, a woman with a golden halo lies on a white mattress. Under her are two women at the traces of a bath and a seated man without a preserved head, and at the right an angel, sheep and a tree. Bare stones surround the paintings.">
+  <figcaption>Master of Castelseprio, <em>The Journey to Bethlehem above the Nativity</em>, date disputed, sixth–tenth century. Fresco. Castelseprio, Santa Maria foris portas, eastern apse, south side. Photo: © Alberto Begal.</figcaption>
+</figure>
+
 <figure>
   <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-34.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-34-zoom.jpg" alt="Tall detail of a fresco beside bare masonry. The head and forelegs of a donkey are at the left. In front of it are the arm of a youth at the bridle and one of his legs in a short boot. The rest of his body is lost in an area of pale plaster.">
   <figcaption>Master of Castelseprio, <em>The donkey and the remains of the guide, detail of the Journey to Bethlehem</em>, date disputed, sixth–tenth century. Fresco. Castelseprio, Santa Maria foris portas, eastern apse, south side, upper register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_castelseprio,_storie_dell%27infanzia_di_cristo,_datazione_incerta_tra_l%27830_e_il_950_dc_ca.,_14_viaggio_a_betlemme_7.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
@@ -458,6 +463,11 @@ The entries follow the wall. The upper row comes first, from left to right, then
 <figure>
   <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-13.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-13-zoom.jpg" alt="Fresco with many losses and small spots of damage. At the left a haloed woman lies on a large white mattress; behind her is a yellow manger, and at the far left a woman in purple-red reaches towards her. Below, two women bend over the traces of a bath. In the centre a man in a blue mantle sits without a preserved head. To the right an angel flies over a hillside with sheep and a tree, a shepherd sits beyond a long break, and a town stands in the background.">
   <figcaption>Master of Castelseprio, <em>The Nativity with the bath of the Child and the Annunciation to the Shepherds</em>, date disputed, sixth–tenth century. Fresco. Castelseprio, Santa Maria foris portas, eastern apse, south side, lower register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_castelseprio,_storie_dell%27infanzia_di_cristo,_datazione_incerta_tra_l%27830_e_il_950_dc_ca.,_15_nativit%C3%A0_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-63.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-63-zoom.jpg" alt="Closer view of a worn fresco in soft browns, greys and cream. A woman with a golden halo, in a grey mantle, lies on a large white mattress. At the far left a woman in purple-red stretches her arms along its edge, and behind the mattress the wrapped Child lies in a yellow manger. Below, two women bend towards the traces of a bath. At the right a man in a white tunic and a dark blue mantle sits without a preserved head, with rocks, two sheep and part of a flying angel above him.">
+  <figcaption>Master of Castelseprio, <em>Mary, Salome, the bath of the Child and Joseph, detail of the Nativity</em>, date disputed, sixth–tenth century. Fresco. Castelseprio, Santa Maria foris portas, eastern apse, south side, lower register. Photo: © Alberto Begal.</figcaption>
 </figure>
 
 <figure>

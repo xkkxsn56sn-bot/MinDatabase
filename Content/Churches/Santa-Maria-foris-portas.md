@@ -112,7 +112,22 @@ This entry describes the site and the building, the history of the rediscovery a
   <figcaption>Castelseprio, Santa Maria foris portas, the west front with the narthex rebuilt with a single arch in the seventeenth century. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castelseprio,_area_archeologica,_santa_maria_foris_portas,_esterno_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+<figure data-no-download>
+  <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-64.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-64-zoom.jpg" alt="Small stone church seen at an angle among trees in full leaf. A gabled porch of rubble and brick opens in one large round arch. Behind it rises the higher gable of the nave, with a small round-headed opening and a larger arched window. At the right part of a plastered apse with a tiled roof shows behind a large bush.">
+  <figcaption>Castelseprio, Santa Maria foris portas, the narthex and the west front seen from the south-west. Photo: © Alberto Begal.</figcaption>
+</figure>
+
 Castelseprio is the site of Sibrium, a Roman and late antique fortified settlement that became one of the centres of Lombard and then Carolingian administration in the territory between Milan and the Alpine lakes; the county of Seprio took its name from it. The castrum occupied a terrace above the Olona and contained churches, houses and towers, of which ruins survive in the archaeological park. In 1287 Ottone Visconti, archbishop of Milan, took the castle and had it razed to prevent his rivals from using it again. Santa Maria foris portas is the only building of the settlement that survived, because it continued to be used as a place of worship.
+
+<figure data-no-download>
+  <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-68.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-68-zoom.jpg" alt="Ruins on a meadow with trees behind. At the left runs a long wall of rounded stones with a broken upper edge. In the middle, behind green netting, stands a high wall with small windows, beside a modern glass roof. At the right are a low wall and a tall pier of squared stones.">
+  <figcaption>Castelseprio, the castrum, ruins of the basilica of San Giovanni Evangelista, seen from the west. Photo: © Alberto Begal.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-69.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-69-zoom.jpg" alt="High ruined wall of river stones and rubble under a blue sky, with traces of red brick. It has two rows of round-arched windows, some of them walled up and others partly open. At the left a modern glass roof stands behind the end of a lower wall, and low walls and green netting are in the foreground.">
+  <figcaption>Castelseprio, the castrum, ruins of the basilica of San Giovanni Evangelista, the apse seen from the west. Photo: © Alberto Begal.</figcaption>
+</figure>
 
 Its name, attested in the later Middle Ages, describes its position: *foris portas*, outside the gates, beyond the walls of the castrum. A short distance down the valley stands the tower of Torba, part of the late antique fortifications, later occupied by a community of Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> nuns and decorated with frescoes of its own. The church, the castrum and the Torba complex form together one of the components of the UNESCO World Heritage site *Longobards in Italy: Places of Power (568–774 A.D.)*, inscribed in 2011, although, as will be seen, it is disputed whether the frescoes of Santa Maria belong to the Lombard period.
 
@@ -123,11 +138,21 @@ Its name, attested in the later Middle Ages, describes its position: *foris port
   <figcaption>Castelseprio, Santa Maria foris portas, the apses seen from the east. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castelseprio,_area_archeologica,_santa_maria_foris_portas,_esterno_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+<figure data-no-download>
+  <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-65.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-65-zoom.jpg" alt="Side view of a small church on a meadow under a blue sky. In the middle a large round apse with rough grey plaster, shallow buttresses and a barred round-headed window. At the left is the lower stone porch with a doorway framed in brick, and at the right part of a second apse and some low ruined walls.">
+  <figcaption>Castelseprio, Santa Maria foris portas, the south side with the rebuilt south apse. Photo: © Alberto Begal.</figcaption>
+</figure>
+
 The church is a compact building of rubble masonry. A short rectangular nave opens on three sides into apses of almost identical form, horseshoe-shaped in plan, set on the east, north and south, so that the plan approaches a cross or a trefoil; the apses are strengthened outside by buttresses and covered by low roofs. The eastern apse is original; the north and south apses were rebuilt on the old foundations. At the west a narthex precedes the nave; its original openings were walled up in the seventeenth century and replaced by the single large arch that now forms the entrance. The interior was originally plastered and decorated, and the floor had an inlay of marble; the present floor is modern.
 
 <figure>
   <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-03.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-03-zoom.jpg" alt="Interior of a small church looking east. The nave walls are of bare rubble masonry with small round-headed windows high up at both sides. In the end wall a wide round arch opens into an apse, in which frescoes are visible: a roundel with the bust of Christ above a single arched window, and fragments of scenes around it. Below the frescoes the apse wall is bare stone. Low posts with a rope guard the apse; information panels on easels stand at the right.">
   <figcaption>Castelseprio, Santa Maria foris portas, the nave looking towards the eastern apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castelseprio,_area_archeologica,_santa_maria_foris_portas,_interno_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-66.jpg" data-zoom-src="/Images/Chiesa-Castelseprio/chiesa-castelseprio-66-zoom.jpg" alt="Tall view through an open wooden door into a small church. A floor of pale red tiles leads to a wall of bare rubble masonry under a dark timber ceiling. In the wall a horseshoe-shaped arch opens into an apse with a bright round-headed window and traces of frescoes. At the left an area of exposed rock is roped off, and at the right stand information panels.">
+  <figcaption>Castelseprio, Santa Maria foris portas, the nave and the eastern apse seen from the door. Photo: © Alberto Begal.</figcaption>
 </figure>
 
 The paintings survive only in the eastern apse and on the inner face of the arch that opens into it. Elsewhere the walls are bare, and nothing indicates that the nave carried a narrative cycle. The programme was therefore addressed above all to the clergy at the altar, in the presbytery, and the visitor who enters from the west sees it, as in the photograph above, framed by the arch at the end of the nave. The arrangement explains both the intimacy of the scenes, which are small and meant to be seen from close by, and their survival: covered by later painting in the fifteenth century, they remained hidden for nearly five hundred years.
