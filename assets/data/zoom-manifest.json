@@ -10629,13 +10629,6 @@
       "sha256": "9020effc7172cbc63b24345866190d83ce54a0f76a4b54592aa923003479fbc8"
     },
     {
-      "path": "Images/Eadfrith-Lindisfarne/eadfrith-lindisfarne-03-zoom.jpg",
-      "width": 1862,
-      "height": 2576,
-      "bytes": 1780457,
-      "sha256": "b8b2ba576bb92b8cc9ba49fee368ab53c67e03ea37c0e226f571cd8ec2e104b5"
-    },
-    {
       "path": "Images/Enrico-di-Tedice/enrico-di-tedice-02-zoom.jpg",
       "width": 2224,
       "height": 3000,
@@ -15263,6 +15256,34 @@
       "sha256": "ebcee99bb7673334117d3872725949fca4e08dc1614dbfb5f5a56fdde3cdf40c"
     },
     {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f002v-zoom.jpg",
+      "width": 1410,
+      "height": 1972,
+      "bytes": 879716,
+      "sha256": "c049071bb4a36b8b65968c24173fcf6992a9c8b960cdc956996083cb01a7996f"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f003r-zoom.jpg",
+      "width": 1415,
+      "height": 1963,
+      "bytes": 844949,
+      "sha256": "b4c5ad472e9037c228cee8a8a9b128bcbd52ddb24aa463880c0fb54ff8ff1822"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f005v-zoom.jpg",
+      "width": 1396,
+      "height": 1969,
+      "bytes": 675376,
+      "sha256": "8c6d13519e45cbda468c6ad1894e5414c884cf994d92aa949eb6dc6fd1defa38"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f008r-zoom.jpg",
+      "width": 1413,
+      "height": 1946,
+      "bytes": 628562,
+      "sha256": "500f0bab42b002389a3bb4501ef419f6992499c275e523b401c1f6ebc0569f54"
+    },
+    {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f010r-zoom.jpg",
       "width": 1250,
       "height": 1765,
@@ -15270,11 +15291,130 @@
       "sha256": "8e7c3d8bd658dbb3709ff2e27eb81ba458bc7f0e2d6053ee209135f4691a4ad4"
     },
     {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f010v-zoom.jpg",
+      "width": 1373,
+      "height": 1988,
+      "bytes": 597588,
+      "sha256": "6eb56f3245e6c92033467241d7b173a59170f24fffb71484232b03660ab702bc"
+    },
+    {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f011r-zoom.jpg",
       "width": 1245,
       "height": 1770,
       "bytes": 495072,
       "sha256": "ba28eb1819e82bd1bbf1536418c6c4bcc2814e7fc8bc2d333d935b7afb7c89c9"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f011v-zoom.jpg",
+      "width": 1380,
+      "height": 2002,
+      "bytes": 542666,
+      "sha256": "5c2df4b33b8c32c6450094324b9e6557da6ce27f8fe9342d2e20b1f887253480"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f012r-zoom.jpg",
+      "width": 1318,
+      "height": 1911,
+      "bytes": 545876,
+      "sha256": "35d493a85b298ed9b199351e88a730195b800b52ba26218b8933ff34de2e8967"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f012v-zoom.jpg",
+      "width": 1388,
+      "height": 2007,
+      "bytes": 572705,
+      "sha256": "d883fe2455061607be1bfc75c8df7d7db60e789b046bfdd85e44b7db09bb4f0e"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f013r-zoom.jpg",
+      "width": 1392,
+      "height": 1990,
+      "bytes": 515951,
+      "sha256": "17bd245264b9ccc9b04bb0ba13405e2dfc55f92abf3cdb4866f54a36f21a0bef"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f013v-zoom.jpg",
+      "width": 1374,
+      "height": 2013,
+      "bytes": 524609,
+      "sha256": "c05efbe4e3f62e0e7d0225fb065afe0517245c753bfc6f6f750b753dcb3d5d52"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f014r-zoom.jpg",
+      "width": 1372,
+      "height": 1980,
+      "bytes": 556554,
+      "sha256": "cfdeb564efcb7baa6ca7275306d557d3d24375d66d1b52564bf74da777b3fc66"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f014v-zoom.jpg",
+      "width": 1369,
+      "height": 2005,
+      "bytes": 563147,
+      "sha256": "ecf883c8b1f996a3532741bc76a21f47be5a90a415e555772c28b376dc8b5a27"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f015r-zoom.jpg",
+      "width": 1392,
+      "height": 1988,
+      "bytes": 560881,
+      "sha256": "3763e86716db42e212a323d226d7d2b25093b687a55a20f6f06655cd81623505"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f015v-zoom.jpg",
+      "width": 1378,
+      "height": 2010,
+      "bytes": 604738,
+      "sha256": "3ad790a4a784d085071f2f1a3f5d3bd488b5aa65ff12d3f9dcb3fc7060a1f382"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f016r-zoom.jpg",
+      "width": 1370,
+      "height": 2001,
+      "bytes": 542318,
+      "sha256": "fc34fcfae9df7389f3505e1f324a20c44bc20fad67a75d4e2b57088ae35875d8"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f016v-zoom.jpg",
+      "width": 1389,
+      "height": 2017,
+      "bytes": 631631,
+      "sha256": "0586a1ea3bbb570c18ed430b0c9dd8636afc2fe35515b4dc2869e4d306016d82"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f017r-zoom.jpg",
+      "width": 1393,
+      "height": 2008,
+      "bytes": 601401,
+      "sha256": "b98bff48514d245857deece83227a16f44f5402fbe34675aa61d006d7175c3e0"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f017v-zoom.jpg",
+      "width": 1383,
+      "height": 2005,
+      "bytes": 621040,
+      "sha256": "8d5b68dc9c8fd021ad66faaafcec835a970046c816368bf77615625db2b57676"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f018v-zoom.jpg",
+      "width": 1377,
+      "height": 2002,
+      "bytes": 725359,
+      "sha256": "6958de25926b7c9a2b71359e003bf5830003e68cfb48e2ebff632478a708677d"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f019r-zoom.jpg",
+      "width": 1392,
+      "height": 2008,
+      "bytes": 720601,
+      "sha256": "29525dd4671ba9168827f78c2e0d7f8186250d1d091c78441b9c001ab458ffac"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f024r-zoom.jpg",
+      "width": 1400,
+      "height": 1997,
+      "bytes": 482046,
+      "sha256": "608c40da326edfabefb809160cf8dbc12d406cd91d4b9f9c3e005aacf9d803b4"
     },
     {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f025v-zoom.jpg",
@@ -15291,11 +15431,39 @@
       "sha256": "78dc16f9b33c7483996c1d88cfe48f19793330c1d22b410c2550d88178d32e71"
     },
     {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f027r-zoom.jpg",
+      "width": 1370,
+      "height": 1991,
+      "bytes": 810868,
+      "sha256": "ea72fdb4da92d3492a07bcda2bb6fa80d38e2bed473611faa67ce8ee6f1a9a35"
+    },
+    {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f029r-zoom.jpg",
       "width": 1845,
       "height": 2576,
       "bytes": 1241827,
       "sha256": "60822bb8ee6162c1527575b06d15debdfd89cf07ebfd7595b6c813f8626b99da"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f089v-zoom.jpg",
+      "width": 1264,
+      "height": 1843,
+      "bytes": 384102,
+      "sha256": "5ce0e4f1fa0c7d824c41db3b28ceaeacd300aff79642cb0d38e0b157bc5ee7c4"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f090r-zoom.jpg",
+      "width": 1292,
+      "height": 1845,
+      "bytes": 650733,
+      "sha256": "63375c9e1d8761cda4577205b4637a3d9db9d49abe31b504f520e12f7c34bc8c"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f091r-zoom.jpg",
+      "width": 1312,
+      "height": 1862,
+      "bytes": 598606,
+      "sha256": "8761c2ab3b73d8397aa4b03cc495aaeb473a474eb41606bf8d1dbec0b5e21efe"
     },
     {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f093v-zoom.jpg",
@@ -15305,11 +15473,67 @@
       "sha256": "cd09a1139453bbe7fe87298fc702b1cac8992ac3cec56132a27188bda010d570"
     },
     {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f094v-zoom.jpg",
+      "width": 1319,
+      "height": 1917,
+      "bytes": 809303,
+      "sha256": "5ac151df8b3272784bc4b8319efc6d7e795717778828b99457b099e7380a8515"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f095r-zoom.jpg",
+      "width": 1340,
+      "height": 1889,
+      "bytes": 790261,
+      "sha256": "6ac0dffa08af37aee6f4f758fc07bae3f1979383547bf569db89998f75e825af"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f130r-zoom.jpg",
+      "width": 1334,
+      "height": 1936,
+      "bytes": 448710,
+      "sha256": "1595006a1c29c1d347409b69c7ca6836da094670e675d13b63bf6cb1f3d8ae2d"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f131r-zoom.jpg",
+      "width": 1346,
+      "height": 1930,
+      "bytes": 611957,
+      "sha256": "c70ef4bf0e127731e71bd4efbc79422782f1b473e57e257cb215855353afa5e2"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f131v-zoom.jpg",
+      "width": 1345,
+      "height": 1942,
+      "bytes": 580822,
+      "sha256": "a9a083dd4df1aaa0fe056de2e02df2c0783a551f5885f47c9a29507cdfdcb196"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f136v-zoom.jpg",
+      "width": 1357,
+      "height": 1948,
+      "bytes": 594798,
+      "sha256": "c856b86dc06d70443897f25ca1798a95ed78b4265817e1aac1e16e4c7ab097e0"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f137r-zoom.jpg",
+      "width": 1377,
+      "height": 1941,
+      "bytes": 436606,
+      "sha256": "87a43acab1a1a8a6faa56483fa8738d16d7878bcd36cea265aa53b0417da3b3f"
+    },
+    {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f137v-zoom.jpg",
       "width": 2198,
       "height": 3000,
       "bytes": 953496,
       "sha256": "d10f49166765bab06e97d5442c0947c161b1170bc954deb08000cd6f504e9575"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f138v-zoom.jpg",
+      "width": 1347,
+      "height": 1946,
+      "bytes": 795482,
+      "sha256": "55738e330c3b624542ae6daecb2488a4e9d5788b5d3423061f602b250d79b401"
     },
     {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f139r-zoom.jpg",
@@ -15319,11 +15543,53 @@
       "sha256": "e5a813eabd505b5db69a13feab10ad24f345ddb907213183619f200dce4616f2"
     },
     {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f203v-zoom.jpg",
+      "width": 1324,
+      "height": 1925,
+      "bytes": 618338,
+      "sha256": "428e581e11779c71fe265395624cc1ac574479b350411e1a5283335f7756d862"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f204r-zoom.jpg",
+      "width": 1332,
+      "height": 1943,
+      "bytes": 609181,
+      "sha256": "4d54de549eb6abb53f6ccbb070b7ce06cb50b9ee038e1da695ba4192da7fda9b"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f208r-zoom.jpg",
+      "width": 1350,
+      "height": 1936,
+      "bytes": 480022,
+      "sha256": "7db06f89bc1908d2b180eaf840d81ddb1726e4b2da1abafe5a7155b6bb6e4b51"
+    },
+    {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f209v-zoom.jpg",
       "width": 2111,
       "height": 3000,
       "bytes": 1017108,
       "sha256": "822f1ceab73b9f521fb041abcf547e0c4512a88fb432132646c602d792a04742"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f210v-zoom.jpg",
+      "width": 1321,
+      "height": 1912,
+      "bytes": 849968,
+      "sha256": "9d6da9b7c04da6b418c8a8c0e3cef2f1db9a5b35742bcff8c44fa6efef4071e2"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f211r-zoom.jpg",
+      "width": 1334,
+      "height": 1933,
+      "bytes": 799368,
+      "sha256": "9701c7dcc2f1f863bf71d35471e23f331bea593806e081c40dede6df228b15f9"
+    },
+    {
+      "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f259r-d01-zoom.jpg",
+      "width": 1640,
+      "height": 2690,
+      "bytes": 684486,
+      "sha256": "858478d2a1faf479880be35f5edd4179d54b1e7f24787fb3b490e99862be2307"
     },
     {
       "path": "Images/Lindisfarne-Gospels/lindisfarne-gospels-f259r-zoom.jpg",
