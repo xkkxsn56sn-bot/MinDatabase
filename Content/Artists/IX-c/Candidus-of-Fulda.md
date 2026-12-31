@@ -1,8 +1,8 @@
 ---
 layout: entry
 title: "Brun Candidus of Fulda"
-subtitle: "Monk, priest and magister of Fulda, author of the twin prose-and-verse Life of Abbot Eigil, who records in it that he painted the west apse of the Ratgar basilica above the tomb of Boniface"
-dates: "Documented 811–813 (?) as a Fulda scribe; Vita Aegil c. 840; d. 845"
+subtitle: "Monk, priest and magister of Fulda, author of the twin prose-and-verse Life of Abbot Eigil, who records in it that he painted the great apse above the tomb of Boniface"
+dates: "Documented 811–813 (?) as a Fulda scribe; Vita Aegil c. 840; d. probably 845"
 
 meta:
   - title: "CORE DATA"
@@ -10,267 +10,512 @@ meta:
       - label: "Name"
         value: "Bruun (Brun, Brunan), called Candidus; in older literature Candidus of Fulda, Candidus Bruun"
       - label: "Primary role"
-        value: "Monk and priest of Fulda, hagiographer and poet; painter of the west apse of the Salvator basilica on his own testimony"
+        value: "Monk and priest of Fulda, hagiographer and poet; painter of the west apse of the abbey church on his own testimony"
       - label: "Main cultural orbit"
-        value: "Fulda under the abbots Ratgar, Eigil and Hrabanus Maurus; formation, according to the literature, under Einhard at the court"
+        value: "Fulda under the abbots Ratgar, Eigil and Hrabanus Maurus; sent by Ratgar to Einhard, according to a medieval list of the abbots"
       - label: "Surviving work"
-        value: "Vita Aegil abbatis Fuldensis, in two books, prose and hexameters, c. 840, transmitted through Christoph Brouwer's editions of 1612 and 1616 after a lost Fulda manuscript"
+        value: "Vita Aegil abbatis Fuldensis, in two books, prose and verse, c. 840, known through Christoph Brouwer's edition of 1616 after a lost Fulda manuscript"
       - label: "Documentary status"
-        value: "Known almost entirely from his own Vita Aegil; death recorded in the Fulda necrological annals under 845"
+        value: "Known mainly from his own Vita Aegil; the Fulda lists of the dead name a Brun under 832 and another under 845, and the second is generally taken to be him"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Not to be confused with Candidus Wizo, Alcuin's Anglo-Saxon pupil, the author of the theological works long attributed to the Fulda monk"
-      - "Not 'the first named German painter': the category is anachronistic, other Carolingian painters are known by name, and no work by him survives"
-      - "No painting, manuscript or fragment can be attributed to him on documentary or stylistic grounds"
-      - "His tenure as head of the Fulda school after 822 is not documented"
-      - "His Anglo-Saxon origin, proposed in 1955, has no basis"
+      - "Not to be confused with Candidus Wizo, the pupil of Alcuin, to whom the Dicta Candidi are now given"
+      - "Not 'the first German painter': the category is anachronistic, other Carolingian painters are known by name, and no painting by him survives"
+      - "No surviving painting can be attributed to him"
+      - "His tenure as head of the Fulda school after 822 is possible but not proven"
+      - "His Anglo-Saxon origin, considered possible by Waitz in 1887 and again in the Neue Deutsche Biographie of 1955, is a conjecture"
 
   - title: "CHRONOLOGY"
     pairs:
-      - label: "Birth and formation"
-        value: "Born c. 770–780 (inferred); brought up at Fulda from childhood; sent by Ratgar to Einhard after 802 (literature)"
+      - label: "Formation"
+        value: "Brought up at Fulda; sent to Einhard by Ratgar, abbot from 802 to 817"
       - label: "Fulda scribe"
-        value: "A scribe Brun in Fulda documents of 811–813, generally identified with him"
+        value: "A scribe Brun in Fulda charters of 811 and 813, identified with him by Raaijmakers"
       - label: "Apse painting"
-        value: "West apse of the Ratgar basilica, above Boniface's tomb, completed by the consecration of 1 November 819"
+        value: "West apse of the abbey church, above the tomb of Boniface; undated, generally connected with the dedication of 1 November 819"
       - label: "Vita Aegil"
-        value: "Written c. 840 at Hrabanus's encouragement, dedicated to the monk Modestus"
+        value: "Written c. 840, after a suggestion of Hrabanus, and dedicated to the monk Modestus"
       - label: "Death"
-        value: "845, Fulda necrological annals"
+        value: "Probably 845, Fulda lists of the dead"
 
   - title: "KEY WORKS"
     list:
-      - "Painting of the west apse of the Salvator (Ratgar) basilica, Fulda, c. 819 - lost with the basilica, demolished 1704"
-      - "Vita Aegil, prose Book I and verse Book II - transmitted in Brouwer's editions; Fulda manuscript lost"
-      - "Illustrations of the Vita Aegil, known from three engravings in Brouwer, 1612: the dedication to Modestus, Ratgar as a unicorn, the return of the embassy from Louis the Pious (attributed)"
-      - "Vita Baugulfi - lost"
+      - "Painting of the west apse of the abbey church, Fulda - lost with the church"
+      - "Vita Aegil, prose Book I and verse Book II - known from Brouwer's edition of 1616; manuscript lost"
+      - "Three pictures of the Vita Aegil, known from engravings in Brouwer, 1612: two monks in conversation, Ratgar and the unicorn, the emperor's answer - painter disputed between Modestus and Candidus"
+      - "Vita Baugulfi - requested by Eigil; lost, and perhaps never finished"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "The iconography of the apse, the adoration of the Lamb by the heavenly orders with the monks of Fulda led by Sturmi: a reconstruction by Becht-Jördens, not a record"
-      - "The illustrations of the Vita Aegil as his own work: a strong but indirect argument"
-      - "Leadership of a ninth-century Fulda painting school: a hypothesis of the second degree"
-      - "Rejected: the Opusculum de passione Domini, the letter on whether Christ saw God with bodily eyes and the Dicta Candidi, which belong to Candidus Wizo; paintings in St Michael's or in the crypts of the basilica"
+      - "The pictures of the Vita Aegil: given to Modestus by Brouwer, Schlosser, Berschin and Löwe, to Candidus by Dümmler and Becht-Jördens"
+      - "The Rule of Saint Benedict in Würzburg, Universitätsbibliothek, M.p.th.q.22, signed by a Bruun: his hand is doubted by Hoffmann"
+      - "Rejected: the Opusculum de passione Domini, the letter on whether Christ could see God with bodily eyes and the Dicta Candidi"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "A polished Latin prose and verse, in the tradition of the opus geminum of Sedulius, Aldhelm and Bede"
-      - "Hrabanus's De laudibus sanctae crucis as the declared model of a book uniting prose, verse and image"
+      - "A twin work in prose and verse, in the tradition of Sedulius, Aldhelm, Bede and Alcuin"
+      - "Hrabanus's poems on the Holy Cross as the declared example of a book in prose and verse"
       - "An allegorical reading of architecture: St Michael's as a figure of Christ and the Church, its eight columns as the Beatitudes"
-      - "The figures of the apse 'formed in a reddish colour', a detail whose technical meaning is uncertain"
+      - "The faces of the apse brought out in ferrugo, a dark rust colour"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "Abbot Eigil, probable commissioner of the apse painting and subject of the Vita"
-      - "Hrabanus Maurus, who encouraged the Vita and composed the altar tituli it transmits"
-      - "The crisis of Fulda under Ratgar, the Supplex libellus of 812, the reform under Eigil"
+      - "Abbot Eigil, subject of the Vita; he commissioned the apse, according to the Neue Deutsche Biographie"
+      - "Hrabanus Maurus, who encouraged the Vita and composed the dedication verses it transmits"
+      - "The crisis of Fulda under Ratgar and the return of peace under Eigil"
       - "The cult of Boniface, whose tomb lay beneath the apse he painted"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The Vita Aegil as a primary source for the buildings of Fulda and as one of the earliest exegeses of architecture in the Latin West"
-      - "Neglected as a painter until the studies of Ineichen-Eder (c. 1980) and Becht-Jördens, including the 1994 critical edition"
-      - "Misattributions fixed by Migne's Patrologia Latina under the heading Candidus Fuldensis monachus"
+      - "The Vita Aegil as a primary source for the buildings of Fulda and for the meaning given to them"
+      - "Edited by Brouwer (1616), Mabillon, Schannat and Migne, by Dümmler (1884) and Waitz (1887), and by Becht-Jördens (1994)"
+      - "Prose book translated into German by Georg Grandaur (1888)"
       - "Related pages on the site: Fulda Abbey and Hrabanus Maurus"
 
 scholars:
   - title: "Becht-Jördens, Gereon"
     url: "/scholars.html#becht-jordens-gereon"
+  - title: "Bischoff, Bernhard"
+    url: "/scholars.html#bischoff-bernhard"
+  - title: "Dümmler, Ernst"
+    url: "/scholars.html#dummler-ernst"
+  - title: "Hoffmann, Hartmut"
+    url: "/scholars.html#hoffmann-hartmut"
   - title: "Ineichen-Eder, Christine E."
     url: "/scholars.html#ineichen-eder-christine-e"
+  - title: "Mabillon, Jean"
+    url: "/scholars.html#mabillon-jean"
+  - title: "Migne, Jacques-Paul"
+    url: "/scholars.html#migne-jacques-paul"
   - title: "Perrin, Michel"
     url: "/scholars.html#perrin-michel-jean-louis"
 ---
 
-*Brun Candidus of Fulda* matters to the history of medieval art and letters for a reason that is both narrower and more interesting than the legend that surrounds him: he is one of the very few Carolingian monks who names himself, within a literary work of his own making, as the painter of a specific and prominent monumental image, and who presents himself, in the same work, as poet, hagiographer and illustrator at once. Everything else that has accumulated around his name over four centuries of scholarship, from philosophical treatises on the image of God to the honorific title of "first German painter", must be measured against that slender but genuine core. The purpose of this entry is to do precisely that: to set out what the primary sources actually say, to separate secure documentation from inference and from hypothesis, and to dismantle a set of errors that continue to circulate in handbooks, encyclopaedias and online resources.
+*Brun Candidus of Fulda* matters to the history of medieval art and letters for a reason that is both narrower and more interesting than the legend that surrounds him: he is one of the very few Carolingian monks who names himself, within a literary work of his own making, as the painter of a specific and prominent monumental image. In the same work he appears as poet and hagiographer. The manuscript of that work also contained pictures, but who painted them is disputed: the early modern editor who saw the book named another monk, Modestus. Everything else that has accumulated around the name of Candidus, from philosophical treatises to the honorific title of "first German painter", must be measured against this slender but genuine core. This entry sets out what Candidus says of himself, what other medieval sources say of him, what was reported by the one editor who saw the lost manuscript, and what scholars have inferred from all this.
 
-## Fulda around 800: the setting
+## Fulda around 800
 
-The <a href="/Content/Churches/Fulda-Abbey.html">abbey of Fulda</a>, founded in 744 by Sturmi, the disciple of Boniface, had become by the last decades of the eighth century one of the largest and wealthiest monastic communities in the Frankish realm. Its prestige rested above all on the possession of Boniface's body, brought there after the archbishop's martyrdom in Frisia in 754, and on close ties with the Carolingian court. In the years around 800 it was governed successively by Baugulf (779–802), Ratgar, also spelt Ratger (802–817), Eigil (818–822) and [Hrabanus Maurus](/Content/Artists/IX-c/Rhabanus-Maurus.html) (822–842), abbots whose very different personalities are reflected, sometimes refracted, in the literary output of the house. It is a peculiarity of Fulda that it produced, within two generations, a continuous series of abbatial biographies: Eigil himself composed the Life of the founder Sturmi, and Candidus continued the series with a Life of Baugulf, now lost, and a Life of Eigil, which survives. This cumulative historiographical project, conceived within the monastery for the monastery, is the context in which Candidus's surviving work must be read.
+The Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>1</sup></a> <a href="/Content/Churches/Fulda-Abbey.html">abbey of Fulda</a>, founded in 744 by Sturmi, the disciple of Boniface, had become by the last decades of the eighth century one of the largest and wealthiest monastic communities in the Frankish realm. Its prestige rested above all on the possession of the body of Boniface, martyred in Frisia in 754, and on close ties with the Carolingian court. In the years around 800 it was governed by Baugulf (779–802), Ratgar, also spelt Ratger (802–817), Eigil (818–822) and [Hrabanus Maurus](/Content/Artists/IX-c/Rhabanus-Maurus.html) (822–842).
 
-The decades around 800 were also a period of acute internal tension. Ratgar was a builder on a heroic scale. Under him the older abbey church was replaced by a vast new basilica dedicated to the Saviour, conventionally called the Ratgar basilica, with a western transept and western apse designed to receive the relics of Boniface. The ambition of the project, and the demands it placed on the community, provoked opposition; a petition by Fulda monks to Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>1</sup></a> is reported for 812, and in 817, in the climate of monastic reform promoted by Louis the Pious<a href="/endnotes.html#fn-louis-pious" class="footnote"><sup>2</sup></a> and Benedict of Aniane, Ratgar was deposed. His successor Eigil, a relative of Sturmi, was elected in 818 after negotiations that required imperial approval. Under Eigil the new basilica was completed, with crypts built by the monk-architect Racholf, and consecrated on 1 November 819, the feast of All Saints, by Archbishop Haistulf of Mainz; Boniface's remains were translated to the western apse. Eigil also built a small funerary church dedicated to St Michael in the monks' cemetery, a rotunda over a crypt, consecrated in January 822, shortly before his death in June of that year. Hrabanus Maurus then became abbot and remained so until 842, when the conflicts among the sons of Louis the Pious made his position untenable and he withdrew; Hatto succeeded him.
+Fulda produced a series of lives of its abbots. Eigil wrote the Life of the founder Sturmi; a Life of Ratgar existed and is lost; and Candidus wrote the Life of Eigil, which survives. Klaus Krönert notes that such a collection had no model in the West at that time. The surviving work of Candidus belongs to this project, conceived within the monastery for the monastery.
+
+The decades around 800 were also a period of acute internal tension. A new abbey church had been begun under Baugulf in 791 or 792. <a href="/scholars.html#becht-jordens-gereon">Gereon Becht-Jördens</a> describes Ratgar as its architect in those years, and as abbot he extended it towards the west. The size of the project, and the demands it placed on the community, provoked opposition. The monks appealed to the court several times; their petition of 812 was addressed to Charlemagne<a href="/endnotes.html#fn-charlemagne" class="footnote"><sup>2</sup></a>. In 817 Louis the Pious<a href="/endnotes.html#fn-louis-pious" class="footnote"><sup>3</sup></a> deposed Ratgar and sent him into exile.
+
+Eigil, a kinsman of Sturmi, was elected in 818. He completed the church and added two crypts, and Archbishop Haistulf of Mainz dedicated it on 1 November 819, the feast of All Saints. On that day the body of Boniface was carried to the western apse. Eigil also built a small round church for the burials of the monks, St Michael's, dedicated in January 822. He died in the same year, and Hrabanus Maurus succeeded him.
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-06.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-06-zoom.jpg" alt="A wide paved square under a blue sky. At the left rises a large Baroque church of pale sandstone with a two-tower facade, a central pediment and two low domed side chapels. At the right, beyond a cypress and a terrace wall, stands a smaller medieval church of reddish stone with a round tower with a tall conical roof and a square tower with a pyramidal roof.">
-  <figcaption>Fulda, the cathedral square with the Baroque cathedral (left), built on the site of the Ratgar basilica, and St Michael’s Church (right). Photo: <a href="https://commons.wikimedia.org/wiki/File:Domplatz_Fulda_2016.jpg">Verum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Fulda, the cathedral square, with the cathedral (left), on the site of the medieval abbey church, and St Michael’s Church (right). Photo: <a href="https://commons.wikimedia.org/wiki/File:Domplatz_Fulda_2016.jpg">Verum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This sequence of building, conflict, reform and commemoration is not merely background. It is the very subject of Candidus's surviving book, and the buildings it describes are the only places in which we can locate his activity as a painter.
+This sequence of building, conflict and restoration is not merely background. It is the very subject of Candidus's surviving book, and the abbey church it describes is the only place where he is known to have worked as a painter.
 
-## The man and his names: Bruun, Candidus and the problem of identity
+## The Man and His Names
 
-### What the sources securely tell us
+### What he says of himself
 
-The person modern scholarship calls Brun Candidus is known almost entirely from his own *Vita Aegil* and from a handful of documentary traces at Fulda. His vernacular name was Bruun (also written Brun or Brunan in modern reference works); Candidus, "the white, the bright one", was a learned sobriquet of the type fashionable in Carolingian court and monastic circles, in the same way that his confrère Reccheo appears as Modestus. The dedicatory letter of the *Vita Aegil* opens, in the transmitted text, with the formula *Dilectissimo fratri et conpresbytero suo Modesto Candidus* ("To his most beloved brother and fellow-priest Modestus, Candidus"). The convention of the paired name is therefore internal to the work itself; it is not a modern construction.
+The dedicatory letter of the *Vita Aegil* opens with the words *Dilectissimo fratri et conpresbytero suo Modesto Candidus*, "To his most beloved brother and fellow priest Modestus, Candidus". Both names are Latin nicknames, of the kind fashionable among Carolingian scholars. A line at the end of the preface to the verse book gives the vernacular names behind them: Candidus was Bruun, and Modestus was Reccheo.
 
-From the *Vita Aegil* we learn that the author had been brought up in the monastery from childhood, which implies that he entered Fulda as an oblate, that he was a priest and monk, and that he styled himself *magister*. Fulda documents of the years 811 to 813 record a scribe Brun, who is generally identified with him; the regional biographical dictionary of Hesse describes him as a Fulda charter scribe in those years, while at least one popular online encyclopaedia speaks instead of the imperial chancery, a variant that finds no support in the abbey's documentary record and should not be repeated. A codex of the Rule of St Benedict in insular minuscule, now Würzburg, Universitätsbibliothek, M.p.th.q.22, carries on fol. 57r the colophon of a *Bruun monachus*, and it has been suggested that this is the same man and even his autograph. That identification remains doubtful: specialist work on early medieval autographs has questioned whether the colophon writer can be securely equated with the author of the *Vita Aegil*, given that Bruun was not a rare name at Fulda.
+Candidus uses the name Bruun for himself only once, as Janneke Raaijmakers points out, and he does so where he speaks as a painter. In the same verses he calls himself priest, monk and master, and says that he had been nurtured in the house of Christ at Fulda. Raaijmakers concludes that he had been given to the monastery as a child. In the preface to the verse book he says that he had seen the events of Eigil's life first as a young man and then as an old one. He was therefore old when he wrote. The year of his birth is unknown.
 
-His death is recorded under the year 845 in the Fulda necrological annals (*Annales necrologici Fuldenses*), the abbey's register of deceased brethren. This is the firmest date in his life. The notice comes from the necrological annals and not from the narrative *Annales Fuldenses*, which are a different source and should not be cited for his biography.
+### What other sources say
 
-### What is inferred
+Other traces are few. A medieval list of the abbots of Fulda names him among the monks whom Ratgar sent away to study; the passage is discussed below. A charter of 811 and another of 813, printed in the cartulary of Fulda, were written by a scribe called Brun, whom Raaijmakers identifies with him. The name was not unique at Fulda, and the charters give no further description.
 
-Everything else in the standard biographies is reconstruction. His birth "around 770–780" is an inference from his apparent seniority relative to Hrabanus Maurus (born c. 780) and from his account of having lived through the reigns of Baugulf, Ratgar and Eigil; the regional biography speaks of an upbringing "probably in a noble house", which is likewise conjecture. The suggestion in the *Neue Deutsche Biographie* of 1955 that he may have been of Anglo-Saxon origin rests on nothing more than the general Anglo-Saxon connections of Fulda and, probably, on contamination from the biography of the other Candidus discussed below; it should be treated as unfounded. His priestly ordination is attested, but its date is unknown.
+The lists of the dead kept at Fulda have two monks called Brun, one under 832 and one under 845. Since the *Vita Aegil* was written after 839, as will be seen, its author must be the second, provided that he is one of the two. The year 845 is therefore a well-founded deduction, not a direct record of the death of the painter. Krönert states it with the same reserve.
 
-The meaning of the title *magister* has been disputed. The older view, expressed in the *Neue Deutsche Biographie*, held that after Hrabanus became abbot in 822 Candidus succeeded him as head of the monastic school, and this claim has passed into most English-language summaries. The *New Catholic Encyclopedia* already noted that it is not certain he ever directed the school. The most thorough modern student of the *Vita Aegil*, <a href="/scholars.html#becht-jordens-gereon">Gereon Becht-Jördens</a>, has argued that *magister* in Carolingian Fulda was a rank designation that did not necessarily imply teaching, that Candidus ended his career administering one of the abbey's outlying economic centres (the *Vita* speaks of a *ministerium* outside the main monastery), and that he may at most have directed one of the external schools. Becht-Jördens draws attention to a passage in the preface in which Candidus complains that he has nobody with whom to discuss theological questions, a complaint hard to reconcile with the image of a head of the most famous monastic school in the East Frankish world. The safer formulation is that Candidus was a learned senior monk who called himself *magister*; whether he was ever Hrabanus's successor as schoolmaster is unproven and, on the internal evidence, rather unlikely.
+A similar pair of namesakes concerns Modestus. The lists have a Reccheo under 839 and another under 843. The verse Life mentions a Reccheo the elder who was already dead, and <a href="/scholars.html#dummler-ernst">Ernst Dümmler</a> and Georg Waitz therefore identified Modestus with the younger one, who died in 843. The repertory *Geschichtsquellen des deutschen Mittelalters* instead gives 839 for Modestus. On that reckoning he would have died before the book dedicated to him was finished; the solution of Dümmler and Waitz avoids the difficulty.
 
-### Wizo, alias Candidus: the decisive distinction
+### Master and schoolmaster
 
-The single most important task in any account of Brun Candidus is to distinguish him from a contemporary who bore the same sobriquet. This second Candidus was an Anglo-Saxon, whose native name appears in the sources and in modern scholarship as Wizo, Witto, Withso or, reconstructed, Hwita, a name that once again means "white". He was a pupil and close confidant of Alcuin<a href="/endnotes.html#fn-alcuin" class="footnote"><sup>3</sup></a>, whom he followed to the Continent; he is attested at the court of Charlemagne from about 793, travelled to Rome around 800 to 801, apparently on Alcuin's business, carried messages between Alcuin and the king, and appears in Alcuin's correspondence down to about 802. Alcuin dedicated his commentary on Ecclesiastes jointly to Onias, Fredegisus and Candidus. A sixteenth-century antiquarian tradition makes him a former pupil of Lindisfarne; this is not contemporary evidence. The standard modern biographies date his activity to about 793–802, and his later fate is unknown.
+What did the title of master mean? Alois Wachtel, in the *Neue Deutsche Biographie* of 1955, inferred from it that Candidus followed Hrabanus as head of the monastery school in 822, and the *Geschichtsquellen* still says so. Waitz had already objected that Racholf, who directed the building of the crypts, is also called master, that the head of a school was called *scholasticus*, and that Candidus was living away from Fulda when he wrote. Krönert considers the headship possible but unproven. Candidus did teach at some point, since he calls himself the old teacher of Modestus.
 
-The confusion of the two men is old and pervasive. It began with early modern editors, who had at their disposal a set of texts transmitted simply under the name "Candidus" and, knowing of only one Carolingian writer so called through the Fulda *Vita*, assigned them to the monk of Fulda. It was reinforced in the nineteenth century, when a group of short philosophical-theological pieces was printed as a single treatise of Candidus, and it persisted into the mid-twentieth century: the *Neue Deutsche Biographie* entry of 1955 still credits Bruun of Fulda with the *Opusculum de passione Domini*<a href="/endnotes.html#fn-opusculum" class="footnote"><sup>4</sup></a>, with an epistolary treatise on whether Christ could see God with bodily eyes, and with the so-called *Dicta Candidi*, though it already registers doubts about part of the *Dicta*. The decisive correction came from manuscript work in the late 1970s and early 1980s. <a href="/scholars.html#ineichen-eder-christine-e">Christine E. Ineichen-Eder</a>, in a study of theological and philosophical teaching material from the circle of Alcuin published in the *Deutsches Archiv* in 1978, and in her article on the artistic and literary activity of Brun Candidus in the *Fuldaer Geschichtsblätter* of 1980, showed that the manuscript tradition links these texts to the Alcuin circle around 800 and therefore to Wizo, not to the Fulda monk who wrote some forty years later. Her conclusions were adopted in her entries for the *Lexikon des Mittelalters* and have since been strengthened by the work of Christopher A. Jones, who edited the sermons attributed to Candidus Wizo, analysed the *Opusculum de passione Domini*, and argued for connections between Wizo and further anonymous Carolingian texts.
+The place where he lived is not named. He quotes Hrabanus as saying that he had once stayed "in the same place where you now live". Waitz thought, with reserve, of the Petersberg near Fulda. Raaijmakers suggests that Candidus held an office in one of the houses that depended on the abbey.
 
-The persistence of the error is remarkable. As recently as 2013, a widely read German biography of Einhard assigned to Brun Candidus of Fulda a letter edited among the Carolingian epistles in the *Monumenta Germaniae Historica* (Epistolae V, pp. 615–616), a text that Ineichen-Eder had identified as Wizo's more than three decades earlier. Online resources reproduce the confusion in both directions: a Latin online encyclopaedia entry on "Candidus Wizo", for example, describes Wizo as a Benedictine<a href="/endnotes.html#fn-benedictine-order" class="footnote"><sup>5</sup></a> monk of Fulda, transferring to him the very monastic affiliation that belongs to Bruun.
+Waitz also thought it possible that Candidus was of Anglo-Saxon birth, or that he had learned his letters from an Anglo-Saxon. Wachtel repeated the first idea with a "perhaps". No medieval source says so.
 
-### A further layer of confusion: "Candidus of Trier"
+### The other Candidus
 
-A common habit of older literature and online sources is to call the second Candidus "Wizo/Candidus of Trier". This label itself requires correction. The Regensburg *Alcuin* database of early medieval scholars, which draws on the *Lexikon des Mittelalters*, states explicitly that older scholarship erroneously identified Candidus Wizo both with a Wizo who was bishop of Trier in the years around 804–809 and with the hagiographer Candidus Bruun of Fulda. Some current online encyclopaedias still present Wizo as an archbishop of Trier. There is no contemporary evidence that Alcuin's pupil ever held the see of Trier; the identification rests on the coincidence of a common name. A careful account must therefore hold apart not two but three figures: Brun Candidus, monk of Fulda (d. 845); Candidus Wizo, Anglo-Saxon pupil of Alcuin (fl. c. 793–802); and the Wizo who appears in the episcopal tradition of Trier. Only the first is the subject of this entry; the second is the author of the theological works long attributed to him; the third has nothing demonstrable to do with either.
+A second scholar of the same period bore the same nickname. He was Wizo, a pupil of Alcuin<a href="/endnotes.html#fn-alcuin" class="footnote"><sup>4</sup></a>. The two men were told apart early: <a href="/scholars.html#mabillon-jean">Jean Mabillon</a> argued in the seventeenth century that the monk of Fulda was not the disciple of Alcuin, and a notice by Fabricius makes the same distinction. Their writings, however, continued to be confused, and works that are now separated from the monk of Fulda were printed under his name. They are discussed towards the end of this entry.
 
 ## Formation under Einhard
 
-All modern biographies state that Abbot Ratgar, soon after his election in 802, sent the gifted young monk to the court to complete his education under Einhard, himself a former Fulda pupil who had been sent to Aachen by Abbot Baugulf in the 790s and who had risen to prominence in the circle of Charlemagne. Einhard is described in modern scholarship as the supervisor of the royal building works and workshops, and the silver triumphal arch he donated as a cross-base to St Servatius in Maastricht shows his personal engagement with artistic production. Whether he possessed practical skills as a painter is unknown, but he certainly commanded the iconographic and ornamental knowledge on which the new art of the Carolingian revival depended.
+The connection between Candidus and Einhard does not rest on modern editors. It is stated in the *Catalogus abbatum Fuldensium*, a list of the abbots with short notes, which Krönert dates to the ninth or tenth century. According to this text Ratgar sent several monks to different teachers, and among them Brun to Einhard:
 
-The connection between Candidus and Einhard is accepted throughout the literature, and there is no reason to doubt it. Some English-language summaries, however, trace the information to the editor's introduction in Migne's *Patrologia Latina* rather than to a passage of the *Vita Aegil* itself, so that the Einhard connection rests on the authority of the modern editors. A further report, found in English-language summaries, that Ratgar also sent Candidus and other monks to the Irish scholar Clemens Scottus, should be treated with similar caution until it is verified in the sources.
+> Brunan ad Einhartum variarum artium doctorem peritissimum
+{: .quote-latin}
 
-What the Einhard connection plausibly explains is the combination of skills Candidus later displayed: a polished Latin prose and verse style, familiarity with the norms of court art, and an interest in the relation between text, image and building. It does not tell us where or how Candidus learned to paint. The common assertion, repeated in older encyclopaedias, that he "learned the art" at Einhard's side is an inference, reasonable but undocumented.
+> Brun to Einhard, a most learned teacher of various arts
+{: .quote-translation}
 
-## Candidus in the school of Fulda and in the circle of Hrabanus Maurus
+The Latin is quoted here from Dümmler's edition of the *Vita Aegil*; the translation was made for this entry. Dümmler added that Einhard perhaps taught him the arts rather than letters. Krönert and Raaijmakers likewise connect his training as a painter with Einhard. This is reasonable, but the list does not mention painting.
 
-Candidus's relation to Hrabanus Maurus is better documented than his relation to Einhard, because it is inscribed in the *Vita Aegil* itself. Candidus states that it was Hrabanus who encouraged him to write the Life of Eigil, and the work repeatedly honours Hrabanus by name: as the man who took part in the building of St Michael's church, and as the author of the altar inscriptions (*tituli*) for both the great basilica and the cemetery church, which Candidus quotes in full. He also transmits two epitaphs of Eigil, one composed by Eigil himself and one by Hrabanus. These passages make the *Vita Aegil* an important witness to Hrabanus's poetry; the modern critical edition of Hrabanus's altar tituli for the Salvator basilica, published by Becht-Jördens in 2010, depends on the text printed by the Jesuit Christoph Brouwer from the lost Fulda manuscript of the *Vita*.
+The same source says that Modestus, with others, was sent to study with the grammarian Clement the Irishman. Christoph Brouwer, writing in 1612, sent both Modestus and Candidus to Clement, and Mabillon followed him. The list itself, as Dümmler quotes it, names only Modestus. Becht-Jördens, in the *Neue Deutsche Biographie*, summarises Ratgar's policy more broadly: monks including Hrabanus, Candidus and Modestus went to Alcuin at Tours and to the court school.
 
-More striking still is the formal model Candidus claims. In his dedicatory apparatus he refers to Hrabanus's *De laudibus sanctae crucis*, the cycle of figure poems in praise of the Holy Cross edited by <a href="/scholars.html#perrin-michel-jean-louis">Michel Perrin</a>, as the exemplar of a work composed in both prose and verse and furnished with images. Hrabanus's cycle was the most ambitious intellectual product of Fulda and one of the most ambitious of the whole Carolingian age; to invoke it was both homage and a statement of literary ambition. The *Vita Aegil* is not a figure poem, and its illustrations accompanied the text rather than being woven into it, but the conception of a learned book in which prose, verse and image interpret one another is clearly derived from Hrabanus.
+What Einhard's teaching may explain is the combination of skills that Candidus later displayed: Latin prose and verse, painting, and an interest in the meaning of buildings. It does not tell us where or how he learned to paint.
 
-On the institutional side, the evidence is much thinner than older literature suggests. There is no independent documentation of a teaching office held by Candidus. It is certain that he belonged to the most educated stratum of the convent and that he was a close associate of both Eigil and Hrabanus; it is a reasonable hypothesis that he taught in some capacity; it is not established that he directed the abbey school after 822. Becht-Jördens has proposed, more speculatively, that around 840 Candidus may have entertained hopes of succeeding Hrabanus as abbot, at a moment when Hrabanus's loyalty to Emperor Lothar I against Louis the German, within whose kingdom Fulda lay, was making his position increasingly precarious; on this reading the work's display of expertise in every question of monastic life would serve as an implicit recommendation of its author. The hypothesis is ingenious and fits the dating of the work, but it remains a hypothesis. In the event, Hatto succeeded Hrabanus in 842, and Candidus died three years later.
+## Fulda and Hrabanus Maurus
+
+The relation of Candidus to Hrabanus Maurus is better documented, because it is inscribed in the *Vita Aegil* itself. In the dedicatory letter Candidus tells Modestus that in the previous year he had complained to Abbot Hrabanus of having no companion with whom he could read and discuss Scripture. Hrabanus told him to exercise himself in reading and to add something useful by writing. When he himself had lived in the same place, the abbot went on, he had begun and completed a book in prose and verse in praise of the Holy Cross.
+
+Encouraged by this answer, Candidus wrote the Life of Eigil:
+
+> Hac igitur, frater, licentia fretus, duos libros de vita Aeigili abbatis nostri dictando et scribendo dei dono peregi: unum prosa, alterum vero versibus explicavi. Quos tamen ideo in unum corpus conligare rogabam, ut in rerum narratione alter alteri subsidia ferret.
+{: .quote-latin}
+
+> Relying on this permission, brother, I have by God's gift completed two books on the life of Eigil our abbot, composing and writing them; one I set out in prose, the other in verse. I asked that they be bound together in one volume, so that in the telling of events each might help the other.
+{: .quote-translation}
+
+The Latin follows Dümmler's edition, p. 94. The translation was made for this entry and checked against the German version of Georg Grandaur, published in 1888.
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-09.jpg" alt="Manuscript page with a grid of capital letters in brown ink within a pale blue frame. Over the grid is painted a frontal figure of Christ with arms outstretched, a cross-nimbus in red and gold, a short red loincloth and bare legs, the letters within his body written in red and forming separate verses. The figure covers the grid from top to bottom.">
-  <figcaption>Hrabanus Maurus, In honorem sanctae crucis, carmen I: Christ with outstretched arms, ninth century. Ink and colours on parchment. Paris, Bibliothèque nationale de France, lat. 2422. Source: gallica.bnf.fr / Bibliothèque nationale de France.</figcaption>
+  <figcaption>Hrabanus Maurus, In honorem sanctae crucis, carmen I: Christ with outstretched arms. Paris, Bibliothèque nationale de France, lat. 2422. Source: gallica.bnf.fr / Bibliothèque nationale de France.</figcaption>
 </figure>
 
-## The Life of Abbot Eigil: an *opus geminum* in word and image
+The model that Hrabanus offered was his own cycle of figure poems in praise of the Holy Cross, edited in modern times by <a href="/scholars.html#perrin-michel-jean-louis">Michel Perrin</a>. In the letter it is invoked as an example of a book in prose and verse; pictures are not mentioned. The *Vita Aegil* is not a figure poem, and its pictures accompanied the text rather than being woven into it. But the idea of a learned book in which prose, verse and image explain one another was close at hand in Fulda.
 
-### Form and transmission
-
-The work that modern editors call the *Vita Aegil abbatis Fuldensis* (in older literature *Vita Eigilis* or *Vita Aeigili*) is an *opus geminum*, a "twin work" that treats the same subject twice, once in prose and once in verse, following a late antique and Anglo-Saxon tradition best known from Sedulius, Aldhelm and Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>6</sup></a>. Book I is in prose; Book II is in hexameters, interspersed with other metres. Candidus dedicated it to his fellow monk and priest Reccheo Modestus; it was written at the encouragement of Hrabanus, and its composition is generally placed around 840. The *Neue Deutsche Biographie* dated it to 840–842, while the repertory *Geschichtsquellen des deutschen Mittelalters* gives 839 as the year of Modestus's death. Since the work is addressed to Modestus as a living reader, these data sit uneasily together, and the evidence does not resolve the tension; the safest formulation is "around 840".
-
-There is also disagreement about the order of composition. The *Neue Deutsche Biographie* and the *Geschichtsquellen* repertory both state that the verse version was written first, whereas the transmitted arrangement places the prose book first. The order of the books need not reflect the order in which they were written, but this is a point on which the reference works make claims that cannot be checked without the critical edition.
-
-The transmission is precarious. The only manuscript, kept at Fulda and plausibly the author's own copy, perished when the abbey library was dispersed and destroyed during the Thirty Years' War. The text survives solely because Brouwer printed it in his *Sidera illustrium et sanctorum virorum* (Mainz, 1616), under the title *Vita Aegil abbatis Fuldensis a Candido monacho ad Modestum edita prosa et versibus*. Every subsequent edition depends on Brouwer: Migne's *Patrologia Latina* reprinted the work, and the *Monumenta Germaniae Historica* edited the verse life in the *Poetae Latini aevi Carolini*, vol. II (1884), pp. 94–117, and the prose life in the *Scriptores* series, vol. XV,1 (1887), pp. 221–233. The division of the twin work between two series obscured its unity for a century. The critical edition by Becht-Jördens (Marburg, 1994), which grew out of a Heidelberg dissertation of 1989, restored it as a single *opus geminum* with its dedicatory letter, chapter list and dedicatory poem, and it is now the reference text.
-
-### Content and literary character
-
-The surviving work is much more than a life in the narrow sense. Book I narrates Eigil's upbringing at Fulda under Sturmi, the crisis of Ratgar's abbacy, the flight of monks from the monastery, Ratgar's deposition, the protracted negotiations over the election of a successor, the embassy to the court of Louis the Pious that brought back imperial permission for the election, and Eigil's governance and building works. It integrates speeches attributed to the emperor and to the archbishop of Mainz. Book II retells the same matter in hexameters and adds a dense apparatus of further texts: consecration notices, altar tituli and epitaphs in elegiac distichs, a versification of the *Te Deum* in hexameters and of the *Gloria* in the rare Terentian metre, alongside a dedicatory poem in the same exacting verse form. The work is a formal experiment of considerable sophistication.
-
-Older literary history judged it with some condescension, observing that apart from the vividly narrated election and journey to court the subject matter was thin, and that edifying meditation and expansive speeches filled the gap. Later scholarship has reversed that judgement by reading the work on its own terms. Becht-Jördens characterised its manner as a "biblical-figural background style", in which the events of recent monastic history are continually overlaid with biblical types, so that Ratgar's misrule, the community's suffering and Eigil's restoration acquire a salvation-historical meaning. He has further argued that the doubling of the form has a hermeneutic purpose: in the prose book the moral interpretation of events predominates, in the verse book their salvation-historical interpretation, so that the work functions at once as a mirror for abbots and a mirror for the monastery. A more recent French study has asked whether the work's aims were confined to the reform of monastic life or extended to the reform of the empire. Candidus's ethical register is visible in a sentence from the prose book quoted in that study: *Vacat enim dilectio Dei, nisi subjungatur et proximi* ("For the love of God is empty unless the love of neighbour is joined to it"; *Vita Aegil* I.9, as quoted from the critical edition).
-
-Candidus is also unusually self-reflective. In Book I he defends himself against the possible charge that his criticism of Ratgar and of many brethren during the crisis amounts to slander, arguing from biblical examples that confrontation with one's own failings is necessary for salvation through repentance. This awareness of historical change and of the moral responsibility of the historian is rare in Carolingian hagiography. It is all the more notable because, according to Becht-Jördens's reading, Candidus himself had played a mediating role in the crisis of 817, apparently persuading the monks who had fled to return, despite the severity of his later judgement on Ratgar.
-
-### The *Vita Aegil* as historical source
-
-For the historian of Fulda the *Vita Aegil* is indispensable: it is one of the principal sources for the conflict over Ratgar, for the implementation of the Anianian reform at Fulda, and for the building history of the abbey, and Becht-Jördens has drawn from it new evidence on the legal status of the monastery. Its value is, however, conditioned by its partisanship. Candidus wrote as a member of the party that had opposed Ratgar and as an admirer of Eigil, whom he treats in the manner of a saint, although Hrabanus, in his own verses on Eigil, praises his clemency and gentleness without saintly claims. The picture of Ratgar as a tyrannical builder needs to be balanced against other evidence showing him also as a promoter of learning, and against the irony that the building programme Candidus criticises was the very one whose decoration gave him his greatest commission.
-
-## Candidus as painter: what the sources actually say
-
-### The self-testimony in Book II
-
-The claim that Candidus was a painter rests on a single source: his own words in Book II of the *Vita Aegil*. In the chapter describing the translation of Boniface's remains into the newly completed basilica in 819 (Book II, chapter 17), Candidus describes the martyr's burial in the adorned altar in the western apse, and then, in a passage of personal testimony which modern scholarship calls a *sphragis* (an authorial "seal"), declares that it was he, brought up from childhood in this house of Christ, the priest and monk Bruun and an unworthy *magister*, who painted the great apse that rises above the altar, adding with conventional modesty that he formed and set out various figures with small talent and little skill. The German rendering in the modern literature specifies that the figures were formed in a reddish colour, a detail whose technical meaning (pigment, underdrawing or poetic periphrasis) cannot be determined from the text alone. The heading of the following chapter, II.18, is transmitted as *Supplicatio pictoris et poetae*, "the supplication of the painter and poet", in which the author asks the reader's prayers.
-
-The passage is given here in paraphrase, after the German translation published in the modern literature. The line reference commonly cited (II.17, ll. 131–137, with the wider self-testimony running to l. 185) follows the numbering of the 1994 critical edition and may not correspond to the 1884 MGH numbering; the heading *Supplicatio pictoris et poetae* is reported consistently in the scholarship.
-
-With that caveat, the core of the evidence is solid. The passage is first-person, it names the author by his vernacular name Bruun, it names the location precisely, and the object, the apse of the western choir of the Salvator basilica above Boniface's tomb, was without question the most prominent site for painting in the monastery, the cult centre of the abbey's patron. There is no reason to doubt that Candidus was responsible for this painting in some substantial sense. Whether he executed it with his own hand, directed a team or designed it, the text does not allow us to decide, although his self-description as *pictor* and the conventions of the modesty formula point towards personal execution.
-
-### Who commissioned the apse painting, and when?
-
-The *Neue Deutsche Biographie* states that Eigil commissioned Candidus to paint the apse. This is an inference rather than an explicit statement, though a reasonable one: the basilica was consecrated under Eigil in 819, Eigil had completed the building after the interruption of 817/18, and Candidus belonged to Eigil's circle. The decision to build a western apse for Boniface, however, belonged to Ratgar's programme, and it cannot be excluded that planning for its decoration began before 817. The painting must have been complete, or substantially complete, by the consecration of 1 November 819 or shortly after; it is lost, together with the Carolingian basilica, which was replaced by the baroque cathedral in the early eighteenth century.
-
-<figure>
-  <img src="/Images/Fulda-Abbey/fulda-abbey-02.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-02-zoom.jpg" alt="A large altar of black marble with white veining set in a white vaulted chapel. Black columns with white Corinthian capitals frame a white alabaster relief of a bishop kneeling before soldiers, one of whom swings a sword. Above the cornice a coat of arms flanked by putti and a cross; at the sides two large white angels. The front of the altar table, covered with a purple cloth, is a second relief of a bishop rising from a tomb while angels lift the lid. Iron candlesticks stand on either side.">
-  <figcaption>Johann Neudecker the Elder (reliefs), tomb altar of Saint Boniface, early eighteenth century. Black marble and alabaster. Fulda Cathedral, crypt of Boniface. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grab_St._Bonifatius.jpg">Harvey Kneeslapper</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-### The iconography: a reconstruction, not a record
-
-Nothing in the surviving text describes the subject of the apse painting in detail. The reconstruction most often encountered, that it showed the adoration of the Lamb by the orders of the heavenly hosts, with the monks of Fulda led by their founder Sturmi in the lowest register, is a hypothesis developed by Becht-Jördens. Its foundations are indirect but carefully argued. The basilica was consecrated on the feast of All Saints; tenth-century Fulda sacramentaries, notably the codex in Göttingen (Niedersächsische Staats- und Universitätsbibliothek, 2° Ms. theol. 231 Cim.), contain an All Saints image of precisely this type, with the Fulda monks among the adoring ranks; and art-historical studies of All Saints images in Fulda book painting have argued that these Ottonian miniatures depend on Carolingian models. Becht-Jördens further suggested that the lost illustration accompanying the versified *Te Deum* in the *Vita Aegil*, a text that enumerates the ranks of angels, apostles, prophets and martyrs praising God, may itself have reflected the apse composition. The chain of inference, from the date of consecration to the liturgical theme, from the theme to Ottonian miniatures, and from the miniatures back to a lost Carolingian wall painting, is attractive and coherent, but each link is hypothetical. It is the most plausible reconstruction we have; it is not a description of the painting, and it should never be presented as one.
-
-The hypothesis also bears on a wider question that Becht-Jördens has pursued in his study of Hrabanus's altar tituli for the Salvator basilica: the tension, in the age of Anianian reform, between a monastic identity centred on the founder Sturmi and one centred on the martyr Boniface. If the apse showed the Fulda monks led by Sturmi adoring the Lamb above the tomb of Boniface, it would have given visual form to a reconciliation of these two foundations of Fulda's self-understanding. The interpretation is illuminating, but its dependence on the reconstructed iconography must be kept in mind.
-
-### The illustrated *Vita*: three engravings and a note
-
-The second strand of evidence concerns the illustrations of the *Vita Aegil* itself. Here the testimony is that of Brouwer, who saw the Fulda manuscript before its loss. In his *Antiquitatum Fuldensium libri IV* (Antwerp: Plantin-Moretus, 1612), he reproduced three of its images as copperplate engravings: the dedication image at the beginning of Book II, showing the author handing the open book to Modestus; the illustration to chapter 5, an allegorical depiction of Abbot Ratgar as a unicorn, drawing on the imagery of Psalm 21 (22), and one of the earliest known representations of the animal in Western art; and the illustration to chapter 8, showing the return of the embassy from the court of Louis the Pious with permission for the abbatial election. In his edition of 1616 Brouwer added that there had been further images assigned to the sections and tituli (*lemmata et tituli*) of the verse book, but that most of them had remained unfinished or had not even been begun: *pleraque impolita mansere, aut ne inchoata quidem* ("most remained unfinished, or were not even begun"). The cycle was thus incomplete, and the manuscript must have contained spaces left for pictures that were never executed.
-
-Brouwer's engravings are early modern interpretations, not facsimiles; they translate the Carolingian images into the visual language of the seventeenth century and cannot be used for stylistic analysis. They are nonetheless precious evidence for the existence, subject matter and programme of the cycle, and they justify the description of the *Vita Aegil* as an illustrated biography. Becht-Jördens has called it the oldest known illustrated biography; the claim is plausible in the sense of a narrative cycle designed together with a biographical text, but superlatives of this kind depend on definitions and on the accidents of survival, and the qualification "known" is essential.
+Candidus honours Hrabanus again in the narrative. He describes him at the translation of Boniface and at the building of St Michael's, and he inserts into the verse book the verses that Hrabanus wrote for the dedications. He also transmits two epitaphs of Eigil, one by Eigil himself and one by Hrabanus.
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-10.jpg" alt="Manuscript page with a grid of capital letters within a purple frame. A large grey-green cross is painted over the grid, its arms filled with letters. At the lower right a small monk in a grey habit kneels with his hands raised towards the cross; red letters inside his figure form a separate verse.">
-  <figcaption>Hrabanus Maurus, In honorem sanctae crucis, the final poem with the cross and the author kneeling in prayer, ninth century. Paris, Bibliothèque nationale de France, lat. 2422. Source: gallica.bnf.fr / Bibliothèque nationale de France.</figcaption>
+  <figcaption>Hrabanus Maurus, In honorem sanctae crucis, the cross with a kneeling monk. Paris, Bibliothèque nationale de France, lat. 2422. Source: gallica.bnf.fr / Bibliothèque nationale de France.</figcaption>
 </figure>
 
-Did Candidus himself paint these illustrations? No source says so directly. The inference rests on several converging observations, set out most fully by Becht-Jördens: the author's self-designation in the heading of II.18 as both painter and poet; his explicit model in Hrabanus's illustrated *De laudibus sanctae crucis*; the likelihood that the single Fulda manuscript was the author's own copy; and the fact that Candidus throughout the *Vita* commends by name those who contributed to the works he describes (Archbishop Haistulf for the consecrations, Racholf for the crypts, Hrabanus for St Michael's and the tituli), so that the absence of any other name in connection with the images suggests that the painter and poet asking for prayers is the author himself. The argument is strong, but it remains an argument; attested activity as a wall painter does not by itself prove activity as a book painter.
+## The Life of Abbot Eigil
 
-### The "Fulda painting school" and the limits of attribution
+### Form and date
 
-From these premises some scholarship has concluded that Brun Candidus was "the" or at least "one of the" leading masters of the ninth-century Fulda painting school, the workshop that produced the Fulda gospel books and the illustrated copies of *De laudibus sanctae crucis*. This proposition is a hypothesis of the second degree. Not a single surviving manuscript or fragment of wall painting can be attributed to Candidus on documentary or stylistic grounds, because nothing from his hand survives against which a comparison could be made. That a monk whom the community entrusted with the apse above Boniface's tomb occupied a leading position among Fulda's artists is likely; that he directed the scriptorium's illumination is not demonstrated. Images of Fulda-school manuscript leaves that circulate online labelled with his name, for instance in some knowledge databases, are associative illustrations, not attributions.
+The *Vita Aegil abbatis Fuldensis*, in older literature *Vita Eigilis* or *Vita Aeigili*, is an *opus geminum*, a "twin work" that treats the same subject once in prose and once in verse. The tradition includes Sedulius, Aldhelm, Bede<a href="/endnotes.html#fn-bede" class="footnote"><sup>5</sup></a> and Alcuin. Book I is in prose. Book II, according to Krönert, begins in asclepiadean verses and is for the most part in hexameters. Dümmler found in it echoes of Virgil, Ovid, Juvencus, Sedulius and Venantius Fortunatus.
 
-### "The first named German painter"? Dismantling a commonplace
+The date can be fixed within narrow limits. Reccheo the elder, who died in 839, is mentioned as dead, and Hrabanus, who gave up his office in 842, is still abbot. Waitz placed the work between 840 and 842, and Wachtel followed him; the *Geschichtsquellen* prefers 839–840. "About 840" covers both.
 
-The epithet most often attached to Candidus in popular literature, that he is "the first German painter known by name", must be rejected on three grounds. The first is conceptual: "German" is an anachronistic category for a monk of the Frankish empire in the ninth century, a residue of nineteenth-century national art history. The second is factual: Candidus is not the only named painter of the Carolingian period. Survey literature records, for instance, a painter named [Adelricus](/Content/Artists/IX-c/Adelricus.html) who concealed his name in the ornament of a miniature in an illustrated Terence manuscript associated with the court, and other Carolingian scribes and artists are known from colophons and dedicatory verses. The claim of priority therefore depends entirely on how one defines "German", "painter" and "named". The third is evidential: we possess no work by Candidus. His fame as a painter rests on a passage of self-testimony and on three seventeenth-century engravings after a lost manuscript whose images may be his. What can be said with confidence is more modest and more interesting: Candidus belongs to the small group of early medieval artists known by name, and he is perhaps the earliest Carolingian monk who explicitly signs, within his own literary work, a specific and identifiable monumental painting.
+Which book came first? Waitz thought that the verse was the earlier, and Wachtel and the *Geschichtsquellen* agree with him. Raaijmakers notes that Candidus himself puts the prose first, and thinks it probable that he worked on both together.
 
-## Buildings, tituli and the interpretation of architecture
+### What the book tells
 
-Candidus's significance for art history is not limited to his own painting. The *Vita Aegil* contains some of the most important early medieval testimony on the meaning of buildings and on the relation between architecture and inscription.
+Book I follows Eigil from his arrival at Fulda as a boy to his death. It tells of the crisis under Ratgar, the long discussions over the choice of a successor, the journey to Louis the Pious and the emperor's speeches, and then of Eigil's buildings. The speeches are long: by Raaijmakers's count the emperor's words fill more than a quarter of the prose. They are the work of Candidus, but they are spoken by Louis. The often quoted sentence *Vacat enim dilectio Dei, nisi subiungatur et proximi*, "For the love of God is empty unless the love of neighbour is joined to it" (I.9), belongs to one of these speeches and is not a statement in the author's own voice.
 
-### The Ratgar basilica and its altars
+Book II tells the story again in verse. Raaijmakers finds the emphasis different: the prose is concerned mainly with the election of the abbot, the poem with the dedication of the church. The verse account of that day includes metrical versions of the *Te Deum* and the *Gloria*.
 
-The *Vita* is a primary source for the building history of the Salvator basilica: the completion of Ratgar's church under Eigil after the interruption of 817/18, the addition of crypts by Racholf, the consecration by Haistulf on 1 November 819, and the translation of Boniface into the western apse. Book II records consecration notices in prose and the verse tituli that Hrabanus composed for the altars, and the arrangement of these altars, reconstructible from the tituli, has been interpreted by Becht-Jördens as a symbolic representation of the monastic and ecclesiological self-understanding of the convent. The interpretation rests on the reliability of Brouwer's transmission of the tituli and on the assumption that the sequence in which they are presented in the *Vita* reflects the spatial order of the altars.
+### Ratgar and Eigil
 
-### St Michael's rotunda: an early exegesis of building
+Candidus did not write as a neutral witness. Eigil is the wise and gentle abbot, Ratgar the ruler who drives his monks away. The harshest image is that of the unicorn, in the fifth chapter of Book II. Baugulf has just left his office:
 
-The most celebrated passage in Book I concerns St Michael's church in the monks' cemetery, built by Eigil between about 820 and 822 as a funerary chapel and as his own burial place, and consecrated in January 822. Only the crypt survives substantially from the Carolingian building; the upper church was renewed in the tenth and eleventh centuries, probably after severe damage, but its essential conception as a rotunda on eight columns was preserved. The crypt is a ring-shaped vault carried by two concentric walls and a short central column; the upper church rose over eight columns and was closed, as Candidus says, by a single stone at its apex.
+> Hoc nam cessante successit monoceros, qui<br>
+> Forte gregem sibi commissum, res foeda refertur,<br>
+> Nescio qua fronte, stimulis agitabat ineptis,<br>
+> Donec vi nimia pastum fontesque fluentes,<br>
+> Dulcia namque loca et stabula alta coactus<br>
+> Deserit, atque fuga regnis decessit avitis.
+{: .quote-latin}
+
+> For when he ceased, there succeeded the unicorn, who, a foul thing to report, with I know not what effrontery drove the flock committed to him with unfitting goads, until, by excessive force, the flock was compelled to abandon its pasture and its flowing springs, its sweet places and lofty folds, and departed in flight from its ancestral realms.
+{: .quote-translation}
+
+Translation: Alberto Begal. The Latin follows Dümmler's edition, p. 99.
+
+The poem says only *monoceros*, "the unicorn", and does not explain the image. Krönert and Raaijmakers connect it with Psalm 21 (22), in which the speaker prays to be saved from the horns of the unicorns. Becht-Jördens, as both report, went further: in the commentary of Cassiodorus the unicorn of this psalm is a persecutor of Christ, and an abbot was supposed to be Christ's representative.
+
+Yet the prose book also tells how Eigil, with the brethren, obtained Ratgar's release from exile (I.23). There Candidus defends himself in advance against the charge of slander. The reader should not think his frequent mention of the troubles a calumny, he says, and he recalls Peter, Paul, Lot's wife and the barren fig tree, whose faults Scripture also records. Other evidence gives a fuller picture of Ratgar. Becht-Jördens credits him with a strong promotion of architecture, art and learning, and Raaijmakers warns that he was more complex than Candidus allows.
+
+### For whom was it written?
+
+The Life was addressed first to the monks of Fulda. Raaijmakers thinks that the prose was meant for a wider audience and the poem for advanced readers, who could follow its allegories. Krönert sees a wider purpose as well, and argues that Candidus also had in mind the crises of the 830s, including the conflicts between Louis the Pious and his sons, and offered the well-governed abbey as an example to the empire.
+
+## The Painted Apse
+
+### The verses
+
+The claim that Candidus was a painter rests first on his own words in Book II. Chapter 17 describes the dedication of the abbey church and the translation of Boniface. When the martyr has been laid to rest in the west, the poet turns to himself:
+
+> Hoc namque occidua martyr tumulatus honore<br>
+> Altithroni regis compta iacet altus in ara,<br>
+> Absida quam super exstructa namque imminet ingens<br>
+> Quamque egomet quondam hac Christi nutritus in aula<br>
+> Presbyter et monachus Bruun vilisque magister<br>
+> Depinxi ingenio tenui parvaque Minerva<br>
+> Formans expressi varios ferrugine vultus.
+{: .quote-latin}
+
+> For the martyr, buried with this honour in the western part, lies on high in the adorned altar of the high-throned King, over which a great apse, built above it, rises, which I myself, once nurtured in this hall of Christ, priest and monk, Bruun, a poor master, painted with slender talent and with small skill, shaping and bringing out various faces in a dark rust colour.
+{: .quote-translation}
+
+Translation: Alberto Begal, adapted. The Latin is that of II.17, verses 131–137, in Dümmler's edition, p. 112.
+
+The next chapter follows directly, and asks the reader for a prayer:
+
+> Cuius quemque rogo supplex meminisse legentem<br>
+> Hoc opus, orando dominum pietatis amore,<br>
+> Ut scelerum veniam fidens mereatur ab illo,<br>
+> Qui non vult quemquam peccati morte perire,<br>
+> Sed magis ut rediens vivat virtutibus almis.
+{: .quote-latin}
+
+> I humbly ask each reader of this work to remember him, praying the Lord with loving devotion that he may faithfully obtain pardon of his sins from him who wills that no one perish by the death of sin, but rather that, returning, he may live by gracious virtues.
+{: .quote-translation}
+
+Translation: Alberto Begal, adapted. The Latin is that of II.18 in the same edition.
+
+### What the verses say
+
+The core of the evidence is solid. The passage is in the first person, it names the author as Bruun, and it says exactly where the painting was: in the great apse above the altar of Boniface. This was the shrine of the patron saint of the abbey. The poet says *depinxi*, "I painted". Whether he had helpers, the text does not say.
+
+The modesty is literary. *Parva Minerva*, "with small Minerva", is a set expression for little skill, and Dümmler compared the line with one in Virgil, *tenuique Minerva*. The next words are more concrete. *Varios vultus* means "various faces", not figures in general, and *ferrugo* is the colour of iron rust, a dark reddish brown. It is not clear whether the word refers to a pigment, to the drawing beneath the painting, or simply to poetic colour. Nothing else is said about the subject. Julius von Schlosser, who included the verses in his collection of written sources for Carolingian art, regretted that the paintings are not described more closely.
+
+The verses give no date. Wachtel states that Eigil commissioned the painting; this fits the story, but the poem does not say so. The poem places the apse in its account of the dedication of 819, and the painting is usually connected with that moment.
+
+### Brouwer and the two names
+
+Did Bruun the painter and Candidus the poet seem to be the same person to the one editor who saw the manuscript? The answer changes from page to page. In his history of Fulda of 1612 Brouwer quoted the verses on the apse and noted in the margin that the poet Candidus often introduces the painter Bruun as a partner in his art and work; he thus read them as two men. In the preface to the verse book, however, the two names clearly belong to one person, and later editors have taken them so. In the edition of 1616 the margin beside the verses says simply *Bruuni pictura*, "the painting of Bruun". The two printings also differ in the text: that of 1612 has *in urna* where the edition of 1616 has *in ara*.
+
+<figure>
+  <img src="/Images/Candidus-of-Fulda/candidus-of-fulda-03.jpg" data-zoom-src="/Images/Candidus-of-Fulda/candidus-of-fulda-03-zoom.jpg" alt="Printed page, numbered 116, with a long column of Latin verses in italic type on cream paper. Short notes stand in the left margin; the longest, near the foot, begins with the name Candidus. Below the verses are four lines of prose in roman type.">
+  <figcaption>The verses on the painted apse, with Brouwer’s marginal note on Candidus and Bruun, in Christoph Brouwer, Fuldensium antiquitatum libri IIII, Antwerp, 1612, p. 116. Printed page. Image: <a href="https://commons.wikimedia.org/wiki/File:Fuldensium_antiquitatum_libri_IIII_(IA_fuldensiumantiqu00brou).pdf">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The title of chapter 18 raises a related question. It reads *Supplicatio pictoris et poetae*, "The supplication of the painter and poet". Did one man ask for prayers in two roles, or two men? In Brouwer's edition a note in the margin of the list of chapters explains the words as *id est Modesti & Candidi*, "that is, of Modestus and Candidus". The note stands among other notes of the editor and is almost certainly his own; at the chapter itself there is no such note. It was recorded by Dümmler in 1884. Against it one can observe that the prayer asks for one person only: *cuius*, *mereatur* and *rediens* are singular, and *cuius* refers back to the Bruun of the preceding lines. The observation is made for this entry.
+
+<figure>
+  <img src="/Images/Candidus-of-Fulda/candidus-of-fulda-05.jpg" data-zoom-src="/Images/Candidus-of-Fulda/candidus-of-fulda-05-zoom.jpg" alt="Printed page, numbered 43, with a long column of Latin verses in italic type. Short notes stand in the right margin; the lowest reads Bruuni pictura. Near the foot is the heading Supplicatio pictoris et Poetae in larger roman type, followed by five more verses, the first with a large initial C.">
+  <figcaption>The verses on the painted apse, with the marginal note “Bruuni pictura”, in Christoph Brouwer’s edition of the Vita Aegil, Mainz, 1616, p. 43. Printed page. Image: <a href="https://archive.org/details/bub_gb_s5wLl-IyY0EC">Internet Archive</a> (National Central Library of Rome), public domain.</figcaption>
+</figure>
+
+### The place
+
+The apse has disappeared with the medieval church. According to Raaijmakers the church and its cloister served the monks until the eighteenth century; the present cathedral stands on the site and keeps the tomb of Boniface in its crypt.
+
+<figure>
+  <img src="/Images/Fulda-Abbey/fulda-abbey-02.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-02-zoom.jpg" alt="A large altar of black marble with white veining set in a white vaulted chapel. Black columns with white Corinthian capitals frame a white alabaster relief of a bishop kneeling before soldiers, one of whom swings a sword. Above the cornice a coat of arms flanked by putti and a cross; at the sides two large white angels. The front of the altar table, covered with a purple cloth, is a second relief of a bishop rising from a tomb while angels lift the lid. Iron candlesticks stand on either side.">
+  <figcaption>Tomb altar of Saint Boniface. Fulda Cathedral, crypt of Boniface. Photo: <a href="https://commons.wikimedia.org/wiki/File:Grab_St._Bonifatius.jpg">Harvey Kneeslapper</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+## The Pictures of the Life
+
+### A lost cycle
+
+The lost manuscript of the *Vita Aegil* had pictures in the verse book. They are known because Brouwer had three of them engraved for his *Fuldensium antiquitatum libri IIII*, printed at Antwerp in 1612. In his edition of the text in 1616 he left them out, and explained why:
+
+> emblemata picta, quibus lemmata & tituli Poëmatis exornabantur, omisimus; tum, quia pleraque impolita mansere, aut ne inchoata quidem.
+{: .quote-latin}
+
+> we have left out the painted pictures with which the headings and titles of the poem were adorned, because most of them remained unfinished or were not even begun.
+{: .quote-translation}
+
+The passage is on p. 51 of the edition; the translation was made for this entry. Brouwer adds that he had given a sample of the pictures in the *Antiquities*, in Book I, chapter 21, and Book II, chapter 16. The cycle was therefore incomplete when he saw it. How many pictures were planned is not known.
+
+The engravings are early modern interpretations, not facsimiles. They translate the Carolingian images into the visual language of the seventeenth century, and cannot be used to judge style. They are precious evidence for the subjects.
+
+### Three engravings
+
+The first stands at the top of a page on the old dress of the monks. Two monks sit facing each other, equal in size. The one on the left holds an open book and points to it; the other raises a hand. Brouwer says that Candidus and Modestus are placed here in the manner of men conversing.
+
+<figure>
+  <img src="/Images/Candidus-of-Fulda/candidus-of-fulda-01.jpg" data-zoom-src="/Images/Candidus-of-Fulda/candidus-of-fulda-01-zoom.jpg" alt="Engraving of two tonsured monks in hooded garments, seated on low blocks and facing each other. The monk at the left holds a large open book and points at it with one finger. The monk at the right raises an open hand towards him and rests the other on his knee. The background is filled with horizontal lines.">
+  <figcaption>Candidus and Modestus in conversation, engraving after a lost miniature of the Vita Aegil, in Christoph Brouwer, Fuldensium antiquitatum libri IIII, Antwerp, 1612, p. 170. Engraving. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Fuldensium_antiquitatum_libri_IIII_(IA_fuldensiumantiqu00brou).pdf">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+This is not the usual picture of a dedication, in which a small author offers his book to a larger patron. Krönert draws attention to the equal size of the two men, and sees in Modestus a representative of the whole community of Fulda.
+
+The second engraving, on p. 90, has the caption *Ratgarii abbatis schema*, "The figure of Abbot Ratgar". On the left is an arcaded building with an altar-like block inside, and a man with a crozier looks out of it. On the right a unicorn charges a flock of sheep. Brouwer explains that Modestus painted Ratgar and placed next to him the image of the unicorn running against the sheep. The abbot and the animal thus stand side by side. A note printed in the *Patrologia Latina* instead has Ratgar sitting on the unicorn; the engraving does not show this. Raaijmakers sees man and beast almost merging, like a centaur.
+
+<figure>
+  <img src="/Images/Fulda-Abbey/fulda-abbey-14.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-14-zoom.jpg" alt="Page of an early printed book. At the top an engraving shows, at the left, a classical arcaded building with a block inside it and, in a window, a man holding a crozier; at the right a rearing unicorn charges a group of sheep, which flee. Beneath the engraving is the caption RATGARII ABBATIS SCHEMA, followed by Latin prose and indented lines of verse in roman and italic type, with a marginal note. The edge of the facing page is visible at the right.">
+  <figcaption>Abbot Ratgar and the unicorn attacking the sheep, engraving after a lost miniature of the Vita Aegil, in Christoph Brouwer, Fuldensium antiquitatum libri IIII, Antwerp, 1612, p. 90. Engraving. Image: <a href="https://commons.wikimedia.org/wiki/File:Fuldensium_antiquitatum_libri_IIII_(IA_fuldensiumantiqu00brou).pdf">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The third engraving is at the bottom of p. 170. A group of monks on the left, the foremost bending low or kneeling, faces three monks on the right, one of whom is speaking. The inscription reads:
+
+> RESPONSIO IMPERATORIS FRATRIBVS APERITVR
+{: .quote-latin}
+
+> The emperor's answer is made known to the brothers
+{: .quote-translation}
+
+These words are the title of the eighth chapter of Book II. The envoys have returned from Louis the Pious, and the monks learn that they may elect a new abbot. The translation was made for this entry.
+
+<figure>
+  <img src="/Images/Candidus-of-Fulda/candidus-of-fulda-02.jpg" data-zoom-src="/Images/Candidus-of-Fulda/candidus-of-fulda-02-zoom.jpg" alt="Engraving of a group of tonsured monks before a wall with broad vertical stripes and a cornice. At the left six monks look towards the right; the two in front bend down and kneel, one with a hand on the ground. At the right stand three monks, the first raising a hand as he speaks. Below is the inscription RESPONSIO IMPERATORIS FRATRIBVS APERITVR.">
+  <figcaption>The emperor’s answer is made known to the brothers, engraving after a lost miniature of the Vita Aegil, in Christoph Brouwer, Fuldensium antiquitatum libri IIII, Antwerp, 1612, p. 170. Engraving. Detail. Image: <a href="https://commons.wikimedia.org/wiki/File:Fuldensium_antiquitatum_libri_IIII_(IA_fuldensiumantiqu00brou).pdf">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+### Who painted them?
+
+Two answers have been given, and the evidence does not decide between them.
+
+*Modestus.* Brouwer, who had the manuscript in his hands, names him twice. On p. 89 he writes that Modestus painted Ratgar in the book of poems, and on p. 169 he calls him "the colleague of Candidus, a painter by art", *Candidi collega, arte pictor*. He does not say how he knew. The note in the *Patrologia Latina* repeats the statement, and Schlosser entered the lost book in his list as illustrated by Reccheo. Walter Berschin and Heinz Löwe also think of Modestus, as Raaijmakers reports.
+
+*Candidus.* Dümmler wrote that the codex contained many figures painted by Candidus. Becht-Jördens also regards the pictures as his, a view reported by Raaijmakers, who thinks it possible. In favour of it are the verses on the apse, which prove that Candidus was a painter, and the title of chapter 18, if painter and poet are one man. But a painter of walls need not have painted the pictures in his own book, and the title can be read in two ways.
+
+If Becht-Jördens is right, Raaijmakers adds, the *Vita Aegil* would be the oldest illustrated saint's Life in western Europe. The claim depends on the attribution, and is best left open with it.
+
+## Buildings and Their Meaning
+
+### The abbey church
+
+The *Vita* is a primary source for the last phase of the abbey church. It reports that Eigil laid a new floor and built two crypts, one towards the east and one towards the west, under the direction of the monk Racholf. The text calls Racholf a master, not an architect. After Haistulf had dedicated the church on 1 November 819, his suffragan Humbert consecrated the crypts on the following day. The verse book describes the procession: Haistulf and Eigil carried the bier of Boniface, and Hrabanus was present. The altars of the crypts honoured the fathers of eastern and western monasticism, a choice in which Becht-Jördens, cited by Raaijmakers, sees a programme.
+
+### St Michael's
+
+The most celebrated passage on architecture concerns St Michael's, the round church in the cemetery of the monks. Candidus describes it in both books. In verse he writes:
+
+> Fratrum consilio parvam qua corpora fratrum<br>
+> Hinc defuncta iacent devote namque rotundam<br>
+> Condidit ecclesiam, latitans qua pervia crypta<br>
+> Sub tellure latet, una quae rite columna<br>
+> Incipit, ac supra octonis subrecta columnis,<br>
+> Praepulchre in summo lapide concluditur uno.
+{: .quote-latin}
+
+> By the counsel of the brethren he devoutly built a small round church where the bodies of the departed brethren lie; beneath which a hidden but passable crypt lies concealed under the earth, which duly begins with a single column and, raised above upon eight columns, is most beautifully closed at the top by one stone.
+{: .quote-translation}
+
+Translation: Alberto Begal. The Latin is that of II.21 in Dümmler's edition, p. 113.
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-07.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-07-zoom.jpg" alt="Interior of a round church. Eight stout stone columns with simple capitals stand in a ring, carrying round arches above which a cylindrical wall rises to a gallery and a timber ceiling. Through the arches an altar is visible at the centre, and beyond, a small apse with a window. Around the columns runs a curved ambulatory with arched openings in the outer wall. The walls are plastered in warm ochre with red borders and fragments of painting.">
-  <figcaption>Fulda, St Michael’s Church, the rotunda, built 820–822 under Abbot Eigil and raised in the tenth and eleventh centuries. © Superbass / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (via Wikimedia Commons), <a href="https://commons.wikimedia.org/wiki/File:2024-11-01-Kirche_St._Michael_in_Fulda-0084.jpg">original</a>.</figcaption>
+  <figcaption>Fulda, St Michael’s Church, the rotunda. © Superbass / <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (via Wikimedia Commons), <a href="https://commons.wikimedia.org/wiki/File:2024-11-01-Kirche_St._Michael_in_Fulda-0084.jpg">original</a>.</figcaption>
 </figure>
 
-Candidus interprets this structure allegorically. He sees in it a figure of the relation between Christ and the Church (*Christi et ecclesiae puto praesignari posse figuram*, "I think that a figure of Christ and of the Church can be signified here"); the central column of the crypt and the keystone of the vault signify Christ, who begins the building of the Church and will bring it to completion; the eight columns signify those who fulfil the eight Beatitudes and are therefore pillars of the Church; the number eight is the sign of the resurrection, the eighth day; and the circular form is the sign of eternity. Modern scholarship regards this as one of the earliest surviving examples of an explicit exegesis of architectural symbolism in the Latin West, and Candidus expressly links it to Hrabanus Maurus, whose part in the building he records and whose altar tituli for St Michael's are transmitted both in the *Vita* and among Hrabanus's poems (carmen 42 in the MGH edition). Whether the allegory expresses the intentions of the builders or a retrospective interpretation by the hagiographer some two decades later cannot be decided; the hedging *puto* ("I think") suggests that Candidus himself presented it as an interpretation rather than as a record of the patron's programme.
+Then he explains what the building means. The prose book puts it in this way:
 
-Here too a popular error needs correction. Some modern accounts describe St Michael's as a direct copy of the Church of the Holy Sepulchre in Jerusalem. The resemblance of a funerary rotunda to the Anastasis is a familiar theme of architectural history, but Candidus's interpretation, the only Carolingian testimony, does not name Jerusalem; it reads the building in terms of Christ, the Church, the Beatitudes, resurrection and eternity. The Jerusalem reading is a modern art-historical hypothesis and should be identified as such.
+> Hoc siquidem aedificium pater iste venerandus ac supra commemoratus magister cum sociis nescio quid magni fingentes, divino magisterio docti, quod tamen ipse salva fide Christi et ecclesiae puto praesignari posse figuram. […] Circulus vero ecclesiae, qui nullo fine terminatur, interius habens compendia vitae, id est divina sacramenta, regnum perpetuae maiestatis et spem vitae aeternae ac praemia mansura, quibus iusti merito coronantur in aevum, non incongrue significare videtur.
+{: .quote-latin}
 
-### The crypt and the absence of images
+> In this building the venerable father and the master named above, with their companions, taught by divine teaching, fashioned something great, I know not what; yet I myself think, without harm to the faith, that a figure of Christ and of the Church can be foreshown in it. […] The circle of the church, which is ended by no limit and holds within it the means of life, that is, the divine sacraments, seems not unfittingly to signify the kingdom of everlasting majesty, the hope of eternal life and the lasting rewards with which the just are deservedly crowned for ever.
+{: .quote-translation}
+
+The Latin is that of I.17 in Waitz's edition, pp. 230–231. The translation was made for this entry and checked against Grandaur's German version. Grandaur identifies the master as Hrabanus.
+
+Between the two sentences Candidus explains the parts. Christ is the foundation and the column that stands unshaken. The single stone at the top recalls the words of Saint Paul on the good work that God has begun and will complete. The eight columns correspond to the eight Beatitudes, and those who fulfil them are themselves supports of the Church. The circle, without end, is eternity.
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-08.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-08-zoom.jpg" alt="Low vaulted crypt with plastered walls. In the centre a short thick stone column with a broad capital carved with two large spiral volutes supports the springing of the vault. At the right, against the curved wall, a small rectangular altar of rough stone blocks stands on a step beneath an arched niche closed by an iron grille. Faint traces of red painted lines on the vault.">
-  <figcaption>Fulda, St Michael’s Church, the crypt with its central column, 820–822. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crypt_of_St._Michael_(Fulda).jpg">Qwertzu111111</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Fulda, St Michael’s Church, the crypt with its central column. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crypt_of_St._Michael_(Fulda).jpg">Qwertzu111111</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The surviving Carolingian crypt of St Michael's is sometimes associated in popular literature with Candidus's painting. There is no evidence for this. The *Vita Aegil* attributes to Candidus only the painting of the west apse of the Salvator basilica; it does not claim any painting at St Michael's, either in the crypt or in the upper church. Nor do the crypts of the main basilica, built by Racholf, offer any secure link to Candidus's hand. Any attribution of wall painting in these spaces to him is unfounded.
+Is this what the builders intended? Candidus is careful. He says "I think", and he admits that he does not know exactly what great thing they had in mind. His explanation is that of a monk of Fulda writing some twenty years later, not a record of the programme. It names Christ, the Church, the Beatitudes and eternity. It does not name Jerusalem or the Holy Sepulchre.
 
-## The theological writings: attribution, misattribution and their meaning
+The day of the dedication is transmitted in two forms. The notice of Hrabanus gives 15 January 822, and his martyrology has the following day.
 
-### The canon of Candidus Wizo
+Neither book says that Candidus painted anything at St Michael's or in the crypts of the abbey church. The apse is the only painting that he claims.
 
-The three groups of theological texts once credited to Brun Candidus illustrate how a name can attract a body of work. The *Opusculum de passione Domini*, first printed in the early eighteenth century and reprinted in Migne (PL 106, cols. 57–104), is a commentary on the Passion in the form of a series of homilies for Holy Week, evidently written for a community. The *Neue Deutsche Biographie* described it as intended to prepare the brethren for Easter and assigned it to Bruun. The manuscript evidence, however, places it in the circle of Alcuin: four of the five known manuscripts attribute it to "Candidus", and a mid-ninth-century Freising manuscript, now Munich, Bayerische Staatsbibliothek, Clm 6389, transmits it alongside sermons and philosophical excerpts that modern work has linked to Wizo. The work draws on Alcuin and Bede, and its date around 800 accords with Wizo's career rather than with that of the Fulda monk.
+## Writings Wrongly Given to Him
 
-The epistolary treatise on whether Christ could see God with bodily eyes (*Num Christus corporeis oculis Deum videre potuerit*), printed in PL 106, cols. 103–108, and edited in MGH Epistolae IV, pp. 557–561, was already attributed in its first edition to *Candidus presbyter*. It answers a monk's question by arguing for the strict incorporeality of God, who cannot be perceived by corporeal sight, and recent studies, including French work on the letter as a contribution to Carolingian discussions of the beatific vision, treat it as Wizo's. The question was a live one among Alcuin's pupils, who were preoccupied with the relation between sensible and intelligible reality and with the vocabulary of seeing, image and likeness.
+Three groups of texts were long printed or listed under the name of the monk of Fulda. The first is the *Opusculum de passione Domini*<a href="/endnotes.html#fn-opusculum" class="footnote"><sup>6</sup></a>, a preface and twenty chapters on the Gospel account of the Passion. The second is a letter on the question whether Christ could see God with bodily eyes. The third is the *Dicta Candidi*, short pieces on the image of God and on human knowledge.
 
-The so-called *Dicta Candidi* are more complicated. The first item, *De imagine Dei*, a short reflection on the soul as bearing the image of the Trinity, is edited in MGH Epistolae V, pp. 615–616, and is now generally ascribed to Wizo; it draws on an obscure earlier text, the *Libellus de dignitate conditionis humanae*, already quoted under the name of Ambrose around 790. In 1872 a French historian of scholastic philosophy printed this piece together with eleven further anonymous items as a single treatise, creating the misnomer "XII Dicta Candidi". Special interest has centred on the twelfth item as one of the earliest medieval attempts at a rational argument for the existence of God. The eleven additional items appear anonymously in the early manuscripts and belong, on all the evidence, to the period before 800 and to the circle of Alcuin; their attribution to Wizo is probable but less secure than that of *De imagine Dei*, and their attribution to Bruun of Fulda is excluded by their date. A Cambridge study of 1981 on logic, theology and philosophy from the circle of Alcuin to the school of Auxerre, which critically edited the material, confirmed this context. The canon of Wizo is still growing, with recent work on his sermons, on the excerpts of Clm 6389 and on newly identified treatises; none of this material has anything to do with Fulda.
+The *Patrologia Latina* of <a href="/scholars.html#migne-jacques-paul">Jacques-Paul Migne</a> prints the first two in volume 106, under the name of Candidus of Fulda. The letter shows how the error arose. Its printed heading calls the author a monk of Fulda, but in the greeting he calls himself only *presbyter Candidus*, "the priest Candidus". The monastery was added by an editor. The notice by Fabricius printed before the *Opusculum* already distinguishes the monk of Fulda from the Candidus of Alcuin's circle, and yet gives the *Opusculum* to the monk. Wachtel still listed all three groups among his works in 1955, following for the *Dicta* the edition of Barthélemy Hauréau of 1872, and noting doubts about some of them.
 
-### What remains for Brun Candidus
+Today the *Geschichtsquellen* lists only the *Vita Aegil* among his surviving works and gives the *Dicta* to Wizo. Among the studies it lists is an article of 1978 by <a href="/scholars.html#ineichen-eder-christine-e">Christine E. Ineichen-Eder</a> on teaching texts from the circle of Alcuin. The philosopher whom older histories called Candidus of Fulda should therefore not be sought in the monk who painted the apse.
 
-When these attributions are removed, the theological profile of Brun Candidus must be drawn entirely from the *Vita Aegil*. That profile is far from negligible. Candidus's theology is that of a monastic exegete trained in the Carolingian manner: typological, ecclesiological and moral. His reading of the Fulda crisis through biblical types, his interpretation of St Michael's church as a figure of Christ and the Church, his insistence on the inseparability of the love of God and the love of neighbour, and his reflection on the salvific value of confronting one's own faults show a coherent outlook in which history, liturgy, architecture and image are all read as signs. The opinion, encountered in older literature, that Candidus was a "philosopher" who advanced beyond Alcuin and separated theology from philosophy applies, if to anyone, to Wizo; its transfer to the Fulda monk is a direct consequence of the misattribution. For Brun Candidus the more accurate designation is that of a learned monastic hagiographer and exegete, whose originality lies in the integration of literary form, visual programme and historical self-reflection rather than in speculative philosophy.
+## Transmission and Modern Research
 
-## Transmission and afterlife
+### Manuscript and editions
 
-The textual history of Brun Candidus's work is a history of loss. The *Vita Baugulfi*, which he says he wrote at Eigil's suggestion, has disappeared; some reference works add the proviso "if it was in fact written", though there is no reason to doubt Candidus's statement. The *Vita Aegil* survived the Middle Ages in a single manuscript that was lost in the seventeenth century, so that Brouwer's prints of 1612 and 1616 are in effect our manuscript.
+The manuscript used by Brouwer was at Fulda and is lost; most of the abbey's library disappeared in the Thirty Years' War. Brouwer called it very old. Becht-Jördens, cited by Raaijmakers, takes it to have been the author's own copy. No other manuscript is known, so that Brouwer's edition is the source of all the later ones.
 
-Early modern and modern reception compounded the problem. Editors encountering theological texts under the name of Candidus assigned them to the only Candidus they could locate, and Migne's *Patrologia* printed them under the heading of "Candidus Fuldensis monachus", giving the misattribution the authority of a standard collection. Nineteenth-century historians of philosophy, eager to find precursors of scholastic method, built on this grouping and made Candidus of Fulda a philosopher; nineteenth-century art historians, eager to find the beginnings of a national school, made him the first German painter. Both constructions rested on a misreading of the evidence, the first on a confusion of persons, the second on an anachronistic category and on the inflation of a single passage of self-testimony.
+<figure>
+  <img src="/Images/Candidus-of-Fulda/candidus-of-fulda-04.jpg" data-zoom-src="/Images/Candidus-of-Fulda/candidus-of-fulda-04-zoom.jpg" alt="Printed title page in Latin. The words VITA ÆGIL ABBATIS FULDENSIS A CANDIDO stand in large capitals above several smaller lines. Below is an oval emblem with the letters IHS, a cross and three nails, surrounded by an inscription, scrollwork and small angels. At the foot are the place, the printer and the date 1616 in Roman numerals.">
+  <figcaption>Title page of the Vita Aegil in Christoph Brouwer’s edition, Mainz, Johann Albin, 1616. Printed page. Image: <a href="https://archive.org/details/bub_gb_s5wLl-IyY0EC">Internet Archive</a> (National Central Library of Rome), public domain.</figcaption>
+</figure>
 
-Twentieth-century scholarship corrected both. Candidus's significance as a painter was long neglected precisely because no work of his survives, and only from about 1980, with Ineichen-Eder's study, were his self-testimony and Brouwer's engravings systematically brought into the discussion; her work on the manuscript tradition of the Alcuinian teaching texts simultaneously removed the theological writings from his canon. The monographs, critical edition and articles of Becht-Jördens from 1991 onwards then established the *Vita Aegil* as a unified *opus geminum*, clarified its form and historical value, and offered the reconstruction of the apse painting discussed above.
+The two books of Brouwer must be kept apart. The engravings are in the history of Fulda of 1612; the complete text is in the edition of 1616. Mabillon, Johann Friedrich Schannat and Migne reprinted the text. The *Monumenta Germaniae Historica* divided it between two series: Dümmler edited the verse in 1884, and Waitz the prose in 1887. The edition by Becht-Jördens, published in Marburg in 1994, brought the two halves together again. Georg Grandaur had translated the prose book into German in 1888. No complete English translation of the verse book was found for this entry; Raaijmakers translates the lines on the unicorn.
 
-What emerges is a figure smaller in some respects, and larger in others, than the legend. He is smaller because he wrote no philosophical treatises and because his status as a painter rests on fragile foundations. He is larger because his one surviving work is among the most formally ambitious and self-aware products of Carolingian monastic culture, a book in which a monk of Fulda tried to make prose, verse, image and architecture interpret one another, and in which he signed, as painter and poet, the decoration of the holiest place in his monastery.
+### The first German painter?
+
+The epithet most often attached to Candidus in popular literature, that he is "the first German painter known by name", must be rejected. "German" is an anachronistic category for a monk of the Frankish empire. Candidus is not the only named painter of the period: [Adelricus](/Content/Artists/IX-c/Adelricus.html) wrote his name in the Vatican Terence, painted around 820–830. The two cases are different. Adelricus signed a painting that survives; Candidus wrote about a painting that is lost. And no work by Candidus is left by which his art could be judged.
+
+## Catalogue of Works
+
+### The west apse of the abbey church
+
+Wall painting, lost. Fulda, abbey church of the Saviour, apse above the altar and tomb of Boniface. Undated, usually connected with the dedication of 1 November 819. Attested by the painter himself in the *Vita Aegil*, II.17, under the name Bruun. The subject is unknown; the verses mention only various faces in a dark rust colour.
+
+### The Life of Eigil, Book I
+
+*Vita Aegil abbatis Fuldensis*, prose, about 840. A dedicatory letter to Modestus and an account of Eigil's life, election and buildings. Manuscript lost. First printed by Brouwer in 1616; edited by Waitz in 1887 and by Becht-Jördens in 1994.
+
+### The Life of Eigil, Book II
+
+The same subject in verse, with a preface, a list of chapters, the verses of Hrabanus for the dedications and the epitaphs of Eigil. Manuscript lost. First printed by Brouwer in 1616; edited by Dümmler in 1884 and by Becht-Jördens in 1994.
+
+### The pictures of Book II
+
+An unfinished cycle, lost with the manuscript. Three pictures are known from the engravings in Brouwer's book of 1612: Candidus and Modestus in conversation (p. 170), Ratgar and the unicorn (p. 90) and the emperor's answer (p. 170). The attribution is open between Modestus and Candidus.
+
+### The Life of Baugulf
+
+*Vita Baugulfi*, lost, perhaps never finished. Candidus says that Eigil urged him to write it. He does not say that he did. Brouwer, in his edition of 1616, stated that Candidus had written it, and in the same note that he had been head of the school; both statements are the editor's, not the author's. Mabillon reported that the Life was still hidden. Waitz left the matter undecided, but thought that the wording points rather to a work that was not completed. Wachtel also had doubts. Krönert and Raaijmakers count it among the lost Lives of the abbots, and Raaijmakers places it about 820. The *Geschichtsquellen* gives Candidus the lost Life of Ratgar as well; Krönert calls its author anonymous.
+
+### The Rule of Saint Benedict in Würzburg
+
+Würzburg, Universitätsbibliothek, M.p.th.q.22, in insular minuscule. The scribe names himself at the end, on fol. 57r:
+
+> Cognoscatis quod ego Bruun scripsi istam regulam sancti Benedicti abbatis. Lege felix feliciter memento mei in oratione vestra. Gratia domini nostri Iesu Christi sit semper nobiscum amen.
+{: .quote-latin}
+
+> Know that I, Bruun, wrote this Rule of Saint Benedict the abbot. Read it, happy reader, and happily remember me in your prayer. May the grace of our Lord Jesus Christ be always with us. Amen.
+{: .quote-translation}
+
+The Latin is quoted from Dümmler, p. 95; the translation was made for this entry. Dümmler attributed the manuscript to Candidus, and Krönert and Raaijmakers, who refers to <a href="/scholars.html#bischoff-bernhard">Bernhard Bischoff</a> and Josef Hofmann, accept it as his. <a href="/scholars.html#hoffmann-hartmut">Hartmut Hoffmann</a> doubted that the hand is his, as the *Geschichtsquellen* reports. The attribution is therefore uncertain.
+
+### Works that are not his
+
+- *Opusculum de passione Domini* (*Patrologia Latina* 106, cols 57–104).
+- Letter on whether Christ could see God with bodily eyes (*Patrologia Latina* 106, cols 103–108).
+- *Dicta Candidi*, now given to Wizo, the pupil of Alcuin.
 
 ## Conclusion
 
-The evidence for Brun Candidus can be arranged in layers of decreasing certainty. Secure is that a Fulda monk and priest named Bruun, called Candidus, who had been brought up in the monastery and styled himself *magister*, wrote around 840, at Hrabanus's encouragement and for his confrère Modestus, the twin prose-and-verse Life of Abbot Eigil; that in it he claims to have painted the apse above Boniface's tomb in the basilica consecrated on 1 November 819; that the verse book was furnished with an incomplete cycle of illustrations, three of which survive in Brouwer's engravings of 1612; that he had earlier written a Life of Baugulf, now lost; and that he died in 845. Highly probable is that he studied under Einhard at court after 802, that he was the scribe Brun active at Fulda in 811–813, and that he designed and probably painted the illustrations of his *Vita*. Hypothetical are the iconography of the apse as an adoration of the Lamb with the Fulda monks led by Sturmi, his direction of the Fulda school after 822, his leading role in a Fulda painting school, his ambitions for the abbacy around 840, and his authorship of the Würzburg Rule manuscript. Erroneous are his authorship of the *Opusculum de passione Domini*, of the letter on the vision of God and of the *Dicta Candidi*, all of which belong to the circle of Alcuin and very probably to Candidus Wizo; his identification with Wizo or with a "Candidus of Trier"; his Anglo-Saxon origin; any attribution to him of painting in St Michael's church or its crypt; and the anachronistic title of "first German painter".
+Brun Candidus is a smaller figure than his legend, and a more interesting one. He was not a philosopher, nor the first German painter, and nothing that he painted can still be seen. What remains is a book in which a monk of Fulda tells of a crisis he had lived through, explains the meaning of a building, and says in seven lines of verse that the apse above the tomb of Boniface was his work.
 
-Stripped of these accretions, Brun Candidus remains a figure of real importance: a witness to the crisis and reform of Fulda, an early interpreter of the meaning of buildings, a transmitter of Hrabanus's verse, and one of the very few early medieval artists who speaks, in his own voice, about a painting he made.
+## Sources
+
+**Primary sources and early editions**
+
+Brouwer, Christoph, *Fuldensium antiquitatum libri IIII*, Antwerp, 1612, pp. 60, 89–90, 116, 169–170.
+
+Brouwer, Christoph (ed.), *Vita Ægil abbatis Fuldensis a Candido monacho ad Modestum edita prosa et versibus*, Mainz, Johann Albin, 1616, pp. 26, 29, 43, 50–51 and index.
+
+Candidus, *Vita Aeigili*, Book I, prose, ed. Georg Waitz, *Monumenta Germaniae Historica, Scriptores*, XV,1, Hanover, 1887, pp. 221–233.
+
+Candidus, *Vita Aeigili*, Book II, verse, ed. Ernst Dümmler, *Monumenta Germaniae Historica, Poetae Latini aevi Carolini*, II, Berlin, 1884, pp. 94–117.
+
+*Catalogus abbatum Fuldensium*, *Monumenta Germaniae Historica, Scriptores*, XIII, p. 272 (cited by Dümmler).
+
+Grandaur, Georg (trans.), *Leben des Abtes Eigil von Fulda und der Aebtissin Hathumoda von Gandersheim nebst der Uebertragung des hl. Liborius und des hl. Vitus*, Leipzig, Verlag der Dyk'schen Buchhandlung, 1888, pp. 3–33.
+
+Hrabanus Maurus, *Carmina*, XLII, ed. Ernst Dümmler, *Monumenta Germaniae Historica, Poetae Latini aevi Carolini*, II, Berlin, 1884, p. 209.
+
+Migne, Jacques-Paul (ed.), *Patrologia Latina*, 105, cols 381–418 (*Vita Aegil*, with the preface of Mabillon); 106, cols 57–108 (*Opusculum de passione Domini* and letter, under the name of Candidus of Fulda).
+
+Schlosser, Julius von, *Schriftquellen zur Geschichte der karolingischen Kunst*, Vienna, Carl Graeser, 1896, nos 903, 1070, 1071 and p. 390.
+
+**Modern studies**
+
+Becht-Jördens, Gereon, "Ratger", *Neue Deutsche Biographie*, 21, 2003, p. 170, online version, consulted 31 December 2026.
+
+Becht-Jördens, Gereon, *Vita Aegil abbatis Fuldensis a Candido ad Modestum edita prosa et versibus. Ein Opus geminum des IX. Jahrhunderts*, Marburg, 1994 (cited in *Geschichtsquellen* and by Raaijmakers).
+
+Becht-Jördens, Gereon, *Die Vita Aegil abbatis Fuldensis des Brun Candidus. Ein Opus geminum aus dem Zeitalter der anianischen Reform in biblisch-figuralem Hintergrundstil*, Frankfurt am Main, 1992 (cited by Raaijmakers and Krönert).
+
+Berschin, Walter, *Biographie und Epochenstil im lateinischen Mittelalter*, 3, Stuttgart, 1991, pp. 241–258 (cited in *Geschichtsquellen* and by Raaijmakers).
+
+Bischoff, Bernhard, and Josef Hofmann, *Libri Sancti Kyliani. Die Würzburger Schreibschule und die Dombibliothek im VIII. und IX. Jahrhundert*, Würzburg, 1952 (cited by Raaijmakers).
+
+*Geschichtsquellen des deutschen Mittelalters*, "Bruun", https://www.geschichtsquellen.de/autor/1234, and "Vita s. Eigilis abbatis Fuldensis", https://www.geschichtsquellen.de/werk/724, consulted 31 December 2026.
+
+Hoffmann, Hartmut, "Autographa des früheren Mittelalters", *Deutsches Archiv für Erforschung des Mittelalters*, 57, 2001, pp. 1–62, at pp. 30–32 (cited in *Geschichtsquellen*).
+
+Ineichen-Eder, Christine E., "Theologisches und philosophisches Lehrmaterial aus dem Alkuin-Kreise", *Deutsches Archiv für Erforschung des Mittelalters*, 34, 1978, pp. 192–201 (cited in *Geschichtsquellen*).
+
+Ineichen-Eder, Christine E., "Künstlerische und literarische Tätigkeit des Candidus-Brun von Fulda", *Fuldaer Geschichtsblätter*, 56, 1980, pp. 201–217 (cited in *Geschichtsquellen* and by Raaijmakers).
+
+Krönert, Klaus, "Réformer la vie monastique ou réformer l'Empire? La Vie d'Eigil de Fulda par Brun Candidus (vers 840)", *Médiévales*, 62, 2012, pp. 49–65, https://journals.openedition.org/medievales/6645, consulted 31 December 2026.
+
+Löwe, Heinz, in Wilhelm Wattenbach and Wilhelm Levison, *Deutschlands Geschichtsquellen im Mittelalter*, 6, Weimar, 1990, pp. 695–698 (cited in *Geschichtsquellen* and by Raaijmakers).
+
+Raaijmakers, Janneke, *Sacred Time, Sacred Space. History and Identity at the Monastery of Fulda (744–856)*, thesis, Universiteit van Amsterdam, 2003, chapters III and IV, consulted 31 December 2026.
+
+Wachtel, Alois, "Bruun (Candidus)", *Neue Deutsche Biographie*, 2, 1955, pp. 691–692, online version, consulted 31 December 2026.

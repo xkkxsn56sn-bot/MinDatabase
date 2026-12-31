@@ -5547,6 +5547,41 @@
       "sha256": "1cbe65486f3b0ec3d15157d8153393c3dd40e0954af528dc970ffb6c2842f862"
     },
     {
+      "path": "Images/Candidus-of-Fulda/candidus-of-fulda-01-zoom.jpg",
+      "width": 1665,
+      "height": 1173,
+      "bytes": 839095,
+      "sha256": "26b87dc3bddc504d6abb5e81c2efd2d381cf53f91efaba89c950db0e8aa87e90"
+    },
+    {
+      "path": "Images/Candidus-of-Fulda/candidus-of-fulda-02-zoom.jpg",
+      "width": 1694,
+      "height": 1190,
+      "bytes": 656288,
+      "sha256": "4336148df5b99e1a9228554fcc13e7459e26649e7f8111b5b4dc64d121a4fa4c"
+    },
+    {
+      "path": "Images/Candidus-of-Fulda/candidus-of-fulda-03-zoom.jpg",
+      "width": 1909,
+      "height": 3000,
+      "bytes": 1105700,
+      "sha256": "c6400687bdbdcf861e06d11ff7922124938d1b7b78a28aea87210c24a4fd4bc1"
+    },
+    {
+      "path": "Images/Candidus-of-Fulda/candidus-of-fulda-04-zoom.jpg",
+      "width": 1960,
+      "height": 2935,
+      "bytes": 986251,
+      "sha256": "5c6d8423136b7604f8b4eb64b33d56fa7355739f9d6b1d1235ed97eaa0dbe2dd"
+    },
+    {
+      "path": "Images/Candidus-of-Fulda/candidus-of-fulda-05-zoom.jpg",
+      "width": 1990,
+      "height": 2935,
+      "bytes": 1071010,
+      "sha256": "e967f34aeae3d376ad321c6b51afccd866ba8026a9944d1df50c53d7e701a3a0"
+    },
+    {
       "path": "Images/Cappella-Bardi/cappella-bardi-05-zoom.jpg",
       "width": 3000,
       "height": 1918,
