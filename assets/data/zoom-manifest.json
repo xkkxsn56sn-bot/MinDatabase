@@ -19645,6 +19645,69 @@
       "sha256": "0ab6d45a5ead64c61266c081b1d40b8a55c4f2527dc6e61d13599e6feae127d4"
     },
     {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-53-zoom.jpg",
+      "width": 2160,
+      "height": 3000,
+      "bytes": 1382579,
+      "sha256": "543194c6ee1a16e60a5da68921aa29a3a7c3b05840865afd530bd52e5398a143"
+    },
+    {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-55-zoom.jpg",
+      "width": 1881,
+      "height": 2628,
+      "bytes": 1168753,
+      "sha256": "bbf8eeb2e15f4d32fef1f56f211cf4d41c59d9434f0c4ce99248dffb617d1ece"
+    },
+    {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-70-zoom.jpg",
+      "width": 2198,
+      "height": 3000,
+      "bytes": 1361195,
+      "sha256": "c222f7fc85727eea0d1ff9c9927b553436e1602c9ef43fd5dfacf2318fdb33a7"
+    },
+    {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-80-zoom.jpg",
+      "width": 1751,
+      "height": 2404,
+      "bytes": 969445,
+      "sha256": "02d097fa7d3dc2fa07b17af8d13df1609ab0fd605c1580937f168158a4e13f81"
+    },
+    {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-81-zoom.jpg",
+      "width": 1884,
+      "height": 3000,
+      "bytes": 1195930,
+      "sha256": "24c70d059a9052616f82546f1235f9ac1d3eb44fbf9b1b872e2a06fbba729c9e"
+    },
+    {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-82-zoom.jpg",
+      "width": 1967,
+      "height": 3000,
+      "bytes": 1259543,
+      "sha256": "38fee7d4c353c19001012217c9914cf47b2758633128a0df4af333d38d1b00ea"
+    },
+    {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-85-zoom.jpg",
+      "width": 2148,
+      "height": 3000,
+      "bytes": 1341970,
+      "sha256": "69d1ef10cf8e9a4eb1574ba14c49bb75c95ad8d74f389fd16994597af1738796"
+    },
+    {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-86-zoom.jpg",
+      "width": 816,
+      "height": 3000,
+      "bytes": 1176421,
+      "sha256": "31b16f7e4c942a1d46ff45e88d61971e447863c22d024e89fee93cea3f36818b"
+    },
+    {
+      "path": "Images/Maestro-del-Registrum-Gregorii/maestro-del-registrum-gregorii-87-zoom.jpg",
+      "width": 3000,
+      "height": 1629,
+      "bytes": 847676,
+      "sha256": "cfe7aeaea7ff90b12f25cde567801cfb25adf3a0f2b5db522e21199f19d197ae"
+    },
+    {
       "path": "Images/Maestro-del-San-Francesco-Bardi/maestro-del-san-francesco-bardi-10-zoom.jpg",
       "width": 1756,
       "height": 3000,
