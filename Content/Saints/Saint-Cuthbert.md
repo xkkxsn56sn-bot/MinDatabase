@@ -66,7 +66,7 @@ meta:
     list:
       - "Wooden coffin with incised figures, 698 - Durham Cathedral"
       - "St Cuthbert Gospel, Wearmouth-Jarrow, early eighth century - London, British Library, Add MS 89000"
-      - "Lindisfarne Gospels, written in honour of God and Cuthbert, c. 715–720 - London, British Library, Cotton MS Nero D IV"
+      - "Lindisfarne Gospels, written in honour of God and Cuthbert, late 7th or early 8th century - London, British Library, Cotton MS Nero D IV"
       - "Bede's Lives of Cuthbert with the portrait of Æthelstan, c. 934 - Cambridge, Corpus Christi College, MS 183"
       - "Stole and maniple embroidered for Bishop Frithestan, 909–916 - Durham Cathedral"
       - "Bede's prose Life, illustrated, Durham, last quarter of the twelfth century - London, British Library, Yates Thompson MS 26"
@@ -102,10 +102,18 @@ scholars:
     url: "/scholars.html#bonner-gerald"
   - title: "Brown, Michelle P."
     url: "/scholars.html#brown-michelle-p"
+  - title: "Brown, Thomas Julian"
+    url: "/scholars.html#brown-thomas-julian"
+  - title: "Bruce-Mitford, Rupert"
+    url: "/scholars.html#bruce-mitford-rupert"
   - title: "Colgrave, Bertram"
     url: "/scholars.html#colgrave-bertram"
+  - title: "Gameson, Richard"
+    url: "/scholars.html#gameson-richard"
   - title: "Kitzinger, Ernst"
     url: "/scholars.html#kitzinger-ernst"
+  - title: "Nees, Lawrence"
+    url: "/scholars.html#nees-lawrence"
   - title: "Raine, James"
     url: "/scholars.html#raine-james"
   - title: "Rollason, David"
@@ -232,7 +240,7 @@ What is known of their making comes from a note added at the end of the Gospel o
 
 Aldred adds that Æthelwald, bishop after Eadfrith, bound it, that the anchorite Billfrith<a href="/endnotes.html#fn-billfrith" class="footnote"><sup>5</sup></a> made the ornaments of gold, silver and gems for the cover, and that he, Aldred, glossed it in English. The note was written more than two centuries after the book, but most scholars accept its information on Eadfrith and Æthelwald, who were bishops of Lindisfarne in succession.
 
-Eadfrith was bishop from 698 to 721, and he was the bishop at whose request Bede wrote the prose Life. The Gospels are usually dated to the years around 715–720; Janet Backhouse preferred about 700, while [Michelle P. Brown](/scholars.html#brown-michelle-p), in *The Lindisfarne Gospels: Society, Spirituality and the Scribe* (2003), argued for about 715–720.
+Eadfrith was bishop from 698 to 721 or 722, and he was the bishop at whose request Bede wrote the prose Life. The date of the Gospels is disputed. [Rupert Bruce-Mitford](/scholars.html#bruce-mitford-rupert) and [Julian Brown](/scholars.html#brown-thomas-julian) dated the book about 698. [Richard Gameson](/scholars.html#gameson-richard) places it between the late 690s and about 710, and [Michelle Brown](/scholars.html#brown-michelle-p), author of *The Lindisfarne Gospels: Society, Spirituality and the Scribe* (2003), between about 710 and 722. [Lawrence Nees](/scholars.html#nees-lawrence) thinks that the 720s or 730s should also be considered.
 
 Brown also read the book as part of the cult of Cuthbert. In her reading, the making of a great Gospel book by the bishop himself, as a single long act of prayer, was the monastic counterpart of the elevation of 698: the community honoured its saint with the book that would stand on the altar above his body.
 
@@ -367,7 +375,7 @@ Inner Farne, where Cuthbert lived and died, lies a short distance off the coast 
 - Oak coffin with incised Christ and evangelist symbols, Virgin and Child, archangels and apostles, 698 (Durham Cathedral).
 - Pectoral cross of gold and garnets, seventh century, found in the coffin in 1827 (Durham Cathedral).
 - St Cuthbert Gospel, Wearmouth-Jarrow, c. 710–730, found in the coffin in 1104 (British Library, Add MS 89000).
-- Lindisfarne Gospels, written by Eadfrith for God and Cuthbert, c. 715–720 (British Library, Cotton MS Nero D IV).
+- Lindisfarne Gospels, written by Eadfrith for God and Cuthbert, late 7th or early 8th century (British Library, Cotton MS Nero D IV).
 - Stole and maniple made for Bishop Frithestan by order of Queen Ælfflæd, 909–916 (Durham Cathedral).
 - Bede's Lives of Cuthbert with the portrait of Æthelstan, c. 934 (Cambridge, Corpus Christi College, MS 183).
 - Illustrated prose Life, Durham, c. 1100 or early twelfth century (Oxford, University College, MS 165).
