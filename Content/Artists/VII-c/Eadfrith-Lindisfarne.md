@@ -54,7 +54,7 @@ meta:
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Date of the Gospels: about 698 (Bruce-Mitford, Julian Brown); late 690s to about 710 (Gameson); about 710s to 722 (Michelle Brown); 720s or 730s possible (Nees)"
+      - "Date of the Gospels: about 698 (Bruce-Mitford, Julian Brown); late 690s to about 710 (Gameson); about 710 to 722 (Michelle Brown); 720s or 730s possible (Nees)"
       - "Value of the colophon: accepted by most scholars; probably false according to Nees, and in any case no proof of date or place"
       - "One hand or two: largely one man, with modest contributions from another (Gameson); a second artist for the green of the canon tables (Pulliam, after Bruce-Mitford)"
       - "Unfinished details as a sign that work stopped at Eadfrith's death - Michelle Brown's hypothesis"

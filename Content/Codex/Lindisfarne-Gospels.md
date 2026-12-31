@@ -66,7 +66,7 @@ meta:
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
       - "Place of production: Ireland, Echternach and Jarrow were proposed by earlier scholars; most recent studies accept Lindisfarne"
-      - "Date: about 698 (Bruce-Mitford, Julian Brown); late 690s to about 710 (Gameson); about 710s to 722 (Michelle Brown); 720s or 730s possible (Nees); no absolute date can be fixed"
+      - "Date: about 698 (Bruce-Mitford, Julian Brown); late 690s to about 710 (Gameson); about 710 to 722 (Michelle Brown); 720s or 730s possible (Nees); no absolute date can be fixed"
       - "Aldred's colophon: some scholars read it as shaped by tenth-century concerns, others find it confirmed by independent evidence"
       - "Royal patronage: plausible, but undocumented and speculative"
       - "Assistants or secondary hands: debated, but not conclusively demonstrated"
