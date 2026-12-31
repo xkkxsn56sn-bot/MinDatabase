@@ -513,7 +513,7 @@ The phrase *studuit complere* would then describe an intellectual and organizing
 
 Crivello compared Godescalc with Dagulf, the scribe of the later psalter for Pope Hadrian. He suggested that Dagulf replaced Godescalc as head of the court scriptorium some years later.
 
-[Ernst Dümmler](/scholars.html#dummler-ernst) thought that a letter of Alcuin to a *scriniarius* named Dogvulfus perhaps concerns Dagulf, but the year of the letter is uncertain. The word *scriniarius* suggests a keeper of documents.
+[Ernst Dümmler](/scholars.html#dummler-ernst) thought that a letter of Alcuin to a *scriniarius* named Dogvulfus perhaps concerns Dagulf. His edition of 1895 dates the letter to about 789–796. The word *scriniarius* suggests a keeper of documents.
 
 Dagulf's name appears in the dedicatory poem of the psalter now in Vienna. Like Godescalc, he calls himself a servant of the king, «exiguus famulus».
 
@@ -2871,7 +2871,7 @@ When Hadrian died in 795, Charles mourned him deeply. He had an epitaph composed
 
 That epitaph is still in the portico of Saint Peter's in Rome. It is one of the finest Carolingian inscriptions.
 
-The Dagulf Psalter, intended for Hadrian, was probably never sent. The pope may have died before it could be sent.
+The Dagulf Psalter was intended for Hadrian, but whether it ever reached him is disputed. The pope may have died before it could be sent.
 
 ## Early Scholarship
 
@@ -3364,7 +3364,7 @@ The psalter gives a precise limit for its date. Pope Hadrian I, to whom it was d
 
 Its text is the Gallican psalter, Jerome's revision of the Latin psalms from the Greek. Mütherich saw it as an example of the court's care for correct texts.
 
-The image is a scan from a printed reproduction, published in an exhibition catalogue of 1979. The folio is not given in the source.
+The image is a scan from a printed reproduction, published in an exhibition catalogue of 1979. The page is folio 24v, the title page of the Psalms.
 
 ### Comparison: The Dagulf Psalter
 

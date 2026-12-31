@@ -334,9 +334,9 @@ Florentine Mütherich listed the Dagulf Psalter among the first books of the cou
 
 The comparison shows how the court presented its books. Both Godescalc and Dagulf wrote in gold, for the king and for the Church. Both named themselves in verse. Both books were linked with Pope Hadrian. The court school was born from such royal gifts.
 
-The two scribes also differ. Godescalc used uncial on purple, Dagulf capitals on a pale ground. Godescalc's book opens with full-page pictures, while this page has only ornament. The psalter was probably made about ten years later. The court school was already varying its forms.
+The two scribes also differ. Godescalc used uncial on purple, Dagulf capitals on a pale ground. Godescalc's book opens with full-page pictures, while this page has only ornament, apart from tiny figures in the corners of the frame. The psalter was probably made about ten years later. The court school was already varying its forms.
 
-The photograph was scanned from a printed reproduction, an exhibition catalogue of 1979. The colours are those of the printed page. The folio number is not given in the source. The page shows some stains on the parchment. The zoom shows the gold letters and the ornament of the frame.
+The photograph was scanned from a printed reproduction, an exhibition catalogue of 1979. The colours are those of the printed page. The page is folio 24v, the title page of the Psalms. The page shows some stains on the parchment. The zoom shows the gold letters and the ornament of the frame.
 
 ### Comparison: The Ada Gospels
 
