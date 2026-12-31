@@ -456,7 +456,7 @@ The small folding triptych in the Galleria Nazionale, Parma, is complete. It com
 
 ### A Triptych Divided Between Washington, Worcester and Los Angeles
 
-Four fragments of a second folding triptych are in three American museums. The *Crucifixion* in Washington would have stood above the central image. The wings with saints are at Worcester, and the *Annunciation* from their gables is in the J. Paul Getty Museum, Los Angeles.
+Parts of a second folding triptych are in three American museums. The *Crucifixion* in Washington would have stood above the central image. The wings with saints are at Worcester, and the *Annunciation* from their gables is in the J. Paul Getty Museum, Los Angeles.
 
 Sandberg Vavalà wrote about the reconstruction in 1939, in a text printed in 1969. The exhibition at the Getty in 2021 tested it by technical means. The National Gallery of Art dates the *Crucifixion* about 1340–1345, and the Getty checklist gave the same date to the *Annunciation*. The Getty's own caption still reads about 1348–1350.
 
@@ -472,7 +472,43 @@ Christ hangs between four angels. Two catch the blood from his hands and one the
   <figcaption>Attributed to Paolo Veneziano, <em>The Annunciation</em>, c. 1348–1350 according to the museum's record, c. 1340–1345 in the exhibition checklist of 2021, gables of the wings of a portable triptych. Tempera and gold leaf on panel, 16.7 × 20.3 cm (both panels). Los Angeles, J. Paul Getty Museum, 87.PB.117. Image: <a href="https://www.getty.edu/art/collection/object/103RJ7">J. Paul Getty Museum, Los Angeles</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
-Gabriel kneels on rocky ground, and the words of his greeting are written in red beside him. The Virgin sits in the other gable on a yellow throne and holds a book. The Worcester wings show George, John the Baptist, Michael, Francis, Barbara and Anthony Abbot, with Christopher and Blaise on the outside. The Worcester wings are not reproduced here; no free reproduction is available.
+Gabriel kneels on rocky ground, and the words of his greeting are written in red beside him. The Virgin sits in the other gable on a yellow throne and holds a book.
+
+Seven panels from the two wings are at Worcester. They have lost their original frame and are now mounted in one row. Six of them show George, Francis, the archangel Michael, John the Baptist, Barbara and Anthony Abbot, each with the name in red letters. The larger panel in the middle shows Mary Magdalene lifted by two angels. She is covered by her long hair, and before her breast she holds a gold disc with the face of Christ. Rocks and small trees lie below her feet.
+
+<figure data-no-download>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-88.jpg" alt="Seven small panels side by side in one gilded frame with arches, shells and twisted columns, on a black background. From the left: Saint George in blue armour and a red cloak, with a lance and a sword; Saint Francis in a brown habit, with a red book; the archangel Michael with a staff and a blue globe, standing on a green dragon. In the wider central panel Mary Magdalene, covered to the ankles by her long brown hair, holds a gold disc with the head of Christ and is lifted by two angels above rocks and small trees, under a dark blue arc of sky with stars. Then John the Baptist in a green mantle, with a scroll; Saint Barbara, crowned, in a blue dress patterned with gold, with a palm branch; and Saint Anthony Abbot in a blue hood and brown mantle, leaning on a stick.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Seven Saints</em>, about 1340–1345 in the Getty checklist of 2021, inner faces of the wings of a portable triptych. Tempera and gold leaf on panel, 46.7 × 97.3 cm with the frame. Worcester, Massachusetts, Worcester Art Museum, inv. 1927.19. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
+
+The National Gallery of Art proposes the original order by comparison with the Parma triptych. The left wing had Michael and the Baptist above George and Francis. The right wing had the Magdalene above Barbara and Anthony Abbot. De Marchi thinks that the Parma triptych came first and that this one is a more refined version of it. He notes that the wings of the angels were painted in blue and green and then scratched to bring out the gold beneath.
+
+When the triptych was closed, it showed Christopher and Blaise on a red ground. When the wings were cut into panels, these two figures were cut as well, and much of their paint is lost. The next five images show the backs of panels.
+
+<figure data-no-download>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-89.jpg" alt="Tall narrow panel with a strip of bare wood at the top. On a red ground stands Saint Christopher, cut off by the right edge so that only the side of his face, with brown hair tied at the neck, and half of his dark-edged halo remain. He wears a grey robe and a green mantle knotted on the shoulder. In his raised hand he grips a thin trunk that ends in palm leaves. White letters from his name stand on both sides of the hand.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Saint Christopher</em>, upper part, about 1340–1345 in the Getty checklist of 2021, outer face of a wing. Tempera on panel. Worcester, Massachusetts, Worcester Art Museum, inv. 1927.19. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-90.jpg" alt="Tall narrow panel, badly worn. Folds of a dark green mantle hang at the left and a grey tunic at the right, above a bare leg that slants down towards dark water. Red ground shows at both sides. Large losses in the middle and at the bottom lay bare the wood and the pale ground.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Saint Christopher</em>, lower part, about 1340–1345 in the Getty checklist of 2021, outer face of a wing. Tempera on panel. Worcester, Massachusetts, Worcester Art Museum, inv. 1927.19. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-91.jpg" alt="Panel with the half-length figure of Saint Blaise on a red ground. The bearded bishop wears a pale mitre with brown bands and a dark mantle over a reddish garment, and lifts a gloved hand in front of his chest. A dark line edges his halo. White letters of his name stand at the left and right. A large part of the paint on the right side of the face and body is lost, down to the pale ground.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Saint Blaise</em>, upper part, about 1340–1345 in the Getty checklist of 2021, outer face of a wing. Tempera on panel. Worcester, Massachusetts, Worcester Art Museum, inv. 1927.19. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-92.jpg" alt="Tall narrow panel with the left half of the lower body of Saint Blaise. A dark green mantle with a pale edge hangs over a pinkish robe with a yellow-brown hem and a white garment below. The ground is red above and dark grey-green under the feet.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Saint Blaise</em>, lower part, left half, about 1340–1345 in the Getty checklist of 2021, outer face of a wing. Tempera on panel. Worcester, Massachusetts, Worcester Art Museum, inv. 1927.19. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
+
+<figure data-no-download>
+  <img src="/Images/Paolo-Veneziano/paolo-veneziano-93.jpg" alt="Tall narrow panel with the right half of the lower body of Saint Blaise. The dark green mantle falls over a pinkish robe with a yellow-brown hem and a white garment, and the tip of a black shoe shows below. At the right stands the shaft of his crozier, in black and white sections. Large losses at the top lay bare the pale ground.">
+  <figcaption>Attributed to Paolo Veneziano, <em>Saint Blaise</em>, lower part, right half, about 1340–1345 in the Getty checklist of 2021, outer face of a wing. Tempera on panel. Worcester, Massachusetts, Worcester Art Museum, inv. 1927.19. Image courtesy of Worcester Art Museum, Massachusetts, USA.</figcaption>
+</figure>
 
 ### The Avignon Madonna
 
