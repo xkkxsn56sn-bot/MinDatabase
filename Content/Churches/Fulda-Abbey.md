@@ -149,7 +149,7 @@ The crypts were built under Eigil. Lynda Coon has argued that their altars prese
 
 <figure>
   <img src="/Images/Fulda-Abbey/fulda-abbey-14.jpg" data-zoom-src="/Images/Fulda-Abbey/fulda-abbey-14-zoom.jpg" alt="Page of an early printed book. At the top an engraving shows, at the left, a classical arcaded building with a block inside it and, in a window, a man holding a crozier; at the right a rearing unicorn charges a group of sheep, which flee. Beneath the engraving is the caption RATGARII ABBATIS SCHEMA, followed by Latin prose and indented lines of verse in roman and italic type, with a marginal note. The edge of the facing page is visible at the right.">
-  <figcaption>The unicorn and the sheep, with the caption “Ratgarii abbatis schema”, in Christoph Brouwer, Fuldensium antiquitatum libri IV, Antwerp, 1612, p. 90. Raaijmakers reads the image as Ratger depicted as a unicorn. Engraving. Image: <a href="https://commons.wikimedia.org/wiki/File:Fuldensium_antiquitatum_libri_IIII_(IA_fuldensiumantiqu00brou).pdf">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>A man with a crozier and the unicorn attacking the sheep, with the caption “Ratgarii abbatis schema”, engraving after a lost miniature of the Vita Aegil, in Christoph Brouwer, Fuldensium antiquitatum libri IV, Antwerp, 1612, p. 90. Raaijmakers reads the image as Ratger depicted as a unicorn. Engraving. Image: <a href="https://commons.wikimedia.org/wiki/File:Fuldensium_antiquitatum_libri_IIII_(IA_fuldensiumantiqu00brou).pdf">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 The new church became a cause of conflict in the community. The monks complained to the ruler in a petition, the *Supplex libellus*, in two versions of 812 and 816/817. In chapter 15 they protested to Charlemagne, and later to Louis the Pious<a href="/endnotes.html#fn-louis-pious" class="footnote"><sup>2</sup></a>, against grants of the abbey's property. Ratger's abbacy ended in 817, and Eigil became abbot in 818.
@@ -215,7 +215,7 @@ The later history of the abbey and the building of the present cathedral are out
   <figcaption>Fulda, St Michael’s Church, the crypt seen through an opening. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fulda_St._Michaelskirche_Krypta_103.jpg">GFreihalter</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The photographs show a round church: a ring of columns with an ambulatory around it, and below it a crypt with a single central column. Raaijmakers treats the chapel of St Michael in her chapter on the abbacy of Eigil, and Otfried Ellger has studied it as a cemetery and burial church of the Carolingian monastery. Krautheimer counted the Anastasis rotunda in Jerusalem among the buildings that early medieval builders most often copied. The sources used for this page give no dates for the building or for its later alterations.
+The photographs show a round church: a ring of columns with an ambulatory around it, and below it a crypt with a single central column. Raaijmakers treats the chapel of St Michael in her chapter on the abbacy of Eigil, and Otfried Ellger has studied it as a cemetery and burial church of the Carolingian monastery. Krautheimer counted the Anastasis rotunda in Jerusalem among the buildings that early medieval builders most often copied. Eigil built the church. A notice by Hrabanus Maurus gives 15 January 822 as the day of its dedication, and his martyrology gives the following day. The sources used for this page give no dates for its later alterations.
 
 ### The tomb of Boniface and the crypts
 
@@ -322,6 +322,8 @@ Candidus, *Vita Aegil*, ed. Gereon Becht-Jördens, *Vita Aegil abbatis Fuldensis
 *Codex diplomaticus Fuldensis*, ed. Ernst F. J. Dronke, Kassel, 1850 (cited in Raaijmakers 2003 and 2012).
 
 Eigil, *Vita Sturmi*, ed. Pius Engelbert, *Die Vita Sturmi des Eigils von Fulda. Literarkritisch-historische Untersuchung und Edition*, Veröffentlichungen der Historischen Kommission für Hessen und Waldeck 29, Marburg, 1968 (cited in Raaijmakers 2003 and 2012).
+
+Hrabanus Maurus, *Carmina*, XLII, ed. Ernst Dümmler, *Monumenta Germaniae Historica, Poetae Latini aevi Carolini*, II, Berlin, 1884, p. 209.
 
 *Supplex libellus monachorum Fuldensium Carolo imperatori porrectus* (812 and 816/817), ed. Josef Semmler, Corpus Consuetudinum Monasticarum 1, pp. 319–327 (cited in Raaijmakers 2012).
 
