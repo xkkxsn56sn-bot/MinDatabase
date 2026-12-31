@@ -694,7 +694,7 @@ ZOOM_REF_RE = re.compile(r'\bdata-zoom-src="([^"]+)"')
 # e forma context- si importano da codex_image_names, cosi' le due regole non
 # possono divergere.
 ZOOM_LABELS = "|".join(re.escape(label) for label in codex_image_names.LABELS)
-ZOOM_BASE_TAIL = (r"(?:\d{2,}|(?:f\d+[rv](?:-\d+[rv])?|f-[ivxlc]+-[rv]|f\d+-\d+|p\d+)(?:-d\d{2}|-alt)*"
+ZOOM_BASE_TAIL = (r"(?:\d{2,}|(?:f\d+(?:bis)?[rv](?:-\d+[rv])?|f-[ivxlc]+-[rv]|f\d+-\d+|p\d+)(?:-d\d{2}|-alt)*"
                   rf"|{ZOOM_LABELS}|{codex_image_names.CONTEXT_RE})")
 ZOOM_NAME_RE = re.compile(rf"^(?P<base>.+-{ZOOM_BASE_TAIL})-zoom(?:-v(?:[2-9]|[1-9]\d+))?\.jpg$")
 ZOOM_MANIFEST = REPO_ROOT / "assets" / "data" / "zoom-manifest.json"

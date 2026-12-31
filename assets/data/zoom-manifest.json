@@ -7080,6 +7080,594 @@
       "sha256": "a215572163b9a577f2cee1879ea3faefb6d6c35c96d4d596bc0cc6e6900eb999"
     },
     {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-01-zoom.jpg",
+      "width": 3000,
+      "height": 1755,
+      "bytes": 1920828,
+      "sha256": "2403aef467bacb48e85094cd8175f56bde31d952931d440cac33c2c6a08b9639"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-binding-zoom.jpg",
+      "width": 3000,
+      "height": 1751,
+      "bytes": 2260236,
+      "sha256": "6942dda6139c8258c44e85a7816931e83bc49ec1a2995c95b5e49e4222936524"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f001r-d01-zoom.jpg",
+      "width": 1900,
+      "height": 370,
+      "bytes": 183333,
+      "sha256": "bc37661b218e61ed0c96c354dd2a552a466dfa1ae5f47eacf0ded56223b64c4c"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f001r-d02-zoom.jpg",
+      "width": 3000,
+      "height": 988,
+      "bytes": 1086268,
+      "sha256": "c751eea85a1b661989996f0651b1272df194b00f1f0b8ca92b7a5512425984d6"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f001r-zoom.jpg",
+      "width": 2483,
+      "height": 3000,
+      "bytes": 2744609,
+      "sha256": "661a876eb588a5b6d3ab9e81f80300b24e8b5ade651caf8cd33493be4b536d53"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f002r-zoom.jpg",
+      "width": 2485,
+      "height": 3000,
+      "bytes": 2287505,
+      "sha256": "b0079b44ea8745e59b76d975c56d17eb27ba4cd38e369180a139ac5e99be36d8"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f003r-d01-zoom.jpg",
+      "width": 1660,
+      "height": 580,
+      "bytes": 274653,
+      "sha256": "81ffafa5d0b3ca6c7d7baa9afef0f30c513cfdc4aed99f0b0dce389e2005b1d8"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f003r-zoom.jpg",
+      "width": 2503,
+      "height": 3000,
+      "bytes": 2156338,
+      "sha256": "92c97bcbf4817f8af0c4011917cfec5451b5e312eee6f4e52bddd0683c9159ad"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f004r-zoom.jpg",
+      "width": 2466,
+      "height": 3000,
+      "bytes": 2340072,
+      "sha256": "96b2f2da5e5ca2a2cc83c90ced58129ba06fe9da3a716f939ea6f268a72fbfe9"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f005r-zoom.jpg",
+      "width": 2458,
+      "height": 3000,
+      "bytes": 2462354,
+      "sha256": "8704236a471f918269169dbc7cc1a10e89bf390454e57267e2b80c29ee6e5719"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f005v-zoom.jpg",
+      "width": 2444,
+      "height": 3000,
+      "bytes": 2568096,
+      "sha256": "b848def5ca17215c725b42c28145aed60266bbffd124f526571772c08568c5ad"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f006r-zoom.jpg",
+      "width": 2496,
+      "height": 3000,
+      "bytes": 2786856,
+      "sha256": "68e690e2482666b1ad267cbd15110add0789ad16d5a8379a8ff7e3a742c32a93"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f006v-zoom.jpg",
+      "width": 2460,
+      "height": 3000,
+      "bytes": 2454338,
+      "sha256": "423915b760716010eb084fb6ce9994ae45bd37e772b4885cfb6d4e6a573f5cba"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f007r-zoom.jpg",
+      "width": 2481,
+      "height": 3000,
+      "bytes": 2341234,
+      "sha256": "85f545d87e3b9ecfcbb0fe90b30a3f9d4de03ec356206d29fe81934868554ae9"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f007v-d01-zoom.jpg",
+      "width": 585,
+      "height": 585,
+      "bytes": 120306,
+      "sha256": "4501069e0ac87355f216bcec595fe5749b5600695788ebea9c38be4985561dbf"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f007v-zoom.jpg",
+      "width": 2446,
+      "height": 3000,
+      "bytes": 2345112,
+      "sha256": "bac62453ea142121fbb90e130fdf0f28ff85fe287a2804821c888fd1ebe8b8fa"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f008r-zoom.jpg",
+      "width": 2462,
+      "height": 3000,
+      "bytes": 2432008,
+      "sha256": "9ad699943ab057283cab485214431a954f712dcc4835d9781fafc0290fab643c"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f008v-zoom.jpg",
+      "width": 2434,
+      "height": 3000,
+      "bytes": 2389215,
+      "sha256": "e3221bcd943d4001b5973891cb8cb8c00e9bd7a2979c080e85ed4b47d7c9943b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f009v-zoom.jpg",
+      "width": 2438,
+      "height": 3000,
+      "bytes": 2448790,
+      "sha256": "6bc6a539e9051569b48973ecee72c4c898e5c73858270164a41444afe5a14ad9"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f010r-zoom.jpg",
+      "width": 2387,
+      "height": 3000,
+      "bytes": 1939779,
+      "sha256": "5bd86e799557121fec7c841ec68a4f504b52422c78e263fb1b8fcf3173146c4c"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f010v-zoom.jpg",
+      "width": 2391,
+      "height": 3000,
+      "bytes": 2364961,
+      "sha256": "eee252bb375b5d2a8370803eea7d4279b55dba920dcea949f1dc004f1256a979"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f011r-d01-zoom.jpg",
+      "width": 3000,
+      "height": 286,
+      "bytes": 296421,
+      "sha256": "a74ebf0dc94a69b2fed6493dbd12691d211d554c218ae9252c0b1c86bf343829"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f011r-d02-zoom.jpg",
+      "width": 3000,
+      "height": 604,
+      "bytes": 647263,
+      "sha256": "9e3ada6d718a807f0bfdbe56d8e13d5adf9f48ca12e86722b868c51136a39fcc"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f011r-d03-zoom.jpg",
+      "width": 1005,
+      "height": 480,
+      "bytes": 189734,
+      "sha256": "1232cb91ca301e9e0410c7d72e89b1f17fb40d2c41d958305403a10d24e98994"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f011r-d04-zoom.jpg",
+      "width": 1680,
+      "height": 1280,
+      "bytes": 912219,
+      "sha256": "edd72619ea92fe56ea348618247eca005d041645d21fe708e881a8e2ce6f6521"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f011r-d05-zoom.jpg",
+      "width": 1600,
+      "height": 1050,
+      "bytes": 706324,
+      "sha256": "b1fda8640b3e54915a6e4f044d80ce30e8064a9343810c436cffd0d4bd08ba8a"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f011r-zoom.jpg",
+      "width": 2462,
+      "height": 3000,
+      "bytes": 3035699,
+      "sha256": "0d7385d5dacbcee4c6ed60f69ae06ecf44c22bd1c3837af582ac99d8c5115a19"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f011v-zoom.jpg",
+      "width": 2444,
+      "height": 3000,
+      "bytes": 2511216,
+      "sha256": "49e6645d86a4fe2e4f7db13e7286a15d6e0d36c5e61cf74b5bb8ec98dd8d3c22"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f012r-zoom.jpg",
+      "width": 2467,
+      "height": 3000,
+      "bytes": 2416080,
+      "sha256": "47f60f226a2973666ecd9e47d1839c8f7904d61945fec95e140ee7458cb2ba78"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f012v-zoom.jpg",
+      "width": 2449,
+      "height": 3000,
+      "bytes": 2242924,
+      "sha256": "78d0ab68cdbafedd4df8bee47b38138c6075c40d5cfbcc39e6a06c57e7bc3aee"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f016r-zoom.jpg",
+      "width": 2495,
+      "height": 3000,
+      "bytes": 2612243,
+      "sha256": "9168c64f509fe03144501f48ee2a0d09a4e7d0ad208a16fb8c9a9e1cbbb24a17"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f018r-zoom.jpg",
+      "width": 2443,
+      "height": 3000,
+      "bytes": 2469851,
+      "sha256": "b2d0bcae72e902da70861fbf44de30fbc334002fb3e3308b3fabf36d49ed7338"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f022r-zoom.jpg",
+      "width": 2452,
+      "height": 3000,
+      "bytes": 2336790,
+      "sha256": "5ef8694979a0cbffde14a73a44f5fad960894a95974f0b98fa36974e0a4e8bd7"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f023v-zoom.jpg",
+      "width": 2454,
+      "height": 3000,
+      "bytes": 2349590,
+      "sha256": "b31dff7fb5136c5dc192288a8db4873d0d9100d1dbef12d68d57792cf000e50e"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f024v-zoom.jpg",
+      "width": 2440,
+      "height": 3000,
+      "bytes": 2671700,
+      "sha256": "17c9621d5511ed98f4f9f49ee7ddd33c6b9e12639804f363854e4e9ae055551a"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f025r-zoom.jpg",
+      "width": 2503,
+      "height": 3000,
+      "bytes": 2714693,
+      "sha256": "130acf01504fb5f720e0c6df705018aecf537f55de95db3e7e435c2dafb57302"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f027r-zoom.jpg",
+      "width": 2461,
+      "height": 3000,
+      "bytes": 2463955,
+      "sha256": "79ca59044a9a252bd89b4d42b7f3ef4a1cc737bfbc72ad0eafda99a3300fc474"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f028r-zoom.jpg",
+      "width": 2396,
+      "height": 3000,
+      "bytes": 2401588,
+      "sha256": "d26da4455a9f7fef885f6376e6db99293538c273d91bc2b63580a36b53a00d74"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f030r-zoom.jpg",
+      "width": 2476,
+      "height": 3000,
+      "bytes": 2443199,
+      "sha256": "8b3f68b6791bdd06337eda9257da19bfbf3d6692e1a40c82bd83e44a4d96d4a3"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f032r-zoom.jpg",
+      "width": 2446,
+      "height": 3000,
+      "bytes": 2685933,
+      "sha256": "0be37ee80d69fb1a5aeeb34ae6d2b450b54ad8809f5d7680150f407e2d3b0285"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f034r-zoom.jpg",
+      "width": 2426,
+      "height": 3000,
+      "bytes": 2673139,
+      "sha256": "3e8581f1fd8e93150b5f993c4cc7cf49e52ec2e9924764eeec8d210e3f456da4"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f034v-zoom.jpg",
+      "width": 2423,
+      "height": 3000,
+      "bytes": 2186900,
+      "sha256": "ea2a6d0c742c26a8901ff9f1b72ded5d84e8b11141495e9e47c3121416f6014a"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f036r-zoom.jpg",
+      "width": 2439,
+      "height": 3000,
+      "bytes": 2510989,
+      "sha256": "ca4f04766a36fde85b89f0078fa0eb0acc417af563907211e8f5530ce5272000"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f038r-zoom.jpg",
+      "width": 2417,
+      "height": 3000,
+      "bytes": 2589612,
+      "sha256": "e658fea83d7426dd5a6f0570bd7c067d41389a5db721841dd9fc4aed33b784de"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f040v-zoom.jpg",
+      "width": 2459,
+      "height": 3000,
+      "bytes": 2865399,
+      "sha256": "b028e44623b788107f98d3ff0ee030a55cec27750c66128af92c2582b421f916"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f042v-zoom.jpg",
+      "width": 2428,
+      "height": 3000,
+      "bytes": 2383106,
+      "sha256": "b3a4c23c57a14e8b8d7c737de153f7724e271f1339cb8f3d3308ef9927470411"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f046v-zoom.jpg",
+      "width": 2451,
+      "height": 3000,
+      "bytes": 2457098,
+      "sha256": "f4afdf61d411fbd7e00a5e676c1355877dbf27dcd45523256cc02eaebfa1f5cf"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f050v-zoom.jpg",
+      "width": 2439,
+      "height": 3000,
+      "bytes": 2371996,
+      "sha256": "52e6adaf62782b3f7a3536e95635fe6a84f05442efc539bb8fa4095cd7de3bc0"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f056r-zoom.jpg",
+      "width": 2455,
+      "height": 3000,
+      "bytes": 2583733,
+      "sha256": "b9577077d783c27d8c1a1a4196435f4ba3a1c23767c3e9900663be99ca66213a"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f056v-zoom.jpg",
+      "width": 2471,
+      "height": 3000,
+      "bytes": 2635248,
+      "sha256": "257b005a26b8319a8f00a5348de7889d01067ca59f4ae3cd53623b37f43d32e6"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f060r-zoom.jpg",
+      "width": 2440,
+      "height": 3000,
+      "bytes": 2744490,
+      "sha256": "44de466a54858e341690959dfb36cfc85fa325872cca9ff7cb9f9dff04a7f61b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f062bisr-zoom.jpg",
+      "width": 1230,
+      "height": 3000,
+      "bytes": 1449035,
+      "sha256": "6f3d46ce0ba7361876f94c0185d908131b1ce814639a877bb5cb7df681d9c879"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f062r-zoom.jpg",
+      "width": 2461,
+      "height": 3000,
+      "bytes": 2931699,
+      "sha256": "c933bec3f3a41ebf9ea5239e2e75d3c273896b78648e9cf18ec23094b5fdf1e5"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f063r-zoom.jpg",
+      "width": 2436,
+      "height": 3000,
+      "bytes": 2527127,
+      "sha256": "20b913b8fdf8c0905bb920107471f55fce88f202fc83514ecc41407e363abdc5"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f073r-zoom.jpg",
+      "width": 2453,
+      "height": 3000,
+      "bytes": 2812014,
+      "sha256": "0dc6d56b664330f978145981ea8ec09fa5dc2272946688c0039a27998b3710b1"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f075r-zoom.jpg",
+      "width": 2466,
+      "height": 3000,
+      "bytes": 2244898,
+      "sha256": "aa7e5d36970f2afd29e2a06b0abe9ce1936c934d40d5575d6bc4c9bff8fc9c81"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f081v-zoom.jpg",
+      "width": 2475,
+      "height": 3000,
+      "bytes": 2565538,
+      "sha256": "9c289436cc3a4e4565adc3c43efc7f06e5a111cca1796cbcbd9d39e4a8e781b6"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f083v-zoom.jpg",
+      "width": 2420,
+      "height": 3000,
+      "bytes": 2351084,
+      "sha256": "77af96eff22bbd573803da3980d09757774b21897b4a4e81d7447ccc69427b22"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f091v-zoom.jpg",
+      "width": 2401,
+      "height": 3000,
+      "bytes": 2362100,
+      "sha256": "811d1268555b893629259c9b0c46036a0dc2b135520958cb10ffdb38c66a7bb3"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f095r-zoom.jpg",
+      "width": 2426,
+      "height": 3000,
+      "bytes": 2956879,
+      "sha256": "f1d0fb8d88f43fd5d55c905c6f21bb1b9ae5012bd3cfdfc4ff0ab7d0746c0de5"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f097r-zoom.jpg",
+      "width": 2446,
+      "height": 3000,
+      "bytes": 2921301,
+      "sha256": "4b4c126944c1423727f374bfe77b390778ca0623033f65650d3bcc1c4e660dee"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f097v-zoom.jpg",
+      "width": 2435,
+      "height": 3000,
+      "bytes": 3396191,
+      "sha256": "a4059aa3f495c5f1ddb1ea88973d2a34522db5a7ec563594e2903ce8ebb32f01"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f104r-zoom.jpg",
+      "width": 2429,
+      "height": 3000,
+      "bytes": 2533229,
+      "sha256": "9f456385b23b2a8c75b54de65376b4f0ead21ee1c5446f1425f7ee4d007b473c"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f104v-zoom.jpg",
+      "width": 2422,
+      "height": 3000,
+      "bytes": 2787611,
+      "sha256": "fce60ecf9f7db63269dd04aac865244d7c932cf2a2f95288bd9d25dacfab2666"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f117r-zoom.jpg",
+      "width": 2426,
+      "height": 3000,
+      "bytes": 2833663,
+      "sha256": "8fa641315ea38fc7d88d685f4e893ec61948d1496938082de04395325d63e9e7"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f121v-zoom.jpg",
+      "width": 2436,
+      "height": 3000,
+      "bytes": 2584648,
+      "sha256": "3f2ee4bbfe340ddf6cd49da57dc4b17e1a23ab9e11a39ab0246eb0132f1706bb"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f123r-zoom.jpg",
+      "width": 2450,
+      "height": 3000,
+      "bytes": 2974718,
+      "sha256": "48412b13b1c34d2b7becc5b4f316a96ac6d1a50330e942d2bb7e55c49e1939ab"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f144r-zoom.jpg",
+      "width": 2454,
+      "height": 3000,
+      "bytes": 2633584,
+      "sha256": "063874c2c5987d086b87771584429d8a79d84bb382c5f120bda2d2849d0ceea8"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f144v-zoom.jpg",
+      "width": 2445,
+      "height": 3000,
+      "bytes": 2846507,
+      "sha256": "4010b2a9ab141138ae9ac6c751a79d4da2144cede1160167fe2f3c9f89d2eb0b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f148bisr-zoom.jpg",
+      "width": 2127,
+      "height": 2143,
+      "bytes": 1640540,
+      "sha256": "3137481fdb4bd5cc88e0a879cc1cd22709c3055907e220aa2665b400c5af8aa9"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f148r-zoom.jpg",
+      "width": 2399,
+      "height": 3000,
+      "bytes": 2481330,
+      "sha256": "df427fc036685c973f6066c15a4eebc24f512a858b63c0ee0d5897d371c7ba2e"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f149bisr-zoom.jpg",
+      "width": 2112,
+      "height": 1976,
+      "bytes": 1374426,
+      "sha256": "d964a841689749ab5508fb9c5b2071d0507627d5547757d6e1f400a75c1d9a1b"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f149r-zoom.jpg",
+      "width": 2447,
+      "height": 3000,
+      "bytes": 2527001,
+      "sha256": "18e344e3a9c1346964b971b67c46343e89127b9cd195a54204e8760d937a6db4"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f150v-zoom.jpg",
+      "width": 2411,
+      "height": 3000,
+      "bytes": 2647871,
+      "sha256": "5d7370b05fc21212ac51069ec2e43e99a0f8f6c0de592c1f745121b0f4f5a7f3"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f151r-d01-zoom.jpg",
+      "width": 3000,
+      "height": 642,
+      "bytes": 786473,
+      "sha256": "bd22880fa0b1cb91855c6e868628d1375def2e5238b42c09a50013ddfc7426dc"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f151r-zoom.jpg",
+      "width": 2456,
+      "height": 3000,
+      "bytes": 2469007,
+      "sha256": "613f661a84b7a9b63f096f27daaf003e8dafaed39e4e2c7cd36b6391b29ad66a"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f157r-zoom.jpg",
+      "width": 2465,
+      "height": 3000,
+      "bytes": 2840472,
+      "sha256": "683ad3fe7cb527bbf6ec9ae05c221fc9b1c2a47be98c6bb08ea8f0621f7cb8b6"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f159r-zoom.jpg",
+      "width": 2465,
+      "height": 3000,
+      "bytes": 2625187,
+      "sha256": "8ecf24b4d3b11e3d051b5dff4e7a0b6306a49908b3a807a0e535ea385babe4b8"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f161r-zoom.jpg",
+      "width": 2452,
+      "height": 3000,
+      "bytes": 2859742,
+      "sha256": "299a1b8f44dc5acaad6c3fdf9b449b04049e99a92cbd0cbc11b7488b283b5c63"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f171r-zoom.jpg",
+      "width": 2434,
+      "height": 3000,
+      "bytes": 2668301,
+      "sha256": "a3accf03f47d67135915e59ff5fd5339acc394818ee4c4ad788b282368cd2554"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f179v-zoom.jpg",
+      "width": 2437,
+      "height": 3000,
+      "bytes": 2787013,
+      "sha256": "f182981bb626e8dec1d4c3102b40647e8806a5340d7c70003351aa6cdba3e628"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f181r-zoom.jpg",
+      "width": 2420,
+      "height": 3000,
+      "bytes": 3051343,
+      "sha256": "f883e3d1c9b7d0673b66b91558bea97c53894522bad4727e6400313a6cc2332f"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f184r-zoom.jpg",
+      "width": 2472,
+      "height": 3000,
+      "bytes": 2793432,
+      "sha256": "06de693e61d367c699d40773b0abfeba1ad47da5fd2d4d932027a21b011d15ef"
+    },
+    {
+      "path": "Images/Codex-Aureus-of-Stockholm/codex-aureus-of-stockholm-f188v-zoom.jpg",
+      "width": 2443,
+      "height": 3000,
+      "bytes": 2331079,
+      "sha256": "bedae1904f2fdcd2ade290169913156c5a69768e019d6a13df528a421f3cf0aa"
+    },
+    {
       "path": "Images/Codex-Egberti/codex-egberti-f002r-zoom.jpg",
       "width": 1768,
       "height": 2238,

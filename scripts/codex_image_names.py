@@ -39,7 +39,7 @@ CONTEXT_RE = r"context-[a-z0-9]+(?:-[a-z0-9]+)*"
 
 FOL = r"(?:fols?\.?|folios?)"
 OPENING_RE = re.compile(FOL + r"\s*(\d+)([rv])\s*[-–]\s*(\d+)([rv])\b", re.I)
-LEAF_RE = re.compile(FOL + r"\s*(\d+)([rv])\b", re.I)
+LEAF_RE = re.compile(FOL + r"\s*(\d+)(bis\s*)?([rv])\b", re.I)
 ROMAN_RE = re.compile(r"\bfols?\.?\s*([IVXLC]+)([rv])\b")
 PAGE_RE = re.compile(r"\bpp?\.\s*(\d+)\b", re.I)
 RANGE_RE = re.compile(FOL + r"\s*(\d+)\s*[-–]\s*(\d+)\b", re.I)
@@ -61,7 +61,7 @@ def locator_from_caption(caption, width):
         return f"f{int(m[1]):0{width}d}{m[2].lower()}-{int(m[3]):0{width}d}{m[4].lower()}"
     m = LEAF_RE.search(text)
     if m:
-        return f"f{int(m[1]):0{width}d}{m[2].lower()}"
+        return f"f{int(m[1]):0{width}d}{'bis' if m[2] else ''}{m[3].lower()}"
     m = ROMAN_RE.search(text)
     if m:
         return f"f-{m[1].lower()}-{m[2]}"
@@ -77,7 +77,7 @@ def locator_from_caption(caption, width):
 def name_re(basename):
     slug = re.escape(slug_of(basename))
     return re.compile(
-        rf"^{slug}-(?:(?:(?P<coll>[a-z]+)-)?(?P<loc>f\d+[rv](?:-\d+[rv])?|f-[ivxlc]+-[rv]|f\d+-\d+|p\d+)"
+        rf"^{slug}-(?:(?:(?P<coll>[a-z]+)-)?(?P<loc>f\d+(?:bis)?[rv](?:-\d+[rv])?|f-[ivxlc]+-[rv]|f\d+-\d+|p\d+)"
         rf"(?P<suf>(?:-d\d{{2}}|-alt)*(?:-(?:[a-z]+)?1[5-9]\d{{2}})?)"
         rf"|(?P<label>{'|'.join(LABELS)}|{CONTEXT_RE})|(?P<num>\d{{2}}))"
         rf"\.(?:jpe?g|png|webp|mp4)$"
