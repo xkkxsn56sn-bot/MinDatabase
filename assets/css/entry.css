@@ -1016,6 +1016,10 @@ html[data-theme="dark"] .entry__nav-btn:hover {
   text-decoration: underline;
 }
 
+body.papers-entry-page header p.entry__audio-credit {
+  font-style: normal;
+}
+
 .entry__audio-toggle-btn {
   appearance: none;
   border: 1px solid rgba(180, 145, 70, 0.5);

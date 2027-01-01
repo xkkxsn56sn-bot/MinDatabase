@@ -260,34 +260,27 @@
     return track && track.title ? track.title : "Canto gregoriano";
   }
 
-  // Credito del brano sorteggiato: autore e licenza sono obbligatori per le
-  // registrazioni CC BY-SA. Gli OGG di Commons sono convertiti in MP3.
+  // Sotto il pulsante: «(Titolo) - Recording: Nome». Il nome porta alla voce
+  // del brano in «Music credits» nella home, con fonte, licenza e nota sulla
+  // conversione (CC BY-SA). Ogni brano di TRACKS deve avere la sua voce:
+  // id "music-" + nome del file in minuscolo.
   function renderCredit(track) {
     var box = document.getElementById("gregorian-inline-credit");
     if (!box || !track) {
       return;
     }
-    function link(text, href) {
-      var a = document.createElement("a");
-      a.href = href;
-      a.textContent = text;
-      return a;
-    }
-    box.textContent = "";
     var title = document.createElement("em");
     title.textContent = "(" + track.title + ")";
+    var link = document.createElement("a");
+    link.href =
+      "/#music-" +
+      track.src.split("/").pop().replace(/\.mp3$/, "").toLowerCase();
+    link.title = "Source and licence";
+    link.textContent = track.artist;
+    box.textContent = "";
     box.appendChild(title);
-    box.appendChild(document.createTextNode(" Recording: "));
-    box.appendChild(link(track.artist, track.source));
-    box.appendChild(document.createTextNode(", "));
-    box.appendChild(
-      track.licenseUrl
-        ? link(track.license, track.licenseUrl)
-        : document.createTextNode(track.license),
-    );
-    box.appendChild(
-      document.createTextNode(", via Wikimedia Commons. Converted to MP3."),
-    );
+    box.appendChild(document.createTextNode(" - Recording: "));
+    box.appendChild(link);
     box.hidden = false;
   }
 
