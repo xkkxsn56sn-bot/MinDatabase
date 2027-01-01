@@ -17566,6 +17566,41 @@
       "sha256": "7ab2ca61f28641d2a093a3371c21fe0f2ae2e379cdc7aee65495deb87f180e51"
     },
     {
+      "path": "Images/Maestro-Croce-432/maestro-croce-432-22-zoom.jpg",
+      "width": 1400,
+      "height": 1445,
+      "bytes": 326175,
+      "sha256": "a4767f97147cbe3200a9a853acf07d3641d46635436a48be987a6413311f138f"
+    },
+    {
+      "path": "Images/Maestro-Croce-432/maestro-croce-432-23-zoom.jpg",
+      "width": 1540,
+      "height": 1124,
+      "bytes": 318483,
+      "sha256": "3dbca2ef24baef4ae32a2c598a6165b6f4110aaffcec28ea88bcc4dc65fe1c1d"
+    },
+    {
+      "path": "Images/Maestro-Croce-432/maestro-croce-432-25-zoom.jpg",
+      "width": 839,
+      "height": 991,
+      "bytes": 263585,
+      "sha256": "543feff61e232db6d65437384cdf52c3c563cfc07a1312c5a75ba1a9bab6ab6a"
+    },
+    {
+      "path": "Images/Maestro-Croce-432/maestro-croce-432-26-zoom.jpg",
+      "width": 862,
+      "height": 1473,
+      "bytes": 411815,
+      "sha256": "ce65b89aac78a78e30131544b593956af048b197b470aae1fcd5512703c38069"
+    },
+    {
+      "path": "Images/Maestro-Croce-432/maestro-croce-432-27-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1636466,
+      "sha256": "e314eac46fea31fcb7449e533e92d4c0aa03bdffdb8fc5214dd0736345c7b62c"
+    },
+    {
       "path": "Images/Maestro-Croce-434/maestro-croce-434-10-zoom.jpg",
       "width": 2051,
       "height": 2576,
