@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Modena Cathedral"
+title: "Duomo di Modena"
+english_title: "Modena Cathedral"
 subtitle: "The cathedral of Saint Geminianus, begun in 1099 by the architect Lanfranco and the sculptor Wiligelmo, whose names are carved in its walls, and completed and refurnished by the Campionese masters"
 dates: "Founded 9 June 1099; relics translated 30 April 1106; altar consecrated by Paschal II October 1106; consecrated by Lucius III 12 July 1184; Ghirlandina completed 1319; UNESCO 1997"
 century: "XI"

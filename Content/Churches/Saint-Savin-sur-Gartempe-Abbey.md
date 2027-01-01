@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Abbey Church of Saint-Savin-sur-Gartempe"
+title: "Abbaye de Saint-Savin-sur-Gartempe"
+english_title: "Abbey Church of Saint-Savin-sur-Gartempe"
 subtitle: "The Benedictine abbey church on the Gartempe, rebuilt in the eleventh century, whose barrel-vaulted nave carries the largest surviving cycle of Romanesque wall painting in France"
 dates: "Carolingian foundation early ninth century; church built c. 1040–1090; paintings c. 1100; monument historique 1840; UNESCO 1983"
 century: "IX"

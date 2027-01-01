@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Helmarshausen Abbey"
+title: "Kloster Helmarshausen"
+english_title: "Helmarshausen Abbey"
 subtitle: "Benedictine abbey on the Diemel in northern Hesse, subject to the bishops of Paderborn from 1017, with a goldsmiths' workshop and a scriptorium of the twelfth century"
 dates: "Founded 997–1000; church consecrated 1011; relics of Saint Modoald 1107; dissolved 1538"
 century: "X"

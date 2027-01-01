@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Angela of Foligno"
+title: "Angela da Foligno"
+english_title: "Angela of Foligno"
 subtitle: "Penitent of the Franciscan Third Order at Foligno, whose words a friar wrote down in Latin in the Book of Blessed Angela"
 dates: "Born at Foligno about 1248; died at Foligno, 4 January 1309; canonized by equipollent canonization, 9 October 2013"
 century: "XIII"

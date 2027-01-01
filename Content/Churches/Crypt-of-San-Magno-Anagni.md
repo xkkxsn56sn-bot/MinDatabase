@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "The Crypt of San Magno, Anagni Cathedral"
+title: "Cripta di San Magno, Anagni"
+english_title: "The Crypt of San Magno, Anagni Cathedral"
 subtitle: "The painted crypt of the relics of Saint Magnus, with a marble floor signed by Cosmas and his sons and about 540 square metres of frescoes by three groups of painters"
 dates: "Crypt built with the cathedral, about 1072–1105; altar moved in 1231; side altars consecrated in 1255; frescoes dated between the early twelfth century and about 1255"
 century: "XIII"

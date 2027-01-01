@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Cathedral of Saint-Lazare, Autun"
+title: "Cathédrale Saint-Lazare, Autun"
+english_title: "Cathedral of Saint-Lazare, Autun"
 subtitle: "Romanesque pilgrimage church built from about 1120 to house the relics of Saint Lazarus, consecrated by Innocent II in 1130 and cathedral of Autun from 1195, with the sculpture of Gislebertus"
 dates: "Begun c. 1120; consecrated 28 December 1130; relics translated 1146; porch rebuilt from 1178; co-cathedral 1195; spire after the lightning of 1468–1469"
 century: "XII"

@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: Saint Humility (Umiltà da Faenza)
+title: "Santa Umiltà da Faenza"
+english_title: "Saint Humility"
 subtitle: "Recluse, abbess and founder of Vallombrosan convents in Faenza and Florence"
 dates: "1226 – 22 May 1310"
 century: "XIII"

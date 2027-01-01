@@ -1,7 +1,7 @@
 {
   "Saints": [
     {
-      "name": "Angela of Foligno",
+      "name": "Angela da Foligno",
       "href": "/Content/Saints/Angela-da-Foligno.html"
     },
     {
@@ -9,48 +9,48 @@
       "href": "/Content/Saints/Chiara-da-Montefalco.html"
     },
     {
-      "name": "Margherita of Cortona",
+      "name": "Margherita da Cortona",
       "href": "/Content/Saints/Margherita-of-Cortona.html"
-    },
-    {
-      "name": "Saint Ambrose of Milan",
-      "href": "/Content/Saints/Saint-Ambrose.html"
-    },
-    {
-      "name": "Saint Augustine of Hippo",
-      "href": "/Content/Saints/Saint-Augustine-of-Hippo.html"
     },
     {
       "name": "Saint Cuthbert",
       "href": "/Content/Saints/Saint-Cuthbert.html"
     },
     {
-      "name": "Saint Humility (Umiltà da Faenza)",
-      "href": "/Content/Saints/Saint-Humility.html"
-    },
-    {
-      "name": "Saint John Gualbert",
-      "href": "/Content/Saints/Saint-John-Gualbert.html"
-    },
-    {
-      "name": "Saint Julia of Corsica",
-      "href": "/Content/Saints/Saint-Julia-of-Corsica.html"
-    },
-    {
-      "name": "Saint Leonard of Noblac",
+      "name": "Saint Léonard de Noblat",
       "href": "/Content/Saints/Saint-Leonard.html"
     },
     {
-      "name": "Saint Patrick",
-      "href": "/Content/Saints/Saint-Patrick.html"
+      "name": "San Giovanni Gualberto",
+      "href": "/Content/Saints/Saint-John-Gualbert.html"
     },
     {
-      "name": "Saint Peter of Verona",
+      "name": "San Pietro da Verona",
       "href": "/Content/Saints/Saint-Peter-of-Verona.html"
     },
     {
       "name": "San Zanobi",
       "href": "/Content/Saints/San-Zanobi.html"
+    },
+    {
+      "name": "Sancta Iulia",
+      "href": "/Content/Saints/Saint-Julia-of-Corsica.html"
+    },
+    {
+      "name": "Sanctus Ambrosius",
+      "href": "/Content/Saints/Saint-Ambrose.html"
+    },
+    {
+      "name": "Sanctus Augustinus",
+      "href": "/Content/Saints/Saint-Augustine-of-Hippo.html"
+    },
+    {
+      "name": "Sanctus Patricius",
+      "href": "/Content/Saints/Saint-Patrick.html"
+    },
+    {
+      "name": "Santa Umiltà da Faenza",
+      "href": "/Content/Saints/Saint-Humility.html"
     }
   ]
 }

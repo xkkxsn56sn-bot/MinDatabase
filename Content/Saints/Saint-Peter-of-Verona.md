@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Saint Peter of Verona"
+title: "San Pietro da Verona"
+english_title: "Saint Peter of Verona"
 subtitle: "Dominican friar and preacher from Verona, briefly commissioned against heresy in 1251, killed in a wood near Barlassina in 1252 and canonized within a year, whose cult, tomb and images far outweigh the record of his life"
 dates: "Born at Verona, by tradition about 1205; killed near Barlassina, 6 April 1252; canonized at Perugia, March 1253; feast 29 April"
 century: "XIII"

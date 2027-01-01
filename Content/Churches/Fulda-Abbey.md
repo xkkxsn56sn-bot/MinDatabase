@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Fulda Abbey"
+title: "Kloster Fulda"
+english_title: "Fulda Abbey"
 subtitle: "The Benedictine abbey of the Holy Saviour at Fulda, founded in 744 on the initiative of Boniface, his burial place from 754 and a royal abbey of the Carolingians"
 dates: "Founded 744; tomb of Boniface from 754; abbey church 791–819"
 century: "VIII"

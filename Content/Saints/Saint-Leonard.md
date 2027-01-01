@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Saint Leonard of Noblac"
+title: "Saint Léonard de Noblat"
+english_title: "Saint Leonard of Noblac"
 subtitle: "The hermit of the Limousin known only from a Life of about 1030, whose power to free prisoners filled his church at Noblac with chains and made fetters his attribute in the art of Europe"
 dates: "Legendary hermit of the sixth century; first recorded for about 1017; first Vita about 1030; relics found again in 1403"
 century: "VI"

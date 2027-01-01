@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Saint John Gualbert"
+title: "San Giovanni Gualberto"
+english_title: "Saint John Gualbert"
 subtitle: "Monk of the eleventh century, founder of Vallombrosa, whose pardon of an enemy and the crucifix that bowed to him became a favourite subject of Florentine painting"
 dates: "Born at the end of the tenth or the beginning of the eleventh century; died at Passignano, 12 July 1073; canonised 1 October 1193"
 century: "XI"

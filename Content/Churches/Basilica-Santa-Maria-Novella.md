@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Basilica di Santa Maria Novella, Florence"
+title: "Basilica di Santa Maria Novella, Firenze"
+english_title: "Basilica of Santa Maria Novella, Florence"
 subtitle: "Dominican church and convent, with its medieval works from the thirteenth century to about 1400"
 dates: "Foundation stone 18 October 1279; consecrated 1420; façade completed 1470"
 century: "XIII"

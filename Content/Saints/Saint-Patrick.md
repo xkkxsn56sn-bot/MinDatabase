@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Saint Patrick"
+title: "Sanctus Patricius"
+english_title: "Saint Patrick"
 subtitle: "Romano-British bishop of the fifth century and missionary to the Irish, author of the Confessio and the Letter to the Soldiers of Coroticus, whose image was remade by the church of Armagh, by the medieval cult and by post-medieval legend"
 dates: "Fifth century; dates of mission and death uncertain; annalistic arrival 432, death notices c. 457, c. 461 and c. 492–493; feast 17 March"
 century: "V"

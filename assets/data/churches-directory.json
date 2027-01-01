@@ -5,10 +5,6 @@
       "href": "/Content/Churches/Saint-Savin-sur-Gartempe-Abbey.html"
     },
     {
-      "name": "Abtei Fulda, Fulda",
-      "href": "/Content/Churches/Fulda-Abbey.html"
-    },
-    {
       "name": "Badia a Passignano, Tavarnelle Val di Pesa",
       "href": "/Content/Churches/Badia-a-Passignano.html"
     },
@@ -63,6 +59,10 @@
     {
       "name": "Duomo Vecchio, Brescia",
       "href": "/Content/Churches/Duomo-Vecchio-Brescia.html"
+    },
+    {
+      "name": "Kloster Fulda, Fulda",
+      "href": "/Content/Churches/Fulda-Abbey.html"
     },
     {
       "name": "Kloster Helmarshausen, Bad Karlshafen",

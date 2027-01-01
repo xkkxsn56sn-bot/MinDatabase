@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Spoleto Cathedral"
+title: "Duomo di Spoleto"
+english_title: "Spoleto Cathedral"
 subtitle: "The cathedral of Santa Maria Assunta, rebuilt in the second half of the twelfth century, with its crypt, portal, façade mosaic, pavement and painted cross"
 dates: "Church of the bishop documented in 956; rebuilt from the second half of the 12th century; consecration of 1198 reported by a chronicle; mosaic dated 1207"
 century: "XII"

@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Basilica of Sant'Ambrogio"
+title: "Basilica di Sant'Ambrogio, Milano"
+english_title: "Basilica of Sant'Ambrogio, Milan"
 subtitle: "The church founded by Ambrose for the martyrs of Milan, rebuilt in the Romanesque period with its atrium, narthex and two bell towers, and the house of the golden altar, the ciborium and the bishop's tomb"
 dates: "Founded by Ambrose c. 379–386; Benedictine monastery from 784; Romanesque rebuilding in the eleventh and twelfth centuries; canons' bell tower 1128–1144"
 century: "XII"

@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Saint Ambrose of Milan"
+title: "Sanctus Ambrosius"
+english_title: "Saint Ambrose of Milan"
 subtitle: "Bishop of Milan from 374 to 397, Doctor of the Church and patron of the city, whose image runs from the mosaics of his own basilica to the golden altar of Wolvinius and the scourge-bearing protector of the Visconti"
 dates: "Born c. 339/340, probably at Trier; bishop of Milan 374–397; died 4 April 397"
 century: "IV"

@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Saint Augustine of Hippo"
+title: "Sanctus Augustinus"
+english_title: "Saint Augustine of Hippo"
 subtitle: "Teacher of rhetoric from Thagaste, bishop of Hippo and writer, known above all through his own words, whose body, Rule and image were claimed in medieval Italy by the orders that called him father"
 dates: "Born at Thagaste, 13 November 354; bishop of Hippo from 395 or 396; died at Hippo, 28 August 430; feast 28 August"
 century: "IV"

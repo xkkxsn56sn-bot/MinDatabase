@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Saint Julia of Corsica"
+title: "Sancta Iulia"
+english_title: "Saint Julia of Corsica"
 subtitle: "The martyr whom the oldest sources place on Corsica, whose body was venerated on Gorgona and then in the royal monastery of Brescia, and whose sign is the cross with a dove"
 dates: "Martyr of uncertain date; named under 22 May in the Martyrologium Hieronymianum; Passio perhaps of the seventh century; relics brought to Brescia in 762 or 763 according to the tradition of the monastery"
 century: "VII"

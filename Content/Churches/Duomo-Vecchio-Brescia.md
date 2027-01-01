@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Old Cathedral of Brescia (Duomo Vecchio)"
+title: "Duomo Vecchio, Brescia"
+english_title: "Old Cathedral of Brescia"
 subtitle: "Round church of Santa Maria, called the Rotonda, with its mosaics, crypt and medieval tombs"
 dates: "Basilica of the fifth or sixth century; crypt of 838 or of the early eleventh century; Rotonda of the eleventh and early twelfth centuries"
 century: "XI"

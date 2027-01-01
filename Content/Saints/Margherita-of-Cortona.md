@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Margherita of Cortona"
+title: "Margherita da Cortona"
+english_title: "Margaret of Cortona"
 subtitle: "Penitent of Cortona, whose Life was written by her Franciscan confessor Fra Giunta Bevegnati, and whose embalmed body, marble tomb-altar, gabled panel and lost fresco cycle made her the civic saint of the city"
 dates: "Born at Laviano about 1247; died at Cortona, 22 February 1297; canonised 16 May 1728"
 century: "XIII"
