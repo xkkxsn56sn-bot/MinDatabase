@@ -18574,6 +18574,251 @@
       "sha256": "71d0a756c793ce2f54b38765c35bef93088a698d5f6a241972de9fd07af78f67"
     },
     {
+      "path": "Images/Maestro-Pedret/maestro-pedret-12-zoom.jpg",
+      "width": 2272,
+      "height": 1509,
+      "bytes": 858577,
+      "sha256": "e87c1f8baa8b8f15f48288df3110ce02fad0472b05b5041cd67451c0ea16e5c3"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-13-zoom.jpg",
+      "width": 2272,
+      "height": 1491,
+      "bytes": 791076,
+      "sha256": "f3b231fb2221513efa465770ca56a03908533bedc2c85936f51f79fbb0a1b468"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-14-zoom.jpg",
+      "width": 2664,
+      "height": 2958,
+      "bytes": 2529142,
+      "sha256": "1376be8a5f4d7adb143f8bbef35f84ff479cae44dbf9711b2805c364ed887276"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-15-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1256802,
+      "sha256": "f63475a258123dc7684f5c66f688143a25dfd68e805ac3d805df4d5402ffac0a"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-16-zoom.jpg",
+      "width": 2812,
+      "height": 3000,
+      "bytes": 2117965,
+      "sha256": "79264db98346dc2ff6d73a016aca3dde51e1e7ebf17a3e91de1be2c7be074af6"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-17-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1111048,
+      "sha256": "4aa06b713dc5d67789fd93611069963d3792f6401613806f4ddde613f0f44609"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-18-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 979461,
+      "sha256": "8bba2ea239e0a736081e314be7716c0285398543823ee7638d1f66ff7d21ebcd"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-19-zoom.jpg",
+      "width": 3000,
+      "height": 1955,
+      "bytes": 971063,
+      "sha256": "4cfd01353ca6eb40c3cb765081597972f3e2a7021549911cb6aec865c5b4dce2"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-20-zoom.jpg",
+      "width": 3000,
+      "height": 2435,
+      "bytes": 1430109,
+      "sha256": "3cfedd4abc80c0413bb7737f97ac7ff8d240500a570ce43b7718b44f1ebe5277"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-21-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1274292,
+      "sha256": "023dac7053aa6cb15e257aea1d1c5cf7160dafa7287712b2a63f0b1634632436"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-22-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1501634,
+      "sha256": "c411a261c083b21f9c20b86627450e91ce905dae0bc7928c6f58fa59950d738c"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-23-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1572969,
+      "sha256": "dd294fdce4a2f143e3dd613942c322b2e2a77477671ceccb31a6858de41c153c"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-24-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1211994,
+      "sha256": "2b964f6b1762988a0f21ccc19d53b26a26560e1898bed838e448d9acea5e022d"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-25-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1479482,
+      "sha256": "c199e16cf51721a1d1753768522182ed92ed83927c9a04f9908bc363f6d5793f"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-26-zoom.jpg",
+      "width": 2257,
+      "height": 3000,
+      "bytes": 1685332,
+      "sha256": "89d82e0d7f300ff6eb21bfaa3d2bb462870d29db10d56f6ad7e7fbf7f4fe871a"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-27-zoom.jpg",
+      "width": 3000,
+      "height": 1600,
+      "bytes": 1399023,
+      "sha256": "c316dfb73f0a414e1fb1458b48809f3f4ee6b4ab12a9b4bd0af7a2d4a5ed994b"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-28-zoom.jpg",
+      "width": 1801,
+      "height": 3000,
+      "bytes": 1066591,
+      "sha256": "88253b0d02fc0fa64a355e498d74d98e474588541e8e89ee4aaf1dc89528ba6d"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-29-zoom.jpg",
+      "width": 1841,
+      "height": 3000,
+      "bytes": 1087004,
+      "sha256": "c47f4d0c1077615b56927d0653b3e38b80a9a9b7bbd5f09a07019687f3113e91"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-30-zoom.jpg",
+      "width": 2691,
+      "height": 3000,
+      "bytes": 1732192,
+      "sha256": "e657b9904b0fbcf7ec43aa0b793328ff7c2e0be1fe1b52be8698f581e0d71374"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-31-zoom.jpg",
+      "width": 3000,
+      "height": 2575,
+      "bytes": 1517703,
+      "sha256": "46110395ebb4aad1ad4ac3a147043d3599d5ca6f0331b192208cb18dfbd4ed5e"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-32-zoom.jpg",
+      "width": 1829,
+      "height": 3000,
+      "bytes": 1170379,
+      "sha256": "472d6861ac59f9a3d3020becf3191ed3a2087b0479040b8a3bd6b49a711ad703"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-33-zoom.jpg",
+      "width": 2001,
+      "height": 3000,
+      "bytes": 1110289,
+      "sha256": "f0acddc41685adb0ea3bb048ce94ec4dc587c098e717addb5fd11246e17c6fe9"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-34-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1670448,
+      "sha256": "0f1d4be7fa1964fc924d6578419df2a812025af9b7f8d2bd7af25578e4e31793"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-35-zoom.jpg",
+      "width": 1704,
+      "height": 2272,
+      "bytes": 726034,
+      "sha256": "662a75faa68921a09f37cb1a1c58b4db3942456644355aadf65db2c1a6f5ea09"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-36-zoom.jpg",
+      "width": 3000,
+      "height": 2432,
+      "bytes": 1546748,
+      "sha256": "9d5b8b291ae702ce6dee1dc9a87257e78a5b331bbec91a75e082dadf377aa37a"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-37-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1319973,
+      "sha256": "8a996dca1413daa941d28f17cab6f3022e3280e2dcd0f45282d38241a5a5a80b"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-38-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2020946,
+      "sha256": "42163a1a000c3ae8d299d4516640138fa01d952b07c23d663d74a0c7469a056e"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-39-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 2078062,
+      "sha256": "f7700f33e8c853096d1be68edd24ed1853cbedde68cfbef3e1e68d40aacda2d1"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-40-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1453465,
+      "sha256": "50f504c34e579225572b48c80d1ef69c530b4dab5b5ea9c8aae6c53b1aaa7534"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-41-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1425560,
+      "sha256": "541ad7d9f7c5f1dd3913db57ffd1dae32208f0d213ebcb6f649b26a09ebc3953"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-42-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1605857,
+      "sha256": "7e1d2a2b7ecd7e9cd87b0bf775e5e23a925ce7b8cfec6a45649bbffa6703aec2"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-43-zoom.jpg",
+      "width": 2990,
+      "height": 3000,
+      "bytes": 2265120,
+      "sha256": "d3b692a4fc50e6714797293fdcc7490a866271d0db203940ffcaa69c9dc4d246"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-44-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1471624,
+      "sha256": "82bf13f1820529bfebb68e205e301d5b21cf88b3e95a7c0eaee8adb5ae781766"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-45-zoom.jpg",
+      "width": 3000,
+      "height": 2250,
+      "bytes": 1354564,
+      "sha256": "ea55c409c989b2f37549ba0277b2f94dce20821ac43e9aea985c2dc77d6a2141"
+    },
+    {
+      "path": "Images/Maestro-Pedret/maestro-pedret-46-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1198353,
+      "sha256": "85f2d048faa024f27de5feaf886d24baa6bfa16b0cf645aa6a1e963ee510caf7"
+    },
+    {
       "path": "Images/Maestro-Santa-Caterina-Gualino/maestro-santa-caterina-gualino-01-zoom.jpg",
       "width": 1298,
       "height": 3000,
