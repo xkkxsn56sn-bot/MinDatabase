@@ -556,6 +556,76 @@
       "sha256": "1b733194ed3f5783232062da8e85fb2d457f1d57d5dd77b16f0cfcd049a4bb77"
     },
     {
+      "path": "Images/Alberto-Sozio/alberto-sozio-16-zoom.jpg",
+      "width": 1256,
+      "height": 1684,
+      "bytes": 434760,
+      "sha256": "57b00af9c09521b6c554255acb91114bfe44a71c71b828d90e52f9f9a09c5bb9"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-17-zoom.jpg",
+      "width": 1193,
+      "height": 3000,
+      "bytes": 1105051,
+      "sha256": "cfc5ffaa7170d85b6fef0c134a9a2b1df7e32e3ee8a0e8180570302b1a79fd7a"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-18-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1541506,
+      "sha256": "4f4d156e25dfd1c8433ab2ca338a71c004c71c7b1d41c04d02858ab3b1d08f92"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-19-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1701104,
+      "sha256": "3e562e9eeca06a5765ba9705e25d060747f334a55f57b5408880fc81a9cc8c34"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-20-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1464980,
+      "sha256": "d1a5d77aee8e55d5efccd557b9713a5cbc212a23c8d6c0cfc1facf474fe4fae3"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-21-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1629389,
+      "sha256": "28923fb0f19f6f1f42ff84e50c1e87085c7972f58d3e34f3c27bb54a408f779e"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-22-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1683470,
+      "sha256": "c796596e9874a79887ed2f23b0d7dbdbbbf8a5ac8d7790150403af179b14597c"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-23-zoom.jpg",
+      "width": 3000,
+      "height": 2015,
+      "bytes": 1283328,
+      "sha256": "a03a60d3d361005115191a70f451b93ca85cce5cce0a624c1132a9f74e88ca7c"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-24-zoom.jpg",
+      "width": 1859,
+      "height": 1919,
+      "bytes": 1164023,
+      "sha256": "646c39e9f8c660ca135a3a6800ac3b768b5e6fa4c7d806ac1ef57dc314e43e4d"
+    },
+    {
+      "path": "Images/Alberto-Sozio/alberto-sozio-25-zoom.jpg",
+      "width": 3000,
+      "height": 2227,
+      "bytes": 1902309,
+      "sha256": "806b588b41e157b1e7080638ddd943e2f36a230b51e4b07a0ab30712de1476e1"
+    },
+    {
       "path": "Images/Allegretto-Nuzi/allegretto-nuzi-04-zoom.jpg",
       "width": 1616,
       "height": 3000,

@@ -1,83 +1,77 @@
 ---
 layout: entry
 title: "Alberto Sozio"
-subtitle: "The painter who signed and dated in 1187 the painted cross of Spoleto, painted on parchment laid on panel, and the central figure of Romanesque painting in Spoleto"
-dates: "Documented by the signed cross of 1187; active in Spoleto in the last decades of the twelfth century"
+subtitle: "The conventional name of the painter of the cross of 1187 in the Cathedral of Spoleto, inscribed with the name Alberto"
+dates: "Known from one inscription, dated 1187"
 century: "XII"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Alberto; the signature on the cross reads ALBERTO SOT[…]; the traditional completions Sotio, Sozio, Sotii are conventional, and the reading Sotio is now rejected (Cochetti Pratesi)"
-      - label: "Activity"
-        value: "Painter on panel and on the wall, active in Spoleto; his use of parchment laid on panel suggests familiarity with the art of the book"
-      - label: "Signed work"
-        value: "Painted cross, signed and dated 1187, tempera on parchment laid on panel - Spoleto, cathedral of Santa Maria Assunta, from the church of Santi Giovanni e Paolo"
+        value: "Alberto, in the inscription; the letters after SO are lost. Sozio, Sotio and Sotii are later completions"
+      - label: "Date"
+        value: "1187, on the cross"
+      - label: "Place"
+        value: "Spoleto"
+      - label: "Inscribed work"
+        value: "Painted cross, tempera on parchment laid on panel, 263 × 197 cm (national catalogue). Spoleto, Cathedral of Santa Maria Assunta"
       - label: "Inscription"
-        value: "A. D. MCLXXXVII … Opus Alberto Sot[…], at the foot of the cross (reading of Sansi, 1869)"
-      - label: "Region"
-        value: "Spoleto and the Umbrian valley; Roman (Lazio) and late Comnenian Byzantine sources"
+        value: "A(NNO) D(OMINI) MCLXXXVII / [O]PVS ALBERTO SO[…]"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "Known from one signature and one date; no document records his birth, family, training or death"
-      - "Not the mosaicist Solsternus, who signed the façade mosaic of the cathedral of Spoleto in 1207"
-      - "The scenes of the Harrowing of Hell, the Holy Women at the tomb and the Denial of Peter belong to the cross of the Victoria and Albert Museum, not to the cross of Spoleto"
-      - "The fresco of the martyrdom of Thomas Becket in Santi Giovanni e Paolo is attributed to him by some scholars and dated to the thirteenth century by others"
-      - "A southern origin has been proposed but is unproven"
+      - "Alberto may be the painter (Santi, Bonfioli) or the patron (national catalogue); Monciatti and Romano leave the question open"
+      - "No document gives the origin, training or death of the painter"
+      - "All works other than the cross are attributions"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "1174"
-        value: "Consecration of the upper church of Santi Giovanni e Paolo, Spoleto, recorded by an inscription in the presbytery"
-      - label: "c. 1174"
-        value: "Martyrdom of Saints John and Paul, fresco in the crypt of the church, perhaps his earliest work (Cochetti Pratesi)"
+        value: "Consecration of Santi Giovanni e Paolo at Spoleto, known from the copy of a lost inscription"
       - label: "1187"
-        value: "The painted cross for Santi Giovanni e Paolo, signed and dated"
-      - label: "c. 1180–1190"
-        value: "The Mourning Virgin, fragment of a painted cross, now Baltimore, Walters Art Museum"
-      - label: "1876 or 1887"
-        value: "The cross moved from Santi Giovanni e Paolo to the cathedral of Spoleto"
+        value: "Date on the painted cross"
+      - label: "c. 1580"
+        value: "Bracceschi copies the inscription"
+      - label: "1876 or 1877"
+        value: "The cross is moved to the cathedral"
       - label: "1961"
-        value: "The fresco of the martyrdom of the titular saints detached from the crypt; now in the Museo Nazionale del Ducato di Spoleto"
+        value: "The lunette of Saints John and Paul is detached from the crypt (Key to Umbria)"
       - label: "1984"
-        value: "Restoration of the cross, published by Virilli and studied by Benazzi in the exhibition catalogue Quando Spoleto era romanica"
+        value: "The cross leaves the Chapel of the Relics after restoration, and is placed in the left aisle"
 
   - title: "KEY WORKS"
     list:
-      - "Painted cross, signed and dated 1187 - Spoleto, cathedral, left aisle"
-      - "Martyrdom of Saints John and Paul, detached fresco, 168 × 238 cm - Spoleto, Museo Nazionale del Ducato"
-      - "The Mourning Virgin, tempera and gold on parchment on panel, 84.5 × 24.5 cm (painted surface) - Baltimore, Walters Art Museum, 37.1155"
-      - "Head of the Virgin from a Maestà, tempera on panel, 32.5 × 35.5 cm - Milan, Pinacoteca di Brera, inv. 7412"
-      - "Martyrdom of Thomas Becket, fresco - Spoleto, Santi Giovanni e Paolo (attribution and date disputed)"
+      - "Painted cross, 1187. Spoleto, Cathedral of Santa Maria Assunta"
+      - "Martyrdom of Saints John and Paul, detached fresco, attributed, last quarter of the twelfth century. Spoleto, Museo Nazionale del Ducato"
+      - "Head of the Virgin (Maria Regina), attributed, c. 1200. Milan, Pinacoteca di Brera"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Martyrdom of Thomas Becket: before the cross (Gaeta, Benazzi); first half of the thirteenth century (Cochetti Pratesi); not near 1173 (Boskovits)"
-      - "Cross in the Victoria and Albert Museum, London: circle of Alberto (museum attribution)"
-      - "Painted cross of the Jacorossi collection: workshop, c. 1190–1210"
-      - "Madonna d'Ambro, L'Aquila, MuNDA: attributed to Alberto by Boskovits (1979), rejected by Cochetti Pratesi; dated 1270–1280 by Garrison"
-      - "Rejected: the Madonna Stoclet (Sandberg-Vavalà, 1939); the cross in the Treasury of San Francesco, Assisi (Kleinschmidt, 1926); weak links with the cross of Vallo di Nera and the crucifix no. 5 of the Pinacoteca Comunale of Spoleto"
+      - "Mourning Virgin, Baltimore, Walters Art Museum: by the painter (museum) or by another and a little later (Zeri, Romano)"
+      - "Martyrdom of Thomas Becket with Saint Nicholas, and Banquet of Herod, Santi Giovanni e Paolo: workshop or followers (Romano, Cobuzzi)"
+      - "Jacorossi cross, Rome, Palazzo Barberini: follower or assistant, c. 1200"
+      - "The Good Thief, with the archangel Michael, Foligno, Santa Maria infraportas: by the painter (Monciatti and Delpriori, for the Good Thief) or circle (national catalogue)"
+      - "Cross in London, Victoria and Albert Museum: circle (museum); Roman painter (Boskovits)"
+      - "Madonna d'Ambro, L'Aquila: by the painter (Boskovits, Delpriori) or not (Cochetti Pratesi, Monciatti, Cobuzzi)"
+      - "Judged unreliable: Stoclet Madonna; cross in the Treasury of San Francesco, Assisi"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "Strong contour, angular and sharp-edged drapery with curling hems"
-      - "Roman (Lazio) elements in the figures of Christ and the Virgin; late Comnenian Byzantine features"
-      - "Close parallels with the mosaics of Monreale; the Pentecost mosaic of Grottaferrata proposed as a Roman source (Cochetti Pratesi)"
-      - "Tempera on parchment laid on panel, a technique close to illumination"
+      - "Sharp, ridged folds with curling edges, in the Byzantine manner of the later twelfth century"
+      - "Closest parallels in the mosaics of Monreale; features of painting in Lazio"
+      - "Training unknown: southern Italy, Rome and Tuscany have been proposed"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The church of Santi Giovanni e Paolo, Spoleto, consecrated in 1174, for which the cross was painted"
-      - "The crypt of the same church, with the fresco of the martyrdom of the titular saints"
-      - "Spoleto in the late twelfth century: an episcopal city between Empire and Papacy; its cathedral consecrated by Innocent III in 1198"
+      - "Cross and lunette come from the church of Santi Giovanni e Paolo; Utari suggests, with caution, that the cross may have been made for the cathedral"
+      - "The patrons are not recorded, unless Alberto is one of them"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "The earliest signed and dated painting in Umbria"
-      - "The head of a Spoleto school: workshop crosses, followers in the frescoes of Santi Giovanni e Paolo, later Spoleto painters such as Simeone and Machilone"
-      - "Studied by Sandberg-Vavalà, Garrison, Cochetti Pratesi, Boskovits, Benazzi and Todini"
+      - "Cavalcaselle recorded the cross about 1861"
+      - "Called the central figure of the school of Spoleto by the Dizionario Biografico (1960)"
+      - "Gandolfo, Monciatti, Toscano and Cobuzzi do not derive all painting in Spoleto from one person"
 
 scholars:
   - title: "Benazzi, Giordana"
@@ -86,451 +80,520 @@ scholars:
     url: "/scholars.html#bologna-ferdinando"
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
+  - title: "Cavalcaselle, Giovanni Battista"
+    url: "/scholars.html#cavalcaselle-giovanni-battista"
   - title: "Cochetti Pratesi, Lorenza"
     url: "/scholars.html#cochetti-pratesi-lorenza"
+  - title: "Crowe, Joseph Archer"
+    url: "/scholars.html#crowe-joseph-archer"
+  - title: "De Marchi, Andrea"
+    url: "/scholars.html#de-marchi-andrea"
+  - title: "Delpriori, Alessandro"
+    url: "/scholars.html#delpriori-alessandro"
+  - title: "Demus, Otto"
+    url: "/scholars.html#demus-otto"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
+  - title: "Lunghi, Elvio"
+    url: "/scholars.html#lunghi-elvio"
   - title: "Matthiae, Guglielmo"
     url: "/scholars.html#matthiae-guglielmo"
+  - title: "Monciatti, Alessio"
+    url: "/scholars.html#monciatti-alessio"
   - title: "Muñoz, Antonio"
     url: "/scholars.html#munoz-antonio"
   - title: "Oertel, Robert"
     url: "/scholars.html#oertel-robert"
+  - title: "Piccirilli, Pietro"
+    url: "/scholars.html#piccirilli-pietro"
   - title: "Richter, George Martin"
     url: "/scholars.html#richter-george-martin"
-  - title: "Sandberg-Vavalà, Evelyn"
+  - title: "Romano, Serena"
+    url: "/scholars.html#romano-serena"
+  - title: "Sandberg Vavalà, Evelyn"
     url: "/scholars.html#sandberg-vavala-evelyn"
+  - title: "Santi, Francesco"
+    url: "/scholars.html#santi-francesco"
+  - title: "Scarpellini, Pietro"
+    url: "/scholars.html#scarpellini-pietro"
   - title: "Todini, Filippo"
     url: "/scholars.html#todini-filippo"
   - title: "Toesca, Pietro"
     url: "/scholars.html#toesca-pietro"
+  - title: "Tomei, Alessandro"
+    url: "/scholars.html#tomei-alessandro"
+  - title: "Toscano, Bruno"
+    url: "/scholars.html#toscano-bruno"
   - title: "Van Marle, Raimond"
     url: "/scholars.html#van-marle-raimond"
+  - title: "Venturi, Adolfo"
+    url: "/scholars.html#venturi-adolfo"
+  - title: "Zeri, Federico"
+    url: "/scholars.html#zeri-federico"
 ---
 
-## A Painter Known from a Signature
+## The Inscription of 1187
 
-*Alberto* is known from a signature and a date. At the foot of the painted cross that once hung in the church of Santi Giovanni e Paolo in Spoleto, and now hangs in the cathedral of the city, an inscription records the year 1187 and the name of the painter. It is the earliest signed and dated painting in Umbria, and one of the few twelfth-century painted crosses in Italy that carry both a name and a date.
-
-The inscription is damaged. The nineteenth-century historian of Spoleto Achille Sansi read it in 1869 as *A. D. MCLXXXVII … Opus Alberto Sotii*, and the painter has been called Alberto Sotio, Sozio or Sotii ever since. Only the first letters of the surname survive with certainty, and [Cochetti Pratesi](/scholars.html#cochetti-pratesi-lorenza), in the *Enciclopedia dell'Arte Medievale* (1991), notes that the traditional completion Sotio is now rejected. The national catalogue raises another doubt: the text has "Alberto", not "Alberti", and may name the person for whom the cross was made. The name used here, Alberto Sozio, is a convention, kept because it is the one under which the painter is best known.
-
-Nothing else is documented. No record names his parents, his birthplace, his master, his workshop or his death. His date of birth, his training and his journeys are unknown, and no contract or payment in his name survives.
-
-The same version contained errors of fact. It placed Spoleto in the province of Varese. It described the cross of Spoleto with scenes of the Harrowing of Hell, the Holy Women at the tomb and the Denial of Peter, which belong to a different cross, now in the Victoria and Albert Museum in London. It dated the fresco of Thomas Becket to 1173–1174 as if the date were certain, and it connected the painter with "Solternus", a confusion with the mosaicist [Solsternus](/Content/Artists/XIII-c/Solsternus.html), who signed the façade of the cathedral of Spoleto in 1207.
-
-What can be said of Alberto rests on his works. The signed cross of 1187 is the fixed point. Around it scholars have grouped a small number of works on stylistic grounds: the fresco of the martyrdom of Saints John and Paul from the crypt of the same church, almost unanimously given to him; a fragment of another cross with the mourning Virgin, now in Baltimore; and the head of a Virgin from a Maestà, now in the Pinacoteca di Brera in Milan. Others are disputed or rejected.
-
-The cross is painted on parchment laid over the wooden panel, a rare technique among Italian painted crosses, and the fragment in Baltimore is painted in the same way. The technique links the painter with the art of the book, and the Walters Art Museum suggests that he may also have worked as an illuminator. The suggestion is reasonable, but no manuscript has been attributed to him.
-
-The account that follows describes the cross of 1187, the church of Santi Giovanni e Paolo and its frescoes, the panels attributed to Alberto and to his workshop, the attributions accepted and rejected, his style and his sources, and his place in the history of painting in Spoleto. The catalogue then examines the works one by one, with the church, a later fresco in it and a comparison from Pavia.
-
-The entry is based on the article of Cochetti Pratesi in the *Enciclopedia dell'Arte Medievale*, on the information of the museums that keep the works, and on the literature cited there: the studies of [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) (1929, 1939), [Edward Garrison](/scholars.html#garrison-edward) (1949), [Miklós Boskovits](/scholars.html#boskovits-miklos) (1979) and [Giordana Benazzi](/scholars.html#benazzi-giordana) (1984). Where the literature is divided, the entry says so.
-
-## The Cross of 1187
-
-The cross is a large shaped panel of the type of the twelfth-century painted crosses of central Italy, with a cimasa above the head, a horizontal crossbar and a long lower shaft. The painting is executed in tempera on sheets of parchment glued to the wood, and the surrounding bare wood, studded with iron nail heads, now frames the painted surface. Much of the painting at the ends of the crossbar is lost.
-
-At the centre stands Christ, the *Christus triumphans* of the twelfth century: alive, upright, frontal, with open eyes and arms stretched horizontally. His face is long and grave, with large eyes, a long straight nose and a short beard; his hair falls in dark locks on the shoulders. His halo is gilded and set with raised bosses. His body is drawn with strong outlines, and the abdomen is divided into large rounded forms.
-
-The loincloth is white with blue borders and red lines, knotted at the waist with a broad blue band whose ends fall at the sides. It reaches the knees. The feet stand side by side on a footrest, each pierced by its own nail, and streams of blood run down from the wounds.
-
-Beside the body stand the Virgin and Saint John, identified by inscriptions below them. The Virgin, at the left of the viewer, wears a blue robe and a red mantle; she raises one hand to her face in grief and lifts the other towards her son. John, young and beardless, stands at the right in a red mantle. They occupy the broad panel beside the body, where Tuscan crosses often place narrative scenes.
-
-In the cimasa Christ ascends in a blue mandorla, carried by angels, while other angels look up from below. The Ascension, the last event of the story of Christ on earth, crowns the cross. Below it the titulus names Christ as King of the Jews.
-
-At the foot of the cross, below the footrest, a small image has been read as the skull of Adam, buried according to tradition beneath the place of the Crucifixion. Below it run the two lines of the inscription with the date and the name of the painter. The inscription, placed where the viewer's eye ends, gives the cross its documentary value.
-
-The cross was painted for the church of Santi Giovanni e Paolo, consecrated in 1174. The *Enciclopedia dell'Arte Medievale* gives this year in its section on painting and 1172 in its section on architecture. The cross remained there until the nineteenth century, when it was moved to the cathedral of Spoleto. The national catalogue dates the move to 1876, *Key to Umbria* to 1887. It was kept in the Chapel of the Relics until 1984, and then at the beginning of the left aisle, according to the national catalogue. It was restored in the early 1980s; the restoration was reported by Virilli and the cross studied by Benazzi in the catalogue of the exhibition *Quando Spoleto era romanica* (1984).
-
-Cochetti Pratesi described the style of the cross as combining elements derived from Lazio, in the figures of Christ and the Virgin, with features of late Comnenian Byzantine painting, and noted close parallels with the mosaics of Monreale in Sicily. The angular, sharp-edged drapery with curling hems, visible in the mourners and the angels of the cimasa, is the most characteristic mark of the painter's hand.
-
-## Santi Giovanni e Paolo and Its Frescoes
-
-The church of Santi Giovanni e Paolo stands in the upper town of Spoleto. Its small crypt, built on Roman foundations, dates from the eleventh century and was originally a separate church; the larger church above it was built in the twelfth century, and an inscription in the presbytery records its consecration in 1174. The building is now deconsecrated and preserves frescoes from the twelfth to the fifteenth century.
-
-The church is the principal setting of Alberto's work. The cross of 1187 was painted for it, and the earliest fresco attributed to him, the martyrdom of the titular saints, decorated its crypt. Other paintings on its walls have been attributed to his followers, and the fresco of the martyrdom of Thomas Becket has been attributed to him by some scholars.
-
-The fresco of the martyrdom of Saints John and Paul was detached from the crypt in 1961 and is now in the Museo Nazionale del Ducato di Spoleto, in the Rocca Albornoz. It fills a lunette and shows three moments of the story: the emperor Julian the Apostate ordering the execution of the two brothers, their beheading, and the brothers at the gates of Heaven, with Christ above them.
-
-The attribution of this fresco to Alberto is almost unanimous, according to Cochetti Pratesi, and she considered it perhaps his earliest work, painted close to the consecration of the church in 1174. If so, it shows the painter at work some thirteen years before the cross, and the comparison of the two shows a consistent hand.
-
-The fresco of the martyrdom of Thomas Becket, on the left wall of the upper church, is the most famous painting in Santi Giovanni e Paolo. Becket, Archbishop of Canterbury, was murdered in his cathedral on 29 December 1170 by four knights of King Henry II and canonised by Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>1</sup></a> in 1173. The fresco is one of the earliest representations of his martyrdom in Italy.
-
-Its attribution and date are disputed. Gaeta (1954–1955) and Benazzi (1984) placed it shortly before the cross of 1187, and so gave it to Alberto. Cochetti Pratesi (1971) dated it to the first half of the thirteenth century, relating it to the frescoes of the chapel of Saint Gregory at the Sacro Speco of Subiaco. Boskovits (1979) argued against a date close to the canonisation of 1173. Recent guides date it around 1230.
-
-On the right wall, fragments of a fresco with Saints Michael, Margaret and Thaddeus, around 1200, have been given to a follower of Alberto. They show that his manner continued in Spoleto after 1187 and that the church remained a centre of his influence.
-
-The later paintings of the church, from a Crucifixion and a Madonna della Cintola of the fourteenth century to the frescoes of the Maestro di Eggi dated 1445, show the continuity of its decoration over three centuries. Alberto's cross and frescoes stand at the beginning of this sequence.
-
-## The Panels: Baltimore, Milan and the Workshop
-
-The Walters Art Museum in Baltimore keeps a fragment of a painted cross with the mourning Virgin, attributed to Alberto and dated around 1180–1190. It is painted in tempera and gold on parchment mounted on a wooden panel, the same technique as the cross of Spoleto, and the painted surface measures 84.5 by 24.5 centimetres.
-
-The fragment comes from the left side of a large painted cross, from the area just below the arm, which the painter coloured blue; a strip of that blue survives at the top. The Virgin stands, touching her cheek in sorrow, and points to the right towards the figure of Christ, now lost. An inscription at her feet identifies her as Saint Mary.
-
-The fragment came from the collection of Don Marcello Massarenti in Rome, where its catalogues of 1881 and 1897 attributed it to [Margaritone d'Arezzo](/Content/Artists/XIII-c/Margarito.html); Henry Walters bought it with the Massarenti collection in 1902, and it passed to the museum by his bequest in 1931. It is one of the earliest Italian paintings in America.
-
-The Pinacoteca di Brera in Milan keeps the head of the Virgin from a Maestà, attributed to Alberto and catalogued as tempera on panel, 32.5 by 35.5 centimetres, inv. 7412. It entered the museum by donation. The fragment is round, cut from a larger panel around the halo, and shows the crowned head of the Virgin, frontal, with large eyes, set with three empty settings that once held stones or glass.
-
-The Brera fragment is not discussed in the article of Cochetti Pratesi. The fragment shows the late phase of the Spoleto style, and the attribution is the museum's.
-
-Two crosses are connected with Alberto's circle rather than with his own hand. The cross of the Victoria and Albert Museum in London, painted in tempera on canvas laid on panel and measuring 219.5 by 170 centimetres, is catalogued by the museum as circle of Alberto Sotio. It shows Christ with the Virgin and Saint John, a bust of Christ between two angels in the cimasa, and on the terminals the Harrowing of Hell, the Holy Women at the tomb and the Denial of Peter.
-
-These scenes belong to the London cross, not to the cross of Spoleto. The London cross was given to the museum by Lord Carmichael of Skirling in 1900, and its extensive overpainting was removed in 1948. The museum notes its close relation to the signed cross of 1187 and considers it one of the most important Italian paintings of its period in a British collection.
-
-A painted cross in the Jacorossi collection, much damaged and eaten by worms, is catalogued on Wikimedia Commons as the work of Alberto's workshop, around 1190–1210. Its Christ, with large eyes, a long nose and a drooping moustache, and its four standing saints beside the body show the persistence of his types after 1187.
-
-## Attributions Accepted and Rejected
-
-The catalogue of Alberto is small, and it has been built by successive scholars. [Antonio Muñoz](/scholars.html#munoz-antonio) wrote the entry *Albertus Sotii* in the Thieme-Becker lexicon in 1907; [Raimond van Marle](/scholars.html#van-marle-raimond) (1921, 1923) and [Pietro Toesca](/scholars.html#toesca-pietro) (1927) discussed the cross in their surveys; Sandberg-Vavalà gave it a central place in her study of the Italian painted cross (1929) and devoted an article to "Alberto Sotio and his group" in 1939.
-
-In 1940 [George Martin Richter](/scholars.html#richter-george-martin) discussed Alberto together with Petrus pictor in the same journal of the Walters Art Gallery. Garrison included the cross and the related works in his illustrated index of Italian Romanesque panel painting (1949) and wrote in the same year on the Spoleto painters [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html), the next generation of the local school.
-
-The fresco of the martyrdom of Saints John and Paul is the most secure attribution after the cross, accepted almost unanimously. The Walters Virgin, painted in the same technique and with the same types, is also generally accepted. The Brera head is given to him by its museum.
-
-The fresco of Thomas Becket is the most disputed. Its attribution depends on its date: if it was painted before 1187, as Gaeta and Benazzi believed, it can be by Alberto; if it belongs to the thirteenth century, as Cochetti Pratesi and later writers believe, it must be by a follower.
-
-Several attributions have been rejected. Sandberg-Vavalà proposed in 1939 the Madonna Stoclet; Kleinschmidt in 1926 the painted cross in the Treasury of San Francesco in Assisi; Boskovits in 1979 the Madonna d'Ambro in the Museo Nazionale d'Abruzzo in L'Aquila. Cochetti Pratesi rejected all three.
-
-The Madonna d'Ambro shows how wide the range of opinion has been. Published by Piccirilli in 1919 as a thirteenth-century work, it was compared by Toesca with the Madonna in the apse of Santa Maria in Foro Claudio, placed by Garrison in an Umbrian-Abruzzese context and dated to 1270–1280, linked first to Spoleto by [Guglielmo Matthiae](/scholars.html#matthiae-guglielmo), related by [Ferdinando Bologna](/scholars.html#bologna-ferdinando) to Alberto and the frescoes of Rongolise, and finally attributed to Alberto by Boskovits.
-
-Weaker links have been proposed with the painted cross of Vallo di Nera and with the crucifix no. 5 of the Pinacoteca Comunale of Spoleto. They are recorded in the literature but have not won acceptance.
-
-The result is a small catalogue with a firm centre: one signed cross, one fresco and one fragment of a cross, surrounded by works of the workshop and circle and by attributions that remain disputed. [Filippo Todini](/scholars.html#todini-filippo), in his survey of Umbrian painting (1989), and the catalogues of the museums have kept this distinction.
-
-## Style and Sources
-
-Alberto's style is defined by line. His figures are drawn with strong contours, and their forms are built from clear, simple shapes: the long oval of the face, the large almond eyes, the straight nose, the small mouth. Within the outlines the modelling is restrained, and colour is laid in broad areas.
-
-The drapery is the most distinctive feature of his style. Its folds are angular and sharp-edged, and its hems break into curling, wavy edges. Cochetti Pratesi singled out this treatment as characteristic, and it recurs in the mourners and angels of the cross, in the Walters Virgin and in the fresco of the titular saints.
-
-Cochetti Pratesi saw two components in his style. The figures of Christ and the Virgin derive from the painting of Lazio, the Roman tradition of the twelfth century; the drapery and many details derive from late Comnenian Byzantine painting, the art of the Byzantine Empire in the second half of the twelfth century.
-
-The Byzantine component has been related to the mosaics of Monreale in Sicily, executed by Byzantine mosaicists in the 1180s, at the same time as the cross of Spoleto. Cochetti Pratesi proposed the Pentecost mosaic of Santa Maria di Grottaferrata, near Rome, as a likely source closer to hand, and the Roman route seems the more probable one.
-
-[Robert Oertel](/scholars.html#oertel-robert) (1953) and Bologna (1962) cited the frescoes of Sant'Angelo in Formis, near Capua, and the Dormition in Santa Maria in Grotta at Rongolise, in the south. A southern origin for the painter has been suggested on this basis, but it remains unproven, and the comparisons do not resolve the question of his training.
-
-The technique of painting on parchment laid on panel connects Alberto with the art of the book. Parchment gave a smooth, even surface for fine drawing, and the precision of his line, the Walters Art Museum observes, suggests a painter who may also have worked in manuscripts. The hypothesis is plausible but undocumented.
-
-The comparison with Tuscan crosses of the same period shows Alberto's difference. The cross of Spoleto has no narrative scenes beside the body; the mourners stand there instead, as in Roman and Umbrian crosses. Its Christ is harder and more graphic than the Christ of the [Maestro della Croce 432](/Content/Artists/XII-c/Maestro-della-Croce-432.html) in Florence, though their large rounded forms are related, and scholars who place the Florentine cross in central Italy have cited the Spoleto cross in support.
-
-Alberto's style shaped painting in Spoleto for a generation. The workshop crosses, the frescoes of his followers in Santi Giovanni e Paolo and the work of the later Spoleto painters Simeone and Machilone carry his forms into the thirteenth century.
-
-## Significance
-
-Alberto is significant first as a name. In a period when almost all painters are anonymous, he signed and dated his principal work. The inscription of 1187 makes him one of the first painters in Italy known by name, and the cross of Spoleto one of the fixed points for the chronology of twelfth-century painting in central Italy.
-
-He is significant as the head of a local school. Spoleto in the late twelfth and thirteenth centuries had a lively tradition of painting, on panel and on the wall, and Alberto stands at its beginning. The workshop crosses, the followers in Santi Giovanni e Paolo and the later painters of the city descend from his manner.
-
-He is significant for the history of technique. The use of parchment laid on panel, shared by the cross of Spoleto and the Walters Virgin, is rare in Italian painting and shows the close relation between panel painting and illumination in the twelfth century.
-
-He is significant for the history of style. His painting brings together the Roman tradition of Lazio and late Comnenian Byzantine art, in a city that lay between Rome and the Adriatic, and it shows how the Byzantine art of the late twelfth century reached central Italy, through Rome and perhaps through the south.
-
-He is significant for the history of the painted cross. The cross of Spoleto, with the mourners beside the body and the Ascension in the cimasa, represents the Umbrian and Roman type of the painted cross, distinct from the Tuscan type with narrative scenes. Its date makes it a reference for both.
-
-The fresco of Thomas Becket, whatever its date and author, is significant for the history of iconography. It is one of the earliest Italian images of the martyrdom of the archbishop, and its presence in Spoleto, a city of the Papacy, reflects the rapid spread of his cult after his canonisation in 1173.
-
-For the history of scholarship, Alberto is a case study in the construction of an artistic personality from a signature. Around a single dated work, scholars have built a catalogue, proposed and rejected attributions, and debated dates and sources. The process continues, and this entry records its present state without filling its gaps.
-
-For the reader, the works themselves remain the best introduction to the painter. The catalogue that follows presents them one by one, with the church for which the cross was painted, the two images of the Becket fresco, a later Crucifixion in the same church, the works of the workshop and circle, a disputed Madonna and a comparison from Pavia.
-
-## Catalogue Entry
-
-### The Painted Cross of Spoleto, 1187
+One inscription gives the name of Alberto. It runs in two lines at the foot of the painted cross now in the [Cathedral of Spoleto](/Content/Churches/Spoleto-Cathedral.html), below the rock of Calvary. The upper line is written in dark letters on a white band, the lower one in white letters on red. The edges of both bands are lost.
 
 <figure>
-  <img src="/Images/Maestro-Croce-432/maestro-croce-432-19.jpg" data-zoom-src="/Images/Maestro-Croce-432/maestro-croce-432-19-zoom.jpg" alt="A painted cross on a dark wooden ground studded with round iron nail heads. Christ stands upright with open eyes and a gold halo set with raised bosses, wearing a loincloth of white and blue knotted at the waist; his feet rest on a footrest. Beside the body stand the Virgin in blue and red, raising her hand to her face, and Saint John in red. In the cimasa Christ ascends in a blue mandorla among angels, above a titulus. At the foot a small figure and two lines of inscription with a date.">
-  <figcaption>Alberto Sozio, painted cross, signed and dated 1187, tempera on parchment laid on panel. Spoleto, cathedral of Santa Maria Assunta, from the church of Santi Giovanni e Paolo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Maestro-Croce-432/maestro-croce-432-19.jpg" data-zoom-src="/Images/Maestro-Croce-432/maestro-croce-432-19-zoom.jpg" alt="A painted cross on a dark wooden ground studded with round raised bosses. Christ stands upright with open eyes and a gold halo, wearing a pale loincloth tied with a knotted blue cloth. Beside the body stand the Virgin in blue and dark red, with a hand against her cheek, and Saint John in red. At the top Christ rises in a blue oval among angels, above a white label. At the foot are a skull in a rock and two lines of inscription.">
+  <figcaption>Painted cross, inscribed with the name Alberto and the year 1187, tempera on parchment laid on panel. Spoleto, Cathedral of Santa Maria Assunta. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The cross of Spoleto carries the name of Alberto, usually read as his signature, and is the basis of his catalogue. It was painted for the church of Santi Giovanni e Paolo, dated 1187, and moved to the cathedral of Spoleto in 1876 or 1887. The national catalogue records it at the beginning of the left aisle.
+What can be read today, with the abbreviations expanded in round brackets and the losses in square brackets, is this:
 
-The photograph shows the cross against a dark background. The painted surface is surrounded by bare wood, darkened with age and studded with the heads of iron nails, which once held the parchment and the frame. At the ends of the crossbar the painting is largely lost, and the bare wood shows through.
+> A(NNO) · D(OMINI) · M · C · LXXXVII<br>
+> [O]PVS ALBERTO SO[…]
+{: .quote-latin}
 
-Christ stands at the centre, upright and alive, his arms stretched along the crossbar, which is painted in blue and red bands with a border of small crosses. His head is slightly inclined, his eyes open, his expression grave. His halo is gilded and set with raised bosses, round projections that catch the light.
+In English:
 
-The body is drawn with strong outlines, the breast marked by a broad curve, the abdomen divided into large rounded forms. The flesh is pale, the shadows grey. The loincloth is white, with blue and red lines and a blue border, knotted at the waist with a broad blue band whose ends fall at the sides.
+> In the year of the Lord 1187.<br>
+> Work, Alberto So[…]
+{: .quote-translation}
 
-Beside the body stand the Virgin and Saint John, each identified by an inscription on a red band beneath. The Virgin, at the left, wears a blue robe under a red mantle, raising one hand to her face and lifting the other towards Christ; John, at the right, wears a red mantle over a blue tunic and holds his hands before him. Their drapery shows the sharp, curling hems characteristic of the painter.
-
-In the cimasa Christ ascends in a blue mandorla, holding a cross-staff, while angels fly at his sides and others look up from below. The scene is framed by a border of small red crosses. Below it a small tablet carries the titulus.
-
-At the foot the feet of Christ stand side by side on a footrest, each pierced by a nail, with streams of blood. Below the footrest a small image, read as the skull of Adam, and two lines of inscription record the date MCLXXXVII and the name of the painter. The letters are damaged, and the surname survives only in its first letters.
-
-The photograph is reused from the comparison in the entry on the Maestro della Croce 432, where the cross of Spoleto is set beside the cross of the Uffizi. Seen together, the two crosses show the Umbrian and Tuscan versions of the Christus triumphans in the same decades.
-
-### The Church of Santi Giovanni e Paolo
+The first letter of the year line is damaged, and the M has the rounded form that looks like an O. The English keeps the second line as broken as the Latin, because the grammar is the difficulty. After *opus*, "work", one expects a genitive, *Alberti*, "of Alberto". The cross has *Alberto*.
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-05.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-05-zoom.jpg" alt="The side wall of a small medieval church of rough grey stone, with a round-arched doorway closed by an iron grille. Above the door, under a small wooden canopy, a faded fresco shows standing figures with haloes. A yellow sign reads CHIESA DEI SS. GIOVANNI E PAOLO (EX), 1174, CON AFFRESCHI DEI SEC. XII-XIII E XIV. At the right, a narrow street passes under stone arches towards steps.">
-  <figcaption>Spoleto, the church of Santi Giovanni e Paolo, consecrated in 1174, side wall with a fresco above the entrance. Photo: <a href="https://commons.wikimedia.org/wiki/File:SS._Giovanni_e_Paolo._Spoleto1.JPG">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-16.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-16-zoom.jpg" alt="The lower end of a painted cross. Blood runs from two nailed feet over a dark red footrest into a cave with a skull. Below, a white band carries the date in dark letters and a red band carries the words OPVS ALBERTO SO in white letters. The edges of both bands are broken and bare wood shows around them.">
+  <figcaption>The foot of the cross of 1187, with the skull and the two lines of the inscription. Spoleto, Cathedral of Santa Maria Assunta. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_07.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The church of Santi Giovanni e Paolo stands in a narrow street of the upper town of Spoleto. The photograph shows its side wall of rough grey stone, with a round-arched doorway closed by an iron grille, and a narrow passage under stone arches at the right.
+Older writers read more than can be seen now. About 1580 Giovanni Battista Bracceschi copied "ann. dni m.c.lxxxvii. mense august. opus m. i berto mathie", with the month of August and a different name. [Giovanni Battista Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista), about 1861, saw "som" after the name and was unsure of it; the reading was printed in 1864 in the history written with [Joseph Archer Crowe](/scholars.html#crowe-joseph-archer). [Antonio Muñoz](/scholars.html#munoz-antonio) even printed "Opus Alberti Sotii" in 1907, with the genitive that the cross does not have.
 
-A yellow sign on the wall gives the essential facts: the church, now deconsecrated, dates from 1174 and contains frescoes of the twelfth, thirteenth and fourteenth centuries. The date of 1174 is that of the consecration of the upper church, recorded by an inscription in the presbytery.
+The form "Sotii" was read by Mariano Guardabassi in 1872 and again by [Bruno Toscano](/scholars.html#toscano-bruno) in 1963. [Adolfo Venturi](/scholars.html#venturi-adolfo), in 1907, refused it, because the last letter looked like an O or a C. Umberto Gnoli accepted "Sotio" in 1923. [Edward Garrison](/scholars.html#garrison-edward), in 1949, accepted neither.
 
-Above the doorway, under a small wooden canopy, a faded fresco shows standing figures with haloes, among them a Madonna and Child with saints. Exposed to the weather, it has lost most of its colour, and the saints can no longer be identified with certainty. Its date has been placed between the twelfth and the fourteenth century.
+Giovanna Sapori observed in 1970 that the letters "tii" had been painted over weaker and older traces. They were removed in the last restoration. [Serena Romano](/scholars.html#romano-serena), who collected these readings in 2012, notes that no published report explains when the repainting was done, or what the traces looked like. The national catalogue still prints "SO(TII)", and the *Dizionario Biografico degli Italiani* "SOT…". On the cross only "SO" remains.
 
-The church is built over an older crypt, dating from the eleventh century and originally a separate church on Roman foundations. In the crypt Alberto painted the martyrdom of the titular saints, detached in 1961 and now in the Museo Nazionale del Ducato.
+"Alberto Sozio", like "Sotio" and "Sotii", is therefore a conventional name. It is used here because the painter is known by it. [Lorenza Cochetti Pratesi](/scholars.html#cochetti-pratesi-lorenza), in the *Enciclopedia dell'Arte Medievale* of 1991, already rejected the completion "Sotio", and Romano writes simply "Alberto So".
 
-The upper church, built in the twelfth century, received the cross of 1187. The cross stood in the church for seven centuries, until its transfer to the cathedral in 1876 or 1887, and the church was the setting for which Alberto conceived it.
+## Painter or Patron
 
-The walls of the upper church preserve the fresco of Thomas Becket, fragments of saints attributed to a follower of Alberto, a Madonna della Cintola and a Crucifixion of the fourteenth century, frescoes by the Maestro di Eggi dated 1445, and sixteenth-century paintings in the presbytery.
+Alberto may be the painter, or the person who had the cross made. The inscription allows both readings.
 
-The church is small, and its modest exterior gives little idea of its importance. It is one of the principal monuments of Romanesque painting in Umbria, and the only place where the work of Alberto can still be related to its original setting.
+The first is the traditional one. The *Dizionario Biografico*, in the entry by [Francesco Santi](/scholars.html#santi-francesco) of 1960, calls the cross the oldest dated and signed painting in Umbria. Mara Bonfioli argued in 2001 that "Alberto" can stand as a nominative, the plain form of the name, and so can name the artist.
 
-The photograph also shows the urban fabric of medieval Spoleto, with its stone houses, arches and steep streets. The church of Santi Giovanni e Paolo belonged to this dense city, in which several parish churches served the different quarters.
+The second reading starts from the grammar. The national catalogue sees an evident inconsistency in "opus Alberto", and suggests that Alberto was the person to whom the cross was dedicated. [Alessio Monciatti](/scholars.html#monciatti-alessio) allowed in 2005 that the name could be that of the patron. Using Bracceschi's copy, Monciatti restored the month, "mense augusti", and proposed that "so" might begin the word *solidatum*, a term found in connection with altar offerings. Romano takes the name as a dative or an ablative, and leaves the choice open.
 
-### The Martyrdom of Saints John and Paul
+No document helps. Nothing is recorded of an Alberto, painter or patron, beyond this line: no origin, no training, no contract, no death. On this page "Alberto" means the painter of the cross of 1187, whatever his real name was.
+
+## The Painted Cross
+
+The cross is painted in tempera on parchment glued to wood. The national catalogue gives its size as 263 by 197 centimetres; Romano gives a height of 247. The ends of the arms are lost, and the upper panel was probably once larger.
+
+Christ is alive and upright, with open eyes and level arms, the type called *Christus triumphans*. The head leans to one side and projects from the cross on its gilded halo, which carries raised bosses and bands of fine ornament. The chest is a broad flat shape. Below it the belly is divided into smooth rounded forms, like a pattern of petals. The almost transparent loincloth, crossed by thin red and blue lines, is tied with a knotted blue cloth.
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-04.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-04-zoom.jpg" alt="A detached fresco in the shape of a lunette, much damaged, on a pale ground. At the left an enthroned ruler, largely lost, and a man at an open door. In the centre two young haloed saints stand on either side of a tall doorway decorated with a meander pattern, beneath a half-mandorla with Christ. At the right an executioner raises a sword over a saint who falls forward, and a severed head lies at the lower right corner.">
-  <figcaption>Alberto Sozio (attributed), the martyrdom of Saints John and Paul, c. 1174, detached fresco, 168 × 238 cm, from the crypt of Santi Giovanni e Paolo. Spoleto, Museo Nazionale del Ducato. Image: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio._Martirio_dei_santi_Giovanni_e_Paolo,_cm_168_x_238,_dalla_chiesa_dei_SS._Giovanni_e_Paolo_a_Spoleto._Museum,_Spoleto.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Spoleto-Cathedral/spoleto-cathedral-34.jpg" data-zoom-src="/Images/Spoleto-Cathedral/spoleto-cathedral-34-zoom.jpg" alt="Detail of a painted cross. At the left is the pale body of Christ, with a thin striped loincloth tied by a knotted blue cloth. At the right the small figure of Saint John, in a blue tunic and red mantle, raises a hand beside his face; his name is written below his feet.">
+  <figcaption>The body of Christ and Saint John, cross of 1187. Spoleto, Cathedral of Santa Maria Assunta. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-The fresco comes from the crypt of Santi Giovanni e Paolo, from which it was detached in 1961. It is now in the Museo Nazionale del Ducato di Spoleto, in the Rocca Albornoz. Its attribution to Alberto is almost unanimous, and Cochetti Pratesi considered it perhaps his earliest work, painted close to the consecration of the church in 1174.
-
-Saints John and Paul were, according to their legend, two Roman brothers, officials of the imperial court, who were put to death under Julian the Apostate for refusing to sacrifice to the gods. The church of Spoleto was dedicated to them, and the fresco tells their story in three moments within a single lunette.
-
-At the left, largely lost, the emperor Julian sits enthroned and gives the order for the execution. A man stands at an open door, perhaps a messenger or a guard. Only fragments of the throne, the architecture and the figures survive.
-
-At the centre the two brothers stand on either side of a tall doorway, the gate of Heaven, decorated with a meander pattern. They are young, haloed, dressed in long tunics and mantles, and they look towards each other or towards the viewer. Above them, in a half-mandorla, Christ receives them.
-
-At the right the execution takes place. An executioner raises his sword above his head, and a saint falls forward under the blow. At the lower right corner a severed head lies on the ground. The violence of the scene contrasts with the calm of the central group.
-
-The composition places the reward at the centre and the martyrdom at the sides, so that the eye moves from the order of the emperor to the death of the saints and to their entry into Heaven. The arrangement is clear and symmetrical, within the curved field of the lunette.
-
-The style shows the features of Alberto's hand: long faces with large eyes, angular drapery with sharp, curling hems, strong outlines. The colours, now faded, were red, ochre, green and white on a light ground. The comparison with the mourners of the cross supports the attribution.
-
-The fresco has suffered heavy losses, especially at the left and along the bottom, and the detachment has preserved what remained. It is the earliest surviving work attributed to Alberto, and it shows that he worked on walls as well as on panels.
-
-### The Martyrdom of Thomas Becket
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-06.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-06-zoom.jpg" alt="A damaged fresco with many small losses. Under red arches on columns with gilded capitals, against a deep blue ground, a knight in chain mail at the left thrusts a long sword at the head of a haloed archbishop, who stands at an altar and turns his head; a severed hand hangs in the air. Behind a column at the right a cleric in a red and ochre garment looks on. On the altar lie a chalice and an open book with letters. At the far right, a red border and a band with crosses.">
-  <figcaption>Alberto Sozio (attributed) or a follower, the martyrdom of Thomas Becket, fresco, late twelfth or first half of the thirteenth century. Spoleto, Santi Giovanni e Paolo, left wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Il_Martirio_di_Thomas_Becket.JPG">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-17.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-17-zoom.jpg" alt="A tall narrow detail of a painted cross on dark cracked parchment with raised bosses. The Virgin stands in a dark red mantle over a blue robe, one hand against her cheek and the other open before her breast. The folds have pale sharp edges. Her name is written in white on a red strip below her feet.">
+  <figcaption>The Virgin, cross of 1187. Spoleto, Cathedral of Santa Maria Assunta. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The fresco on the left wall of Santi Giovanni e Paolo shows the murder of Thomas Becket, Archbishop of Canterbury, killed in his cathedral on 29 December 1170 by four knights of King Henry II. Becket was canonised in 1173, and his cult spread rapidly across Europe. The fresco is one of the earliest representations of his martyrdom in Italy.
+The Virgin and Saint John stand beside the body, much smaller than Christ. She wears a dark red mantle over blue and lays one hand against her cheek. He raises a hand beside his face, and his red mantle swings out in sharp folds. Their names are written on a red strip below their feet:
 
-At the left a knight in chain mail, his armour drawn as a pattern of small rings, thrusts a long sword at the head of the archbishop. Behind him another knight, partly lost, appears at the left edge. The upper part of the first knight, including his head, is lost.
+> S(AN)C(T)A MARIA<br>
+> S(ANCTVS) IOH(ANNE)S
+{: .quote-latin}
 
-Becket stands behind the altar under an arch, his head turned and bent under the blow, his halo cut by the sword. He wears an ochre chasuble and stretches out his hand towards the knight. Above the altar, in the air, hangs a severed hand: according to the accounts of the murder, Edward Grim, a clerk who tried to protect the archbishop, was wounded in the arm by the same blow.
+> Saint Mary<br>
+> Saint John
+{: .quote-translation}
 
-At the right, behind a column, a cleric in a red tunic and an ochre mantle looks on. He may be Edward Grim himself, or another witness of the murder. His face, with large eyes and a straight nose, is calm.
-
-On the altar, covered by a cloth with a hanging fringe, stand a chalice and an open book with letters in two columns. The words have been read as *Dominus vobiscum*, the greeting of the Mass; the reading seems possible but the letters are damaged. The book and the chalice place the murder at the altar, during the liturgy.
-
-The setting is an arcade of red and grey arches on columns with gilded Corinthian capitals, against a deep blue ground. A lamp hangs in one of the arches. At the right a red band and a border of crosses on a dark ground frame the scene.
-
-The attribution and the date are disputed. Gaeta and Benazzi placed the fresco shortly before 1187 and gave it to Alberto; Cochetti Pratesi dated it to the first half of the thirteenth century; Boskovits argued against a date near 1173; recent guides date it around 1230 and give it to an anonymous painter. The caption reflects this uncertainty.
-
-The fresco is covered with small white losses, where the paint has fallen from the plaster, perhaps from the picking of the surface to receive a later layer. The colours that survive, the blue, the red and the ochre, are intense, and they show the quality of the original painting.
-
-### The Becket Fresco in an Early Photograph
+At the top Christ rises to heaven in a blue oval, with one hand raised and a small cross in the other. Four angels hold the oval. The two upper angels are cut by the present edge of the wood, as is the top of the oval. Below them is the title that Pilate placed on the cross:
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-07.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-07-zoom.jpg" alt="A black-and-white photograph from a printed book of a fresco framed by an ornamental frieze. Under a tiled roof and an arcade, three knights in chain mail with raised swords attack an archbishop standing behind an altar, while a cleric looks on behind a column and lamps hang from the arches. At the left a seated figure; at the right, beyond a decorated band, a standing bishop saint with a halo and a pallium. A caption below reads, in part, Martirio di S. Tomaso di Canturbury.">
-  <figcaption>The martyrdom of Thomas Becket in Santi Giovanni e Paolo, Spoleto, in a photograph from a printed book, with the caption "Alberto Sozio, Martirio di S. Tomaso di Canturbury". Image: <a href="https://commons.wikimedia.org/wiki/File:Martirio_di_Thomas_Becket._Spoleto.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Spoleto-Cathedral/spoleto-cathedral-32.jpg" data-zoom-src="/Images/Spoleto-Cathedral/spoleto-cathedral-32-zoom.jpg" alt="Upper end of a painted cross. Christ rises in a dark blue oval with a red border, one hand raised and a small cross in the other, while four angels support the oval. Below is a white label with the title of Christ in shortened words. A border of small red crosses runs along the edge, and bare wood shows at the ends.">
+  <figcaption>The Ascension and the title of the cross, cross of 1187. Spoleto, Cathedral of Santa Maria Assunta. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This black-and-white photograph, scanned from a printed book, shows the Becket fresco in its entirety, as it appeared before recent conservation. The caption, partly cut, reads "Alberto Sozio, Martirio di S. Tomaso di Canturbury", the attribution given by the author of the book.
+> IH(ESV)S NAZAREN(VS)<br>
+> REX IVDEOR(VM)
+{: .quote-latin}
 
-The photograph shows more of the composition than the colour detail. Above runs an ornamental frieze of circles with foliage. Below it a tiled roof covers an arcade, and within the arcade the scene unfolds from left to right.
+> Jesus of Nazareth, the King of the Jews.
+{: .quote-translation}
 
-At the left three knights in chain mail, wearing round caps, raise their swords. The foremost thrusts his sword towards the archbishop. Their figures overlap, and their swords cross the arches in strong diagonals.
-
-Becket stands behind the altar under the arcade, with the cleric behind the column at the right, as in the colour detail. Lamps hang from the arches above. The altar is covered by a cloth with a fringe.
-
-At the far left a seated figure, partly visible, may be the king or another witness; the photograph does not allow a certain identification. At the far right, beyond a vertical band of ornament, stands a separate figure of a bishop saint with a halo and a pallium, perhaps Becket himself as a saint, or another bishop.
-
-The photograph is valuable as a document. It shows the fresco before the losses visible in the recent colour photograph, or at least before their present state, and it records the full width of the composition, including parts that the colour detail omits.
-
-The attribution given in the caption reflects the opinion of the older literature, which gave the fresco to Alberto. As discussed above, the attribution and date are now disputed.
-
-The photograph is in black and white, and its tones do not reproduce the colours of the fresco. It should be read together with the colour detail, which shows the blue ground, the red arches and the ochre garments.
-
-### A Later Crucifixion in Santi Giovanni e Paolo
+The English is that of the Douay-Rheims Bible (John 19:19).
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-08.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-08-zoom.jpg" alt="A damaged fresco of the Crucifixion on a deep blue ground scattered with small losses. Christ hangs on a red wooden cross with closed eyes and bowed head. At the left the Virgin, in a dark blue mantle and red sleeves, raises one hand and extends the other; at the right Saint John in a red mantle holds his hand to his breast. At the lower left, small kneeling figures. The lower centre of the fresco is lost.">
-  <figcaption>Crucifixion with the Virgin and Saint John, fresco, later Gothic, date not established, for comparison. Spoleto, Santi Giovanni e Paolo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifissione_1.jpg">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Spoleto-Cathedral/spoleto-cathedral-33.jpg" data-zoom-src="/Images/Spoleto-Cathedral/spoleto-cathedral-33-zoom.jpg" alt="Head of Christ on a painted cross, with open eyes, dark hair and a short beard, in front of a raised gold halo with bosses and patterned cross arms. Above are the label and the Ascension in a blue oval with angels.">
+  <figcaption>The head of Christ on its projecting halo, cross of 1187. Spoleto, Cathedral of Santa Maria Assunta. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This Crucifixion, painted on the walls of Santi Giovanni e Paolo long after Alberto's cross, in a Gothic manner that points to the fourteenth century, shows how the image of the crucified Christ changed between the twelfth and the fourteenth century. It is included for comparison, not as a work of Alberto.
+Blood runs from the two nailed feet, over the edge of the footrest, and down to a cave in the rock. In the cave lies a skull. The national catalogue identifies it as the skull of Adam. The rock is painted as a heap of rounded clods, a detail that returns in the frescoes of the church.
 
-Christ hangs on a red wooden cross, the grain of the wood painted in wavy lines. His head is bowed, his eyes closed, his arms pulled upwards by the weight of the body. He is the *Christus patiens*, the dead Christ, the type that replaced the triumphant Christ of Alberto's cross in the course of the thirteenth century.
+The cross comes from the church of Santi Giovanni e Paolo. Ginevra Utari suggested in 2013, with caution, that it might have been made for the cathedral. It was moved there in 1876 according to the national catalogue and the *Dizionario Biografico*, in 1877 according to Romano. It was kept in the Chapel of the Relics until 1984, when a restoration was followed by its move to the beginning of the left aisle.
 
-The Virgin stands at the left, in a dark blue mantle with red sleeves, raising one hand and extending the other in a gesture of lament. Her face, turned towards Christ, expresses grief openly. Saint John stands at the right in a red mantle, his hand on his breast, his face turned upward.
+## The Church of Santi Giovanni e Paolo
 
-The figures stand against a deep blue ground, framed by red and dark borders. At the lower left, small kneeling figures with joined hands may be donors or members of a confraternity who commissioned the fresco.
-
-The fresco is much damaged. The lower centre, with the body of Christ below the waist and the foot of the cross, is lost, and the surface is scattered with small losses. The colours that survive, the blue, the red and the flesh tones, are still vivid.
-
-The comparison with Alberto's cross is instructive. In 1187 the Virgin and John stand beside the living Christ with restrained gestures; in the fourteenth century they stand beside the dead Christ and express their grief openly. The same subject, in the same church, shows the change of devotion and of style.
-
-The fresco belongs to the later decoration of the church, which also includes a Madonna della Cintola and the works of the Maestro di Eggi. Its date and author are not established, and the fourteenth-century date suggested by its style has not been confirmed by a published source.
-
-The presence of the fresco in the church of Alberto's cross reminds us that medieval churches were decorated over centuries, and that each generation added its own images to those of its predecessors.
-
-### The Mourning Virgin, Baltimore
+The church stands in the upper town, in Via Filitteria. Its crypt is of the eleventh century and uses Roman foundations. The church above was consecrated in 1174. This date comes from a painted tablet made by the priest Piermatteo Gigli, who copied an older inscription, now lost, when that part of the church was rebuilt in the sixteenth century. The *Enciclopedia dell'Arte Medievale* gives 1174 in its chapter on painting, but 1172 in its chapter on architecture.
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-09.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-09-zoom.jpg" alt="A tall narrow panel in a gilded frame. On a worn gold ground with large raised round bosses, the Virgin stands in a dark blue mantle over a red-violet robe, her head veiled in red, a dotted halo around her head. She touches her cheek with her left hand in sorrow and points with her right hand to the right. At the top a strip of blue; at her feet a red band with the letters S C A M and an ornamental band below.">
-  <figcaption>Alberto Sozio, the Mourning Virgin, fragment of a painted cross, c. 1180–1190, tempera and gold on parchment laid on panel, painted surface 84.5 × 24.5 cm. Baltimore, Walters Art Museum, 37.1155. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio_-_The_Mourning_Virgin_Mary_-_Walters_371155.jpg">Walters Art Museum</a>, public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-05.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-05-zoom.jpg" alt="The side wall of a small medieval church of rough grey stone, with a round-arched doorway closed by an iron grille. Above the door, under a small wooden canopy, a faded fresco shows standing figures with haloes. A yellow sign gives the name of the church and the year 1174. At the right, a narrow street passes under stone arches towards steps.">
+  <figcaption>The church of Santi Giovanni e Paolo, consecrated in 1174, side wall with a fresco above the entrance. Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:SS._Giovanni_e_Paolo._Spoleto1.JPG">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-The panel in the Walters Art Museum is a fragment of a large painted cross, cut from its left side just below the arm. It is attributed to Alberto and dated around 1180–1190, close to the cross of Spoleto, and it is painted in the same technique, tempera and gold on parchment laid on a wooden panel.
-
-The Virgin stands alone on the gold ground, turned slightly to the right, where the body of Christ once stood. She raises her left hand to her cheek, the traditional gesture of grief, and points with her right hand towards her son. Her head is bent, her eyes look down.
-
-She wears a red veil over her head, a dark blue mantle scattered with small groups of white dots, and a long red-violet robe beneath. The mantle falls in angular folds with sharp, curling hems, the most characteristic feature of Alberto's drapery. Gold borders with pearls edge the mantle at the neck and the hem.
-
-Around her head a halo is outlined by a row of small dots. The gold ground is broken by large raised round bosses, three on the left side and one at the bottom, similar to the bosses on the halo of Christ in the cross of Spoleto. They are part of the decoration of the cross and catch the light.
-
-At the top of the panel a strip of blue survives, the colour of the crossbar of the cross, which the painter painted blue. At the Virgin's feet a red band carries the beginning of an inscription, read as *S[an]c[t]a M[aria]*, and below it an ornamental band.
-
-The panel came from the collection of Don Marcello Massarenti in Rome, whose catalogues of 1881 and 1897 attributed it to Margaritone d'Arezzo. Henry Walters bought it with the Massarenti collection in 1902, and it entered the museum by his bequest in 1931. It is one of the earliest Italian paintings in America.
-
-The museum observes that the painter's control of line and expressive gesture suggests that he may also have worked as an illuminator. The use of parchment as a support reinforces the suggestion, though no manuscript has been attributed to Alberto.
-
-The comparison with the Virgin of the cross of Spoleto confirms the attribution. Both raise a hand to the face; both wear a mantle with sharp, curling hems; both have the long face and large eyes of the painter's types. The Walters Virgin, more fully preserved, shows the quality of his work at close range.
-
-### Head of the Virgin from a Maestà, Milan
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-10.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-10-zoom.jpg" alt="A roughly circular fragment of a panel on a dark cloth. On a brown ground within a ring of small white dots, the frontal face of the Virgin with large round eyes, arched brows, a long nose and a small mouth looks out. She wears a tall gold crown of three arched plates set with painted red and blue stones and three empty oval settings, and a red veil patterned with white spirals and dots falls beside her face.">
-  <figcaption>Alberto Sozio, head of the Virgin from a Maestà, late twelfth century, tempera on panel, 32.5 × 35.5 cm. Milan, Pinacoteca di Brera, inv. 7412. Image: <a href="https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82%D0%BE_%D0%A1%D0%BE%D1%82%D0%B8%D0%BE._%D0%9C%D0%B0%D0%B4%D0%BE%D0%BD%D0%BD%D0%B0_%D0%A0%D0%B5%D0%B4%D0%B6%D0%B8%D0%BD%D0%B0._%D0%BA%D0%BE%D0%BD._12_%D0%B2._%D0%91%D1%80%D0%B5%D1%80%D0%B0,_%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD._%D0%98%D0%B7_%D0%BA%D0%BE%D0%BB%D0%BB._%D0%9B%D0%B0%D0%BC%D0%B1%D0%B5%D1%80%D1%82%D0%BE_%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-23.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-23-zoom.jpg" alt="The inside of a small church with an open timber roof. Separate panels of fresco hang at different heights on the pale side walls. Stone steps and a metal stair lead to a raised floor with a railing, where a dark blurred figure stands. At the end an arch opens on an apse with a painted Virgin and Child.">
+  <figcaption>The interior of Santi Giovanni e Paolo, with separate panels of fresco on both walls. Spoleto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_dei_Santi_Giovanni_e_Paolo.jpg">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The fragment in the Pinacoteca di Brera shows the head of the Virgin from a Maestà, a large panel of the enthroned Virgin with the Child. It has been cut into a roughly circular shape following the halo, and the rest of the panel is lost. The museum attributes it to Alberto and catalogues it as tempera on panel, 32.5 by 35.5 centimetres.
+The titular saints are two Roman brothers, John and Paul, killed under the emperor Julian the Apostate. The crypt had their martyrdom in a lunette. In the nave the paintings are separate panels, set at different heights and made at different moments. The left wall has Thomas Becket and Saint Nicholas, and farther along, higher up, the Banquet of Herod. The right wall has two panels of saints near the entrance.
 
-The face of the Virgin is frontal and symmetrical. Her eyes are large and round, with dark irises, under high arched brows. Her nose is long and straight, her mouth small and closed, her chin rounded. Red patches on the cheeks give colour to the pale flesh. The expression is solemn and fixed.
-
-She wears a tall crown of three arched plates, outlined with rows of white pearls and set with painted red and blue stones. In the centre of each plate an oval setting is now empty: it once held a real stone or a piece of glass, which caught the light and made the crown shine.
-
-A red veil, patterned with white spirals and dots, falls on either side of the face. Beneath it the neck of a white garment with a red border appears. The pattern of the veil, like the crown, imitates the precious textiles and jewellery of Byzantine imperial costume.
-
-The halo is marked by a ring of small white dots and by a band of fine ornament near the edge. The brown ground, now darkened, was probably once gilded. The wood is worn at the edges, and losses at the upper right show the bare panel.
-
-The crowned Virgin, the *Maria Regina*, was a type of Roman origin, used in the twelfth century in Rome and in central Italy. The Brera head belongs to this tradition, and it connects Alberto's work with the Roman sources identified by Cochetti Pratesi.
-
-The museum records that the fragment entered by donation.
-
-The fragment shows a different side of the painter from the cross and the Walters Virgin: the solemn, frontal icon rather than the mourning figure. Its large eyes, long nose and small mouth are those of his types, rendered with the hieratic frontality of the Maestà.
-
-### A Workshop Cross, Jacorossi Collection
+Other painters worked here later. In the last quarter of the thirteenth century the workshop of the [Maestro delle Palazze](/Content/Artists/XIII-c/Maestro-delle-Palazze.html) repainted the apse, where an Annunciation and a Flagellation survive. A panel with the Virgin giving her belt to Saint Thomas was placed between Becket and the Banquet of Herod; the national catalogue dates it between 1290 and 1310.
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-11.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-11-zoom.jpg" alt="A painted cross, heavily damaged and eaten by worms, set in a modern frame covered with green velvet and hanging on wires against a grey wall. Christ stands upright with open eyes, a long face and a drooping moustache, his halo lost to the bare wood; he wears a long white loincloth knotted at the waist with a broad white band. Beside the body stand four saints, two on each side: at the left a young saint in red and the Virgin in a dark red mantle, at the right a saint holding a book and another in a patterned robe. At the right end of the crossbar a small half-figure survives.">
-  <figcaption>Workshop of Alberto Sozio, painted cross, c. 1190–1210, tempera on panel. Jacorossi collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio_(bottega),_croce_dipinta_jacorossi,_119-1210_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-08.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-08-zoom.jpg" alt="A damaged fresco of the Crucifixion on a deep blue ground scattered with small losses. Christ hangs on a red cross with closed eyes and bowed head. At the left the Virgin, in a dark blue mantle and red sleeves, raises one hand and extends the other; at the right Saint John in a red mantle holds his hand to his breast. At the lower left are two small kneeling figures. The lower centre is lost.">
+  <figcaption>Crucifixion with the Virgin and Saint John, fresco by an unknown painter, date not established, shown for comparison. Spoleto, Santi Giovanni e Paolo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifissione_1.jpg">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This painted cross, in the Jacorossi collection, is catalogued on Wikimedia Commons as the work of Alberto's workshop, around 1190–1210. It shows how the types and forms of the cross of Spoleto were repeated by his assistants and followers in the years after 1187.
+A Crucifixion in the same church shows how far the image of Christ had changed. His eyes are closed, his head has fallen on his shoulder and his ribs are marked. Two small figures kneel at the lower left. No source consulted for this page gives its painter or its date. It is shown only for comparison with the cross of 1187.
 
-The cross is heavily damaged. The wood has been eaten by worms, and large areas of paint are lost, especially at the ends of the crossbar, on the halo and on the lower shaft, where the bare wood shows. It is mounted in a modern frame covered with green velvet and hangs on wires.
+## The Martyrdom of Saints John and Paul
 
-Christ stands upright, with open eyes, the *Christus triumphans* of Alberto's cross. His face is long, with large eyes, a long nose and a drooping moustache. His body is pale, drawn with fine outlines, the abdomen marked by curved lines. His halo, once in relief, is lost.
-
-The loincloth is long and white, reaching below the knees, knotted at the waist with a broad white band. Its edges are bordered with a fine dotted line, and it falls in sharp, pointed folds at the sides, as in the loincloth of the cross of Spoleto.
-
-Beside the body stand four saints, two on each side. At the left a young saint in a red mantle over a patterned tunic stands beside the Virgin in a dark red mantle, who raises her hand towards Christ. At the right a saint with a book, probably John the Evangelist, stands beside another saint in a patterned robe.
-
-The presence of four figures instead of two distinguishes this cross from the cross of Spoleto, where only the Virgin and John stand beside Christ. The additional saints may have been chosen by the patrons, perhaps the titular saints of the church for which the cross was made.
-
-At the right end of the crossbar a small half-figure survives, perhaps an angel or a saint, behind a parapet. The other ends of the cross are lost, and the original programme cannot be reconstructed.
-
-The cross is an important witness of the diffusion of Alberto's style. Its forms are close to those of the cross of 1187, but its execution is simpler, and its date, later than the signed cross, shows the workshop continuing after the master's documented activity.
-
-### The Head of Christ in the Workshop Cross
+This fresco is the work most firmly given to the painter of the cross. It was detached from the crypt, in 1961 according to the guide *Key to Umbria*, and is now in the Museo Nazionale del Ducato in the Rocca of Spoleto. The national catalogue also records a strip of floral ornament that framed it.
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-12.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-12-zoom.jpg" alt="Close detail of the head of Christ on a damaged painted cross. The face is long and pale, with large brown eyes outlined in black under arched brows, a long thin nose, a drooping dark moustache and a short pointed beard. Dark hair falls in parallel strands on both sides. Around the head the halo is lost, and the bare wood, eaten by worms into a spongy texture, shows. Behind, a green velvet frame and suspension wires.">
-  <figcaption>Workshop of Alberto Sozio, head of Christ, detail of the painted cross of the Jacorossi collection, c. 1190–1210. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio_(bottega),_croce_dipinta_jacorossi,_119-1210_circa_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-04.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-04-zoom.jpg" alt="A detached fresco in the shape of a lunette, much damaged, on a pale ground. At the left are an enthroned ruler, largely lost, and a man at an open door. In the centre two young haloed saints stand on either side of a tall double door decorated with framed squares, beneath a half circle with Christ. At the right an executioner raises a sword. One saint bends forward with his halo whole; the body of another lies in front, and his severed head, with a halo, is in the lower right corner.">
+  <figcaption>Martyrdom of Saints John and Paul, fresco attributed to the painter of the cross of 1187, last quarter of the twelfth century, detached from the crypt of Santi Giovanni e Paolo. Spoleto, Museo Nazionale del Ducato. Image: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio._Martirio_dei_santi_Giovanni_e_Paolo,_cm_168_x_238,_dalla_chiesa_dei_SS._Giovanni_e_Paolo_a_Spoleto._Museum,_Spoleto.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-The detail shows the head of Christ in the workshop cross of the Jacorossi collection. It is the best-preserved part of the cross, and it shows the types of Alberto's painting at close range.
-
-The face is long and pale, the flesh painted in warm yellow tones with red patches on the cheeks. The eyes are large, with brown irises, outlined in black under high arched brows. The gaze is direct and grave.
-
-The nose is long and thin, its line continuing into the brows. The moustache droops in two dark curves on either side of the small mouth. The beard is short and pointed, drawn in fine lines. The ear is visible at the right.
-
-The hair falls in parallel dark strands on both sides of the face, framing it like a hood, and ends in curls on the shoulders. The strands are drawn with a fine brush, in a rhythmic pattern that recalls the drawing of illumination.
-
-Around the head the halo is lost. The bare wood shows, eaten by worms into a spongy texture, with remains of the preparation and the paint at the edges. The loss gives the head a dramatic isolation, as if it emerged from the wood.
-
-The comparison with the head of Christ in the cross of Spoleto shows the closeness of the workshop to the master. The long face, the large eyes, the long nose and the hair in parallel strands are the same; the drawing is somewhat harder and more schematic.
-
-The craquelure of the paint, a fine network of cracks, covers the face. It shows that the paint is original, and that the surface has not been heavily restored. The colours, though darkened, are well preserved.
-
-The detail allows the viewer to see the quality of the workshop's painting, which, even in a damaged cross, preserves the gravity and the intensity of Alberto's types.
-
-### The Cross of the Victoria and Albert Museum
+The story runs from left to right. Julian sits crowned on a throne, his face lost. Beside him a man in a tunic with a jewelled collar stands in an open doorway and turns back with both arms spread. He is Terentianus, the officer who receives the order to kill the brothers. Mario Cobuzzi notes his moustache and his gesture of surprise.
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-13.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-13-zoom.jpg" alt="A painted cross against a black background. Christ stands upright with open eyes and a red and gold halo, his arms stretched along a blue crossbar, in a long golden-brown loincloth. Beside the body stand the Virgin in red at the left and Saint John in red and green at the right. In the cimasa a bust of Christ in a circle between two angels. At the ends of the crossbar small damaged scenes, and at the foot a damaged scene with several figures.">
-  <figcaption>Circle of Alberto Sozio, painted cross, late twelfth century, tempera on canvas laid on panel, 219.5 × 170 cm. London, Victoria and Albert Museum, 850-1900. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Painted_cross_umbrian_school_victoria_and_albert_museum_XIIc.jpg">Victoria and Albert Museum</a>, public domain, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-18.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-18-zoom.jpg" alt="Detail of a damaged fresco. At the left a crowned ruler sits on a jewelled throne, his face and chest lost. Beside him a bearded man in a dark red tunic with a wide jewelled collar stands before an open door, looks back at the ruler and spreads both arms.">
+  <figcaption>Julian and Terentianus. Martyrdom of Saints John and Paul, fresco attributed to the painter of the cross of 1187, last quarter of the twelfth century. Spoleto, Museo Nazionale del Ducato. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio_(%3F),_Martirio_dei_santi_Giovanni_e_Paolo,_xii_secolo,_fine_10.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
-
-The cross of the Victoria and Albert Museum in London is catalogued by the museum as the work of the circle of Alberto Sotio, painted in Umbria in the last quarter of the twelfth century. Attributions have varied between Tuscany and Umbria, but the museum notes its close stylistic relation to the signed cross of Spoleto.
-
-It is painted in tempera on canvas laid on panel and measures 219.5 by 170 centimetres. It was given to the museum by Lord Carmichael of Skirling in 1900, and its extensive overpainting was removed in 1948. The museum considers it one of the most important Italian paintings of its period in a British collection.
-
-Christ stands upright, with open eyes, his arms stretched along a blue crossbar. His halo is red and gold, his face long, his body pale. His loincloth is long and golden-brown, falling to the knees. His feet stand side by side on a footrest.
-
-Beside the body stand the Virgin at the left, in a red mantle, raising her hand, and Saint John at the right, in a red mantle over a green garment. The arrangement is the same as in the cross of Spoleto: the mourners stand beside the body, not on the arms.
-
-In the cimasa a bust of Christ appears in a circle between two angels. At the ends of the crossbar, according to the museum, small scenes show the Harrowing of Hell at the left and the Holy Women at the tomb at the right; at the foot, the Denial of Peter. These scenes are damaged.
-
-These scenes belong to the London cross, not to the cross of Spoleto, as the museum's catalogue and the photographs of both crosses show.
-
-The bibliography of the cross includes Sandberg-Vavalà (1929), Garrison (1948, 1949), Kauffmann's catalogue of the museum's foreign paintings (1973), Todini (1989) and Boskovits (1993, 2010), as well as a doctoral dissertation by A. A. Driscoll on Alberto and the Umbrian painted cross.
-
-The cross shows that Alberto's type of painted cross, with the mourners beside the body and narrative scenes on the terminals, was adopted by other painters of his circle. Its narrative terminals give it a richer programme than the signed cross, and they show the variety of the Umbrian crosses of the period.
-
-### The Madonna d'Ambro, L'Aquila
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-14.jpg" alt="A tall panel of the enthroned Virgin nursing the Child. She wears a tall jewelled crown with pendants, a blue garment and a red mantle that falls over her knees; her large eyes look straight out. The Child, in a gold-patterned robe, sits on her lap and drinks at her breast. Two small angels fly at the upper corners against a gold ground. At the foot of the panel an inscription reads, in part, DE AMBRO.">
-  <figcaption>Madonna d'Ambro, the Virgin and Child enthroned, thirteenth century, tempera on panel; attributed to Alberto Sozio by Boskovits, an attribution rejected by Cochetti Pratesi. L'Aquila, MuNDA – Museo Nazionale d'Abruzzo. Image: <a href="https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82%D0%BE_%D0%A1%D0%BE%D1%82%D0%B8%D0%BE._%D0%9C%D0%B0%D0%B4%D0%BE%D0%BD%D0%BD%D0%B0_%D0%B4%D0%B8_%D0%90%D0%BC%D0%B1%D1%80%D0%BE._%D0%BD%D0%B0%D1%87._13_%D0%B2._%D0%A6%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%8C_%D0%A1%D0%B0%D0%BD%D1%82%D0%B0_%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%B0_%D0%93%D1%80%D0%B0%D1%8F%D0%BD%D0%BE,_%D0%A1%D0%B0%D0%BD_%D0%9F%D0%B8%D0%BE.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-19.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-19-zoom.jpg" alt="Detail of a fresco. A young saint with short dark hair, red cheeks and a yellow halo turns his eyes to the right and touches a door with a pattern of framed squares. His red mantle is fastened at the shoulder.">
+  <figcaption>One of the two brothers at the door. Martyrdom of Saints John and Paul, fresco attributed to the painter of the cross of 1187, last quarter of the twelfth century. Spoleto, Museo Nazionale del Ducato. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio_(%3F),_Martirio_dei_santi_Giovanni_e_Paolo,_xii_secolo,_fine_02.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Madonna d'Ambro, in the Museo Nazionale d'Abruzzo in L'Aquila, is the most debated of the works attributed to Alberto. Boskovits gave it to him in 1979; Cochetti Pratesi rejected the attribution; Garrison dated it to 1270–1280. Its name comes from the inscription *de ambro* at the lower edge of the panel, whose origin is unknown.
+In the centre the two brothers, young and haloed, stand at the two sides of a tall double door with a pattern of framed squares. Above it Christ blesses from a half circle and holds a book. His head is lost.
 
-The Virgin sits frontally on a throne, holding the Child on her lap and nursing him. She wears a tall crown set with jewels, with pendants hanging at the sides, a blue garment and a red mantle that falls over her knees in broad folds. Her face is frontal, with large eyes and red cheeks.
-
-The Child, in a robe patterned with gold, sits on her left knee and drinks at her breast. The image of the nursing Virgin, the *Galaktotrophousa*, is rare in Italian panel painting of this period, and it gives the panel a tender intimacy within its hieratic frontality.
-
-Two small angels fly at the upper corners of the panel, against the gold ground. The throne is decorated with bands of ornament, and the panel is framed by a border of small patterns. The surface is worn, especially in the lower part.
-
-The panel was published by Piccirilli in 1919 as a work of the thirteenth century. Toesca compared the crown and the features of the Virgin with the Madonna in the apse of Santa Maria in Foro Claudio; Garrison placed it in an Umbrian-Abruzzese context; Matthiae was the first to link it to Spoleto; Bologna noted its affinities with Alberto and with the frescoes of Rongolise.
-
-The comparison with the Brera head shows why the attribution was proposed. Both Virgins wear a tall jewelled crown, both have large eyes and red cheeks, both have the hieratic frontality of the Roman *Maria Regina*. The differences of execution, and Garrison's late date, explain why the attribution has not been generally accepted.
-
-The panel shows the diffusion of the Spoleto style in the Abruzzi and the persistence of the Roman type of the crowned Virgin in central Italy. Whatever its author, it belongs to the artistic world in which Alberto worked.
-
-It is included here as a disputed attribution, clearly marked as such. The decision whether it is by Alberto, by a follower or by an Abruzzese painter of the late thirteenth century rests with the literature, which remains divided.
-
-### Comparison: the Martyrdom of Thomas Becket in San Lanfranco, Pavia
+At the right the killing takes place. The executioner lifts a long sword behind his head, his hair thrown up by the movement, and holds the empty scabbard with the other hand. Both brothers are there. One bends forward, still alive, with his halo whole. In front of him lies the body of the other. His head, with its own halo, has already fallen into the corner of the lunette.
 
 <figure>
-  <img src="/Images/Alberto-Sozio/alberto-sozio-15.jpg" alt="A fragment of fresco on a brick wall. At the left, in a separate panel, a bishop saint with a mitre and a red chasuble with a white pallium stands frontally with a halo. At the right, against a green and blue ground, four young men in red and ochre tunics thrust long swords at a haloed bishop in a red chasuble who stands at an altar at the right. The edges of the fresco are broken and the brick shows around it.">
-  <figcaption>Unknown painter, the martyrdom of Thomas Becket, fresco, first half of the thirteenth century, for comparison; not by Alberto Sozio. Pavia, San Lanfranco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Martirio_di_Thomas_Becket_-_chiesa_di_San_Lanfranco.jpg">Albero300</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-20.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-20-zoom.jpg" alt="Detail of a fresco. An executioner with raised hair and a red tunic lifts a long sword behind his head. His other hand holds the empty patterned scabbard, and a yellow cloak billows at his side.">
+  <figcaption>The executioner. Martyrdom of Saints John and Paul, fresco attributed to the painter of the cross of 1187, last quarter of the twelfth century. Spoleto, Museo Nazionale del Ducato. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio_(%3F),_Martirio_dei_santi_Giovanni_e_Paolo,_xii_secolo,_fine_05.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-This fresco in the church of San Lanfranco in Pavia, in Lombardy, shows the martyrdom of Thomas Becket. It is the work of an unknown painter of the first half of the thirteenth century, and it is included here only for comparison with the fresco of Spoleto. It is not by Alberto.
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-21.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-21-zoom.jpg" alt="Detail of a fresco. A young saint with a yellow halo bends forward, his head still on his shoulders. His purple mantle has sharp white folds and a jewelled band. Below him blood runs in red strands from the neck of a second body.">
+  <figcaption>The brother who is still alive. Martyrdom of Saints John and Paul, fresco attributed to the painter of the cross of 1187, last quarter of the twelfth century. Spoleto, Museo Nazionale del Ducato. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio_(%3F),_Martirio_dei_santi_Giovanni_e_Paolo,_xii_secolo,_fine_07.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The church of San Lanfranco, formerly the abbey of San Sepolcro, preserves frescoes from the thirteenth to the fifteenth century. The Becket fresco is among the oldest, and it is one of the early Italian images of the martyrdom, like the fresco of Spoleto.
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-22.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-22-zoom.jpg" alt="Detail of a fresco. Blood runs in red strands from the neck of a fallen body in a red mantle. At the right lies the severed head, tipped on its side, with closed eyes and the remains of a yellow halo.">
+  <figcaption>The brother who has been beheaded. Martyrdom of Saints John and Paul, fresco attributed to the painter of the cross of 1187, last quarter of the twelfth century. Spoleto, Museo Nazionale del Ducato. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio_(%3F),_Martirio_dei_santi_Giovanni_e_Paolo,_xii_secolo,_fine_06.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-At the right four young men in red and ochre tunics, their faces in profile, thrust long swords at a bishop in a red chasuble with a white pallium, who stands at an altar at the right edge. His head, surrounded by a halo, is bent under the blows. The swords form a sheaf of parallel diagonals.
+Scholars agree on the painter more than on the date:
 
-At the left, in a separate panel, a bishop saint with a mitre, a red chasuble and a white pallium stands frontally, holding a crozier. He may be Becket himself as a saint, or another bishop venerated in the church. The juxtaposition of the saint and his martyrdom is similar to the arrangement of the Spoleto fresco, where a bishop saint stands at the right beside the scene.
+- In 1979 [Miklós Boskovits](/scholars.html#boskovits-miklos) placed the lunette before the consecration of 1174.
+- In 1991 Cochetti Pratesi found a date about 1174 reasonable, because its Roman features come from works of the twelfth century. The painter would then have changed deeply before making the cross, and the idea of an early work remains a hypothesis.
+- In 2005 Monciatti considered it of the same time as the cross and not far from 1174.
+- In 2020 Cobuzzi placed it after the cross, in the 1190s. The movement is more natural, and the round abstract forms in the hands of the cross have disappeared. For Cobuzzi it is the only fresco of the church by the painter's own hand.
 
-The comparison shows two different ways of representing the same event. At Spoleto the murderers are knights in chain mail, and the setting is a rich arcade with columns and lamps; at Pavia the murderers wear simple tunics, and the setting is reduced to a plain ground and an altar. The Spoleto fresco is more elaborate and more precise in its details.
+## The Maria Regina in Milan
 
-The two frescoes also show the rapid spread of Becket's cult in Italy. Within a few decades of his death in 1170 and his canonisation in 1173, his martyrdom was painted in churches as far apart as Spoleto in Umbria and Pavia in Lombardy, and in many other places in Europe.
+The head of a crowned Virgin in the Pinacoteca di Brera is all that remains of a larger image. The fragment measures 32.5 by 35.5 centimetres. Like the cross, it is painted in tempera on parchment.
 
-The Pavia fresco is damaged, its edges broken, and the brick of the wall shows around it. Its colours, red, ochre, green and blue, are still vivid in the parts that survive.
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-10.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-10-zoom.jpg" alt="A roughly circular fragment on a dark cloth. On a brown ground within a ring of small white dots, the frontal face of the Virgin with large round eyes, arched brows, a long nose and a small mouth looks out. She wears a tall gold crown of three arched plates set with painted red and blue stones and three empty oval hollows, and a red veil patterned with white circles and dots falls beside her face.">
+  <figcaption>Head of the Virgin, called Maria Regina, attributed to the painter of the cross of 1187, c. 1200, tempera on parchment, 32.5 × 35.5 cm. Milan, Pinacoteca di Brera, Reg. Cron. 7412. Image: <a href="https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D1%8C%D0%B1%D0%B5%D1%80%D1%82%D0%BE_%D0%A1%D0%BE%D1%82%D0%B8%D0%BE._%D0%9C%D0%B0%D0%B4%D0%BE%D0%BD%D0%BD%D0%B0_%D0%A0%D0%B5%D0%B4%D0%B6%D0%B8%D0%BD%D0%B0._%D0%BA%D0%BE%D0%BD._12_%D0%B2._%D0%91%D1%80%D0%B5%D1%80%D0%B0,_%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD._%D0%98%D0%B7_%D0%BA%D0%BE%D0%BB%D0%BB._%D0%9B%D0%B0%D0%BC%D0%B1%D0%B5%D1%80%D1%82%D0%BE_%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
 
-The comparison helps to place the Spoleto fresco in its context. If the Spoleto fresco dates from the first half of the thirteenth century, as Cochetti Pratesi and later writers believe, it is roughly contemporary with the fresco of Pavia; if it dates from before 1187, it is among the very first Italian images of the martyrdom.
+The face looks straight out, with round eyes under black arched brows, a long nose and a small mouth. Two red patches mark the cheeks. The tall crown has three plates edged with white pearls. Red and blue stones are painted on it, and three oval hollows once held real stones; the national catalogue says rock crystals. A red veil with white circles falls at both sides. The halo has a dotted line and a border of ornament.
+
+The head came from the Roman art market to the collection of Lamberto Vitali, where it passed for a work of the Maestro di Camerino. Vitali left it to the museum in 1997. [Filippo Todini](/scholars.html#todini-filippo) was the first to give it to the painter of Spoleto, in 1989. Monciatti argued the attribution at length in 2005, and Romano and Cobuzzi accept it. The national catalogue dates it about 1200.
+
+Romano suggests that the Virgin and the cross stood together in Santi Giovanni e Paolo, as a pair. The parchment supports the idea, since Romano knows no other use of it in the crosses of Spoleto of that time. No document confirms it, as Romano says, and Cobuzzi considers the origin impossible to prove.
+
+## The Mourning Virgin in Baltimore
+
+This narrow panel is a piece of another painted cross. The Walters Art Museum gives the whole panel as 89 by 29 centimetres and the painted surface as 84.5 by 24.5, and dates it about 1180–1190.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-09.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-09-zoom.jpg" alt="A tall narrow panel in a gilded frame. On a worn gold ground with large raised round bosses, the Virgin stands in a dark blue mantle over a red-violet robe, her head veiled in red, a dotted halo around her head. She touches her cheek with one hand in sorrow and points with the other to the right. At the top is a strip of blue; at her feet a red band with a few letters and an ornamental band below.">
+  <figcaption>Mourning Virgin, fragment of a painted cross, attributed to Alberto by the museum and to another painter by Federico Zeri, c. 1180–1190. Baltimore, Walters Art Museum, 37.1155. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Sotio_-_The_Mourning_Virgin_Mary_-_Walters_371155.jpg">Walters Art Museum</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin stands on a gold ground with large raised bosses. One hand supports her cheek and the other points to the right, where the body of Christ was. Her blue mantle is scattered with groups of white dots. The blue strip at the top belongs to the arm of the cross. On the red band below her feet a few letters survive:
+
+> S[C]A M[ARIA]
+{: .quote-latin}
+
+> Saint Mary
+{: .quote-translation}
+
+The panel belonged to Marcello Massarenti in Rome. The printed catalogue of 1897 gave it to [Margaritone d'Arezzo](/Content/Artists/XIII-c/Margarito.html). Henry Walters bought the collection in 1902, and the museum received it with the Walters bequest in 1931.
+
+The museum attributes the panel to Alberto and describes it as tempera and gold on parchment laid on wood. [Federico Zeri](/scholars.html#zeri-federico), in 1976, thought it was not by the painter of the cross, and a little later. Romano agrees with Zeri, and saw no trace of parchment.
+
+Romano compares the panel with the decoration of a lectionary from San Felice di Narco, finished by April 1194. Toscano, in 2007, suggested that it might have been cut from the cross of Roccatamburo. The *Enciclopedia dell'Arte Medievale*, in the article on Umbria, sets it beside the "blue crosses" of the region, a group described below.
+
+## The Martyrdom of Thomas Becket and Saint Nicholas
+
+Thomas Becket, archbishop of Canterbury, was killed in his cathedral on 29 December 1170 by four knights of King Henry II<a href="/endnotes.html#fn-henry-ii" class="footnote"><sup>1</sup></a>. Pope Alexander III<a href="/endnotes.html#fn-pope-alexander-iii" class="footnote"><sup>2</sup></a> made him a saint in 1173.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-06.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-06-zoom.jpg" alt="A damaged fresco with many small losses. Under red arches on columns with gilded capitals, against a deep blue ground, a knight in chain mail at the left drives a long sword into the head of a haloed archbishop, who leans forward at an altar; a severed hand falls through the air. Behind a column at the right a tonsured cleric in red stretches out his arm. On the altar lie a chalice and an open book with letters. At the far right are a red border and a band with crosses.">
+  <figcaption>Martyrdom of Thomas Becket, fresco attributed to the workshop or to followers of Alberto, c. 1200, date disputed. Spoleto, Santi Giovanni e Paolo, left wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Il_Martirio_di_Thomas_Becket.JPG">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The fresco on the left wall sets the murder under an arcade with painted columns and a deep blue ground. A knight in mail drives a long sword into the head of Becket and grips his hand at the same time. Becket leans forward, with blood on his face. He wears the pallium, the white band of an archbishop.
+
+Behind a column stands a cleric in red, with a tonsure. His arm passes behind the column and reaches towards the head of Becket. There it ends. The hand has been cut off and falls through the air, spotted with blood. This is the cleric wounded in defending the archbishop, known in the story of the murder as Edward Grim.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-24.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-24-zoom.jpg" alt="Detail of a fresco. A long sword cuts into the haloed head of an archbishop with blood on his face. The red sleeve of a tonsured cleric passes behind a column to the archbishop, and the cut-off hand falls below it. On the altar an open book shows red letters upside down.">
+  <figcaption>Thomas Becket, the wounded cleric and the open book. Martyrdom of Thomas Becket, workshop or followers of Alberto, c. 1200, date disputed. Spoleto, Santi Giovanni e Paolo. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Il_Martirio_di_Thomas_Becket.JPG">Silvio Sorcini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+On the altar are a chalice, a folded cloth and an open book. The book faces the archbishop, so its red letters are upside down for the viewer. Turned round, they read across the two pages:
+
+> DO | MI<br>
+> NVS | VO<br>
+> BIS | CV(M)
+{: .quote-latin}
+
+> The Lord be with you.
+{: .quote-translation}
+
+With these words a priest greets the people at Mass. The English is that of the Douay-Rheims Bible, where the same greeting occurs (Ruth 2:4).
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-07.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-07-zoom.jpg" alt="A black-and-white photograph, printed in a book, of a fresco framed by a frieze of plant scrolls. Under a tiled roof and an arcade, three knights in chain mail with raised swords attack an archbishop behind an altar, while a cleric stands behind a column and lamps hang from the arches. At the lower left is a half-length figure with a branch; at the right, beyond a band of crosses, a standing bishop with a halo and a pallium.">
+  <figcaption>Martyrdom of Thomas Becket and Saint Nicholas in an old photograph, scanned from a printed book. Spoleto, Santi Giovanni e Paolo. Image: <a href="https://commons.wikimedia.org/wiki/File:Martirio_di_Thomas_Becket._Spoleto.jpg">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+An old photograph, printed in a book, shows the whole wall before further losses. Three knights can be seen, under a tiled roof. Above runs a frieze of plant scrolls. At the lower left a half-length figure with a branch covers part of the scene; the national catalogue identifies a holy woman martyr with a palm, added in the middle of the fourteenth century. A painted line of letters at the bottom cannot be read in the photograph.
+
+At the right, beyond a band of small crosses, stands a bishop with a pallium. He is Saint Nicholas, as Romano and the national catalogue identify him, the catalogue with a question mark. Romano observes that he was painted on the same plaster as the murder, and that a second saint probably stood at the left to balance him.
+
+The authorship and the date have been argued for seventy years:
+
+- An early date, before the cross, was held by Gaeta in 1954–1955 and by [Giordana Benazzi](/scholars.html#benazzi-giordana) in 1984. Boskovits, in 1979, linked the fresco with the recent canonisation of 1173.
+- A date in the first half of the thirteenth century was proposed by Cochetti Pratesi in 1971, because of close links with the chapel of Saint Gregory at the Sacro Speco of Subiaco. In the article of 1991 the fresco is still among the works commonly given to Alberto.
+- A date in the 1230s was held by [Otto Demus](/scholars.html#demus-otto) in 1968 and by Liebl in 1992.
+- In 2012 Romano rejected the second quarter of the century. For Romano the fresco was painted about 1200 by the most faithful followers.
+- In 2020 Cobuzzi gave it to the workshop, or to painters who had left it. The complex architecture points to the early thirteenth century.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-15.jpg" alt="A fragment of fresco on a brick wall. At the left, in a separate panel, a bishop saint with a mitre and a red chasuble with a white pallium stands frontally with a halo. At the right, against a green and blue ground, a group of young men in red and ochre tunics thrust long swords at a haloed bishop in a red chasuble. The edges of the fresco are broken and the brick shows around it.">
+  <figcaption>Martyrdom of Thomas Becket, fresco by an unknown painter, shown for comparison. Pavia, San Lanfranco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Martirio_di_Thomas_Becket_-_chiesa_di_San_Lanfranco.jpg">Albero300</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The same subject was painted in San Lanfranco at Pavia, by a painter whose name is not known. The murderers there wear plain tunics, not mail, and a bishop stands in a separate field at the left. The comparison concerns the subject only, and the fresco has no link with Alberto.
+
+## The Banquet of Herod
+
+The feast at which Salome dances before Herod is painted higher up on the left wall. Salome dances on a ground of rounded clods, like the one below Saint Nicholas and the Calvary of the cross. Romano compares the crowned heads at the table with the Maria Regina in Milan.
+
+Monciatti placed the Banquet and the Becket in one campaign of work, because of their painted architecture and technique. Romano accepts this only in part. Cobuzzi sees the manner of the workshop, but finds the fresco too damaged for a name.
+
+The work is not reproduced here; no free reproduction is available.
+
+## The Saints on the Right Wall
+
+Near the entrance two panels survive on the right wall. One is almost lost; Romano thinks it may have shown a bishop and three saints or apostles. The other has the archangel Michael, Saint Margaret and Saint Thaddeus.
+
+Romano finds strong links between these saints and the cross, in a vivid Byzantine manner that may come from Sicily or from the Balkans. Cobuzzi finds the links weak. Local painters may have known the cross and followed it only in part. Less probably, the panels could be older than the cross and belong to the time of the consecration of 1174.
+
+The works are not reproduced here; no free reproduction is available.
+
+## The Jacorossi Cross
+
+This cross is number 474 in the repertory that Garrison published in 1949, when it belonged to Massimo Igliori. It later entered the Jacorossi collection, and is now shown in Palazzo Barberini in Rome, in the Galleria Nazionale d'Arte Antica. Romano gives its size as 141 by 129 centimetres. It is painted on canvas glued to the wood, not on parchment.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-11.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-11-zoom.jpg" alt="A painted cross, heavily damaged and eaten by worms, set in a modern frame covered with green velvet and hanging on wires against a grey wall. Christ stands upright with open eyes, a long face and a drooping moustache, his halo lost to the bare wood; he wears a long pale loincloth tied with a broad white band. Beside the body stand four figures: at the left a woman in red and the Virgin in a dark red mantle, at the right Saint John with a book and a man in a patterned robe. At the right end of the crossbar a small half-figure survives.">
+  <figcaption>Painted cross, attributed to a follower or assistant of Alberto, c. 1200, tempera on canvas laid on panel. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini, Jacorossi collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio_(bottega),_croce_dipinta_jacorossi,_119-1210_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Wood and paint have suffered badly, and the hands and feet of Christ are lost. He is alive, with open eyes and a drooping moustache. His long loincloth is tied with a broad white band and has a white border dotted with black.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-12.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-12-zoom.jpg" alt="Close detail of the head of Christ on a damaged painted cross. The face is long and pale, with large brown eyes outlined in black under arched brows, a long thin nose, a drooping dark moustache and a short pointed beard. Dark hair falls in parallel strands on both sides. Around the head the halo is lost, and the bare wood, eaten by worms into a spongy texture, shows. Behind are a green velvet frame and wires.">
+  <figcaption>The head of Christ, Jacorossi cross, c. 1200. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini, Jacorossi collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio_(bottega),_croce_dipinta_jacorossi,_119-1210_circa_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+His head is painted on a separate board, which is set at an angle and leans forward out of the cross.
+
+Four figures stand beside the body. The Virgin and Saint John are next to Christ. Of their names only these letters remain on the red strips:
+
+> [S(AN)C(T)A MARI]A<br>
+> S(ANCTVS) IOH[ANNES]
+{: .quote-latin}
+
+> Saint Mary<br>
+> Saint John
+{: .quote-translation}
+
+The outer two are not apostles or clerics. At the left is a woman in a banded dress and a bright red mantle. At the right is a man in a patterned tunic. Both wear rich lay clothes, and Romano notes that haloes are incised around their heads. Romano thinks of a pair of saints whose names are not known.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-25.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-25-zoom.jpg" alt="Detail of a damaged painted cross. The body of Christ in a long pale loincloth with a dotted white border stands between four small figures: a woman in a banded dress and bright red mantle, the Virgin in dark red, Saint John with a closed book, and a man in a patterned tunic. Scraps of red strips with single letters remain below, and worm-eaten wood shows at the edges.">
+  <figcaption>The four figures beside Christ, Jacorossi cross, c. 1200. Rome, Galleria Nazionale d'Arte Antica, Palazzo Barberini, Jacorossi collection. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio_(bottega),_croce_dipinta_jacorossi,_119-1210_circa_03.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+At the end of the right arm a small haloed figure holds a large book with a patterned cover. Romano takes it as an Evangelist, probably Matthew.
+
+Romano dates the cross about 1200 and thinks of two painters, one of them for the Christ alone. Cobuzzi sees one painter only. In Cobuzzi's view this was the assistant who painted the face of the cleric in the Becket, working here at an earlier moment.
+
+## Foligno and San Sabino
+
+Two damaged groups outside the church come close to the cross.
+
+The first is in Santa Maria infraportas at Foligno, in the Chapel of the Assumption. In the niche of a window are the archangel Michael with a sword and the Good Thief with a double cross. The national catalogue, compiled in 1975, describes the paintings as barely legible, and reads the name beside the thief:
+
+> DIMAS LATRO
+{: .quote-latin}
+
+> Dismas, the thief
+{: .quote-translation}
+
+Monciatti gave the Good Thief entering Paradise to the painter of the cross himself, and [Alessandro Delpriori](/scholars.html#delpriori-alessandro) accepted this in 2018. Romano calls the pair very close to a work by the master's own hand, and adds that the idea is a dangerous one. The national catalogue has "circle".
+
+In the same chapel Christ blesses between Saints Peter and Paul, with a painted cloth of Arab-Norman type. [Pietro Scarpellini](/scholars.html#scarpellini-pietro) judged it near to Alberto and dated it to the first years of the thirteenth century. The cloth seems to hang from hooks, and white lions walk in its red circles.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-26.jpg" alt="A painted arched niche with a red frame. In the upper part Christ, with an open book, sits between two haloed saints on a dark ground. Below hangs a painted cloth with six white lions in red roundels, three in each row, on a green ground.">
+  <figcaption>Christ between Saints Peter and Paul, above a painted cloth, fresco by an unknown painter, first years of the thirteenth century according to Pietro Scarpellini. Foligno, Santa Maria infraportas. Image: <a href="https://commons.wikimedia.org/wiki/File:Cristo_benedicente_e_finto_arazzo_-_Foligno.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+The second group is in San Sabino, outside Spoleto. The apse had a Christ in Majesty, of which only an angel is complete. [Elvio Lunghi](/scholars.html#lunghi-elvio), in the *Enciclopedia dell'Arte Medievale*, thought that Alberto may have painted it. Romano places it among the echoes of the style.
+
+The archangel Michael, the Good Thief and the angel of San Sabino are not reproduced here; no free reproduction is available.
+
+## The Cross in London
+
+The Victoria and Albert Museum has a painted cross of 219.5 by 170 centimetres, in tempera on canvas laid on panel. Lord Carmichael gave it in 1900, and heavy overpainting was removed in 1948. The museum gives it to the circle of Alberto and dates it to the last quarter of the twelfth century.
+
+<figure>
+  <img src="/Images/Alberto-Sozio/alberto-sozio-13.jpg" data-zoom-src="/Images/Alberto-Sozio/alberto-sozio-13-zoom.jpg" alt="A painted cross against a black background. Christ stands upright with open eyes and a red and gold halo, his arms stretched along a blue crossbar, in a golden-brown loincloth. Beside the body stand the Virgin in red at the left and Saint John in red and green at the right. At the top is a bust of Christ in a circle between two angels. At the ends of the crossbar are small damaged scenes, and at the foot a damaged scene with several figures and a small cock above it.">
+  <figcaption>Painted cross, attributed to the circle of Alberto by the museum and to a Roman painter by Miklós Boskovits, last quarter of the twelfth century according to the museum, tempera on canvas laid on panel, 219.5 × 170 cm. London, Victoria and Albert Museum, 850-1900. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Painted_cross_umbrian_school_victoria_and_albert_museum_XIIc.jpg">Victoria and Albert Museum</a>, public domain, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ is again alive, with the Virgin and Saint John beside him. At the top he appears once more, half-length in a circle, between two angels. The ends of the arms show the Harrowing of Hell and the Holy Women at the tomb. At the foot, above the damaged Denial of Peter, a small cock stands on the edge of the footrest.
+
+Scholars have disagreed about its age and its place of origin. [Raimond van Marle](/scholars.html#van-marle-raimond) thought it the oldest painted cross in existence. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn), in 1929, leaned towards Siena. Garrison, in 1949, called it Spoletan with strong influence from Lazio, and Kauffmann, in 1973, Umbrian. Boskovits saw a Roman painter of the early twelfth century, and [Andrea De Marchi](/scholars.html#de-marchi-andrea), in conversation with the museum, also thought of Rome.
+
+## The Madonna d'Ambro
+
+The Virgin sits crowned and gives her breast to the Child, who pulls at her sleeve. The panel measures 173 by 66 centimetres and is painted in tempera and gold on canvas laid on wood. It comes from Santa Maria a Graiano at San Pio di Fontecchio, and is now in the Museo Nazionale d'Abruzzo in L'Aquila. It is also shown on the page of [Gentile da Rocca](/Content/Artists/XIII-c/Gentile-da-Rocca.html).
+
+<figure>
+  <img src="/Images/Gentile-da-Rocca/gentile-da-rocca-11.jpg" data-zoom-src="/Images/Gentile-da-Rocca/gentile-da-rocca-11-zoom.jpg" alt="A tall panel of the enthroned Virgin nursing the Child. She wears a tall jewelled crown with pendants, a dark blue dress and a red mantle, and her large eyes look straight out. The Child, in a patterned robe, sits on her lap and drinks at her breast. Two small angels fly at the upper corners. The gold is worn, and a damaged line of letters runs along the foot of the panel.">
+  <figcaption>Madonna d'Ambro, tempera and gold on canvas laid on panel, 173 × 66 cm, attributed to Alberto by Miklós Boskovits, an attribution rejected by Lorenza Cochetti Pratesi; date disputed. L'Aquila, Museo Nazionale d'Abruzzo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pittore_di_ambito_benedettino,_madonna_de_ambro,_1200-50_ca,_da_s.m._a_grajano,_fontecchio_(AQ)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The name comes from the inscription on the lower edge. It is worn, and the present letters may not all be old. The photograph shows:
+
+> M · DI AM[…]O
+{: .quote-latin}
+
+> M[…] of Am[br]o
+{: .quote-translation}
+
+The first letter may stand for Mary, and the national catalogue writes the name as "De Ambro".
+
+Boskovits gave the panel to Alberto in 1979, and the museum keeps his name, with a date after 1187. Cochetti Pratesi found the attribution unreliable. Monciatti argued against it in 2005; Delpriori returned to it in 2018. Cobuzzi thinks of another painter, who had studied the cross of 1187 and worked no later than the beginning of the thirteenth century. The nose is more abstract than that of the Virgin in Milan, and the face less long.
+
+Others look elsewhere. [Pietro Piccirilli](/scholars.html#piccirilli-pietro), who published the panel in 1919, thought of the Latin East. [Guglielmo Matthiae](/scholars.html#matthiae-guglielmo), in 1959, was the first to compare it with Spoleto, and later stressed its Abruzzese character. [Ferdinando Bologna](/scholars.html#bologna-ferdinando), in 2009, gave it to the Maestro di Santa Maria in Via at Camerino. [Alessandro Tomei](/scholars.html#tomei-alessandro), in 2010, dated it to the second half of the thirteenth century.
+
+## Other Attributions
+
+Three more panels have been connected with the name. Sandberg-Vavalà proposed the Stoclet Madonna in 1939, and Kleinschmidt the cross in the Treasury of San Francesco at Assisi in 1926. Cochetti Pratesi considered both attributions unreliable.
+
+The third is the cross from Vallo di Nera. The national catalogue includes it in the group, but Cochetti Pratesi found the links weak. The same judgement covers the crucifix no. 5 of the Pinacoteca of Spoleto. Romano and Cobuzzi treat the cross of Vallo di Nera as the work of a different tradition.
+
+The works are not reproduced here; no free reproduction is available.
+
+## Sources of the Style
+
+The drapery is the mark of the painter. Folds stand up in sharp ridges with dark hollows between them, and the edges curl. Cochetti Pratesi recognised in this the Byzantine style of the later twelfth century, and found the closest parallels in the mosaics of Monreale in Sicily. The Christ and the Virgin of the cross also keep features of painting in Lazio. Saint John and the angels of the Ascension have a strength without parallel, in the view of Cochetti Pratesi, in Spoleto or in Rome.
+
+How this style reached Spoleto is not known. [Robert Oertel](/scholars.html#oertel-robert), in 1953, and Bologna, in 1962, looked to the south, to Sant'Angelo in Formis and to the Dormition at Rongolise. Cochetti Pratesi did not think that these settle the matter, and proposed a nearer source, the mosaic of Pentecost at Grottaferrata, close to Rome. [Pietro Toesca](/scholars.html#toesca-pietro), in 1927, saw a link with Tuscan painting, which Cobuzzi cannot find.
+
+Parchment might suggest a painter trained on books. Romano does not think that it proves such an origin.
+
+## Alberto and Painting in Spoleto
+
+The *Dizionario Biografico* called Alberto the central figure of the school of Spoleto. Van Marle, in 1921, had already seen in the city a development independent of Rome. Later writers are more careful. Gandolfo in 2003, Monciatti in 2005 and Toscano in several studies held that painting in the city cannot all be explained through one person. Delpriori, in 2015, drew a more direct line from the cross to the painters of the thirteenth century.
+
+Some crosses stand apart. The "blue crosses", named for their cold colours, include those of the Museo Diocesano, from Vallo di Nera, and of the Museo Nazionale del Ducato. Toscano considered them contemporary with Alberto, and Romano sees them as quite distant from him. Cobuzzi adds the cross of Roccatamburo. The cross from Campi by a painter named Petrus is related to him only in part, although [George Martin Richter](/scholars.html#richter-george-martin) studied the two painters together in 1940. Its damaged date is read as 1212 or 1242, and Cobuzzi prefers 1242. The cross now in the Lower Church of San Francesco at Assisi, as Lunghi showed in 2015, came from a church near Porziano. It used to be explained through the model of Alberto. Monciatti connected it instead with Petrus, and dated it between the second and the fourth decade of the thirteenth century; Cobuzzi agrees.
+
+The façade mosaic of the cathedral, which names [Solsternus](/Content/Artists/XIII-c/Solsternus.html) and the year 1207, belongs to another manner. So do the Old Testament scenes of San Pietro in Valle at Ferentillo, according to Romano.
+
+In the middle of the thirteenth century [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html) carried on the painting of crosses at Spoleto, and Garrison wrote on them in the same year as his repertory. Cobuzzi sums up the legacy as two things side by side: a small circle close to the painter, and a wider tradition that others shared and changed.
+
+## Conclusion
+
+One cross, one year and a broken name are certain. The lunette from the crypt and the Virgin in Milan are widely given to the same painter. Around them lies a circle of works by assistants, followers and independent painters, and scholars still draw its limits in different ways.
+
+## Sources
+
+**Inscriptions**
+
+- Inscriptions of the cross of Spoleto, the Becket fresco, the Baltimore panel, the Jacorossi cross and the Madonna d'Ambro, read from the photographs on this page and compared with the national catalogue, Romano and the museums.
+- *The Holy Bible, Douay-Rheims Version*, <a href="https://www.drbo.org/">drbo.org</a>, John 19:19 and Ruth 2:4, consulted 1 January 2027.
+
+**Museums and catalogues**
+
+- Catalogo generale dei beni culturali, Italian national catalogue: records 1000042847 (cross of Spoleto), 1000140302, 1000140303, 1000140316 and 1000140318 (frescoes of Santi Giovanni e Paolo), 1000064352 (frieze of the lunette), 1000133919 and 1000133920 (Foligno), 0300095937 (Milan), 1300026712 (L'Aquila), consulted 1 January 2027.
+- *Key to Umbria*, <a href="http://www.keytoumbria.com/Spoleto/SS_Giovanni_e_Paolo.html">"SS. Giovanni e Paolo"</a>, a guide for the general reader, used here only for the year in which the lunette was detached, consulted 1 January 2027.
+- Museo Nazionale d'Abruzzo, L'Aquila, <a href="https://museonazionaledabruzzo.it/opere/madonna-con-bambino-detta-madonna-di-ambro/">"Madonna con Bambino detta Madonna di Ambro"</a>, consulted 1 January 2027.
+- Victoria and Albert Museum, London, <a href="https://collections.vam.ac.uk/item/O18120/">record of the painted cross, 850-1900</a>, and <a href="https://collections.vam.ac.uk/item/O80222/">record of the Becket Casket, M.66-1997</a>, consulted 1 January 2027.
+- Walters Art Museum, Baltimore, <a href="https://art.thewalters.org/object/37.1155/">record of the Mourning Virgin, 37.1155</a>, consulted 1 January 2027.
+
+**Studies**
+
+- Cobuzzi, Mario, "Connessioni e intrecci nella cultura pittorica umbra e abruzzese tra XII e XIII secolo", *Bollettino della Deputazione di storia patria per l'Umbria*, CXVII, 2020, pp. 27–48.
+- Cochetti Pratesi, Lorenza, "Alberto", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1991, <a href="https://www.treccani.it/enciclopedia/alberto_(Enciclopedia-dell'-Arte-Medievale)/">treccani.it</a>, consulted 1 January 2027.
+- Crowe, Joseph Archer, and Giovanni Battista Cavalcaselle, *A New History of Painting in Italy*, I, London, 1864, <a href="https://archive.org/details/historyofpaint01crow">archive.org</a>, consulted 1 January 2027.
+- Muñoz, Antonio, "Albertus Sotii", in Ulrich Thieme and Felix Becker, *Allgemeines Lexikon der bildenden Künstler*, I, Leipzig, 1907, p. 226, <a href="https://archive.org/details/allgemeineslexik01thie">archive.org</a>, consulted 1 January 2027.
+- Romano, Serena, "'Alberto So', il gruppo di opere, e una Croce quasi sconosciuta", in *La pittura su tavola del XII secolo. Riconsiderazioni e nuove acquisizioni a seguito del restauro della Croce di Rosano*, ed. Cecilia Frosinini, Alessio Monciatti and Gerhard Wolf, Florence, Edifir, 2012, pp. 173–180.
+- Santi, Francesco, "Alberto Sozio", in *Dizionario Biografico degli Italiani*, 1, Rome, Istituto della Enciclopedia Italiana, 1960, <a href="https://www.treccani.it/enciclopedia/alberto-sozio_(Dizionario-Biografico)/">treccani.it</a>, consulted 1 January 2027.
+- Savi, M. E., and Elvio Lunghi, "Spoleto", in *Enciclopedia dell'Arte Medievale*, 1999, <a href="https://www.treccani.it/enciclopedia/spoleto_(Enciclopedia-dell'-Arte-Medievale)/">treccani.it</a>, consulted 1 January 2027.
+- Scarpellini, Pietro, "Umbria", in *Enciclopedia dell'Arte Medievale*, <a href="https://www.treccani.it/enciclopedia/umbria_(Enciclopedia-dell'-Arte-Medievale)/">treccani.it</a>, consulted 1 January 2027.
+- Van Marle, Raimond, *La peinture romaine au Moyen-Âge*, Strasbourg, 1921, p. 169, <a href="https://archive.org/details/lapeintureromain00marl">archive.org</a>, consulted 1 January 2027.
+
+**Not consulted directly**
+
+- Benazzi, Giordana, studies of 1984 and 2002; the second is "La croce di Alberto 'Sotio'", in *La cattedrale di Spoleto. Storia, arte, conservazione*, Milan, Motta, 2002, pp. 177–183 (cited in Romano and Cobuzzi).
+- Bologna, Ferdinando, studies of 1962 and 2009 (cited in Cochetti Pratesi and Cobuzzi).
+- Bonfioli, Mara, 2001, pp. 291–294 (cited in Romano).
+- Boskovits, Miklós, "Gli affreschi della cripta del duomo di Anagni: un capitolo di pittura romana", *Paragone*, 357, 1979, pp. 3–41 (cited in Romano and Cobuzzi).
+- Bracceschi, Giovanni Battista, *Commentari per l'Historia di Spoleto*, manuscript, c. 1580 (cited in Romano).
+- Cochetti Pratesi, Lorenza, 1971 (cited in the author's article of 1991).
+- Delpriori, Alessandro, *La scuola di Spoleto*, Perugia, Quattroemme, 2015, and an essay in *Milleduecento. Civiltà figurativa tra Umbria e Marche al tramonto del Romanico*, Cinisello Balsamo, Silvana, 2018, pp. 51–75 (cited in Cobuzzi).
+- Demus, Otto, 1968, and Liebl, 1992 (cited in Romano).
+- Ferrara, D., *La croce dipinta Jacorossi*, Rome, Gebart, 2010 (cited in Cobuzzi).
+- Gaeta, "La pittura a Spoleto nell'età romanica", *Spoletium*, 1954–1955 (cited in Santi and Cochetti Pratesi).
+- Gandolfo, 2003, pp. 133–139 (cited in Romano and Cobuzzi).
+- Garrison, Edward B., *Italian Romanesque Panel Painting*, Florence, 1949 (cited in Romano, Santi and the Victoria and Albert Museum).
+- Gnoli, Umberto, *Pittori e miniatori nell'Umbria*, Spoleto, 1923, pp. 15–16 (cited in Romano).
+- Guardabassi, Mariano, *Indice-guida dei monumenti pagani e cristiani*, Perugia, 1872, p. 281 (cited in Romano and Santi).
+- Kauffmann, *Catalogue of Foreign Paintings, I. Before 1800*, London, 1973, no. 345 (cited in the Victoria and Albert Museum).
+- Kleinschmidt, 1926, and Oertel, Robert, 1953 (cited in Cochetti Pratesi).
+- Lunghi, Elvio, "Il Crocifisso di Porziano nella basilica papale di San Francesco in Assisi", *Arte cristiana*, CIII, 2015, pp. 321–326 (cited in Cobuzzi).
+- Matthiae, Guglielmo, 1959 and 1969, and Piccirilli, Pietro, 1919 (cited in the national catalogue).
+- Monciatti, Alessio, two essays in *"Alberto Sotio". A Spoleto sulla fine del secolo XII*, Milan, Electa, 2005, pp. 9–33, and an entry in *La Basilica di San Francesco in Assisi*, ed. G. Bonsanti, Modena, Panini, 2002, pp. 411–412 (cited in Romano and Cobuzzi).
+- Richter, George Martin, "Petrus Pictor and Alberto Sotio", *The Journal of the Walters Art Gallery*, III, 1940, pp. 85–89 (cited in Santi and in Savi and Lunghi).
+- Sandberg-Vavalà, Evelyn, *La croce dipinta italiana*, Verona, 1929, and "Alberto Sotio and his Group", *The Journal of the Walters Art Gallery*, II, 1939, pp. 9–17 (cited in Santi and Cochetti Pratesi).
+- Sapori, Giovanna, 1970 (cited in Romano).
+- Todini, Filippo, *La pittura umbra. Dal Duecento al primo Cinquecento*, I, Milan, Longanesi, 1989, p. 17 (cited in Cobuzzi).
+- Toesca, Pietro, *Il Medioevo*, Turin, UTET, 1927, p. 951 (cited in Cobuzzi).
+- Tomei, Alessandro, in *La pittura medievale nell'Abruzzo aquilano*, Cinisello Balsamo, Silvana, 2010, pp. 52–54 (cited in Cobuzzi).
+- Toscano, Bruno, studies of 1963 and 2007 (cited in Romano).
+- Utari, Ginevra, in *Umbria e Marche in età romanica*, 2013, pp. 171–182 (cited in Cobuzzi).
+- Venturi, Adolfo, *Storia dell'arte italiana*, V, Milan, 1907, p. 3 (cited in Romano and Santi).
+- Zeri, Federico, 1976, I, pp. 3–4 (cited in Romano).
