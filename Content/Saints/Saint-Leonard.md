@@ -119,7 +119,7 @@ scholars:
 
 ## Introduction
 
-Saint Leonard of Noblac is known only through his cult. No text earlier than the eleventh century names him, and all that is told of his life comes from a Latin *Vita* written about 1030 for the sanctuary that kept his body, at Noblac in the Limousin. The Bollandist<a href="/endnotes.html#fn-bollandists" class="footnote"><sup>1</sup></a> Albert Poncelet, who published the critical edition of the texts in 1910, wrote elsewhere that this Life "has no historical value whatever".
+*Saint Leonard of Noblac* is known only through his cult. No text earlier than the eleventh century names him, and all that is told of his life comes from a Latin *Vita* written about 1030 for the sanctuary that kept his body, at Noblac in the Limousin. The Bollandist<a href="/endnotes.html#fn-bollandists" class="footnote"><sup>1</sup></a> Albert Poncelet, who published the critical edition of the texts in 1910, wrote elsewhere that this Life "has no historical value whatever".
 
 The cult, by contrast, is well documented. It is first recorded for about 1017, draws pilgrims and crusaders in the twelfth century, and by the end of the Middle Ages has reached most of Latin Europe. Guillaume Martin and Éric Sparhubert count more than 1,200 places of worship dedicated to him. His speciality was the freeing of prisoners. The chains that former captives left at his tomb became his attribute, and artists from the Limousin to Tuscany, Brabant and Austria painted and carved him with fetters in his hand.
 

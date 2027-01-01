@@ -111,7 +111,7 @@ scholars:
 
 ## Introduction
 
-Enrico di Tedice was a painter active in Pisa around the middle of the thirteenth century. The dates of his birth and death are not known. A single document names him: in 1254 he was one of the witnesses of an act of the archbishop of Pisa. He painted the cross in the church of San Martino in Pisa, which originally bore his signature.
+*Enrico di Tedice* was a painter active in Pisa around the middle of the thirteenth century. The dates of his birth and death are not known. A single document names him: in 1254 he was one of the witnesses of an act of the archbishop of Pisa. He painted the cross in the church of San Martino in Pisa, which originally bore his signature.
 
 All the other works linked with his name are attributions. They are a Deposition in the Museo Nazionale di San Matteo in Pisa, a cross from Castellare near Vicopisano, a panel in the Museo Nazionale del Bargello in Florence and a few more pictures whose attribution is disputed. This page follows the entry by [Valerio Ascani](/scholars.html#ascani-valerio) in the *Dizionario Biografico degli Italiani* (1993) and the book on Florentine painting of the thirteenth century by [Angelo Tartuferi](/scholars.html#tartuferi-angelo) (1990).
 

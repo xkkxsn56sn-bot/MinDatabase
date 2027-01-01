@@ -107,7 +107,7 @@ scholars:
 
 ## Introduction
 
-*Restoro* d'Arezzo is known from one book. The book is La composizione del mondo colle sue cascioni, The Composition of the World with its Causes, a treatise on the heavens and the earth written in the dialect of Arezzo. Its explicit gives the year 1282. The Dizionario Biografico degli Italiani calls it the first scientific treatise with original content written in an Italian vernacular. Everything we know about its author comes from its own pages.
+*Restoro d'Arezzo* is known from one book. The book is La composizione del mondo colle sue cascioni, The Composition of the World with its Causes, a treatise on the heavens and the earth written in the dialect of Arezzo. Its explicit gives the year 1282. The Dizionario Biografico degli Italiani calls it the first scientific treatise with original content written in an Italian vernacular. Everything we know about its author comes from its own pages.
 
 The treatise matters to the history of art for two reasons. Its author says that he could work gold and silver, draw and paint. He also wrote a chapter on the red pottery made at Arezzo in Roman times, whose fragments he collected from the ground. [Maria Monica Donato](/scholars.html#donato-maria-monica), quoted by [Alberto Morino](/scholars.html#morino-alberto), called this chapter the first known monograph on a class of ancient monuments. No other writer of the thirteenth century looked at ancient art in this way.
 

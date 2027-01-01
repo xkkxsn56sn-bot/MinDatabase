@@ -140,7 +140,7 @@ scholars:
 
 ## Introduction
 
-The Maestro della Maddalena, in English the Magdalen Master, is an unnamed painter of Florence in the second half of the thirteenth century. [Osvald Sirén](/scholars.html#siren-osvald) gave him this name in 1922, after the panel of the penitent Magdalen in the Galleria dell'Accademia in Florence. In 1915 Sirén had still taken that panel for the work of a follower of [Margarito d'Arezzo](/Content/Artists/XIII-c/Margarito.html).
+The *Maestro della Maddalena*, in English the Magdalen Master, is an unnamed painter of Florence in the second half of the thirteenth century. [Osvald Sirén](/scholars.html#siren-osvald) gave him this name in 1922, after the panel of the penitent Magdalen in the Galleria dell'Accademia in Florence. In 1915 Sirén had still taken that panel for the work of a follower of [Margarito d'Arezzo](/Content/Artists/XIII-c/Margarito.html).
 
 No document names the painter, and none of the works given to him is dated. Everything said about him rests on attribution. [Edward Garrison](/scholars.html#garrison-edward) placed his activity between about 1265 and 1290, and [Angelo Tartuferi](/scholars.html#tartuferi-angelo) accepted these limits. Santoleri, in the *Enciclopedia dell'Arte Medievale*, speaks of the last quarter of the century.
 

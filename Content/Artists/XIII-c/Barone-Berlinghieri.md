@@ -118,7 +118,7 @@ scholars:
 
 ## Introduction
 
-Barone Berlinghieri was a painter of Lucca, documented from 1228 to 1282. The documents name a panel, a large cross and a crucifix with other images, all lost. No signed work by him survives.
+*Barone Berlinghieri* was a painter of Lucca, documented from 1228 to 1282. The documents name a panel, a large cross and a crucifix with other images, all lost. No signed work by him survives.
 
 In 1922 [Osvald Sirén](/scholars.html#siren-osvald) gathered a group of six thirteenth-century paintings, three of them then in Florence, and gave them to Barone as a hypothesis. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) accepted part of the group and added other works to it. Luigia Maria Tosi followed her in part, while [Raimond van Marle](/scholars.html#van-marle-raimond) rejected it. The paintings survive, and nearly all are now catalogued under other names.
 

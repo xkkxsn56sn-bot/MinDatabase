@@ -132,7 +132,7 @@ scholars:
 
 ## A Name Recovered
 
-Andrea di Bonaiuto, called Andrea da Firenze, is the painter of the frescoes that cover every wall and every cell of the vault of the chapter house of [Santa Maria Novella](/Content/Churches/Basilica-Santa-Maria-Novella.html), the room known since the sixteenth century as the Cappellone degli Spagnoli or Spanish Chapel. They are among the most reproduced and most discussed paintings of the fourteenth century, and among the most ambitious programmes of images produced in Europe after the Black Death.
+*Andrea di Bonaiuto*, called Andrea da Firenze, is the painter of the frescoes that cover every wall and every cell of the vault of the chapter house of [Santa Maria Novella](/Content/Churches/Basilica-Santa-Maria-Novella.html), the room known since the sixteenth century as the Cappellone degli Spagnoli or Spanish Chapel. They are among the most reproduced and most discussed paintings of the fourteenth century, and among the most ambitious programmes of images produced in Europe after the Black Death.
 
 For almost three centuries the painter of these frescoes had no name. Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>1</sup></a>, in the *Lives* of 1550 and 1568, gave the chapter house to the Sienese [Simone Martini](/Content/Artists/XIV-c/Simone-Martini.html), whom he called Simone Memmi, with [Lippo Memmi](/Content/Artists/XIV-c/Lippo-Memmi.html) and Taddeo Gaddi. The attribution was impossible, since Simone died in 1344, more than twenty years before the frescoes were begun, but it held until the nineteenth century.
 

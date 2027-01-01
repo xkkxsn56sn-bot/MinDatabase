@@ -108,7 +108,7 @@ scholars:
 
 ## Introduction
 
-Corso di Buono was a Florentine painter of the second half of the thirteenth century. His only signed and dated work is a group of frescoes of 1284 in the former church of San Giovanni Evangelista, now San Lorenzo, at Montelupo Fiorentino. A Florentine document of 1295 calls him "rector pictorum", a rector of the painters.
+*Corso di Buono* was a Florentine painter of the second half of the thirteenth century. His only signed and dated work is a group of frescoes of 1284 in the former church of San Giovanni Evangelista, now San Lorenzo, at Montelupo Fiorentino. A Florentine document of 1295 calls him "rector pictorum", a rector of the painters.
 
 All his other works are attributions. They were gathered around the Montelupo frescoes in the twentieth century. According to [Angelo Tartuferi](/scholars.html#tartuferi-angelo), Corso began to paint around 1270, close to [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html) and the [Magdalen Master](/Content/Artists/XIII-c/Maestro-della-Maddalena.html). In his mature works he became, in a phrase of [Roberto Longhi](/scholars.html#longhi-roberto) quoted by Tartuferi, "un intelligente parallelo di [Cimabue](/Content/Artists/XIII-c/Cimabue.html)". [Luciano Bellosi](/scholars.html#bellosi-luciano) traced a line of development from the early 1270s to the first years of the fourteenth century. For Bellosi, Corso's works are evidence that Tuscan painting dominated by Cimabue also produced strong personalities of its own.
 

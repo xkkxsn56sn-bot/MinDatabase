@@ -108,7 +108,7 @@ scholars:
     url: "/scholars.html#yarza-luaces-joaquin"
 ---
 
-No known medieval document mentions a Master of Pedret. The name belongs to modern scholars, who gave it to the painter, or the painters, of a small church above the river Llobregat and of several other churches on both sides of the Pyrenees. The paintings are real. The man is an idea that helps to group them, and the idea is now much discussed. This page therefore begins with the walls: what they show, what is written on them, what the laboratory has found in them, and only then what scholars have concluded.
+No known medieval document mentions a *Master of Pedret*. The name belongs to modern scholars, who gave it to the painter, or the painters, of a small church above the river Llobregat and of several other churches on both sides of the Pyrenees. The paintings are real. The man is an idea that helps to group them, and the idea is now much discussed. This page therefore begins with the walls: what they show, what is written on them, what the laboratory has found in them, and only then what scholars have concluded.
 
 ## A Name Made by Scholars
 

@@ -104,7 +104,7 @@ scholars:
 
 ## The Inscription
 
-One line of writing is all that is known of Gislebertus. It is carved on the band between the tympanum and the lintel of the west doorway of [Saint-Lazare at Autun](/Content/Churches/Autun-Cathedral.html), directly below the feet of Christ. No other medieval text mentions him with certainty. His origin, his training, his age and the date of his death are unknown.
+One line of writing is all that is known of *Gislebertus*. It is carved on the band between the tympanum and the lintel of the west doorway of [Saint-Lazare at Autun](/Content/Churches/Autun-Cathedral.html), directly below the feet of Christ. No other medieval text mentions him with certainty. His origin, his training, his age and the date of his death are unknown.
 
 <figure>
   <img src="/Images/Autun-Cathedral/autun-cathedral-22.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-22-zoom.jpg" alt="Detail of a tympanum and lintel. The bare feet of Christ and the hem of his robe appear at the top. On the narrow band below are the words GISLEBERTVS HOC FECIT, between the end and the beginning of two other inscriptions. Under the band an angel with a sword stands among small naked figures with raised or folded hands.">

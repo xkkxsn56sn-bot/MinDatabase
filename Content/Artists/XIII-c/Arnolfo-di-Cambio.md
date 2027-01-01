@@ -144,7 +144,7 @@ scholars:
 
 ## Introduction
 
-Arnolfo di Cambio was a sculptor and architect from Colle di Val d'Elsa. The documents name him first in Siena in 1265, as a pupil of [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html). They follow him to Rome in 1277, to Perugia between 1277 and 1281, and to Florence, where in 1300 he was master of the works of the new cathedral. He died on 8 March of a year between 1302 and 1310.
+*Arnolfo di Cambio* was a sculptor and architect from Colle di Val d'Elsa. The documents name him first in Siena in 1265, as a pupil of [Nicola Pisano](/Content/Artists/XIII-c/Nicola-Pisano.html). They follow him to Rome in 1277, to Perugia between 1277 and 1281, and to Florence, where in 1300 he was master of the works of the new cathedral. He died on 8 March of a year between 1302 and 1310.
 
 Three works that still stand carry his name: the monument of Cardinal Guillaume de Braye in Orvieto, the ciborium of San Paolo fuori le Mura and the ciborium of Santa Cecilia in Trastevere, both in Rome. A fourth inscription, in the chapel of Pope Boniface VIII, is lost and known from transcriptions. Documents cover his work for the fountain of Perugia and for Florence Cathedral. Everything else on this page is an attribution, old or modern.
 

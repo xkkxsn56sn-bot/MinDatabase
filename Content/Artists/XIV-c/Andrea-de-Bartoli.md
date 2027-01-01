@@ -118,7 +118,7 @@ scholars:
 
 ## Introduction
 
-Two painters probably stand behind the name "Andrea da Bologna". This page keeps them apart. The first is Andrea de' Bartoli, who is documented from 1359 to 1368 and worked for Cardinal Egidio Albornoz<a href="/endnotes.html#fn-egidio-albornoz" class="footnote"><sup>1</sup></a>. The second is an Andrea who signed two works in the Marche, at Fermo in 1369 and at Corridonia in 1372. He may be Andrea di Deolao de' Bruni, but this is only a proposal.
+Two painters probably stand behind the name "Andrea da Bologna". This page keeps them apart. The first is *Andrea de' Bartoli*, who is documented from 1359 to 1368 and worked for Cardinal Egidio Albornoz<a href="/endnotes.html#fn-egidio-albornoz" class="footnote"><sup>1</sup></a>. The second is an Andrea who signed two works in the Marche, at Fermo in 1369 and at Corridonia in 1372. He may be Andrea di Deolao de' Bruni, but this is only a proposal.
 
 For the first painter there are documents, and one documented work survives: the frescoes of the chapel of Saint Catherine at Assisi. For the second there are signatures and no other certain fact. Every other work on this page is an attribution. The text says each time who proposes it and who disagrees.
 

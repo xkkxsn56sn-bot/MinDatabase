@@ -116,7 +116,7 @@ scholars:
 
 ## Introduction
 
-The Maestro delle Palazze is the name given to the anonymous painter of the frescoes of Santa Maria inter Angelos, a monastery of Poor Clares near Spoleto. The monastery was known as Le Palazze. Its frescoes were painted in two rooms, one above the other. Most of them were detached and sold in the early 1920s, and they are now divided between the Museo Nazionale del Ducato in Spoleto and five museums in the eastern United States.
+The *Maestro delle Palazze* is the name given to the anonymous painter of the frescoes of Santa Maria inter Angelos, a monastery of Poor Clares near Spoleto. The monastery was known as Le Palazze. Its frescoes were painted in two rooms, one above the other. Most of them were detached and sold in the early 1920s, and they are now divided between the Museo Nazionale del Ducato in Spoleto and five museums in the eastern United States.
 
 [Bruno Toscano](/scholars.html#toscano-bruno) recognised the same hand in two fragments in the church of Santi Giovanni e Paolo in Spoleto. With them the catalogue of the painter is small, and limited to the city of Spoleto (Grazia Maria Fachechi).
 

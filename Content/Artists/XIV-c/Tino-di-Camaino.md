@@ -146,7 +146,7 @@ scholars:
 
 ## Introduction
 
-Tino di Camaino was a sculptor and architect from Siena, the son of the master mason [Camaino di Crescentino](/Content/Artists/XIV-c/Camaino-di-Crescentino.html). The documents show him in Pisa from 1312, in Siena from 1318 to 1320, in Florence in 1322 and in Naples from 1325. In Pisa and in Siena he was capomaestro, head master of the cathedral works. In Naples he worked for the royal house of Anjou until his death in 1336.
+*Tino di Camaino* was a sculptor and architect from Siena, the son of the master mason [Camaino di Crescentino](/Content/Artists/XIV-c/Camaino-di-Crescentino.html). The documents show him in Pisa from 1312, in Siena from 1318 to 1320, in Florence in 1322 and in Naples from 1325. In Pisa and in Siena he was capomaestro, head master of the cathedral works. In Naples he worked for the royal house of Anjou until his death in 1336.
 
 Three works carried his name. The first is the baptismal font of Pisa Cathedral, of which only fragments remain. The second is the small Madonna in Turin. The third is the tomb of Bishop Antonio d'Orso in Florence. Payments prove his part in the tomb of Emperor Henry VII in Pisa and in several tombs in Naples. Everything else on this page is an attribution, made from style, from provenance or from both.
 

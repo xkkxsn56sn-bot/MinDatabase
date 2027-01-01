@@ -134,7 +134,7 @@ scholars:
 
 ## The Inscription of 1187
 
-One inscription gives the name of Alberto. It runs in two lines at the foot of the painted cross now in the [Cathedral of Spoleto](/Content/Churches/Spoleto-Cathedral.html), below the rock of Calvary. The upper line is written in dark letters on a white band, the lower one in white letters on red. The edges of both bands are lost.
+One inscription gives the name of *Alberto*. It runs in two lines at the foot of the painted cross now in the [Cathedral of Spoleto](/Content/Churches/Spoleto-Cathedral.html), below the rock of Calvary. The upper line is written in dark letters on a white band, the lower one in white letters on red. The edges of both bands are lost.
 
 <figure>
   <img src="/Images/Maestro-Croce-432/maestro-croce-432-19.jpg" data-zoom-src="/Images/Maestro-Croce-432/maestro-croce-432-19-zoom.jpg" alt="A painted cross on a dark wooden ground studded with round raised bosses. Christ stands upright with open eyes and a gold halo, wearing a pale loincloth tied with a knotted blue cloth. Beside the body stand the Virgin in blue and dark red, with a hand against her cheek, and Saint John in red. At the top Christ rises in a blue oval among angels, above a white label. At the foot are a skull in a rock and two lines of inscription.">

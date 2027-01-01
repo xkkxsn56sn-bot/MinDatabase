@@ -96,7 +96,7 @@ scholars:
 
 ## A Name on a Suppedaneum
 
-Michele di Baldovino is a name read on a painted cross. No document of the thirteenth century records a painter of that name, no contract or payment survives, and nothing is known of his life. Everything rests on a few letters painted in white on the red panel below the feet of Christ, on a cross that has been in the Cleveland Museum of Art since 1995.
+*Michele di Baldovino* is a name read on a painted cross. No document of the thirteenth century records a painter of that name, no contract or payment survives, and nothing is known of his life. Everything rests on a few letters painted in white on the red panel below the feet of Christ, on a cross that has been in the Cleveland Museum of Art since 1995.
 
 The cross appeared on the art market in the 1980s. It was shown for the first time in New York in 1987 and passed in a short time from a private collection to Cleveland, where it was bought with the Leonard C. Hanna Jr. Fund. It is a monumental work, 185 centimetres high and 160 wide, with twelve narrative scenes beside the body of Christ.
 

@@ -134,7 +134,7 @@ scholars:
 
 ## Introduction
 
-*The* Maestro della Croce di San Frediano, the Master of the San Frediano Cross, is a name for a painting rather than for a person. It refers to the large painted cross that hangs in the church of San Frediano in Pisa. The church is the Pisan San Frediano, not the much better known basilica of the same name in Lucca. The cross shows the living Christ on the cross, surrounded by six small scenes of the Passion and of the appearances after the Resurrection. The Italian national catalogue gives its size as 319 by 227 centimetres.
+The *Maestro della Croce di San Frediano*, the Master of the San Frediano Cross, is a name for a painting rather than for a person. It refers to the large painted cross that hangs in the church of San Frediano in Pisa. The church is the Pisan San Frediano, not the much better known basilica of the same name in Lucca. The cross shows the living Christ on the cross, surrounded by six small scenes of the Passion and of the appearances after the Resurrection. The Italian national catalogue gives its size as 319 by 227 centimetres.
 
 The panel carries two paintings, one over the other. Both date from the twelfth century, according to the national catalogue and to all recent studies. The face of Christ belongs to the earlier painting. The scenes, the top panel and the figures at the ends of the arms have been read as the work of the later painter, but a study of 2014 found that the repainting was only partial. The second painter followed the design of the first closely but changed at least one scene. For this reason the name covers the work of at least two painters on the same object.
 

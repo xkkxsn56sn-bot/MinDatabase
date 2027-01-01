@@ -186,7 +186,7 @@ scholars:
 
 ## Introduction
 
-Cimabue is the name by which the Florentine painter Cenni di Pepo is known. He is documented in Rome in 1272 and in Pisa in 1301 and 1302. The Louvre devoted an exhibition to him in 2025. The museum's page on the exhibition calls him one of the first painters of the West who tried to represent the world, objects and bodies as they are.
+*Cimabue* is the name by which the Florentine painter Cenni di Pepo is known. He is documented in Rome in 1272 and in Pisa in 1301 and 1302. The Louvre devoted an exhibition to him in 2025. The museum's page on the exhibition calls him one of the first painters of the West who tried to represent the world, objects and bodies as they are.
 
 Only one surviving work is documented. It is the figure of Saint John the Evangelist in the mosaic of the apse of Pisa Cathedral, made in the last months of his life. Every other work is attributed to him by comparison of style or by old writers.
 

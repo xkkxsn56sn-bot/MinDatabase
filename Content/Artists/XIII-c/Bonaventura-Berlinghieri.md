@@ -139,7 +139,7 @@ scholars:
 
 ## Introduction
 
-Bonaventura Berlinghieri was a painter of Lucca, documented from 1228 to 1274. One signed work by him survives: the panel of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> with six stories in the church of San Francesco at Pescia, dated 1235, nine years after the saint's death.
+*Bonaventura Berlinghieri* was a painter of Lucca, documented from 1228 to 1274. One signed work by him survives: the panel of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a> with six stories in the church of San Francesco at Pescia, dated 1235, nine years after the saint's death.
 
 Many other works have been given to him since the nineteenth century. A diptych from Santa Chiara in Lucca, now in the Uffizi, is still attributed to him or to a painter close to him. Most of the others are now given to other hands, and [Antonino Caleca](/scholars.html#caleca-antonino) wrote in 1992 that, in the present state of studies, the large group formed around the Pescia panel can hardly be attributed to him.
 

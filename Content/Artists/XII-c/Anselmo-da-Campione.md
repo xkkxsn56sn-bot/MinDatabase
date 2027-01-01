@@ -93,7 +93,7 @@ scholars:
 
 ## Introduction
 
-Anselmo da Campione came from Campione, in the diocese of Como. He was a *lapicida*, a cutter and layer of stone, and a sculptor at the works of Modena Cathedral between the end of the twelfth century and the beginning of the thirteenth. The *Dizionario Biografico degli Italiani* calls him an architect and sculptor. The *Enciclopedia dell'Arte Medievale* is more cautious: the masters of his contract were *magistri lapidum*, which certainly covers cutting and laying stone and probably also carving, but a role in the architectural design remains doubtful.
+*Anselmo da Campione* came from Campione, in the diocese of Como. He was a *lapicida*, a cutter and layer of stone, and a sculptor at the works of Modena Cathedral between the end of the twelfth century and the beginning of the thirteenth. The *Dizionario Biografico degli Italiani* calls him an architect and sculptor. The *Enciclopedia dell'Arte Medievale* is more cautious: the masters of his contract were *magistri lapidum*, which certainly covers cutting and laying stone and probably also carving, but a role in the architectural design remains doubtful.
 
 He is known from two documents only. No document gives him a single work. Every sculpture linked with his name, with his workshop or with his circle is an attribution made on grounds of style, and most of them are disputed.
 

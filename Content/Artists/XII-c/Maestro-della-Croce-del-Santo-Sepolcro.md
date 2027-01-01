@@ -113,7 +113,7 @@ scholars:
 
 ## Introduction
 
-*The* Maestro della Croce del Santo Sepolcro is the conventional name of the painter of a large painted cross in the Museo Nazionale di San Matteo in Pisa. The cross came from the church of the Santo Sepolcro, a Hospitaller church on the bank of the Arno. In the literature it is usually called Cross no. 15, from its number in the old civic museum of Pisa, and its present inventory number is 1578. It measures 282 by 236 centimetres according to the national catalogue and the Fondazione Zeri, and 284 by 240 according to [Edward Garrison](/scholars.html#garrison-edward). It is painted in tempera and gold on panel.
+The *Maestro della Croce del Santo Sepolcro* is the conventional name of the painter of a large painted cross in the Museo Nazionale di San Matteo in Pisa. The cross came from the church of the Santo Sepolcro, a Hospitaller church on the bank of the Arno. In the literature it is usually called Cross no. 15, from its number in the old civic museum of Pisa, and its present inventory number is 1578. It measures 282 by 236 centimetres according to the national catalogue and the Fondazione Zeri, and 284 by 240 according to [Edward Garrison](/scholars.html#garrison-edward). It is painted in tempera and gold on panel.
 
 The cross shows Christ alive, standing upright before the cross with his eyes open. Around him are ten small scenes, from the Last Supper to the Pentecost. The Last Supper and the Washing of the Feet fill the ends of the arms, and six scenes stand in two columns beside his body. An Ascension fills the top panel, and the Pentecost fills the panel at the foot. Sirén found the scenes unusually large and rich in figures.
 

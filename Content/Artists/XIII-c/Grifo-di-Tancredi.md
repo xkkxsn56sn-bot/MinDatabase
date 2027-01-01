@@ -148,7 +148,7 @@ scholars:
 
 ## Introduction
 
-Grifo di Tancredi was a Florentine painter, recorded in Tuscany from 1271 to 1303. The dates of his birth and death are not known. No document names a surviving painting by him, and no surviving work given to him carries a date.
+*Grifo di Tancredi* was a Florentine painter, recorded in Tuscany from 1271 to 1303. The dates of his birth and death are not known. No document names a surviving painting by him, and no surviving work given to him carries a date.
 
 His name is attached to paintings through one object only, the Crawford triptych. A damaged inscription at its foot seems to contain the beginning of his name. All the other works on this page are attributions. Most of them were first gathered under an invented name, the Master of San Gaggio.
 

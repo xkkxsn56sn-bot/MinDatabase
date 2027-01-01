@@ -159,7 +159,7 @@ scholars:
 
 ## Introduction
 
-*The* Maestro dei Santi Cosma e Damiano, the Master of Saints Cosmas and Damian, is a name given by modern scholars to the painter of a group of Madonnas made in Pisa in the thirteenth century. The name comes from a panel of the Virgin nursing the Child that hung in the Pisan church of Santi Cosma e Damiano. No document, signature or inscription names this painter. His civil name, his family and the dates of his life are unknown. What is known of him comes from the panels themselves and from the opinions of the scholars who have grouped them.
+The *Maestro dei Santi Cosma e Damiano*, the Master of Saints Cosmas and Damian, is a name given by modern scholars to the painter of a group of Madonnas made in Pisa in the thirteenth century. The name comes from a panel of the Virgin nursing the Child that hung in the Pisan church of Santi Cosma e Damiano. No document, signature or inscription names this painter. His civil name, his family and the dates of his life are unknown. What is known of him comes from the panels themselves and from the opinions of the scholars who have grouped them.
 
 [Edward B. Garrison](/scholars.html#garrison-edward) isolated the group in 1949, in his illustrated index of Italian Romanesque panel painting. He gave the painter two Madonnas as his own, the panel from Santi Cosma e Damiano and the Madonna dei Mantellini in Siena, and placed three more, in Palermo, Pisa and Cambridge, Massachusetts, in the same group. He judged the Palermo Madonna the finest of all and concluded that the Master could not be thought of as the leader of the group. He catalogued a sixth Pisan Madonna, very close to them, under a separate number. The dates proposed for the group range from about 1240 to about 1285.
 

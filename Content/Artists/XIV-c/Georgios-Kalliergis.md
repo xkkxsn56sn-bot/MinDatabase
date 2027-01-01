@@ -106,7 +106,7 @@ scholars:
 
 ## Introduction
 
-Georgios Kalliergis is a Byzantine painter of the early fourteenth century whose name can be joined to a surviving cycle of frescoes. What is known of him stands on three different levels, and this page keeps them apart.
+*Georgios Kalliergis* is a Byzantine painter of the early fourteenth century whose name can be joined to a surviving cycle of frescoes. What is known of him stands on three different levels, and this page keeps them apart.
 
 The first level is documentary. An inscription in the church of the Resurrection of Christ at Veroia, dated 1314/1315, names the painter Kalliergis, and a deed of November 1322 in the archive of the Hilandar Monastery names "the painter lord Georgios Kalliergis" among its witnesses. The second level is that of attribution: frescoes in Veroia, Thessaloniki and on Mount Athos, and icons now in Veroia, Ohrid and the Vatopedi Monastery, have been given to him by individual scholars on grounds of style, iconography or handwriting. The third level consists of proposals that have been rejected or withdrawn, above all the frescoes of St Nicholas Orphanos in Thessaloniki.
 

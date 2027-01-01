@@ -109,7 +109,7 @@ scholars:
 
 ## Introduction
 
-*The* Maestro della Madonna di Perugia is the conventional name of the painter of a small panel in the Galleria Nazionale dell'Umbria in Perugia. The panel shows the Virgin at half length, holding the Child, who bends back in her arms and touches her chin. It measures 32.3 by 23.5 centimetres with its original frame, according to the national catalogue, and its inventory number is 69. It is painted in tempera and gold, with a richly tooled gold ground. Two roundels at the top carry letters of the name of the Mother of God.
+The *Maestro della Madonna di Perugia* is the conventional name of the painter of a small panel in the Galleria Nazionale dell'Umbria in Perugia. The panel shows the Virgin at half length, holding the Child, who bends back in her arms and touches her chin. It measures 32.3 by 23.5 centimetres with its original frame, according to the national catalogue, and its inventory number is 69. It is painted in tempera and gold, with a richly tooled gold ground. Two roundels at the top carry letters of the name of the Mother of God.
 
 No document, signature or early source names the painter. The name was given by [Miklós Boskovits](/scholars.html#boskovits-miklos) in 1973, and the national catalogue uses it. The painter, however, had been studied as an anonymous master long before. In 1927 [Curt Weigelt](/scholars.html#weigelt-curt) grouped the panel with a small painting of four saints in the Pinacoteca Vaticana and described their author as a Perugian master.
 

@@ -143,7 +143,7 @@ scholars:
 
 ## Introduction
 
-Jacopo Torriti was a painter and mosaicist active in Rome and Assisi in the last decades of the thirteenth century. His name is known from three signatures. One is still in place, on the apse mosaic of Santa Maria Maggiore in Rome. The second stood on the apse mosaic of San Giovanni in Laterano, which was destroyed and made again in the nineteenth century; the copy repeats it. The third belonged to the mosaic above the tomb of Pope Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>1</sup></a> in Old St Peter's and is known only from a transcription.
+*Jacopo Torriti* was a painter and mosaicist active in Rome and Assisi in the last decades of the thirteenth century. His name is known from three signatures. One is still in place, on the apse mosaic of Santa Maria Maggiore in Rome. The second stood on the apse mosaic of San Giovanni in Laterano, which was destroyed and made again in the nineteenth century; the copy repeats it. The third belonged to the mosaic above the tomb of Pope Boniface VIII<a href="/endnotes.html#fn-pope-boniface-viii" class="footnote"><sup>1</sup></a> in Old St Peter's and is known only from a transcription.
 
 No contemporary document speaks of his life. Manuela Gianandrea, author of the entry in the *Dizionario Biografico degli Italiani* (2019), writes that neither the places nor the dates of his birth and death are known. Everything else, the frescoes in Assisi included, has been given to him from style. This page keeps the three cases apart: what is signed and survives, what was signed and is lost or remade, and what is attributed, with the names of those who attribute it.
 

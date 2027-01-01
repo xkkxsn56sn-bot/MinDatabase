@@ -144,7 +144,7 @@ scholars:
 
 ## The Penitent of Foligno
 
-Angela of Foligno was a married woman of the Umbrian town of Foligno who became a penitent of the Franciscan Third Order. In the 1290s she told the story of her inner life to a Franciscan friar, her relative and confessor. He wrote it down in Latin. This account, called the Memorial, and a second collection, the Instructions, form the Book of Blessed Angela.
+*Angela of Foligno* was a married woman of the Umbrian town of Foligno who became a penitent of the Franciscan Third Order. In the 1290s she told the story of her inner life to a Franciscan friar, her relative and confessor. He wrote it down in Latin. This account, called the Memorial, and a second collection, the Instructions, form the Book of Blessed Angela.
 
 Very little is known about her outside the Book. Her English translator, [Paul Lachance](/scholars.html#lachance-paul), counts the date of her death as the only secure one. The years of her birth, her marriage and the death of her family come from the reckoning published by Ferré in 1925. In the title of an article of 1995 [Jacques Dalarun](/scholars.html#dalarun-jacques) asked whether Angela had existed. He later called the question a joke: his subject was the relation between the woman and the Book that bears her name.
 

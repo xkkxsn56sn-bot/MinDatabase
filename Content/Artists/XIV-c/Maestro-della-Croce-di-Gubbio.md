@@ -120,7 +120,7 @@ scholars:
 
 ## Introduction
 
-*The* Maestro della Croce di Gubbio, the Master of the Gubbio Cross, is a painter without a name or a life. No document mentions him. He is known only through a few works that scholars have grouped together because they look alike. The group takes its name from a large painted cross in the Museo Civico of Gubbio, in the Palazzo dei Consoli. The exhibition held in Gubbio in 2018 dated this cross to about 1295.
+The *Maestro della Croce di Gubbio*, the Master of the Gubbio Cross, is a painter without a name or a life. No document mentions him. He is known only through a few works that scholars have grouped together because they look alike. The group takes its name from a large painted cross in the Museo Civico of Gubbio, in the Palazzo dei Consoli. The exhibition held in Gubbio in 2018 dated this cross to about 1295.
 
 The group was built in stages. In 1949 [Edward Garrison](/scholars.html#garrison-edward) joined two small double-sided processional crosses, one in Perugia and one at Yale, under the name «Processional Cross Master». In his lectures at Bologna in 1968–1969 [Carlo Volpe](/scholars.html#volpe-carlo) added the large cross of Gubbio and named the painter after it. Later scholars added frescoes and panels. Others have removed works, divided the group between several hands or tried to identify the painter with a documented artist.
 

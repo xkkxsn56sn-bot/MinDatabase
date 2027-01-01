@@ -106,7 +106,7 @@ scholars:
 
 ## A Name from Castelfiorentino
 
-The Maestro della Croce di Castelfiorentino is an anonymous painter of the second half of the thirteenth century. His conventional name comes from a painted cross that once belonged to the nuns of Castelfiorentino, a town in the lower Valdelsa that lay in the diocese of Volterra. The cross is known locally as the Crocifisso delle Monache, and it is now kept in the Museo Diocesano di Arte Sacra of Volterra, in the church of Sant'Agostino.
+The *Maestro della Croce di Castelfiorentino* is an anonymous painter of the second half of the thirteenth century. His conventional name comes from a painted cross that once belonged to the nuns of Castelfiorentino, a town in the lower Valdelsa that lay in the diocese of Volterra. The cross is known locally as the Crocifisso delle Monache, and it is now kept in the Museo Diocesano di Arte Sacra of Volterra, in the church of Sant'Agostino.
 
 The cross is recorded as coming from the monastery of Santa Maria della Marca, outside Castelfiorentino. It reached Volterra much reduced. The side panels of the shaft, which carried the mourning figures, and the cimasa at the top have been cut away, so that what survives is the body of Christ on a narrow cross. It was restored in 1930 and again in 1963.
 

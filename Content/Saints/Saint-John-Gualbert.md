@@ -140,7 +140,7 @@ scholars:
 
 ## Introduction
 
-Saint John Gualbert, in Italian Giovanni Gualberto, was a monk of the eleventh century from the territory of Florence. He founded the community of Vallombrosa, in the mountains east of the city. From it grew the Vallombrosan congregation<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>1</sup></a>. He and his monks fought simony, the buying and selling of church offices. He died at Passignano on 12 July 1073.
+*Saint John Gualbert*, in Italian Giovanni Gualberto, was a monk of the eleventh century from the territory of Florence. He founded the community of Vallombrosa, in the mountains east of the city. From it grew the Vallombrosan congregation<a href="/endnotes.html#fn-vallombrosan-order" class="footnote"><sup>1</sup></a>. He and his monks fought simony, the buying and selling of church offices. He died at Passignano on 12 July 1073.
 
 One story made him famous. He met the man who had killed one of his kinsmen and let him go. In the church of San Miniato the crucified Christ then bowed his head to him. The story shaped his image in Florentine painting for more than three centuries.
 

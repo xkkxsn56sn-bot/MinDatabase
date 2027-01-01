@@ -109,7 +109,7 @@ scholars:
 
 ## A Name from New Haven
 
-The Maestro del Dossale di Yale is an anonymous Florentine painter of the 1260s. His conventional name comes from a dossal in the Yale University Art Gallery in New Haven: a horizontal altarpiece with the Virgin nursing the Child, Saints Leonard and Peter, and six scenes from the life of Saint Peter. Nothing is known of him beyond the few works grouped around this panel.
+The *Maestro del Dossale di Yale* is an anonymous Florentine painter of the 1260s. His conventional name comes from a dossal in the Yale University Art Gallery in New Haven: a horizontal altarpiece with the Virgin nursing the Child, Saints Leonard and Peter, and six scenes from the life of Saint Peter. Nothing is known of him beyond the few works grouped around this panel.
 
 The name is recent. It was given by [Pia Palladino](/scholars.html#palladino-pia) in the catalogue of the Italian paintings of the Yale University Art Gallery, where the dossal is attributed to the "Master of the Yale Dossal", a painter of the circle of [Meliore](/Content/Artists/XIII-c/Meliore-di-Jacopo.html). Until then the dossal had been counted for almost a century among the early works of the [Maestro della Maddalena](/Content/Artists/XIII-c/Maestro-della-Maddalena.html).
 

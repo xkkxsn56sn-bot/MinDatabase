@@ -99,7 +99,7 @@ scholars:
 
 ## A Name in Two Colophons
 
-Maius was a monk who wrote and painted books in the Kingdom of León in the middle of the tenth century. Two colophons give almost all that is known of him. The first stands at the end of the [Morgan Beatus](/Content/Codex/Morgan-Beatus.html), now in New York, a copy of the Commentary on the Apocalypse by Beatus of Liébana. There he names himself as the man who painted the pictures. The second stands in another copy of the same work, the Tábara Beatus, now in Madrid. There his pupil Emeterius records the death of his master, whom he calls Magius.
+*Maius* was a monk who wrote and painted books in the Kingdom of León in the middle of the tenth century. Two colophons give almost all that is known of him. The first stands at the end of the [Morgan Beatus](/Content/Codex/Morgan-Beatus.html), now in New York, a copy of the Commentary on the Apocalypse by Beatus of Liébana. There he names himself as the man who painted the pictures. The second stands in another copy of the same work, the Tábara Beatus, now in Madrid. There his pupil Emeterius records the death of his master, whom he calls Magius.
 
 No other document about him is known from the sources used for this page. They say nothing of his birth, his family, his teachers or his journeys. They do not say whether he entered the monastery as a child or as a man. No document supports the origin in Córdoba that is sometimes given to him. [John Williams](/scholars.html#williams-john-wesley) found no certain evidence that any painter of a Beatus was formed in lands under Muslim rule. In his view Maius belonged to a later generation than the monks who built the church of San Miguel de Escalada, which was consecrated in 913.
 

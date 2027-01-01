@@ -106,7 +106,7 @@ scholars:
 
 ## Introduction
 
-Benedetto, called Antelami, was a sculptor who worked in Parma in the last quarter of the twelfth century. Two inscriptions name him. The first is on the relief of the Deposition in the cathedral, dated 1178. The second is on the north portal of the Baptistery, and says that he began the work in 1196. No contract, no payment and no act of his life is known. Everything else on this page is attributed to him by style, by comparison or by the history of the buildings.
+*Benedetto*, called *Antelami*, was a sculptor who worked in Parma in the last quarter of the twelfth century. Two inscriptions name him. The first is on the relief of the Deposition in the cathedral, dated 1178. The second is on the north portal of the Baptistery, and says that he began the work in 1196. No contract, no payment and no act of his life is known. Everything else on this page is attributed to him by style, by comparison or by the history of the buildings.
 
 The page keeps four groups apart. The first is the signed work: the Deposition and the Baptistery. The second is the work that most scholars cited here accept as his. The third is the work of his shop. The fourth is the work that is disputed, or that has been taken away from him. The sculptures of Borgo San Donnino, the town now called Fidenza, belong largely to the third and fourth groups, and the scholars disagree about them strongly.
 

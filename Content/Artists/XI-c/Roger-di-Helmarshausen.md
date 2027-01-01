@@ -87,7 +87,7 @@ scholars:
 
 ## Introduction
 
-Roger of Helmarshausen was a monk and a goldsmith. He was born around 1070 in the region of the Meuse, and he died on 15 February of a year after 1125. The historian <a href="/scholars.html#freise-eckhard">Eckhard Freise</a> reconstructed his life in 1981 from necrologies and memorial books.
+*Roger of Helmarshausen* was a monk and a goldsmith. He was born around 1070 in the region of the Meuse, and he died on 15 February of a year after 1125. The historian <a href="/scholars.html#freise-eckhard">Eckhard Freise</a> reconstructed his life in 1981 from necrologies and memorial books.
 
 Only one document names Roger. It is a charter of the bishop of Paderborn, dated 1100 but forged in 1215, which says that a man called Rogkerus had made a shrine of refined work in honour of the patron saints of the cathedral. This shrine has been identified with a portable altar that still belongs to Paderborn Cathedral. A small group of other objects has been attributed to Roger and his workshop because of their style. Roger is also probably the monk who called himself Theophilus and wrote the *De diversis artibus*, one of the most notable medieval treatises on the techniques of art.
 

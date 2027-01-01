@@ -106,7 +106,7 @@ scholars:
 
 ## Introduction
 
-*Bonino* da Campione was the leading sculptor of Lombardy in the second half of the fourteenth century. He came from Campione, a village on the Lake of Lugano that gave its name to a whole family of builders and stone carvers. His name is known from two signed works, a sarcophagus in Cremona of 1357 and the tomb of Cansignorio della Scala in Verona. Around these works scholars have gathered a group of tombs, reliefs and statues in Brescia, Cremona, Milan and Verona. The best known of them is the marble horseman of Bernabò Visconti, now in the Castello Sforzesco in Milan.
+*Bonino da Campione* was the leading sculptor of Lombardy in the second half of the fourteenth century. He came from Campione, a village on the Lake of Lugano that gave its name to a whole family of builders and stone carvers. His name is known from two signed works, a sarcophagus in Cremona of 1357 and the tomb of Cansignorio della Scala in Verona. Around these works scholars have gathered a group of tombs, reliefs and statues in Brescia, Cremona, Milan and Verona. The best known of them is the marble horseman of Bernabò Visconti, now in the Castello Sforzesco in Milan.
 
 The documents about Bonino are few. Two inscriptions of 1357 and the signature in Verona prove his activity as a sculptor. The records of the Cathedral of Milan name a Bonino da Campione in 1388 among the masters consulted on the new building. A will of 1392 and a document of 1393 are cited by recent studies for his last years. His date of birth is unknown, and the date of his death is disputed.
 

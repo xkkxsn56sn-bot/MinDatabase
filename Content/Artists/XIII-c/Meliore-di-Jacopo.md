@@ -107,7 +107,7 @@ scholars:
 
 ## A Signature and a Document
 
-Meliore di Jacopo is one of the very few Florentine painters of the thirteenth century who can be known both by a signed work and by a document. The work is the dossal in the Uffizi with Christ, the Virgin and three saints, inscribed MELIOR ME PINXIT and dated 1271. The document is the Libro di Montaperti, the register of the Florentine army that fought the Sienese in September 1260.
+*Meliore di Jacopo* is one of the very few Florentine painters of the thirteenth century who can be known both by a signed work and by a document. The work is the dossal in the Uffizi with Christ, the Virgin and three saints, inscribed MELIOR ME PINXIT and dated 1271. The document is the Libro di Montaperti, the register of the Florentine army that fought the Sienese in September 1260.
 
 In that register a "Migliore dipintore" appears among the citizens of the parish of San Jacopo tra le Fosse. [Peleo Bacci](/scholars.html#bacci-peleo), who published the Florentine painters named in the register, identified him with the Melior of the Uffizi panel. The identification is generally accepted. It is not proved: Migliore is a common name, and the register records a painter, not this painter.
 

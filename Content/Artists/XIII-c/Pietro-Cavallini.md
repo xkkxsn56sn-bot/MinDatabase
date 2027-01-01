@@ -134,7 +134,7 @@ scholars:
 
 ## Introduction
 
-Pietro Cavallini was a painter and mosaicist of Rome, active from about 1270 to about 1330. Boggi calls him the most accomplished Roman master of his generation and one of the protagonists of the revival of painting in Italy at the end of the thirteenth century. His art is rooted in the traditions of Late Antiquity. It is close to Tuscan and Byzantine painting of the time, but distinct from both. He spent most of his life in Rome and worked for powerful patrons in some of the most important churches of the city.
+*Pietro Cavallini* was a painter and mosaicist of Rome, active from about 1270 to about 1330. Boggi calls him the most accomplished Roman master of his generation and one of the protagonists of the revival of painting in Italy at the end of the thirteenth century. His art is rooted in the traditions of Late Antiquity. It is close to Tuscan and Byzantine painting of the time, but distinct from both. He spent most of his life in Rome and worked for powerful patrons in some of the most important churches of the city.
 
 His life is poorly documented. The only contemporary records with a date are documents of 1308 and of 1308–1309, which place him at the Angevin court in Naples. The rest of his career is known from the works and from two early writers. Lorenzo Ghiberti<a href="/endnotes.html#fn-lorenzo-ghiberti" class="footnote"><sup>1</sup></a> listed his works in Rome in his *Commentaries*, written around 1450. Giorgio Vasari<a href="/endnotes.html#fn-giorgio-vasari" class="footnote"><sup>2</sup></a> wrote his life in 1550 and again in 1568.
 

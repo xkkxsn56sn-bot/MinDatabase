@@ -97,7 +97,7 @@ scholars:
 
 ## The Couplet on the Façade
 
-One thing is known about Wiligelmo: two lines of Latin verse on the west façade of [Modena Cathedral](/Content/Churches/Modena-Cathedral.html) call him by name and say that his sculpture shows how much honour he deserves among sculptors. Everything else on this page is attribution. The lines stand at the end of the inscription that dates the foundation of the church, on a slab held by the prophets Enoch and Elijah.
+One thing is known about *Wiligelmo*: two lines of Latin verse on the west façade of [Modena Cathedral](/Content/Churches/Modena-Cathedral.html) call him by name and say that his sculpture shows how much honour he deserves among sculptors. Everything else on this page is attribution. The lines stand at the end of the inscription that dates the foundation of the church, on a slab held by the prophets Enoch and Elijah.
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-01.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-01-zoom.jpg" alt="The white stone west façade of a Romanesque cathedral under a blue sky. A tall central gable with a large rose window is flanked by lower side gables; a gallery of small arches runs across the front. In the centre a projecting porch on two columns resting on lions frames the main door; long horizontal relief friezes are set into the wall on both sides of the porch and above the two side doors. At the left rises a tall bell tower.">

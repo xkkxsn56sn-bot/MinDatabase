@@ -150,7 +150,7 @@ scholars:
 ---
 ## Introduction
 
-Gaddo Gaddi was a Florentine painter of the late thirteenth and early fourteenth centuries. He was the father of Taddeo Gaddi, the pupil of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), and the grandfather of Agnolo Gaddi. The family was one of the important families of painters in fourteenth-century Florence. No work by Gaddo is documented.
+*Gaddo Gaddi* was a Florentine painter of the late thirteenth and early fourteenth centuries. He was the father of Taddeo Gaddi, the pupil of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html), and the grandfather of Agnolo Gaddi. The family was one of the important families of painters in fourteenth-century Florence. No work by Gaddo is documented.
 
 Giorgio Vasari presented him above all as a mosaicist. In the *Lives* of 1568 Gaddo is the friend of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), works in Florence, Rome, Arezzo and Pisa, and dies in 1312. The documents do not support this account. They show a painter who was still a member of his guild after 1320.
 

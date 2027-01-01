@@ -97,7 +97,7 @@ scholars:
 
 Among the painters active in Tuscany before [Cimabue](/Content/Artists/XIII-c/Cimabue.html), the family conventionally called the Berlinghieri holds a position that is both prominent and elusive. It is prominent because two signed works have long served as fixed points for classifying thirteenth-century Tuscan panel painting: the father Berlinghiero's crucifix, and the *St Francis* dossal at Pescia, signed and dated 1235 by his son Bonaventura. It is elusive because, since the nineteenth century, a large and mixed body of attributed paintings has gathered around those two or three signed works, and how it should be divided among father and sons is still disputed.
 
-Marco, the third of the brothers known by name, stands at the most uncertain edge of this group. He is the only member of the family whom documents connect to a surviving illuminated manuscript. That makes him the essential link between the Lucchese panel-painting workshop and the history of book decoration in the city. Yet he left no signed work, and his career can only be rebuilt through a chain of identifications, each of which needs careful checking.
+*Marco*, the third of the brothers known by name, stands at the most uncertain edge of this group. He is the only member of the family whom documents connect to a surviving illuminated manuscript. That makes him the essential link between the Lucchese panel-painting workshop and the history of book decoration in the city. Yet he left no signed work, and his career can only be rebuilt through a chain of identifications, each of which needs careful checking.
 
 What can be said about Marco di Berlinghiero depends on keeping three kinds of statement apart:
 

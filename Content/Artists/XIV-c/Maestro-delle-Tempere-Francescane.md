@@ -102,7 +102,7 @@ scholars:
 
 ## Introduction
 
-The Maestro delle Tempere Francescane is an anonymous painter of the fourteenth century. No document names him. [Ferdinando Bologna](/scholars.html#bologna-ferdinando) created him in 1969, when he gave a group of works in Naples, Sardinia and other places to one hand. The name comes from four paintings on cloth with Franciscan subjects. The body of work is therefore a modern hypothesis. This page says who has attributed each work to the Maestro, and who disagrees.
+The *Maestro delle Tempere Francescane* is an anonymous painter of the fourteenth century. No document names him. [Ferdinando Bologna](/scholars.html#bologna-ferdinando) created him in 1969, when he gave a group of works in Naples, Sardinia and other places to one hand. The name comes from four paintings on cloth with Franciscan subjects. The body of work is therefore a modern hypothesis. This page says who has attributed each work to the Maestro, and who disagrees.
 
 “Left” and “right” are those of the viewer, but the right and left hands are those of the figures themselves. The translations of the inscriptions are ours.
 

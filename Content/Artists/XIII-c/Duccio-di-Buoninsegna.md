@@ -163,7 +163,7 @@ scholars:
 
 ## Introduction
 
-Duccio di Buoninsegna was a painter of Siena. He is documented from 1278, and his activity in Tuscany can be followed until 1311. His birth is not recorded. He is already called a painter in the first document, of 1278, so he was probably at least twenty years old at that time. For this reason scholars place his birth around 1255, and not later than 1260.
+*Duccio di Buoninsegna* was a painter of Siena. He is documented from 1278, and his activity in Tuscany can be followed until 1311. His birth is not recorded. He is already called a painter in the first document, of 1278, so he was probably at least twenty years old at that time. For this reason scholars place his birth around 1255, and not later than 1260.
 
 For a painter of his time Duccio is well documented. The archival research of the last century and a half, from <a href="/scholars.html#milanesi-gaetano">Gaetano Milanesi</a> in 1854 to <a href="/scholars.html#lisini-alessandro">Alessandro Lisini</a> in 1898, Davidsohn in 1900, <a href="/scholars.html#bacci-peleo">Peleo Bacci</a> in 1932, <a href="/scholars.html#brandi-cesare">Cesare Brandi</a> in 1951, and White and <a href="/scholars.html#stubblebine-james-h">James Stubblebine</a> in 1979, allows a fairly precise biography. Stubblebine published fifty documents.
 

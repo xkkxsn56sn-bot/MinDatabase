@@ -108,7 +108,7 @@ scholars:
 
 ## Introduction
 
-*The* Master of the Loeser Crucifix is an anonymous painter of the last decades of the thirteenth century. His name comes from a painted cross in the Loeser collection in Palazzo Vecchio, Florence. A second cross, from the church of San Francesco in Cortona, is by the same hand. Around these two crosses scholars have gathered a small group of Madonnas and other panels. No document, signature or date is connected with any of them.
+The *Master of the Loeser Crucifix* is an anonymous painter of the last decades of the thirteenth century. His name comes from a painted cross in the Loeser collection in Palazzo Vecchio, Florence. A second cross, from the church of San Francesco in Cortona, is by the same hand. Around these two crosses scholars have gathered a small group of Madonnas and other panels. No document, signature or date is connected with any of them.
 
 The painter worked in the years when [Cimabue](/Content/Artists/XIII-c/Cimabue.html) and [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html) were transforming painting in Florence and Siena. His crosses depend on Cimabue's cross in Santa Croce, Florence. His softer modelling and his decorative motifs, however, are closer to Duccio. For this reason his works have been given in turn to Florentine and Sienese painters, and even to the young Duccio himself. His case shows how closely the two schools were linked in the 1280s.
 

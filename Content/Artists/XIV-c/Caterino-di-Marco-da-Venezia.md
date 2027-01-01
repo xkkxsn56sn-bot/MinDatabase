@@ -115,7 +115,7 @@ scholars:
 
 ## Introduction
 
-Catarino di Marco was a painter in Venice in the second half of the fourteenth century. Documents name him from 1367 to 1390. He worked for a time in partnership with an older painter, Donato, and signed a Coronation of the Virgin with him in 1372. Four other surviving works are signed by him alone, and a fifth has a damaged signature that is read as his. The other works on this page are attributed to him by scholars or museums, and several are disputed.
+*Catarino di Marco* was a painter in Venice in the second half of the fourteenth century. Documents name him from 1367 to 1390. He worked for a time in partnership with an older painter, Donato, and signed a Coronation of the Virgin with him in 1372. Four other surviving works are signed by him alone, and a fifth has a damaged signature that is read as his. The other works on this page are attributed to him by scholars or museums, and several are disputed.
 
 “Left” and “right” are always those of the viewer. The translations of the inscriptions are ours.
 
