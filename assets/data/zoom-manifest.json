@@ -17706,6 +17706,293 @@
       "sha256": "4e4a710ac58a758d750625854b345e7d3f190e652a24b8cdb1c79f91d048f3f8"
     },
     {
+      "path": "Images/Maestro-Galliano/maestro-galliano-07-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1382052,
+      "sha256": "213150a4195a4024aadaddd456e5e9189d054a22e711c309af23200fdb6c37c0"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-08-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1391570,
+      "sha256": "92d0cbc8904508769c34e372f67780121fc20600a8db10397b17a3ece22a2873"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-09-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1514931,
+      "sha256": "e4628eb84039e4a5311f49203dbed400d9ae54c63f0095e11e259a82b9c5caa4"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-10-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1221926,
+      "sha256": "2997eaee1e2cd62a9d0f311bb0ac59e7e108b3f7094ea286c60e38bd86250dae"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-11-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1078921,
+      "sha256": "acc3f8a827fa051883ccf55be724c2eba003bfc5989edcbfd900439db91053c4"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-12-zoom.jpg",
+      "width": 2612,
+      "height": 3000,
+      "bytes": 1866437,
+      "sha256": "197db00d017b37a4d11aa3243869e3652e7567cbe0197ec9961d784b89787c96"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-13-zoom.jpg",
+      "width": 2673,
+      "height": 3000,
+      "bytes": 1658120,
+      "sha256": "93b72686d33947a7410bba0f33360498497323fbe122b07584e19f85eebb7ed2"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-14-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1683555,
+      "sha256": "f6c9fd86c2641886ccf0dec519397b54cd102b2ecb7623f784e16080b198615f"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-15-zoom.jpg",
+      "width": 2056,
+      "height": 2956,
+      "bytes": 1522518,
+      "sha256": "d3c1f8fc11fd08c0e8da8e56ce9ca9e055456ae081551f667e55f8c591fb328e"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-16-zoom.jpg",
+      "width": 1885,
+      "height": 2570,
+      "bytes": 1231303,
+      "sha256": "88175e47f6f7b03f43fa7da84015fa2339379fd115984c2fcd4247ffd96eb937"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-17-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1383929,
+      "sha256": "7cf401729d6c595df2f7c25f11ad2874a2aeb92d111ae69784e12a3da9ea904b"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-18-zoom.jpg",
+      "width": 2113,
+      "height": 2024,
+      "bytes": 849953,
+      "sha256": "90a2d62a9ec071dfaebc5e4c38c76f6e981e5da9a9bc88ebe59bdede2460f6af"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-19-zoom.jpg",
+      "width": 2056,
+      "height": 1992,
+      "bytes": 829774,
+      "sha256": "692773f527bc2a35b7e0857ff726dfee35ca4034b299f665cc23c6137241a389"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-20-zoom.jpg",
+      "width": 2813,
+      "height": 3000,
+      "bytes": 2160750,
+      "sha256": "3a395a46c0ab5583da7a3b3b048abbdececb415577d0bac30db2023774983e78"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-21-zoom.jpg",
+      "width": 1092,
+      "height": 2285,
+      "bytes": 646882,
+      "sha256": "04c721142946ced4f4d364878ab55d28e837ab5dea2d00ef4b1092977c7a9f58"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-22-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1203059,
+      "sha256": "de09e96f3f181f61030c425dde2e28f372906908ff1446b0bec1eda61fc8e48e"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-23-zoom.jpg",
+      "width": 1657,
+      "height": 771,
+      "bytes": 298176,
+      "sha256": "6749ecda9dba1197774528ecc6234b93949e28616efc392d55f429350ce1b715"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-24-zoom.jpg",
+      "width": 1142,
+      "height": 2120,
+      "bytes": 370661,
+      "sha256": "34e2e00ae809ebae76abd535be70fe5e8e993a6078d55f0417a99b7f96c81d1b"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-25-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1121769,
+      "sha256": "71d87b717d3f84ef9dbd24127df8b57c7e993c39ce223d4f038a5b55172e478c"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-26-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 878542,
+      "sha256": "0636a2b534ff5609d193dd6ec1f429f67ac004ac5e950a2e2c0a82e12b66bbf5"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-27-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1745114,
+      "sha256": "d0ad323f8379e549d871c00313af344f13c02fc490deb5e678e2e9b585ce4051"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-28-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1323452,
+      "sha256": "de5e44e9eff6b80b71ae24b7844f13675d8ae17e658ef1b31583ff0c6ea6086e"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-29-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1284518,
+      "sha256": "a38183b608de05d93b3701296c90620461fade39fe08a697dede811957c3b049"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-30-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1377246,
+      "sha256": "cb4f669f986b5c8f5839d0c860f8f131211ae0bc2388c5d88110617122c49393"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-31-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1734072,
+      "sha256": "1d00ff6c706d1fa211c86e17e39b14d199b492aea16dc06e54e25d8033535031"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-32-zoom.jpg",
+      "width": 2860,
+      "height": 3000,
+      "bytes": 2878799,
+      "sha256": "821c80f6d5d3f4c8ce1d0864a097260884879d565206a14fb7497ecc08477d8b"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-33-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1509638,
+      "sha256": "1944e3d9d8c4209374ef133126e537e6326ff3d19dae3b65642e3a5f25931584"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-34-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1114140,
+      "sha256": "a475c5807ebd6d379bf1ddfde25ce03f498e9cc94c5427fe73d8eff9228f00d4"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-35-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1075996,
+      "sha256": "c34ad70f34985e03295714bfd57098097cd3f208859d86fd8c43219f85f30cbd"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-36-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1647018,
+      "sha256": "a62547814623a6e4d7fba33d9c4c14c5dea17a0ed2ca9e5fb01612ea488bd669"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-37-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1675781,
+      "sha256": "8120aaf7dece1ec47f66344c4c3109a45cb2664244f2a33c42ed04fc97f19522"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-38-zoom.jpg",
+      "width": 3000,
+      "height": 1688,
+      "bytes": 1214136,
+      "sha256": "2cbf59b64afc0b9c331cff938812b854ea87c2f5ee0c9afdc2b8f06821f08bb1"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-39-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1354018,
+      "sha256": "17594357c6b9f33f75b16b0bfd08bae221cbc6b9d3d8435dcd209b10eee96fe0"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-40-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1322579,
+      "sha256": "8556ad847b5c1312512d55f969e951794a57462332f6878a8edd92619b6ed40e"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-41-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1773610,
+      "sha256": "392ef7474b6e6e602ec7526cce69ac5930f924687351e4f1e005472c6c4e8e61"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-42-zoom.jpg",
+      "width": 1687,
+      "height": 3000,
+      "bytes": 1228488,
+      "sha256": "34bb1fba3c6df42cf1468f85d99ab3294efbeb66578dc5e8471bb2e6e423d496"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-43-zoom.jpg",
+      "width": 1992,
+      "height": 1576,
+      "bytes": 821763,
+      "sha256": "e5746b096c8b004cc20e31fb45abd8601cfe0a49143746c1b8c825644c055971"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-44-zoom.jpg",
+      "width": 3000,
+      "height": 2281,
+      "bytes": 1278915,
+      "sha256": "c052748706344355102541d65a1f07ac47973201a7836c363e157cc575106995"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-45-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1198180,
+      "sha256": "c2b72e45ef41a7543e8824ec443b2cad86a86e97cce586a196542e0b42d23e9d"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-46-zoom.jpg",
+      "width": 2940,
+      "height": 2200,
+      "bytes": 1195802,
+      "sha256": "346e317a883e25dc9d1251fe375c176685346c426d5a4d51066ebb6bf1eedc5c"
+    },
+    {
+      "path": "Images/Maestro-Galliano/maestro-galliano-47-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 752576,
+      "sha256": "57313e5f8958f4172138d5936e9437ce9c2f4ca81dbea8ea84fd4c80804004dc"
+    },
+    {
       "path": "Images/Maestro-Guglielmo/maestro-guglielmo-02-zoom.jpg",
       "width": 1666,
       "height": 2576,
