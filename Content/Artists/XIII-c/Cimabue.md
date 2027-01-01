@@ -212,7 +212,7 @@ On 1 November 1301 he signed a contract for an altarpiece for the hospital of Sa
 
 ### Death
 
-The last payment of February 1302 is for the figure of Saint John. Davidsohn cited a document of 19 March 1302 that speaks of the heirs of "Cienni" the painter and of a house in the territory of Fiesole. The document has not been found again. If it is trustworthy, Cimabue died between 19 February and 19 March 1302. A Florentine notary recorded on 4 July 1302 that the Society of the Piovuti had received a tablecloth that had been his. The place of his death is not documented.
+The last payment of February 1302 is for the figure of Saint John. Davidsohn cited a document of 19 March 1302 that speaks of the heirs of "Cienni" the painter and of a house in the territory of Fiesole. The document has not been found again. If it is trustworthy, Cimabue died between 19 February and 19 March 1302. An act drawn up in Pisa on 4 July 1302 records that the Society of the Piovuti had received a tablecloth that had been his. The place of his death is not documented.
 
 ### Name and reputation
 
@@ -857,7 +857,7 @@ The mosaic in the apse of Pisa Cathedral shows Christ enthroned between the Virg
 
 The work was begun by a master Francesco. Cimabue replaced him in September 1301 and led a team of mosaicists. Among them were Turetto, who had already worked with Francesco, and Vanne of Florence. The glass was made by Baccio di Jovenchi, as Cimabue asked. The patrons were Uguccione Grunei and Jacopo Murci, and Burgundio di Tado was head of the cathedral works.
 
-On 19 February 1302 Cimabue received ten lire for the figure of Saint John, made next to the Christ in Majesty. This entry makes the figure his only surviving documented work. The Virgin on the other side was finished only about 1320 by a painter called Vicinus, often identified with Vincino da Pistoia.
+On 19 February 1302 Cimabue received five lire and ten soldi of the ten lire due to him for the figure of Saint John, made next to the Christ in Majesty. This entry makes the figure his only surviving documented work. The Virgin on the other side was finished only about 1320 by a painter called Vicinus, often identified with Vincino da Pistoia.
 
 John stands on the right in a blue tunic and a dark violet mantle. He bends his head towards Christ and holds a closed book. His place beside Christ is usually taken by John the Baptist. According to White only the upper half of the figure is well preserved. The mosaic was restored many times, among others after the fire of 1595 and in 1827–1828.
 
@@ -1014,7 +1014,7 @@ The story that Cimabue found the young Giotto drawing sheep and took him as a pu
 
 Rome, Archivio di Santa Maria Maggiore, parchment A.45, June 1272 (printed in Bellosi 1998, pp. 290–292).
 
-Pisa, accounts of the cathedral works, 1301–1302 (printed in Bellosi 1998, pp. 290–292).
+Pisa, Archivio di Stato, Opera del Duomo, 79, fols 62v–129r, 2 September 1301 – 19 February 1302 (printed in Bellosi 1998, pp. 291–292).
 
 Pisa, Archivio di Stato, Ospedali Riuniti di Santa Chiara, 12, fols 29r–30r, 1 and 5 November 1301 (printed in Bellosi 1998, pp. 290–292; transcribed again by Marcheselli 2024).
 
