@@ -370,7 +370,7 @@ These data come from the thesis of Ichikawa (2015). She also reports two campaig
 
 #### Where it first stood
 
-The first place of the painting is disputed. The old chronicles and the inventory of 1423 connect it with the high altar, before Duccio's Maestà was set there in 1311. [Hendrik Willem van Os](/scholars.html#hendrik-willem-van-os), Bellosi, John and Ichikawa accept the high altar. Monika Butzek argued in 2001 that the panel was made for a side altar in the nave, the chapel requested in 1262. She considered the chronicle on which the other view rests unreliable. Giorgi followed her, and Ichikawa calls this the leading opinion. Ichikawa herself favours the high altar but does not exclude either solution.
+The first place of the painting is disputed. The old chronicles and the inventory of 1423 connect it with the high altar, before Duccio's Maestà was set there in 1311. [Hendrik Willem van Os](/scholars.html#hendrik-willem-van-os), Bellosi, John and Ichikawa accept the high altar. Monika Butzek argued in 2001 that the panel was made for a side altar in the nave, the chapel requested in 1262. She considered the chronicle on which the other view rests unreliable. Giorgi followed her, and Ichikawa calls this the leading opinion. In her chapter on the documents Ichikawa calls the high altar a possibility that remains open; in her conclusion she calls it highly probable.
 
 #### Date and painter
 
