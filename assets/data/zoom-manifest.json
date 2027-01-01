@@ -23054,6 +23054,20 @@
       "sha256": "50567f7b556a149779d7f2b67be720b8e36cc41df79bcf1bba9a3cbbdc7311cb"
     },
     {
+      "path": "Images/Maius/maius-07-zoom.jpg",
+      "width": 2161,
+      "height": 3000,
+      "bytes": 2226586,
+      "sha256": "f7efe5a1252395e54d65fcc02f42b6bfac9744d84ffec806bfdebcc5aa71fc4e"
+    },
+    {
+      "path": "Images/Maius/maius-08-zoom.jpg",
+      "width": 2920,
+      "height": 2257,
+      "bytes": 2274225,
+      "sha256": "ba5a2f61596560e07f2ecd958921d35c0927feea2008c4ac55d63db069f80170"
+    },
+    {
       "path": "Images/Manfredino-da-Pistoia/manfredino-da-pistoia-01-zoom.jpg",
       "width": 1602,
       "height": 2576,
