@@ -113,9 +113,9 @@ The *Maestro di Galliano* is the name given to an unknown painter who worked in 
 
 This page keeps the painter close to his walls. It gives every inscription that could be read, with a translation, and it separates four kinds of evidence: the words cut or painted at Galliano, what can be seen today, what two earlier visitors saw before it was lost, and what modern scholars have argued. The nave, the ambo, the crypt, the later saints and the baptistery are described too, but they are the work of other hands.
 
-<figure class="figure--right figure--right-400">
-  <img src="/Images/Maestro-Galliano/maestro-galliano-05.jpg" data-zoom-src="/Images/Maestro-Galliano/maestro-galliano-05-zoom.jpg" alt="The basilica of San Vincenzo at Galliano seen from below a grassy slope: a plain gabled façade of rough stone with a cross and a small round window near the top and a portal under a brick arch, a round-arched window set in a patch of plaster at the left, the high nave wall with its row of small windows, and at the right the baptistery with its slab-covered roof, partly hidden by a tree.">
-  <figcaption>Basilica of San Vincenzo, Galliano, Cantù. Photo: <a href="https://commons.wikimedia.org/wiki/File:Basilica_di_San_Vincenzo_(Galliano),_esterno_01.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+<figure class="figure--right figure--right-400" data-no-download>
+  <img src="/Images/Maestro-Galliano/maestro-galliano-07.jpg" data-zoom-src="/Images/Maestro-Galliano/maestro-galliano-07-zoom.jpg" alt="The gabled front of San Vincenzo seen across a lawn: grey rubble walls, a round window near the top, traces of a wider brick arch over the door, and the round baptistery at the right among trees.">
+  <figcaption>San Vincenzo at Galliano (Cantù) from the west, with the baptistery at the right. Photo: © Alberto Begal.</figcaption>
 </figure>
 
 ## A Painter Without a Name
@@ -193,11 +193,6 @@ Ariberto came from Intimiano, close to Galliano. He was *custos* of the church, 
 The day is 2 July, although 6 July has been printed, by a slip of counting (Toesca 1912, p. 42). The spelling is that of the stone: *iusta* stands for *iuxta*, “beside”, and *requiexcunt*, with an X, for *requiescunt*, “rest”. The letters in square brackets, now worn or broken, come from the transcription of Porter, who thought the slab had been touched up in modern times but found its reading confirmed by five earlier copies (Porter 1917, p. 442, n. 13). King Henry is *Henry II*<a href="/endnotes.html#fn-henry-ii" class="footnote"><sup>2</sup></a>, crowned king of Italy at Pavia on 14 May 1004. The archbishop in office, *Arnolfo II*<a href="/endnotes.html#fn-arnolfo-ii-milan" class="footnote"><sup>3</sup></a>, is not named, which Rossi finds worth noting (Rossi 2009, p. 7).
 
 Ariberto was archbishop from 1018 to 1045. The gold cover of a Gospel book in Milan Cathedral, the crucifix from San Dionigi and new paintings in San Satiro in Milan, of 1036, are also linked with his name (Rossi 2017, pp. 250, 260). Galliano is the first of these works, made while he was still young.
-
-<figure data-no-download>
-  <img src="/Images/Maestro-Galliano/maestro-galliano-07.jpg" data-zoom-src="/Images/Maestro-Galliano/maestro-galliano-07-zoom.jpg" alt="The gabled front of San Vincenzo seen across a lawn: grey rubble walls, a round window near the top, traces of a wider brick arch over the door, and the round baptistery at the right among trees.">
-  <figcaption>San Vincenzo at Galliano (Cantù) from the west, with the baptistery at the right. Photo: © Alberto Begal.</figcaption>
-</figure>
 
 The new work gathered at the east end. A larger apse was built, the presbytery was raised by 1.85 metres, and a crypt with four columns was opened under it. The main apse is divided on the outside by blind arches. Guiglia Guidobaldi gives several reasons for thinking it later than the nave walls: a break in the masonry on the north side, a buttress that goes with the apse, and a more regular outer surface (Guiglia Guidobaldi 1995). The north apse, seen at the right in the view from the east, is a modern reconstruction on secure evidence (Cassanelli, “Basilica di S. Vincenzo”).
 
