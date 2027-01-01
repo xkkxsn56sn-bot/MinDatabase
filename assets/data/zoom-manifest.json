@@ -36508,11 +36508,95 @@
       "sha256": "bde267a2ae5da85bc0898dacc07105b1a22e020e38067d3d9ad1a77db65b0e29"
     },
     {
+      "path": "Images/Wiligelmo/wiligelmo-102-zoom.jpg",
+      "width": 2760,
+      "height": 1380,
+      "bytes": 1168438,
+      "sha256": "5f89ba598c40fff53bfba8c763c211d243522715ce0fd703324d5644be461d5d"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-103-zoom.jpg",
+      "width": 2278,
+      "height": 1800,
+      "bytes": 1181592,
+      "sha256": "90fc60bca265b4bf3dce0e7065b08c00f5f6e466d6fe17a5145684b3253d3a82"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-104-zoom.jpg",
+      "width": 2704,
+      "height": 2244,
+      "bytes": 1503631,
+      "sha256": "d6f7f6941a3e4fd1ce70684cd8561d0ce05e84544b674507cd4efa694b6c0b50"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-105-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1700696,
+      "sha256": "6c66c6514720050e448616a68c9ee318ab8388ea5019c6908a7b68a11feaa92a"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-106-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1297772,
+      "sha256": "ffb36fff370cbf62e5d7f2ca7f2bb66db57bf3710ba29b1cd7a60671118b49b8"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-107-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1064224,
+      "sha256": "ff77510bd7f96f7cf3fe1863762118ee46f57e46a9994d3a56f70ad49a0164e0"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-108-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 945845,
+      "sha256": "1327475f43f6cf0c69bbb5f7508c0c7f2dff3eab235cb24b37ed7625c716fd3d"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-109-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1030518,
+      "sha256": "a7ec3d7f7f93fbe3ada005c0c85a35cdf3ecc34200bd49e312dca0f0ab11129e"
+    },
+    {
       "path": "Images/Wiligelmo/wiligelmo-11-zoom.jpg",
       "width": 2576,
       "height": 1717,
       "bytes": 623883,
       "sha256": "d4203927bdb96e122fe5ba577de80619df6dccd9f748e15130023dccdbc34b15"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-110-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1007974,
+      "sha256": "d15c5e0415c2f729b13a386fdd5348e8cc2647bbb5b0d79beb473abe907d464e"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-111-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1751859,
+      "sha256": "7ef8b416be558d19bd7c2832db5a0307dee9b26da9c64d18344cd037f5b50dc2"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-112-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1772793,
+      "sha256": "d64e1a9c6b0c2a75a87711aee7181ffef86b4169cb61a59959e192c5d41a3cd0"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-113-zoom.jpg",
+      "width": 1372,
+      "height": 2622,
+      "bytes": 848359,
+      "sha256": "917b9a9f95249603ef5240a93eab72c95bc023991ee5e9b96c46525b83e9265a"
     },
     {
       "path": "Images/Wiligelmo/wiligelmo-12-zoom.jpg",
@@ -36667,6 +36751,328 @@
       "height": 2576,
       "bytes": 433855,
       "sha256": "775018652c832b82dafb1de6662bf3b6bfe54e7d50232707d4c54ff90158f2a1"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-38-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1169958,
+      "sha256": "86d424495ca4cf04868e50a89609d80320efa2e4392a69ce39b79524962ffc06"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-39-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1142362,
+      "sha256": "fcd3da9ac444b8c8cfbf124502002e2995d37b93542d6894b632264709279b05"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-40-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1288695,
+      "sha256": "1f179bd5334243cc4c16f340b323fc31b3ecc51e1828f5c7e18166c418908984"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-41-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1509849,
+      "sha256": "15f2da8cfb33b1b01832904b8a59c4a00ebe635948cb6c9a6bc6199876357f9f"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-42-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1538213,
+      "sha256": "9ef54b94c6ce37b1a3a56aa42e24becc39f9001c5c6f33b5b3b89fbe33fef8e7"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-43-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 901078,
+      "sha256": "6675e2ecfaf06560dc5684e743a002225d6a7c07dd1ce3ff7847281198b81b0f"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-45-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1489158,
+      "sha256": "364ab771ce647d2370efb331c4e7254c87ecd41781db5f5049dd94b20f55d978"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-46-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 791365,
+      "sha256": "d4bfa5abd14b73e39d3fa0b0c929a556171748ed912da581a291f3471fbe25f8"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-47-zoom.jpg",
+      "width": 3000,
+      "height": 1552,
+      "bytes": 1063186,
+      "sha256": "e47f9413bd8d78aedba63fafe380e2cc6745e8bbdc05b80f3c01027b5cc78771"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-48-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1359895,
+      "sha256": "b044f48a6afeefb89f8b0be08fe96b32d1d198df8daf6ae3dbd6fd32cda2fe74"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-49-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1475708,
+      "sha256": "8387164d780015cd73fdf733ab4df588b66a4b97d83b2d4702556e9ee308ddbb"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-50-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 1304784,
+      "sha256": "aec2f5760cdb53db4e2ee83025af4f237c27f14b904f75b7ff719f61a1ddbb49"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-51-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1151312,
+      "sha256": "b428113529327d2b2bb0b65811c66cc4a7adae8271c27023fc152f4553cc00b4"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-52-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1493504,
+      "sha256": "bb4c085929ce30fe89b8823ed917566cab4923d0e4b0c91e8a5f74f9e17383b9"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-56-zoom.jpg",
+      "width": 2250,
+      "height": 3000,
+      "bytes": 1345851,
+      "sha256": "9ffd5ca648c44788f7cb77b3cda1305a5961431c0b40a6a5bb278506abaf9cfe"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-60-zoom.jpg",
+      "width": 2505,
+      "height": 801,
+      "bytes": 432244,
+      "sha256": "6f5e13bedfd1c2661b4c7b125b433e4bb5c1af86635bdab70bfecf72652be87e"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-62-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 805519,
+      "sha256": "cec1c215b8862aafac86aa8c43bf402dac3464b090865e90682c87db7458b902"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-63-zoom.jpg",
+      "width": 3000,
+      "height": 2000,
+      "bytes": 647102,
+      "sha256": "c1e03474d38fc2a4d7585b2b9e1cd8cfbde7fd55bb28678e5fb1b15e8bce73e5"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-66-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 824750,
+      "sha256": "27236b1a00a78f2f205c82669a16b746fb2fc3cc4eeca6b4cc58d91e3a92612f"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-67-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1049429,
+      "sha256": "39ae68f8d1ed395197494336673e31b129d2020bfd33d844a2c044bd70f698b8"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-68-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 770644,
+      "sha256": "268132a05e431e396e8d26b1df626eced4466c0f8a3f28f164eff6061ff56972"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-69-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 719123,
+      "sha256": "fb372b4581323ddb9645b23973ccc6b8c8fce704b3345031252ce1ea1da812cc"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-70-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 843884,
+      "sha256": "65604ac104e6dcefbaa08cb2fa96afa1f59cb7bb6100cddf06d2e9dc049565ba"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-71-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1015209,
+      "sha256": "9091167e7aceda5bba9fa0f74caede08f100613940c0889b94ded5d7e2788829"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-72-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1008573,
+      "sha256": "ab3fcbb5d4a619522fda0d5eb24e8eb09a7e655f46481ffc254fddb60f23c1f2"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-73-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 919396,
+      "sha256": "93c941f06e772326dbc1399776cb25f751e54a9684b36a7f84c57f765bf0fc52"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-74-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1220357,
+      "sha256": "83517664e99c8792554a4103587f73b028aace2c922bff12189f740a9a304cc8"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-75-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 937545,
+      "sha256": "c1c39000c74faac104d86ab44142415aac2f1689790c0ca83e8988901179250c"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-76-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1047965,
+      "sha256": "100313f18b7eb472794f6d3d77f225dd1af24bf59ce17b09a37490aebbbb2b0e"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-81-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 905569,
+      "sha256": "d85cc8f1adf4d6577daa916258073b16d4b89232b84fb5c7affc71407f30edc3"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-82-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 961488,
+      "sha256": "5cd6ee6ce32c8134e7fe66f20f7f1d82733633ac3f5f531cfeae65ed9da24a27"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-83-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 824831,
+      "sha256": "c7288addeb95fd53ab97bda22549f9ae86baac35767ab3dff5af3e2117d2c9ec"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-84-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1063207,
+      "sha256": "040f294b1d66551306e104dcbc2b4702f767aa62e0a93ba24e94e6fef4f7c712"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-85-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 938756,
+      "sha256": "fe75a892ed84ca82d6efb66f8b24bcf7a9e1acfaa3e2cb9aa2a5d82ac8e6ad7c"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-86-zoom.jpg",
+      "width": 2000,
+      "height": 3000,
+      "bytes": 1005810,
+      "sha256": "52d57674a71cfb5bdef3506e978a45d122ab843d5cb10f28e5937d2ddca47214"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-87-zoom.jpg",
+      "width": 2652,
+      "height": 2304,
+      "bytes": 1179588,
+      "sha256": "f565ca373119aecc09bb8e916c1a7a034c94bd47cfc9a8e38f9b4611d2d2fd39"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-88-zoom.jpg",
+      "width": 2560,
+      "height": 2304,
+      "bytes": 1413676,
+      "sha256": "da788a55b8cb0a5c66609d3137e363e35f8b6cc1e07922ccc8903fc930191130"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-89-zoom.jpg",
+      "width": 2220,
+      "height": 2580,
+      "bytes": 1042871,
+      "sha256": "74e82b77485fad00165e2c9efc905e6d9d9d4dec4ba0982961869a013ae09780"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-90-zoom.jpg",
+      "width": 2612,
+      "height": 2304,
+      "bytes": 1112677,
+      "sha256": "38684aed5d8b559b22826675350447a8327065f463ed975c1f826326ef55e60d"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-91-zoom.jpg",
+      "width": 2592,
+      "height": 1944,
+      "bytes": 942599,
+      "sha256": "d5ad525f5ee9581a33cf4bfc5208d6b0b7f7710b4a191c804a469b69014d9bab"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-92-zoom.jpg",
+      "width": 1544,
+      "height": 2144,
+      "bytes": 659379,
+      "sha256": "82c1955878cd590e3cb39f690bd6187f3398290c38096b8cc9a186934bb0bdb4"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-93-zoom.jpg",
+      "width": 1600,
+      "height": 1880,
+      "bytes": 734961,
+      "sha256": "e7e0fb7415f762720890c82a507380bc2da918bebbd6556aca88b0ce13d48aff"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-94-zoom.jpg",
+      "width": 1620,
+      "height": 2144,
+      "bytes": 720224,
+      "sha256": "f506d47ee9e9ef9126aefa3c02be169872a43d87922be105a56818d5bb735522"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-95-zoom.jpg",
+      "width": 1776,
+      "height": 2232,
+      "bytes": 848268,
+      "sha256": "781eff7f6c1878672cb00802bbc9cd410c9bbdf0cedafa8c924e9bd2ab9920ca"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-96-zoom.jpg",
+      "width": 1712,
+      "height": 2016,
+      "bytes": 729350,
+      "sha256": "6ae0841a68d8f4cc13b4d0a116da7d2ecccd63d31e7d2bf3336d8f22ff5fc604"
+    },
+    {
+      "path": "Images/Wiligelmo/wiligelmo-97-zoom.jpg",
+      "width": 1504,
+      "height": 2440,
+      "bytes": 807504,
+      "sha256": "c15fc3bf96392f03015aa5ba6df20d8993fbad02963d739f427151fca071b2dd"
     }
   ]
 }
