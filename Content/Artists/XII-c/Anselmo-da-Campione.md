@@ -72,7 +72,7 @@ meta:
     list:
       - "The fabric of Modena Cathedral, represented by its massari: Alberto Aygi (1190–1208), Bozzalino (1208–1225) and Ubaldino (1230–1263)"
       - "The agreement bound Anselmo and his heirs to work for the cathedral «in perpetuum»; in 1244 the daily wage was raised to eight imperiali from April to October and six in the other months"
-      - "The contract of 1244 calls the works a «schola», the masters «magistri» and their successors «discipuli»"
+      - "The contract of 1244 calls the masters «magistri» and the apprentices «discipuli»"
 
   - title: "RECEPTION AND LEGACY"
     list:
@@ -101,7 +101,7 @@ He is known from two documents only. No document gives him a single work. Every 
 
 The main document is a contract of 30 November 1244, preserved in the Archivio Capitolare of Modena (II.11, cc. 215r–216v) and already published by Tiraboschi in 1795. In it Anselmo's grandson Enrico, son of Ottavio, and the massaro of the cathedral, Ubaldino, renewed an earlier agreement and raised the pay. That agreement had been made between the massaro Alberto and «quondam magister Anselmus de Campilione episcopatus Cumani». It bound Anselmo and his heirs to work for the cathedral of Modena *in perpetuum*.
 
-The contract shows that Anselmo was already dead in 1244, and so was his son Ottavio, the father of Enrico. Two other sons, Alberto and Iacopo, were alive and were paid. The daily wage was set at eight imperiali from April to October and at six in the other months, for Enrico, for his uncles and for their sons and successors. The contract calls the works a *schola*. Enrico and his uncles are *magistri*, and their successors *discipuli*. Grandi described the Campionesi of the contract as an authoritative, well-organised group, able to secure qualified collaborators and to keep itself going over time.
+The contract shows that Anselmo was already dead in 1244, and so was his son Ottavio, the father of Enrico. Two other sons, Alberto and Iacopo, were alive and were paid. The daily wage was set at eight imperiali from April to October and at six in the other months, for Enrico, for his uncles and for their sons and successors. The contract calls Enrico and his uncles *magistri*. Their sons and successors, if still *discipuli*, were to receive five imperiali from April to October and four in the other months in their first year. Grandi described the Campionesi of the contract as an authoritative, well-organised group, able to secure qualified collaborators and to keep itself going over time.
 
 The massari of the cathedral date the first agreement. Alberto Aygi held the office between 1190 and 1208, Bozzalino between 1208 and 1225, and Ubaldino, after a few years, between 1230 and 1263. Anselmo's pact with Alberto was therefore made between 1190 and 1208.
 
