@@ -1,52 +1,196 @@
 (function () {
   var TRACKS = [
     {
-      title: "Agnus Dei (polyphony)",
-      src: "/assets/audio/gregoriano/Agnus-Dei-polyphony.mp3",
+      title: "Alma Redemptoris Mater",
+      src: "/assets/audio/gregoriano/Alma-Redemptoris-Mater.mp3",
+      artist: "Rick Dechance",
+      source: "https://commons.wikimedia.org/wiki/File:Alma_Redemptoris_Mater.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
     {
       title: "Antiphona et Magnificat",
       src: "/assets/audio/gregoriano/Antiphona-et-Magnificat.mp3",
+      artist: "Schola Gregoriana",
+      source: "https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Antiphona_et_Magnificat.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+    {
+      title: "Ave Maria",
+      src: "/assets/audio/gregoriano/Ave-Maria.mp3",
+      artist: "Schola Gregoriana",
+      source: "https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Ave_Maria.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+    {
+      title: "Crux fidelis",
+      src: "/assets/audio/gregoriano/Crux-fidelis.mp3",
+      artist: "Adabo60ge",
+      source: "https://commons.wikimedia.org/wiki/File:Crux_fidelis_(Graduale_2011).ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+    {
+      title: "Cum angelis",
+      src: "/assets/audio/gregoriano/Cum-angelis.mp3",
+      artist: "Paterm",
+      source: "https://commons.wikimedia.org/wiki/File:Gregorian_chant_-_Procedamus_in_pace_-_Cum_angelis_-_Psalm_24_(23)_(German-Polish_accent).ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
     {
       title: "De Profundis",
       src: "/assets/audio/gregoriano/De-profundis.mp3",
+      artist: "Rick Dechance",
+      source: "https://commons.wikimedia.org/wiki/File:De_profundis.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+    {
+      title: "Deus in adjutorium",
+      src: "/assets/audio/gregoriano/Deus-in-adjutorium.mp3",
+      artist: "Schola Gregoriana",
+      source: "https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Deus_in_adjutorium_meum_intende.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
     {
       title: "Dies Irae",
-      src: "/assets/audio/gregoriano/Dies-Irae.mp3",
+      src: "/assets/audio/gregoriano/Dies-Irae-2.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Dies.irae.ogg",
+      license: "public domain",
+      licenseUrl: "",
+    },
+    {
+      title: "Ecce lignum Crucis",
+      src: "/assets/audio/gregoriano/Ecce-lignum-Crucis.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Ecce.lignum.Crucis.ogg",
+      license: "public domain",
+      licenseUrl: "",
+    },
+    {
+      title: "Gaudeamus omnes",
+      src: "/assets/audio/gregoriano/Gaudeamus-omnes.mp3",
+      artist: "Rick Dechance",
+      source: "https://commons.wikimedia.org/wiki/File:Gaudeamus_omnes_-_Graduale_Aboense.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
     {
       title: "Kyrie",
-      src: "/assets/audio/gregoriano/Kyrie.mp3",
+      src: "/assets/audio/gregoriano/Kyrie-2.mp3",
+      artist: "Rick Dechance",
+      source: "https://commons.wikimedia.org/wiki/File:Kyrie_55,_Vatican_ad_lib._VI,_Cambrai.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+    {
+      title: "Kyrie eleison (Vespers)",
+      src: "/assets/audio/gregoriano/Kyrie-eleison-Vespers.mp3",
+      artist: "Schola Gregoriana",
+      source: "https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Kyrie_eleison.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
     {
       title: "Lamentation",
       src: "/assets/audio/gregoriano/Lamentation.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Lamentation.III.Karsamstag.ogg",
+      license: "CC0",
+      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
     },
     {
       title: "Loquetur Dominus",
       src: "/assets/audio/gregoriano/Loquetur-Dominus.mp3",
+      artist: "Rick Dechance",
+      source: "https://commons.wikimedia.org/wiki/File:Loquetur_Dominus.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
     {
       title: "Pater Noster",
       src: "/assets/audio/gregoriano/Pater-Noster.mp3",
+      artist: "Schola Gregoriana",
+      source: "https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Pater_Noster.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+    {
+      title: "Puer natus est",
+      src: "/assets/audio/gregoriano/Puer-natus-est.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Puer.natus.est.ogg",
+      license: "public domain",
+      licenseUrl: "",
+    },
+    {
+      title: "Resurrexi",
+      src: "/assets/audio/gregoriano/Resurrexi.mp3",
+      artist: "Hfst",
+      source: "https://commons.wikimedia.org/wiki/File:Resurrexi-GR-1979.oga",
+      license: "CC BY-SA 4.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
+    {
+      title: "Rorate caeli",
+      src: "/assets/audio/gregoriano/Rorate-caeli.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Rorate.ogg",
+      license: "public domain",
+      licenseUrl: "",
     },
     {
       title: "Salve Regina",
       src: "/assets/audio/gregoriano/Salve-Regina.mp3",
+      artist: "Les Petits Chanteurs de Passy",
+      source: "https://commons.wikimedia.org/wiki/File:Petits_Chanteurs_de_Passy_-_Salve_Regina_de_Hermann_Contract.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
     {
-      title: "Sanctus (polyphony)",
-      src: "/assets/audio/gregoriano/Sanctus-polyphony.mp3",
+      title: "Tantum ergo",
+      src: "/assets/audio/gregoriano/Tantum-ergo.mp3",
+      artist: "Gareth Hughes",
+      source: "https://commons.wikimedia.org/wiki/File:Tantum_Ergo_I_Gregorian.ogg",
+      license: "CC BY-SA 3.0",
+      licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+    },
+    {
+      title: "Ut queant laxis",
+      src: "/assets/audio/gregoriano/Ut-queant-laxis.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Johannes.Hymnus.ogg",
+      license: "public domain",
+      licenseUrl: "",
     },
     {
       title: "Veni Creator Spiritus",
-      src: "/assets/audio/gregoriano/Veni-Creator-Spiritus.mp3",
+      src: "/assets/audio/gregoriano/Veni-Creator-Spiritus-2.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Veni.creator.spiritus.ogg",
+      license: "public domain",
+      licenseUrl: "",
     },
     {
       title: "Veni Sancte Spiritus",
       src: "/assets/audio/gregoriano/Veni-Sancte-Spiritus.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Veni.sancte.spiritus.ogg",
+      license: "public domain",
+      licenseUrl: "",
+    },
+    {
+      title: "Victimae paschali laudes",
+      src: "/assets/audio/gregoriano/Victimae-paschali-laudes.mp3",
+      artist: "Membeth",
+      source: "https://commons.wikimedia.org/wiki/File:Ostersequenz.ogg",
+      license: "public domain",
+      licenseUrl: "",
     },
   ];
 
@@ -114,6 +258,33 @@
 
   function formatTrackLabel(track) {
     return track && track.title ? track.title : "Canto gregoriano";
+  }
+
+  // Credito del brano sorteggiato: autore e licenza sono obbligatori per le
+  // registrazioni CC BY-SA. Gli OGG di Commons sono convertiti in MP3.
+  function renderCredit(track) {
+    var box = document.getElementById("gregorian-inline-credit");
+    if (!box || !track) {
+      return;
+    }
+    function link(text, href) {
+      var a = document.createElement("a");
+      a.href = href;
+      a.textContent = text;
+      return a;
+    }
+    box.textContent = track.title + ". Recording: ";
+    box.appendChild(link(track.artist, track.source));
+    box.appendChild(document.createTextNode(", "));
+    box.appendChild(
+      track.licenseUrl
+        ? link(track.license, track.licenseUrl)
+        : document.createTextNode(track.license),
+    );
+    box.appendChild(
+      document.createTextNode(", via Wikimedia Commons. Converted to MP3."),
+    );
+    box.hidden = false;
   }
 
   function clamp(value, min, max) {
@@ -223,6 +394,7 @@
       // Disable the floating player fallback: only pages with inline controls can use audio.
       return;
     }
+    renderCredit(track);
     var ui;
 
     ui = { toggle: inlineToggle, inlineVolume: inlineVolume };
@@ -394,6 +566,7 @@
       if (ui.title) {
         ui.title.textContent = formatTrackLabel(track);
       }
+      renderCredit(track);
       audio.src = track.src;
       audio.currentTime = 0;
 
