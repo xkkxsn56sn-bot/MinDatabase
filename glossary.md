@@ -3,6 +3,29 @@ layout: entry
 title: "Glossary"
 subtitle: "Technical vocabulary of medieval art, architecture and codicology used throughout this site"
 permalink: /glossary/
+
+meta:
+  - title: "CORE DATA"
+    pairs:
+      - label: "Subject"
+        value: "Technical vocabulary of medieval art, architecture and codicology"
+      - label: "Languages"
+        value: "English, with the Italian form; some terms also in Latin, Greek, German or Irish"
+      - label: "Arrangement"
+        value: "Six sections, each in alphabetical order"
+      - label: "Examples"
+        value: "Links to the entries where a term can be seen in a specific work"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "Covers the vocabulary used on this site"
+      - "Claims are marked [D] documented, [C] scholarly consensus, [?] contested or variable, [T] tradition without documentary support"
+      - "Some terms are modern, among them Cosmatesque and verre églomisé"
+
+  - title: "RELATED PAGE"
+    links:
+      - title: "Dating Systems"
+        url: "/dating-systems/"
 ---
 
 This glossary gives the technical vocabulary used throughout the site in English, with the Italian form that appears in the primary sources and in most of the specialist literature. Where a term is best understood from a specific work, an example points to the relevant entry. For the dating conventions that govern the reading of medieval Italian documents and inscriptions, see [Dating Systems](/dating-systems/).

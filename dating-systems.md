@@ -3,6 +3,27 @@ layout: entry
 title: "Dating Systems"
 subtitle: "The styles of dating that govern the reading of medieval Italian documents and inscriptions"
 permalink: /dating-systems/
+
+meta:
+  - title: "CORE DATA"
+    pairs:
+      - label: "Subject"
+        value: "Styles of dating in medieval Italian documents and inscriptions"
+      - label: "Year styles"
+        value: "Circumcision, Nativity, Florentine, Pisan, Venetian, Byzantine, Easter; also the Spanish era"
+      - label: "Main sources"
+        value: "Cappelli 1930 and Giry 1894"
+
+  - title: "IDENTITY AND LIMITS"
+    list:
+      - "The city table gives the usual style, not a rule without exceptions"
+      - "All dates in this period are Julian"
+      - "Claims are marked [D] documented, [C] scholarly consensus, [?] contested or variable"
+
+  - title: "RELATED PAGE"
+    links:
+      - title: "Glossary"
+        url: "/glossary/"
 ---
 
 A date written in a medieval Italian document does not necessarily mean what a modern reader assumes it means. This page sets out the conventions that must be established before any such date is used. For the technical vocabulary of medieval art and codicology, see the [Glossary](/glossary/).
