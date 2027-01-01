@@ -69,7 +69,7 @@ meta:
 
   - title: "KEY WORKS"
     list:
-      - "West portal with the Last Judgement tympanum signed GISLEBERTVS HOC FECIT"
+      - "West portal with the Last Judgement tympanum inscribed GISLEBERTVS HOC FECIT"
       - "Historiated capitals of the nave, aisles and choir"
       - "Capitals of the crossing, in the former chapter library"
       - "Fragments of the north portal, including the Eve (Musée Rolin)"
@@ -133,11 +133,11 @@ The church was built to house the relics of Saint Lazarus, the man raised from t
 
 Saint-Lazare was at first a pilgrimage church, not a cathedral. For most of the twelfth century the cathedral of Autun was Saint-Nazaire, which stood a few metres to the north. Only in 1195 did the chapter begin to hold its services in Saint-Lazare for part of the year. The older church was later abandoned and finally pulled down in the eighteenth century. Saint-Lazare then became the only cathedral of the diocese.
 
-The church is famous above all for its sculpture. The great tympanum of the west portal shows the Last Judgement and bears the inscription GISLEBERTVS HOC FECIT, "Gislebertus made this". The same hand carved many of the historiated capitals of the nave and choir. The sculptor and his work have their own entry on this site, on [Gislebertus](/Content/Artists/XII-c/Gislebertus.html). This page gives only a short account of the sculpture and concentrates on the building and its history.
+The church is famous above all for its sculpture. The great tympanum of the west portal shows the Last Judgement and bears the inscription GISLEBERTVS HOC FECIT, "Gislebertus made this". [Denis Grivot](/scholars.html#grivot-denis) and [George Zarnecki](/scholars.html#zarnecki-george) gave many of the historiated capitals of the nave and choir to the same hand. The sculptor and his work have their own entry on this site, on [Gislebertus](/Content/Artists/XII-c/Gislebertus.html). This page gives only a short account of the sculpture and concentrates on the building and its history.
 
 The history of the church can be reconstructed from charters, chronicles and later descriptions. A privilege of 1132, a ducal concession of 1178 and a rule of 1195 are preserved in the cartulary of the chapter. An enquiry of 1482 into the relics of Lazarus describes the portals and the tomb before their destruction. In 1766 the canons destroyed or covered much of the medieval decoration. The rediscovery of the tympanum in 1837 began the modern study of the church.
 
-The fundamental modern study is the book of [Denis Grivot](/scholars.html#grivot-denis) and [George Zarnecki](/scholars.html#zarnecki-george), published in French in 1960 and in English in 1961. The account that follows relies on it, on the older studies of the Abbé Victor Terret and on the official records of the French State. Where the sources disagree on a date, the disagreement is stated. The fragments of the destroyed works are now in the Musée Rolin in Autun, which has been closed since October 2022. The museum is expected to reopen in 2030.
+The fundamental modern study is the book of Grivot and Zarnecki, published in French in 1960 and in English in 1961. The account that follows relies on it, on the older studies of the Abbé Victor Terret and on the official records of the French State. Where the sources disagree on a date, the disagreement is stated. The fragments of the destroyed works are now in the Musée Rolin in Autun, which has been closed since October 2022. The museum is expected to reopen in 2030.
 
 ## The Relics of Lazarus
 
@@ -197,7 +197,7 @@ The crossing is covered by a dome on squinches. The original tower above it was 
 
 ## The Sculpture of Gislebertus
 
-*The* sculpture of Saint-Lazare is the work of a master whose name is carved on the tympanum. The inscription GISLEBERTVS HOC FECIT runs below the feet of Christ. Its meaning is discussed in the entry on Gislebertus. Grivot and Zarnecki read it as the signature of the sculptor. Other scholars have read it differently.
+*The* tympanum of Saint-Lazare carries the name of Gislebertus. The inscription GISLEBERTVS HOC FECIT runs below the feet of Christ. Its meaning is discussed in the entry on Gislebertus. Grivot and Zarnecki read it as the signature of the sculptor. Other scholars have read it differently.
 
 Grivot and Zarnecki attributed to Gislebertus the west portal, the north portal and about fifty capitals of the nave. They placed all his work at Autun between about 1125 and 1135. In their view he began with the capitals of the choir and the north portal. He then carved the west tympanum, which was ready about 1135. The nave could be vaulted only after the west wall was complete.
 
@@ -308,7 +308,7 @@ Today the porch is the main entrance of the cathedral. In the Middle Ages, howev
 
 <figure>
   <img src="/Images/Autun-Cathedral/autun-cathedral-02.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-02-zoom.jpg" alt="Romanesque portal in pale stone under a vaulted porch. A large semicircular tympanum shows a tall seated Christ in an oval mandorla at the centre, with smaller figures crowded on both sides in two registers. Below runs a narrow lintel carved with a row of small figures. Two outer arches carved with roundels and foliage frame the tympanum, while the innermost arch is plain. The doorway is divided by a central pillar carrying three standing figures, and closed by two dark wooden doors with carved panels. Columns with carved and twisted shafts and foliage capitals line the jambs on both sides.">
-  <figcaption>Gislebertus, west portal with the tympanum of the Last Judgement, c. 1130–1135. Limestone. Autun, Cathedral of Saint-Lazare. The trumeau with Lazarus, Martha and Mary is a nineteenth-century reconstruction. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Portail_principal_-_01.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Gislebertus, west portal with the tympanum of the Last Judgement, c. 1130–1145, date disputed. Limestone. Autun, Cathedral of Saint-Lazare. The trumeau with Lazarus, Martha and Mary is a nineteenth-century reconstruction. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Portail_principal_-_01.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The* west portal is the most famous part of the cathedral. Its tympanum shows the Last Judgement, with Christ seated in a mandorla at the centre. The inscription GISLEBERTVS HOC FECIT is carved below his feet. The tympanum is made of twenty-nine pieces of stone and is 6.40 metres wide at its base. It is described in detail in the entry on Gislebertus.
@@ -672,16 +672,16 @@ The faces are calm and slightly elongated. The eyes are large and almond-shaped.
 
 The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The identification is given in its description. It agrees with the figures represented. The image shows the capital with clear light and sharp detail.
 
-### Capital with the Annunciation
+### Capital with the Annunciation to Anne
 
 <figure>
-  <img src="/Images/Autun-Cathedral/autun-cathedral-18.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-18-zoom.jpg" alt="Carved stone capital on a pier, framed above by a band of carved leaves and lozenges. Two round arches on slender columns divide the face. Under the left arch the Virgin, with a halo, stands with one hand raised to her cheek. Under the right arch an angel with a large spread wing faces her and raises one hand. A twisted column rises at the left corner and a fluted column at the right.">
-  <figcaption>Gislebertus, capital with the Annunciation, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_07.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <img src="/Images/Autun-Cathedral/autun-cathedral-18.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-18-zoom.jpg" alt="Carved stone capital on a pier, framed above by a band of carved leaves and lozenges. Two round arches on slender columns divide the face. Under the left arch a seated woman with a halo and a veil raises one hand and rests the other against her cheek. Under the right arch an angel with a large spread wing faces her and raises one hand. A twisted column rises at the left corner and a fluted column at the right.">
+  <figcaption>Gislebertus, capital with the Annunciation to Anne, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_07.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* capital shows the Annunciation. The angel Gabriel announces to the Virgin Mary that she will bear the Son of God. The story is told in the Gospel of Luke. It was one of the most frequent subjects of medieval art. At Autun it is carved under two small arches.
+*This* capital shows the Annunciation to Anne, the mother of the Virgin Mary. Grivot and Zarnecki identified the subject. An angel tells Anne that she will bear a daughter, Mary. The sides of the capital belong to the same story. On one side her husband Joachim leaves to guard his flock. On the other side an angel brings him the news. The main scene is carved under two small arches.
 
-The Virgin stands under the left arch. She has a halo and raises one hand to her cheek. The gesture may express surprise or reflection. Her robe falls in fine folds to her feet. She stands on a small round base.
+Anne sits under the left arch. She has a halo. She raises one hand and rests the other against her cheek. Grivot and Zarnecki saw delighted surprise in this gesture. Her robe falls in fine folds to her feet. Her feet rest on a low base.
 
 The angel stands under the right arch. He has a large wing, spread behind him. He raises one hand in a gesture of speech. His other hand holds a fold of his robe. His robe flutters at the hem, as if he had just arrived.
 
@@ -689,26 +689,26 @@ The two figures are separated by a slender column. Each stands in its own space,
 
 The columns at the corners of the capital are different. The one on the left is twisted, the one on the right fluted. Their variety recalls the columns of the west portal. Above them runs a band of leaves and lozenges. The upper part of the capital is treated as a frieze.
 
-The capital is easy to read. Its composition is simple and clear. Its subject belongs to the Infancy of Christ. Grivot and Zarnecki suggested that some cycles of the Infancy at Autun were inspired by church drama. In the case of the Magi they mention the plays performed at Epiphany.
+The capital is easy to read. Its composition is simple and clear. Its subject belongs to the story of the parents of Mary. Grivot and Zarnecki suggested that some cycles of the Infancy at Autun were inspired by church drama. In the case of the Magi they mention the plays performed at Epiphany.
 
 The carving is fine and precise. The faces are calm and slightly elongated. The folds of the robes are marked by parallel lines. The angel's wing is carved feather by feather. These details are typical of Gislebertus and his workshop.
 
-The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The identification is given in its description. It agrees with the scene represented. The capital is lit from the left, which brings out the relief.
+The photograph was taken in 2025. It is one of a series of photographs of the capitals of the nave published on Wikimedia Commons. The identification of the subject follows Grivot and Zarnecki. The capital is lit from the left, which brings out the relief.
 
 ### Capital with a Man Ringing Bells
 
 <figure>
-  <img src="/Images/Autun-Cathedral/autun-cathedral-19.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-19-zoom.jpg" alt="Carved stone capital on a fluted pilaster. In the centre a standing man in a long robe holds a horizontal bar across his shoulders, from which hang six bells. Two men in short tunics sit on either side, one striking a bell with a hammer and the other reaching up towards the bells. A band of lattice pattern runs across the top of the capital. The stone is pale and partly broken at the upper corners.">
+  <img src="/Images/Autun-Cathedral/autun-cathedral-19.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-19-zoom.jpg" alt="Carved stone capital on a fluted pilaster. In the centre a standing man in a long robe holds a horizontal bar across his shoulders, from which hang four bells. He holds one more bell in each hand, and another hangs from the hem of his robe. Two men in short tunics sit on either side, one striking a bell with a hammer and the other reaching up towards the bells. A band of lattice pattern runs across the top of the capital. The stone is pale and partly broken at the upper corners.">
   <figcaption>Gislebertus and workshop, capital with a man ringing bells, c. 1125–1135. Limestone. Autun, Cathedral of Saint-Lazare, nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Autun_-_Cath%C3%A9drale_Saint-Lazare_-_Chapiteaux_de_la_nef_-_01.jpg">Benjamin Smith</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* capital shows a man ringing bells. He stands in the centre and holds a bar across his shoulders. Six bells hang from the bar, three on each side. Two seated men strike the bells or reach towards them. The scene is full of movement.
+*This* capital shows a man ringing bells. He stands in the centre and holds a bar across his shoulders. There are eight bells in all. Four hang from the bar, and the man holds one more in each hand. Two seated men strike the bells or reach towards them. The scene is full of movement.
 
 The subject has been interpreted as a representation of music. A French photographic record identifies it as the fourth tone of music. The tones were the modes of medieval plainchant. The best-known series of the tones of music is on the capitals of the choir of Cluny.
 
-The man in the centre wears a long robe. His legs are crossed, as if he were moving or dancing. His head turns to one side. The bar across his shoulders is held by both arms. A single bell hangs below his robe.
+The man in the centre wears a long robe. His legs are crossed, as if he were moving or dancing. His head turns to one side. The bar across his shoulders is held by both arms. A single bell hangs from the hem of his robe.
 
-The man on the left sits and holds a hammer. With it he strikes one of the bells. Another bell hangs from his hand. The man on the right sits and reaches up towards the bells. Both wear short tunics and round caps.
+The man on the left sits and holds a hammer. With it he strikes one of the bells. He holds the eighth bell in his other hand. The man on the right sits and reaches up towards the bells. Both wear short tunics and round caps.
 
 Bells had an important place in the life of a medieval church. They called the faithful to prayer and marked the hours of the day. Sets of small bells were also used as musical instruments. They appear in manuscripts, often played with hammers. This capital shows such an instrument.
 
@@ -768,7 +768,7 @@ The photograph was taken in 2011. It is a high-resolution image, which allows th
 
 <figure>
   <img src="/Images/Autun-Cathedral/autun-cathedral-22.jpg" data-zoom-src="/Images/Autun-Cathedral/autun-cathedral-22-zoom.jpg" alt="Detail of a carved stone tympanum and lintel. At the top, the hem of a robe with deep folds and two bare feet rest on the edge of the mandorla. Below runs a narrow band with an inscription in Roman capitals, reading in part RNA DIEI, GISLEBERTVS and HOC FECIT, followed by the beginning of another word. Under the band, on the lintel, small nude figures rise with their hands joined or raised, and a tall angel with large wings stands among them in the centre. Thin wires for protection against birds cross the surface.">
-  <figcaption>Gislebertus, west tympanum, detail with the inscription GISLEBERTVS HOC FECIT below the feet of Christ and the rising dead on the lintel, c. 1130–1135. Limestone. Autun, Cathedral of Saint-Lazare, west portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gislebertus-Inschrift.JPG">Reinhard Dietrich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Gislebertus, west tympanum, detail with the inscription GISLEBERTVS HOC FECIT below the feet of Christ and the rising dead on the lintel, c. 1130–1145, date disputed. Limestone. Autun, Cathedral of Saint-Lazare, west portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gislebertus-Inschrift.JPG">Reinhard Dietrich</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This* detail shows the most famous inscription of Romanesque sculpture. It reads GISLEBERTVS HOC FECIT, "Gislebertus made this". It is carved on the band between the tympanum and the lintel. It lies directly below the feet of Christ, at the centre of the composition. The feet and the hem of Christ's robe can be seen at the top of the photograph.
