@@ -387,7 +387,7 @@ The ladder is drawn in perspective, leaning against the cross, and it gives the 
 
 Behind the figures runs a low wall with a tower on the right, indicating the walls of Jerusalem, outside which Christ was crucified. The architecture closes the background and leaves the gold visible only above it, around the cross.
 
-The comparison with the Deposition of the cross no. 432, in the same room, shows the development of the scene in a century. In the older cross the body is lowered by Joseph while Nicodemus draws the nail, and the mourners stand symmetrically. Here the ladder appears, the figures are more active and the group is more dramatic.
+The comparison with the Deposition of the cross no. 432, in the same room, shows how the scene changed. In the older cross there is no ladder: Christ leans towards his mother at the right, Joseph holds the body, and Nicodemus draws a nail from the feet. Here the ladder appears, the figures are more active and the group is more dramatic.
 
 The scene stands at the top of the right column, beside the head of Christ on the cross, as the Christ before the high priests stands on the left. The two upper scenes thus frame the head of the dead Christ with the beginning of his Passion and the first act after his death.
 

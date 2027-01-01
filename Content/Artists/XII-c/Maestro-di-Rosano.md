@@ -215,7 +215,7 @@ The cross from San Paolo all'Orto in Pisa, now in the Museo Nazionale di San Mat
 
 [Fabrizio Bianchi](/scholars.html#bianchi-fabrizio), in a study of the San Frediano inscriptions (2017), dated the first campaign to about 1100–1120 and the second to about 1130–1140, and considered the second, together with the first campaign of a headless cross also in San Matteo, very probably by the same master as Rosano. Boskovits had already considered the Pisan works perhaps by the same hand. If accepted, these attributions would make the Master of Rosano a painter active in Pisa as well as in the Valdarno.
 
-Guglielmo's cross at Sarzana, signed and dated 1138, remains the earliest painted cross with a secure date. It is the only other early painted cross with captions in its scenes, but its script belongs among Tuscan manuscripts, while Rosano's points towards Rome. The [Cross 432](/Content/Artists/XII-c/Maestro-della-Croce-432.html) of the Uffizi carries the *Christus triumphans* with narrative scenes into Florence later in the century, with the same arrangement as Rosano: mourners on the arms and scenes beside the body.
+Guglielmo's cross at Sarzana, signed and dated 1138, remains the earliest painted cross with a secure date. It is the only other early painted cross with captions in its scenes, but its script belongs among Tuscan manuscripts, while Rosano's points towards Rome. The [Cross 432](/Content/Artists/XII-c/Maestro-della-Croce-432.html) of the Uffizi, whose place of origin is disputed, also shows the *Christus triumphans* with narrative scenes. It has the same arrangement as Rosano: mourners on the arms and scenes beside the body.
 
 The strongest candidate for a second work is a smaller painted cross in a Roman private collection, which Garrison recorded as coming from the Florentine art market. Monciatti and [Angelo Tartuferi](/scholars.html#tartuferi-angelo) attributed it outright to the Master of Rosano, and the Opificio judged it absolutely by the same hand. [Roberto Longhi](/scholars.html#longhi-roberto) (1948) doubted its authenticity, Garrison's X-rays of 1962 showed repainting of the torso and loincloth, and Bianchi rejects it as autograph, proposing a pupil working around 1190.
 
@@ -621,14 +621,14 @@ The cross no. 432 of the Uffizi, painted in the second half of the twelfth centu
 
 The two crosses share the same arrangement. A living *Christus triumphans* stands at the centre; the mourners stand on the terminals, the Virgin and Saint John at the left, holy women at the right; six scenes fill the *tabellone* in two columns of three; a seventh scene fills the foot.
 
-The resemblance shows that the arrangement of Rosano was not an isolated invention. It became a model for Florentine and Tuscan crosses of the twelfth century, and the Cross 432 carries it into Florence itself.
+The resemblance shows that the arrangement of Rosano was not an isolated invention. The Cross 432, whose place of origin is disputed, follows the same scheme.
 
 The programmes are related but not identical. Both include the Capture of Christ, the Deposition and the Entombment; Rosano adds the Descent into Limbo as the central scene of the left column, the Cross 432 as the last scene of the right. Rosano's scenes alternate the living and the dead Christ; the Cross 432 tells the Passion in sequence.
 
 The figure of Christ differs in style. At Rosano the body is broad and softly modelled, the loincloth long and transparent; in the Cross 432 the body is slenderer and more linear, the loincloth shorter and dark blue, the colour enriched with flecks of gold and with Eastern elements.
 
-Both crosses have a raised halo. At Rosano one relief survives on it; in the Cross 432 it is pierced by three holes that once held stones or glass. Both crosses were conceived as precious, sculptural objects.
+Both crosses have a raised halo. At Rosano one relief survives on it; in the Cross 432 it is pierced by three holes that may once have held stones or glass. Both crosses were conceived as precious, sculptural objects.
 
-The Uffizi and Boskovits place the Cross 432 around the middle of the twelfth century; others in its last decades. Boskovits suggested that it was made for a female monastery between Florence and Pisa, and the example of Rosano, made for a community of nuns, stood behind the suggestion.
+The date of the Cross 432 is disputed. The page of the Uffizi suggests the middle of the twelfth century. Garrison in 1949 and Tartuferi in 1990 preferred its last quarter, and other proposals run from the end of the eleventh century to the thirteenth.
 
-The comparison places the two crosses at the beginning of Florentine painting. Rosano, around 1130, is the earliest securely connected with Florentine territory; the Cross 432, a generation or two later, shows the persistence and the transformation of its model.
+Rosano belongs to a nunnery near Florence, while the church for which the Cross 432 was made is unknown. Together they show the same scheme, with mourners on the arms and scenes beside the body, in the hands of two different painters.
