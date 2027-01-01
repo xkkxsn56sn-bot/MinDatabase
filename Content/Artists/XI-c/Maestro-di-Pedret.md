@@ -87,7 +87,7 @@ meta:
 scholars:
   - title: "Ainaud de Lasarte, Joan"
     url: "/scholars.html#ainaud-de-lasarte-joan"
-  - title: "Alcolea i Gil, S."
+  - title: "Alcolea i Gil, Santiago"
     url: "/scholars.html#alcolea-i-gil-s"
   - title: "Barral i Altet, Xavier"
     url: "/scholars.html#barral-i-altet-xavier"

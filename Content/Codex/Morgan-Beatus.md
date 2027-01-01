@@ -615,7 +615,7 @@ García Lobo, Vicente, "El Beato de Tábara", in *Beato de Tábara: original con
 
 Christe, Yves, "Beatus : un bilan des études sur son commentaire de l'Apocalypse depuis 1976", *Bulletin Monumental*, 173/4, 2015, pp. 357–368. Online: [Persée](https://www.persee.fr/doc/bulmo_0007-473x_2015_num_173_4_12198).
 
-Williams, John, *Visions of the End in Medieval Spain. Catalogue of Illustrated Beatus Commentaries on the Apocalypse and Study of the Geneva Beatus*, ed. Therese Martin, Amsterdam, Amsterdam University Press, 2017, pp. 21–57 and 69–72. Online: [Internet Archive](https://archive.org/details/oapen-20.500.12657-30053).
+Williams, John, *Visions of the End in Medieval Spain. Catalogue of Illustrated Beatus Commentaries on the Apocalypse and Study of the Geneva Beatus*, ed. Therese Martin, Amsterdam, Amsterdam University Press, 2017, pp. 21–57, 69–72 and 82–85. Online: [Internet Archive](https://archive.org/details/oapen-20.500.12657-30053).
 
 Hermoso Cuesta, Miguel, "Beatus Morgan (Beatus of San Miguel de Escalada)", in *Nostra et Mundi. Cultural Heritage from Castile and Leon around the World*, Fundación Castilla y León, 2025. Online: [Nostra et Mundi](https://inventario.nostraetmundi.com/en/work/282).
 

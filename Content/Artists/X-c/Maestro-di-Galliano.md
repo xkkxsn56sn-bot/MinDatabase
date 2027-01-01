@@ -842,7 +842,7 @@ The Maestro di Galliano has no life story, and he does not need an invented one.
 - Brenk, Beat, "La committenza di Ariberto d'Intimiano", in *Il millennio ambrosiano. La città del vescovo dai Carolingi al Barbarossa*, ed. Carlo Bertelli, Milan, 1988, pp. 124–155 (cited by Guiglia Guidobaldi and in Rossi 2009).
 - Bruno, "Le pitture murali di San Salvatore a Barzanò: iconografia, cronologia e contesto (XII secolo)", in *Pittura murale del Medioevo lombardo*, ed. Paolo Piva, Milan, 2006, pp. 153–163 (cited in Rossi 2009).
 - Caramel, Luigi, "Dalle testimonianze paleocristiane al Mille", in *Storia di Monza e della Brianza*, IV, 1, Milan, 1976, pp. 83–271 (cited by Guiglia Guidobaldi).
-- Castiñeiras, Manuel, 2009, on the Maestro di Pedret (cited in Rossi 2017).
+- Castiñeiras, Manuel, "Il 'Maestro di Pedret' e la pittura lombarda: mito o realtà?", *Arte Lombarda*, new series, 156, 2009/2, pp. 48–66 (cited in Rossi 2017).
 - Francovich, Géza de, "Arte carolingia ed ottoniana in Lombardia", *Römisches Jahrbuch für Kunstgeschichte*, 6, 1942–1944, pp. 113–255; "Problemi della pittura e della scultura preromanica", in *I problemi comuni dell'Europa post-carolingia*, Spoleto, 1955, pp. 355–519 (cited by Guiglia Guidobaldi).
 - Gallone, Antonietta, in *Arte Lombarda*, 156, 2009, pp. 29–33, and in *Il San Michele di Oleggio*, ed. Venturoli, Turin, 2009 (cited in Rossi 2009 and 2017).
 - Garovaglio, Alfonso, "Il battistero di Galliano presso Cantù", *Archivio storico lombardo*, 1884 and 1886 (cited by Guiglia Guidobaldi).
