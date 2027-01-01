@@ -123,7 +123,7 @@ The entry first follows the literature from the early twentieth century to the n
 
 ## From Duccio's School to an Umbrian Master
 
-*The* first writers on the panel knew it as a work of the school of Duccio. An old catalogue of the Pinacoteca of Perugia listed it as a little Madonna of the time of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), as [Irene Vavasour-Elder](/scholars.html#vavasour-elder-irene) reported in 1909. [Adolfo Venturi](/scholars.html#venturi-adolfo), in 1907, gave it to the school of Duccio, according to Weigelt and Vavasour-Elder. Vavasour-Elder agreed with him. Weigelt, in his book on Duccio of 1911, saw in it the school of Duccio with reflections of the pupils of [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) at Assisi.
+The first writers on the panel knew it as a work of the school of Duccio. An old catalogue of the Pinacoteca of Perugia listed it as a little Madonna of the time of [Cimabue](/Content/Artists/XIII-c/Cimabue.html), as [Irene Vavasour-Elder](/scholars.html#vavasour-elder-irene) reported in 1909. [Adolfo Venturi](/scholars.html#venturi-adolfo), in 1907, gave it to the school of Duccio, according to Weigelt and Vavasour-Elder. Vavasour-Elder agreed with him. Weigelt, in his book on Duccio of 1911, saw in it the school of Duccio with reflections of the pupils of [Pietro Lorenzetti](/Content/Artists/XIV-c/Pietro-Lorenzetti.html) at Assisi.
 
 A different view came from [Frederick Mason Perkins](/scholars.html#perkins-frederick-mason). As Vavasour-Elder reported, he thought the panel the work of an unknown Umbrian, perhaps a follower of [Meo da Siena](/Content/Artists/XIV-c/Meo-da-Siena.html). He also thought it by the same hand as the large Maestà in the same gallery that was later found to be signed by [Marino](/Content/Artists/XIV-c/Marino-di-Elemosina.html). Vavasour-Elder wrote that, if he was right, the painter was the best Umbrian master of his time. Weigelt in 1911 did not accept the link with the large Maestà.
 
@@ -137,7 +137,7 @@ The panel thus had a long critical history before it received its present name. 
 
 ## Boskovits and the Name
 
-*In* 1965 Boskovits gave the panel to the Maestro della Maestà delle Volte, the anonymous painter of a fresco in a church of Perugia. His article, titled «Ipotesi su un pittore umbro del primo Trecento», also gave that master the painting in the Vatican, according to the Fondazione Zeri. [Francesco Santi](/scholars.html#santi-francesco) followed this attribution in his catalogue of the Galleria Nazionale of 1969. Their views are reported here from the national catalogue and the Fondazione Zeri.
+In 1965 Boskovits gave the panel to the Maestro della Maestà delle Volte, the anonymous painter of a fresco in a church of Perugia. His article, titled «Ipotesi su un pittore umbro del primo Trecento», also gave that master the painting in the Vatican, according to the Fondazione Zeri. [Francesco Santi](/scholars.html#santi-francesco) followed this attribution in his catalogue of the Galleria Nazionale of 1969. Their views are reported here from the national catalogue and the Fondazione Zeri.
 
 In 1973 Boskovits separated the panel from the Maestro della Maestà delle Volte. In his book on Umbrian and Marchigian painting he gave its painter the name Maestro della Madonna di Perugia, according to the national catalogue. He also pointed to relations with painting in Naples, and in particular with the [Maestro delle Tempere Francescane](/Content/Artists/XIV-c/Maestro-delle-Tempere-Francescane.html).
 
@@ -151,7 +151,7 @@ The name of the master thus rests on Boskovits, but the personality has older ro
 
 ## The Panel and Its Frame
 
-*The* panel measures 32.3 by 23.5 centimetres, and 3 centimetres in depth, with its frame, according to the national catalogue. Weigelt measured the painted field without the frame as 19.5 by 28 centimetres. The Fondazione Zeri gives 32 by 24 centimetres. The national catalogue calls the frame contemporary with the painting. It describes the state of the panel as good.
+The panel measures 32.3 by 23.5 centimetres, and 3 centimetres in depth, with its frame, according to the national catalogue. Weigelt measured the painted field without the frame as 19.5 by 28 centimetres. The Fondazione Zeri gives 32 by 24 centimetres. The national catalogue calls the frame contemporary with the painting. It describes the state of the panel as good.
 
 The frame keeps the traces of a lost structure. According to the national catalogue, two original wings are lost, and their presence is shown by remains of hinges on the edge of the frame. The panel was therefore the centre of a small portable altarpiece, a triptych, or a diptych if one follows Zeri. Weigelt had taken the Vatican saints for the wing of a little triptych. Zeri thought them the right wing of a diptych with this Madonna.
 
@@ -165,7 +165,7 @@ The history of the panel before 1810 is unknown. It came to the Accademia di Bel
 
 ## The Virgin and the Playing Child
 
-*The* Virgin is shown at half length, turned slightly towards the Child. Her mantle is drawn over her head and falls over her shoulders and arms. Weigelt described it as a strong ochre yellow embroidered all over with gold thread, with a deep blue head-dress, a burning vermilion robe for the Child and grey-green sleeves. Van Marle noted the garments edged with gold and a halo of the type used by Duccio. The colours are among the most striking features of the panel.
+The Virgin is shown at half length, turned slightly towards the Child. Her mantle is drawn over her head and falls over her shoulders and arms. Weigelt described it as a strong ochre yellow embroidered all over with gold thread, with a deep blue head-dress, a burning vermilion robe for the Child and grey-green sleeves. Van Marle noted the garments edged with gold and a halo of the type used by Duccio. The colours are among the most striking features of the panel.
 
 The Child lies back across his mother's arm and reaches up to her chin. According to Lazarev, he touches her chin with his left hand. Weigelt, in 1911, observed that he holds her right hand with his other hand. His feet are bare in sandals, a Byzantine detail that van Marle noted. His tunic is bright red with gold borders.
 
@@ -179,7 +179,7 @@ The original owner of the panel is unknown. A small altarpiece with wings could 
 
 ## The Works Given to the Master
 
-*Weigelt* gave the master a second work in 1927. It is a small panel in the Pinacoteca Vaticana with four saints: John the Baptist, Anthony Abbot, Catherine of Alexandria and a fourth saint, whom Weigelt took for Ansanus and Zeri for Julian the Hospitaller. Weigelt measured it as 30 by 25 centimetres, and the Fondazione Zeri gives 30 by 22.5. Weigelt noted that its gold ground had been renewed. Boskovits in 1965, Santi in 1969 and Todini in 1989 also discussed it, according to the Fondazione Zeri.
+Weigelt gave the master a second work in 1927. It is a small panel in the Pinacoteca Vaticana with four saints: John the Baptist, Anthony Abbot, Catherine of Alexandria and a fourth saint, whom Weigelt took for Ansanus and Zeri for Julian the Hospitaller. Weigelt measured it as 30 by 25 centimetres, and the Fondazione Zeri gives 30 by 22.5. Weigelt noted that its gold ground had been renewed. Boskovits in 1965, Santi in 1969 and Todini in 1989 also discussed it, according to the Fondazione Zeri.
 
 Todini added two more works in 1989. The first is a Madonna and Child formerly in the collection of the Centurione Scotto family in Genoa. According to the Fondazione Zeri, it measures 122 by 83 centimetres and was sold at the Galleria Sangiorgi in Rome in April 1903 as a work of the school of [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Its present location is unknown. The second is a dossal with the Madonna, the Crucifixion and Saints John the Baptist, Francis, Louis of Toulouse<a href="/endnotes.html#fn-louis-toulouse" class="footnote"><sup>1</sup></a> and James the Greater, recorded on the Florentine art market in 1973 and 1990.
 
@@ -193,7 +193,7 @@ The group around the master remains small and uncertain. Its core is the Madonna
 
 ## Perugia, Naples and the Date
 
-*Perugia* in the early fourteenth century had painters of its own. Marino signed a large Maestà for San Paolo di Valdiponte, now in the Galleria Nazionale. The Maestro della Maestà delle Volte painted the fresco of the Virgin from which he takes his name. According to [Antonino Caleca](/scholars.html#caleca-antonino), in the *Enciclopedia dell'Arte Medievale*, that fresco owes much to Sienese art and can be dated to the third decade of the century. Meo da Siena was also active in the city in these years.
+Perugia in the early fourteenth century had painters of its own. Marino signed a large Maestà for San Paolo di Valdiponte, now in the Galleria Nazionale. The Maestro della Maestà delle Volte painted the fresco of the Virgin from which he takes his name. According to [Antonino Caleca](/scholars.html#caleca-antonino), in the *Enciclopedia dell'Arte Medievale*, that fresco owes much to Sienese art and can be dated to the third decade of the century. Meo da Siena was also active in the city in these years.
 
 The Maestro della Madonna di Perugia has been linked to each of them. Perkins thought him the painter of Marino's Maestà, and van Marle placed him in the same current as Marino. Weigelt thought him a pupil of Meo. Boskovits, in 1965, identified him with the Maestro della Maestà delle Volte. Boskovits himself separated the two in 1973.
 
@@ -214,7 +214,7 @@ Several questions remain open. The original setting of the panel, the form of th
   <figcaption>Maestro della Madonna di Perugia, Madonna and Child with the Playing Child, c. 1330–1340 according to the national catalogue, tempera and gold on panel in its original frame, 32.3 × 23.5 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 69. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_madonna_di_perugia,_madonna_col_bambino,_1320-30_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* small panel is the source of the master's name. It is kept in the Galleria Nazionale dell'Umbria in Perugia, inventory 69. It measures 32.3 by 23.5 centimetres with its frame, and 3 centimetres in depth, according to the national catalogue. It is painted in tempera and gold on panel. The frame is original.
+This small panel is the source of the master's name. It is kept in the Galleria Nazionale dell'Umbria in Perugia, inventory 69. It measures 32.3 by 23.5 centimetres with its frame, and 3 centimetres in depth, according to the national catalogue. It is painted in tempera and gold on panel. The frame is original.
 
 The Virgin fills the panel at half length. She inclines her head towards the Child, who lies back in her arms and reaches up to her chin. Her mantle, drawn over her head, is a deep ochre streaked with gold. The Child wears a bright red tunic with gold bands. Two roundels with letters stand in the upper corners of the gold ground.
 
@@ -242,7 +242,7 @@ The panel is small enough to be held in the hands. It once had two wings that co
   <figcaption>Maestro della Madonna di Perugia, Madonna and Child with the Playing Child, the upper left corner with the frame, the tooled border and the left roundel. Perugia, Galleria Nazionale dell'Umbria, inv. 69. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_madonna_di_perugia,_madonna_col_bambino,_1320-30_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* frame is contemporary with the painting, according to the national catalogue. It is a simple gilded moulding, worn at the corners. On its outer edge the national catalogue records remains of hinges. These show that two wings, now lost, were once attached to it. The panel was therefore the centre of a small triptych, or of a diptych if one follows Zeri.
+The frame is contemporary with the painting, according to the national catalogue. It is a simple gilded moulding, worn at the corners. On its outer edge the national catalogue records remains of hinges. These show that two wings, now lost, were once attached to it. The panel was therefore the centre of a small triptych, or of a diptych if one follows Zeri.
 
 The photographs show small holes and marks on the outer edge of the frame. They may be the remains of the hinges. Their number and exact position are not recorded. No wing has been found with the panel. The Vatican saints have been proposed as one of them.
 
@@ -270,7 +270,7 @@ The details are taken from the photograph by Sailko on Wikimedia Commons. They s
   <figcaption>Maestro della Madonna di Perugia, Madonna and Child with the Playing Child, the Child and the hands of the Virgin. Perugia, Galleria Nazionale dell'Umbria, inv. 69. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_madonna_di_perugia,_madonna_col_bambino,_1320-30_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* Virgin's face is long and pale, with pink cheeks and dark eyes looking down. A dark veil with an embroidered border frames it. Over the veil she wears the ochre mantle, streaked with fine lines of gold. Weigelt described the blue of her head-dress as radiant. Van Marle noted the gold edging of her garments.
+The Virgin's face is long and pale, with pink cheeks and dark eyes looking down. A dark veil with an embroidered border frames it. Over the veil she wears the ochre mantle, streaked with fine lines of gold. Weigelt described the blue of her head-dress as radiant. Van Marle noted the gold edging of her garments.
 
 The Child lies back across his mother's arm. He reaches up and touches her chin with his left hand, as Lazarev noted. Weigelt, in 1911, observed that he also holds her right hand. His legs are stretched out, and his feet wear sandals. Van Marle counted the sandals among the Byzantine elements of the panel.
 
@@ -288,7 +288,7 @@ The details are taken from the photograph by Sailko on Wikimedia Commons. They s
 
 ### The Works Given to the Master
 
-*Weigelt* first gave the master a second work in 1927. It is a small panel in the Pinacoteca Vaticana, inventory 105, with Saints John the Baptist, Anthony Abbot and Catherine of Alexandria and a fourth saint. Weigelt took the fourth saint for Ansanus, Zeri for Julian the Hospitaller, and an old photograph by Anderson for Henry. Weigelt measured the panel as 30 by 25 centimetres, and the Fondazione Zeri gives 30 by 22.5. Weigelt noted that its gold ground had been renewed.
+Weigelt first gave the master a second work in 1927. It is a small panel in the Pinacoteca Vaticana, inventory 105, with Saints John the Baptist, Anthony Abbot and Catherine of Alexandria and a fourth saint. Weigelt took the fourth saint for Ansanus, Zeri for Julian the Hospitaller, and an old photograph by Anderson for Henry. Weigelt measured the panel as 30 by 25 centimetres, and the Fondazione Zeri gives 30 by 22.5. Weigelt noted that its gold ground had been renewed.
 
 Weigelt thought the Vatican panel the wing of a little triptych. Its central panel, he suggested, was possibly a Madonna like that of Perugia. Zeri went further and noted on a photograph that the Vatican panel was probably the right wing of a diptych with the Perugia Madonna. The sizes of the two panels are close. No free photograph of the Vatican panel has been found.
 
@@ -311,7 +311,7 @@ The Vatican panel is the only addition that has been accepted by several writers
   <figcaption>Giovanni da Rimini, Madonna and Child with two angels and five saints. Faenza, Pinacoteca Comunale. Image: <a href="https://commons.wikimedia.org/wiki/File:Virgin_and_Child_with_Five_Saints_by_Giovanni_da_Rimini_(Pinacoteca_Comunale_di_Faenza).jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Lazarev* set the Perugia Madonna beside a panel in Faenza. In his study of 1938 he called the Faenza Madonna a work of the Riminese school. He wrote that it almost exactly repeats one of the two Hermitage icons of the playing Child. This site gives the panel to [Giovanni da Rimini](/Content/Artists/XIV-c/Giovanni-da-Rimini.html). It is kept in the Pinacoteca Comunale of Faenza.
+Lazarev set the Perugia Madonna beside a panel in Faenza. In his study of 1938 he called the Faenza Madonna a work of the Riminese school. He wrote that it almost exactly repeats one of the two Hermitage icons of the playing Child. This site gives the panel to [Giovanni da Rimini](/Content/Artists/XIV-c/Giovanni-da-Rimini.html). It is kept in the Pinacoteca Comunale of Faenza.
 
 The Faenza panel shows the Virgin and Child above and five saints below. Two small angels stand beside the Virgin. The Child presses close to his mother. Lazarev found its scheme close to the Byzantine model. The Perugia Madonna, in his view, departs from it more freely.
 
@@ -334,7 +334,7 @@ The image of the Faenza panel is small. It comes from the website of the Pinacot
   <figcaption>Maestro delle Tempere Francescane, Madonna and Child, tempera and gold on panel in its frame, 34.7 × 24.7 cm with the frame; sold at Sotheby's, New York, 31 January 2013. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_the_Tempere_Francescane_Madonna_and_Child.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Boskovits* related the master to painting in Angevin Naples in 1973. According to the national catalogue, he pointed in particular to the Maestro delle Tempere Francescane. That painter takes his name from four paintings on cloth with Franciscan subjects, now in private hands. The *Enciclopedia dell'Arte Medievale* records the proposal to identify him with Pietro Orimina. Orimina was paid in 1328 for frescoes in a chapel of Castel Nuovo in Naples.
+Boskovits related the master to painting in Angevin Naples in 1973. According to the national catalogue, he pointed in particular to the Maestro delle Tempere Francescane. That painter takes his name from four paintings on cloth with Franciscan subjects, now in private hands. The *Enciclopedia dell'Arte Medievale* records the proposal to identify him with Pietro Orimina. Orimina was paid in 1328 for frescoes in a chapel of Castel Nuovo in Naples.
 
 The small Madonna shown here was sold at Sotheby's in New York in 2013. Gaudenz Freuler attributed it to the Maestro delle Tempere Francescane for the sale. Like the Perugia Madonna, it is a small devotional panel in its gilded frame. It measures 34.7 by 24.7 centimetres with the frame, close to the size of the Perugia panel. It gives an idea of a small Neapolitan devotional panel.
 
@@ -362,7 +362,7 @@ The image of the Neapolitan Madonna is published on Wikimedia Commons in the pub
   <figcaption>Perugia, church of the Maestà delle Volte, the façade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia_(37283).jpg">Accurimbono</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Marino* is the painter of a large signed Maestà in the Galleria Nazionale, from San Paolo di Valdiponte. Perkins thought the Perugia Madonna by the same hand, according to Vavasour-Elder. Weigelt rejected the link in 1911 and again in 1927. Van Marle placed the two works in the same Riminese current with Sienese influence. The signature of Marino was found after Perkins wrote.
+Marino is the painter of a large signed Maestà in the Galleria Nazionale, from San Paolo di Valdiponte. Perkins thought the Perugia Madonna by the same hand, according to Vavasour-Elder. Weigelt rejected the link in 1911 and again in 1927. Van Marle placed the two works in the same Riminese current with Sienese influence. The signature of Marino was found after Perkins wrote.
 
 The comparison shows the difference of scale. Marino's Maestà measures 233.5 by 151 centimetres and shows the Virgin enthroned with saints and angels. The Perugia Madonna is a small panel for private devotion. Both share the gold-streaked mantle of the Virgin and the tender gesture of the Child. Their figures, however, differ in type and proportion.
 
@@ -390,7 +390,7 @@ The photograph of Marino's Maestà is by Sailko on Wikimedia Commons. The photog
   <figcaption>Perugia, Galleria Nazionale dell'Umbria, a room of fourteenth-century painting. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia,_galleria_nazionale_dell%27umbria,_una_sala_04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* Galleria Nazionale dell'Umbria is housed in the Palazzo dei Priori in Perugia. It holds the main collection of Umbrian painting from the thirteenth century onwards. The Perugia Madonna is among its most precious small works. It belongs to the Comune di Perugia, according to the national catalogue. The collection grew from the paintings gathered after the suppressions of 1810.
+The Galleria Nazionale dell'Umbria is housed in the Palazzo dei Priori in Perugia. It holds the main collection of Umbrian painting from the thirteenth century onwards. The Perugia Madonna is among its most precious small works. It belongs to the Comune di Perugia, according to the national catalogue. The collection grew from the paintings gathered after the suppressions of 1810.
 
 The panel came to the Accademia di Belle Arti with those suppressions. From the Accademia it passed to the Pinacoteca of the city, later the Galleria Nazionale. Vavasour-Elder saw it in the room of the fourteenth-century painters. Weigelt, in 1911, recorded it in room V as number 6. The national catalogue records it in a display case in room 7.
 

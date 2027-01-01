@@ -99,7 +99,7 @@ scholars:
 
 ## I · Introduction
 
-*Hildegard* of Bingen described her visions in great detail, and for more than a century physicians have tried to explain them. The most famous explanation is migraine. It was proposed by the historian of science [Charles Singer](/scholars.html#singer-charles-joseph) in 1913 and printed in 1917. It became widely known through the neurologist [Oliver Sacks](/scholars.html#sacks-oliver), whose book *Migraine* appeared in 1970. Today it is repeated in popular books and on medical websites, where [Hildegard](/Content/Artists/XII-c/Hildegard-von-Bingen.html) is sometimes called the patron saint of migraine.
+Hildegard of Bingen described her visions in great detail, and for more than a century physicians have tried to explain them. The most famous explanation is migraine. It was proposed by the historian of science [Charles Singer](/scholars.html#singer-charles-joseph) in 1913 and printed in 1917. It became widely known through the neurologist [Oliver Sacks](/scholars.html#sacks-oliver), whose book *Migraine* appeared in 1970. Today it is repeated in popular books and on medical websites, where [Hildegard](/Content/Artists/XII-c/Hildegard-von-Bingen.html) is sometimes called the patron saint of migraine.
 
 This paper does not try to decide whether Hildegard had migraine. Its aim is narrower. It asks what Hildegard herself said about her visions, what images were used as evidence, what Singer and his successors actually wrote, and how historians have judged their arguments. The answer shows that the diagnosis rests on fewer facts than its fame suggests. It also shows that the diagnosis has a history of its own, which is worth telling.
 
@@ -110,7 +110,7 @@ The manuscripts of the *Scivias* and their two cycles of images are described on
   <figcaption>Hildegard receiving the light from heaven, the opening miniature of the Scivias in the Rupertsberg codex, fol. 1r. Hand-painted copy published by Charles Singer as the frontispiece (Plate I) of Studies in the History and Method of Science, Oxford, 1917. Photo: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_Wellcome_L0028838.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* miniature is framed as a small building. Two round towers with red domes stand at the sides, and a pointed roof with blue tiles rises between them. Hildegard sits under the central arch in a dark blue mantle and a white veil. Beside her, in a separate opening, stands the monk Volmar in a brown habit. The architecture marks the scene as the cloister where the book was written.
+The miniature is framed as a small building. Two round towers with red domes stand at the sides, and a pointed roof with blue tiles rises between them. Hildegard sits under the central arch in a dark blue mantle and a white veil. Beside her, in a separate opening, stands the monk Volmar in a brown habit. The architecture marks the scene as the cloister where the book was written.
 
 Tongues of red flame descend from the top of the arch and touch Hildegard's head. They illustrate the words of the preface: a fiery light from the open heaven «poured through my whole brain». The flames do not burn her. She looks down calmly, and her face shows no sign of pain.
 
@@ -122,7 +122,7 @@ Singer chose this image as the frontispiece of his essay of 1917. The version re
 
 ## II · Hildegard's own account
 
-*Hildegard* explained her visions several times, in different texts and at different ages. The first account is the preface of the *Scivias*, which the editors call the *Protestificatio*. It is printed at the beginning of the critical edition by [Adelgundis Führkötter](/scholars.html#fuhrkotter-adelgundis) and [Angela Carlevaris](/scholars.html#carlevaris-angela) (Turnhout, 1978), at pages 3 to 6. Hildegard there dates the beginning of her mission to the year 1141. She says that she was then forty-two years and seven months old.
+Hildegard explained her visions several times, in different texts and at different ages. The first account is the preface of the *Scivias*, which the editors call the *Protestificatio*. It is printed at the beginning of the critical edition by [Adelgundis Führkötter](/scholars.html#fuhrkotter-adelgundis) and [Angela Carlevaris](/scholars.html#carlevaris-angela) (Turnhout, 1978), at pages 3 to 6. Hildegard there dates the beginning of her mission to the year 1141. She says that she was then forty-two years and seven months old.
 
 The words «and seven months» are not in every manuscript. According to the editors, six manuscripts omit them. In the Rupertsberg codex they were added over an erasure by a contemporary corrector, and in another contemporary manuscript they were written above the line. In the Riesencodex they are part of the text. The editors concluded that such a precise detail can only come from Hildegard herself.
 
@@ -150,7 +150,7 @@ Three points stand out from these texts. Hildegard never mentions a headache in 
 
 ## III · The images as evidence
 
-*Every* medical reading of the visions has relied on the miniatures of the *Scivias*. The most important manuscript was the Rupertsberg codex, later kept in the Hessische Landesbibliothek in Wiesbaden as Hs. 1. It contained thirty-five miniatures. Singer called it the «Wiesbaden Codex B». In 1945 it disappeared from Dresden, where it had been stored during the Second World War.
+Every medical reading of the visions has relied on the miniatures of the *Scivias*. The most important manuscript was the Rupertsberg codex, later kept in the Hessische Landesbibliothek in Wiesbaden as Hs. 1. It contained thirty-five miniatures. Singer called it the «Wiesbaden Codex B». In 1945 it disappeared from Dresden, where it had been stored during the Second World War.
 
 Since then the miniatures are known only from copies. Black-and-white photographs of the whole manuscript were made before the war. Between 1927 and 1933 the nuns of the abbey of Saint Hildegard at Eibingen made a full painted copy. Singer's essay of 1917 reproduces some miniatures in black-and-white photographs and others in colour, from copies painted for him. Each of these witnesses is a step removed from the original.
 
@@ -159,7 +159,7 @@ Since then the miniatures are known only from copies. Black-and-white photograph
   <figcaption>The Redeemer and the days of creation, Scivias II.1, Rupertsberg codex, fol. 41v (lost in 1945). Black-and-white photograph of the original, published by Charles Singer as Plate XXII in 1917. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_arrivae_and_trials_of_the_soul._Wellcome_M0006203.jpg">Wellcome Collection</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* photograph shows the whole page with its border of leaves. At the top is a large disc of concentric rings around a dark centre. A narrow pillar descends from it into an oval, which contains six small roundels. A broad band of dark sky, scattered with stars, crosses the page from side to side.
+The photograph shows the whole page with its border of leaves. At the top is a large disc of concentric rings around a dark centre. A narrow pillar descends from it into an oval, which contains six small roundels. A broad band of dark sky, scattered with stars, crosses the page from side to side.
 
 The six roundels show the days of creation. Among their subjects are an angel, plants, birds and fish, the sun, the moon and stars, and land animals. They are arranged in two columns of three on either side of the pillar. Singer used the title «The Days of Creation and the Fall of Man» for this plate. He did not discuss the roundels in his diagnosis.
 
@@ -185,7 +185,7 @@ These uncertainties affect the diagnosis directly. A miniature can show what a v
 
 ## IV · Charles Singer, 1913–1928
 
-*Charles* Singer (1876–1960) was a physician who became one of the founders of the history of science in Britain. In 1913 he travelled to Wiesbaden and studied the Rupertsberg codex. On 19 November 1913 he presented his conclusions to the Section of the History of Medicine of the Royal Society of Medicine in London. The report of the meeting, written in the third person, states that he «showed that the primary physical basis of the visions was migraine or scintillating scotoma». A physician present, Hingston Fox, spoke in support as a sufferer from migraine.
+Charles Singer (1876–1960) was a physician who became one of the founders of the history of science in Britain. In 1913 he travelled to Wiesbaden and studied the Rupertsberg codex. On 19 November 1913 he presented his conclusions to the Section of the History of Medicine of the Royal Society of Medicine in London. The report of the meeting, written in the third person, states that he «showed that the primary physical basis of the visions was migraine or scintillating scotoma». A physician present, Hingston Fox, spoke in support as a sufferer from migraine.
 
 Singer published his study in 1917, as the first essay of the volume *Studies in the History and Method of Science* (Oxford). The essay is entitled «The Scientific Views and Visions of Saint Hildegard (1098–1180)» and runs to fifty-five pages. Most of it concerns Hildegard's ideas on the universe, on the human body and on the soul. The visions occupy only the last section, at pages 51 to 55. Foxhall later called it «a four-page coda».
 
@@ -196,7 +196,7 @@ In that section Singer first quotes Hildegard's account of her long illnesses. H
   <figcaption>The fall of the angels, Scivias III.1, Rupertsberg codex, fol. 123r. Hand-painted copy published by Charles Singer as Plate XXI in 1917, the main image of his argument. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14766500214).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* miniature is tall and narrow, and Singer's copy shows it within a plain frame. In the upper part, large stars are painted on a pale silver-grey ground. They are dark gold, with sharp points. One of them, near the top, is larger than the others.
+The miniature is tall and narrow, and Singer's copy shows it within a plain frame. In the upper part, large stars are painted on a pale silver-grey ground. They are dark gold, with sharp points. One of them, near the top, is larger than the others.
 
 In the lower part the stars fall into waves. The waves are painted in bands of blue and white, and lower down in bands of green and grey. Here the stars have turned black, and each is marked with small white dots. They become smaller as they sink towards the bottom of the page.
 
@@ -213,7 +213,7 @@ He adds three more plates. The vision of the days of creation shows concentric c
   <figcaption>(a) The «Sedens lucidus», Rupertsberg codex, fol. 213v; (b) the Zeal of God, Scivias III.5, fol. 153r. Hand-painted copies published by Charles Singer as Plate XXIV in 1917, for the «fortification figures». Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14765698071).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* plate combines two miniatures from the Rupertsberg codex. The upper one, labelled «Sedens lucidus», shows a figure in a red robe seated above a wall. He raises his right hand and holds a red book in his left. Behind him a band of silver and grey descends diagonally across a gold ground.
+The plate combines two miniatures from the Rupertsberg codex. The upper one, labelled «Sedens lucidus», shows a figure in a red robe seated above a wall. He raises his right hand and holds a red book in his left. Behind him a band of silver and grey descends diagonally across a gold ground.
 
 The band is drawn as a series of square blocks with notched edges. It looks like the battlements of a wall seen in steep perspective. Singer compared such shapes with the «fortification figures» of migraine. The name comes from the zigzag pattern that some sufferers see, which recalls the plan of a fortress.
 
@@ -231,7 +231,7 @@ The coloured plates of 1917 and 1928 are not photographs. The report of 1913 say
 
 ## V · From Singer to Sacks
 
-*For* half a century the diagnosis attracted little attention, as Foxhall has noted. One exception was the ophthalmic surgeon Robert Henry Elliot. In 1932 he published «Migraine and Mysticism» in the *Postgraduate Medical Journal*. According to Foxhall, he showed Singer's plates to his patients, who recognised their own symptoms. He then extended the diagnosis to Moses, Ezekiel, Saint Paul and other visionaries.
+For half a century the diagnosis attracted little attention, as Foxhall has noted. One exception was the ophthalmic surgeon Robert Henry Elliot. In 1932 he published «Migraine and Mysticism» in the *Postgraduate Medical Journal*. According to Foxhall, he showed Singer's plates to his patients, who recognised their own symptoms. He then extended the diagnosis to Moses, Ezekiel, Saint Paul and other visionaries.
 
 The diagnosis became famous through Oliver Sacks. His first book, *Migraine*, was published in 1970 in London and Berkeley. Sacks had worked in a migraine clinic in New York, and he wrote for doctors and for general readers alike. In the chapter on the aura he mentioned «the "visions" of Hildegard (1098–1179)—which were indisputably migrainous in nature». He discussed them in an appendix, «The Visions of Hildegard», at pages 112 to 115.
 
@@ -242,7 +242,7 @@ Sacks did not study the manuscript. His images came from Singer's book of 1928, 
   <figcaption>The Heavenly City, Scivias III.2, Rupertsberg codex. Hand-painted copy published by Charles Singer as Plate XXV in 1917; Sacks used the same image, redrawn from Singer, as the frontispiece of Migraine (1970). Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14582225449).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* miniature is set within a large circle on a square ground. Inside the circle, on a gold field, rise the silver walls of a building. They form an angle, with a tower at the left and long crenellated walls that run diagonally across the field. The walls are drawn as rows of square blocks, like those of the Zeal of God.
+The miniature is set within a large circle on a square ground. Inside the circle, on a gold field, rise the silver walls of a building. They form an angle, with a tower at the left and long crenellated walls that run diagonally across the field. The walls are drawn as rows of square blocks, like those of the Zeal of God.
 
 At the top a figure with a halo appears, in a red robe. He holds a long white rod across the wall. At the left the winged head of the Zeal of God reappears, with smoke or cloud above it. Below, a red column stands at the foot of the walls, and a pale band at the bottom suggests the ground.
 
@@ -259,7 +259,7 @@ Sacks went further than Singer in one respect. He wrote that a physiological eve
   <figcaption>The Trinity, Scivias II.2, Rupertsberg codex, fol. 47r. Hand-painted copy published by Charles Singer as Plate XXIII in 1917. Image: <a href="https://commons.wikimedia.org/wiki/File:Studies_in_the_history_and_method_of_science_(1917)_(14788732593).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* miniature shows a single standing figure at the centre of the page. The figure is painted in blue-grey, with long dark hair, and raises both hands with the palms turned outwards. It wears a long robe and stands barefoot. Its outline is surrounded by a thin white edge.
+The miniature shows a single standing figure at the centre of the page. The figure is painted in blue-grey, with long dark hair, and raises both hands with the palms turned outwards. It wears a long robe and stands barefoot. Its outline is surrounded by a thin white edge.
 
 Behind the figure is a disc of brownish orange, crossed by fine wavy red lines. Around the disc runs a broad ring of silver-white, also marked by thin red and gold lines. The ground of the page is a muted violet-grey. A border of white scrolls on a grey band frames the whole.
 
@@ -281,7 +281,7 @@ Foxhall argues that Singer applied this recent model to a woman of the twelfth c
 
 ## VI · Other diagnoses
 
-*Migraine* is not the only diagnosis proposed for Hildegard. The oldest alternative comes from Singer himself. In 1917 he wrote that she suffered from what «would nowadays probably be classified as hystero-epilepsy». The term belonged to the neurology of the late nineteenth century and is no longer used. Singer did not develop the idea, and his later readers ignored it.
+Migraine is not the only diagnosis proposed for Hildegard. The oldest alternative comes from Singer himself. In 1917 he wrote that she suffered from what «would nowadays probably be classified as hystero-epilepsy». The term belonged to the neurology of the late nineteenth century and is no longer used. Singer did not develop the idea, and his later readers ignored it.
 
 A diagnosis of temporal-lobe epilepsy was proposed in 1997 by two Croatian physicians, Muzur and Sepčić. Their article, «Hildegard of Bingen – A Temporal-Lobe Epileptic, An Ingenious Woman, or Both?», appeared in the journal of the medical faculty of Rijeka. According to a later summary, they read the visions as hallucinations. They also attributed to Hildegard traits once associated with this form of epilepsy, such as abundant writing and intense religiosity.
 
@@ -293,7 +293,7 @@ The hypothesis of ergot poisoning has no scientific basis. Ergot is a fungus of 
 
 ## VII · Historians and the limits of retrospective diagnosis
 
-*Historians* of Hildegard have answered the diagnosis in different ways. [Peter Dronke](/scholars.html#dronke-peter), in *Women Writers of the Middle Ages* (Cambridge, 1984), accepted it. «A diagnosis of this kind can indeed be accepted», he wrote, although Singer had not distinguished clearly between the physical basis of the visions and their content. His reservation concerned that distinction, not the diagnosis itself.
+Historians of Hildegard have answered the diagnosis in different ways. [Peter Dronke](/scholars.html#dronke-peter), in *Women Writers of the Middle Ages* (Cambridge, 1984), accepted it. «A diagnosis of this kind can indeed be accepted», he wrote, although Singer had not distinguished clearly between the physical basis of the visions and their content. His reservation concerned that distinction, not the diagnosis itself.
 
 [Barbara Newman](/scholars.html#newman-barbara) was more critical. In 1985, in the journal *Church History*, she warned against «the reductionist error of assuming that a physiological cause (or better, correlative) of [Hildegard's] visions excludes the possibility of any higher inspiration». In 1998 she wrote that the diagnosis «seems plausible». She added that migraine no more explains Hildegard's prophetic vocation than Dostoevsky's epilepsy explains his novels. She also observed that by no means all the visions fit the model of the aura.
 

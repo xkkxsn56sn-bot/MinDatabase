@@ -252,7 +252,7 @@ The two chronologies give two different pictures of the master. In the first he 
   <figcaption>Maestro di Santa Chiara, Saint Clare and Eight Stories of Her Life, dated 1283, tempera and gold on panel, 276 × 163 cm. Assisi, basilica of Santa Chiara; shown at the Galleria Nazionale dell'Umbria, Perugia, in 2024. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia_-_Galleria_Nazionale_-_Mostra_Maestro_di_Sa_Francesco_2.jpg">Accurimbono</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The dossal of Saint Clare* is the work that gives the master his name. It was painted for the basilica of Santa Chiara at Assisi, where the body of the saint rests. An inscription at its foot gave the year 1283 and the name of Pope Martin IV. The panel measures 276 by 163 centimetres according to the Fondazione Zeri, and 281 by 166 according to Cannon. It is one of the earliest painted lives of Saint Clare.
+The dossal of Saint Clare is the work that gives the master his name. It was painted for the basilica of Santa Chiara at Assisi, where the body of the saint rests. An inscription at its foot gave the year 1283 and the name of Pope Martin IV. The panel measures 276 by 163 centimetres according to the Fondazione Zeri, and 281 by 166 according to Cannon. It is one of the earliest painted lives of Saint Clare.
 
 Clare stands in the centre in full figure. She wears a blue-grey dress, a cord at the waist and a long olive-brown mantle. Her face is long and pale, with large dark eyes. A broad gold halo surrounds her head. She looks straight at the viewer.
 
@@ -275,7 +275,7 @@ The dossal normally stands in one arm of the transept of Santa Chiara. The sourc
   <figcaption>Maestro di Santa Chiara, Saint Clare and Eight Stories of Her Life, upper part, with four stories, dated 1283, tempera and gold on panel. Assisi, basilica of Santa Chiara. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia_-_Galleria_Nazionale_-_Mostra_Maestro_di_Sa_Francesco_2.jpg">Accurimbono</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The upper part of the dossal* shows the head of Saint Clare and four of the eight stories. On the left are the third and fourth scenes of the left column, read from the bottom upwards. On the right are the first two scenes of the right column, read from the top down. The order follows the description of Zappasodi. The scenes tell the beginning of Clare's religious life and her first years at San Damiano.
+The upper part of the dossal shows the head of Saint Clare and four of the eight stories. On the left are the third and fourth scenes of the left column, read from the bottom upwards. On the right are the first two scenes of the right column, read from the top down. The order follows the description of Zappasodi. The scenes tell the beginning of Clare's religious life and her first years at San Damiano.
 
 At the left, lower down, Clare receives the tonsure. She kneels before the altar of the Porziuncola, and Francis cuts her hair. Friars stand behind him and watch. The scene marks her entry into religious life in 1211 or 1212. Chiara Frugoni noted that Clare wears here a striped mantle, the poor cloth typical of penitents.
 
@@ -298,7 +298,7 @@ Small losses and cracks can be seen in the paint and the gold. The colours are w
   <figcaption>Maestro di Santa Chiara, Saint Clare and Eight Stories of Her Life, lower part, with four stories, dated 1283, tempera and gold on panel. Assisi, basilica of Santa Chiara. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia_-_Galleria_Nazionale_-_Mostra_Maestro_di_Sa_Francesco_2.jpg">Accurimbono</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The lower part of the dossal* shows the other four stories of Clare's life. On the left are the first two scenes of the left column, read from the bottom upwards. On the right are the last two scenes of the right column. Between them falls the long dress of the saint, ending in a row of folds above the inscription. The two columns tell the beginning and the end of her life.
+The lower part of the dossal shows the other four stories of Clare's life. On the left are the first two scenes of the left column, read from the bottom upwards. On the right are the last two scenes of the right column. Between them falls the long dress of the saint, ending in a row of folds above the inscription. The two columns tell the beginning and the end of her life.
 
 At the left, at the bottom, Clare receives a palm from Bishop Guido of Assisi. The scene takes place on Palm Sunday in the cathedral. According to the Life, Clare stayed in her place out of modesty, and the bishop came down to give her the palm. Frugoni noted that none of the witnesses at the canonization process mentions this episode. Clare, still in the rich red dress of a young noblewoman, stands among the crowd.
 
@@ -321,7 +321,7 @@ The lower edge of the frame shows some damage. The colours are bright and well p
   <figcaption>Maestro di Santa Chiara, Saint Clare and Eight Stories of Her Life, detail with the head of the saint, dated 1283, tempera and gold on panel. Assisi, basilica of Santa Chiara. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Perugia_-_Galleria_Nazionale_-_Mostra_Maestro_di_Sa_Francesco_2.jpg">Accurimbono</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the head and the upper body of Saint Clare in the dossal. It is the most important image of the saint painted in the thirteenth century at Assisi. The master painted her as an icon, frontal and still. Her figure is far larger than the figures of the stories. She is shown as the founder and the model of her nuns.
+This detail shows the head and the upper body of Saint Clare in the dossal. It is the most important image of the saint painted in the thirteenth century at Assisi. The master painted her as an icon, frontal and still. Her figure is far larger than the figures of the stories. She is shown as the founder and the model of her nuns.
 
 Her face is long and narrow, with a straight nose and a small closed mouth. Her large dark eyes look straight ahead under high, arched brows. The cheeks are lightly shaded. The white wimple and the dark veil frame the face tightly. The expression is grave and calm.
 
@@ -344,7 +344,7 @@ Cracks can be seen in the paint, and the halo is tooled.
   <figcaption>Maestro di Santa Chiara, Painted cross, tempera and gold on panel, about 415 × 300 cm. Assisi, basilica of Santa Chiara, high altar. Photo: <a href="https://commons.wikimedia.org/wiki/File:Assisi,_santa_chiara,_interno,_maestro_di_santa_chiara,_croce_dipinta_2.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The painted cross* hangs above the high altar of Santa Chiara. It is one of the largest painted crosses of thirteenth-century Umbria. The Fondazione Zeri gives its size as 415 by 300 centimetres. Aubert first gave it to the same painter as the dossal and the Maestà. Its date is one of the main problems of the master's career.
+The painted cross hangs above the high altar of Santa Chiara. It is one of the largest painted crosses of thirteenth-century Umbria. The Fondazione Zeri gives its size as 415 by 300 centimetres. Aubert first gave it to the same painter as the dossal and the Maestà. Its date is one of the main problems of the master's career.
 
 Christ hangs dead on the cross, his body arched to the left. His head falls on his right shoulder, and his eyes are closed. His body is long and thin, with the ribs and the muscles marked. A loincloth with gold lines is knotted at his waist. Blood runs from the wounds of his hands and feet.
 
@@ -365,7 +365,7 @@ The inscription at the base has been repainted. Cavalcaselle noted in 1875 that 
   <figcaption>Assisi, basilica of Santa Chiara, the apse with the painted cross of the Maestro di Santa Chiara. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Assisi,_santa_chiara,_interno,_abside.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This view of the apse* shows the painted cross in its present place. The cross hangs above the high altar, in front of the apse. Behind it rise the tall windows of the apse, with stained glass. The vault above is painted blue with stars. The photograph shows the scale of the cross in the church.
+This view of the apse shows the painted cross in its present place. The cross hangs above the high altar, in front of the apse. Behind it rise the tall windows of the apse, with stained glass. The vault above is painted blue with stars. The photograph shows the scale of the cross in the church.
 
 The apse is polygonal, with tall pointed windows. Slender stone pillars divide the walls. The windows are filled with figures of saints in stained glass. Fragments of frescoes survive on the plain walls of the apse and the transept. They are remains of the decoration of the late thirteenth and early fourteenth centuries.
 
@@ -386,7 +386,7 @@ The fragments of frescoes in the apse and the transept belong to later painters.
   <figcaption>Maestro di Santa Chiara, Virgin and Child Enthroned with Two Angels (Maestà), tempera and gold on panel, 277 × 156 cm. Assisi, basilica of Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:Assisi,_santa_chiara,_interno,_maestro_di_santa_chiara,_maest%C3%A0.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Maestà of Santa Chiara* shows the Virgin and Child enthroned with two angels. It measures 277 by 156 centimetres, almost the same as the dossal. It stands today in one arm of the transept, facing the dossal across the church. Aubert gave it to the same painter as the cross and the dossal. Zappasodi considers the three panels the work of a single hand.
+The Maestà of Santa Chiara shows the Virgin and Child enthroned with two angels. It measures 277 by 156 centimetres, almost the same as the dossal. It stands today in one arm of the transept, facing the dossal across the church. Aubert gave it to the same painter as the cross and the dossal. Zappasodi considers the three panels the work of a single hand.
 
 The Virgin sits on a carved wooden throne with a high back. She wears a dark blue mantle over a red dress. A large gold halo surrounds her head. She holds the Child on her left arm. With her right hand she points towards him.
 
@@ -409,7 +409,7 @@ Some losses appear in the lower part of the panel. The colours are dark but well
   <figcaption>Attributed to the Maestro di Santa Chiara, Painted cross, about 1275, tempera on panel, 134.9 × 92.1 cm. Cambridge (Massachusetts), Harvard Art Museums, Fogg Museum, 1928.186. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_of_Saint_Clare_-_Crucifix_(left_apron,_Virgin_and_Saint_Mary_Magdalene,_right_apron,_Saints_John_the_Evangelist_and_Longinus)_-_1928.186_-_Fogg_Museum.jpg">Harvard Art Museums</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This painted cross* is in the Fogg Museum of Harvard University. It is much smaller than the cross of Santa Chiara, 135 by 92 centimetres. The museum attributes it to the Master of Saint Clare and dates it to about 1275. It came to the museum in 1928. It was earlier in the Passagli collection in Florence and with the Durlacher firm in New York.
+This painted cross is in the Fogg Museum of Harvard University. It is much smaller than the cross of Santa Chiara, 135 by 92 centimetres. The museum attributes it to the Master of Saint Clare and dates it to about 1275. It came to the museum in 1928. It was earlier in the Passagli collection in Florence and with the Durlacher firm in New York.
 
 Christ hangs dead on the cross, his body bent to the left. His head falls on his shoulder. On the panels beside his body stand pairs of small figures. On the left are the Virgin and Mary Magdalene, on the right Saint John and Longinus. Longinus was the soldier who recognized Christ as the Son of God.
 
@@ -430,7 +430,7 @@ The date of about 1275 proposed by the museum lies between the two dates of the 
   <figcaption>Painted cross with the Virgin, Saint John and Saint Francis, second half of the thirteenth century, tempera on panel, 300 × 237 cm. Gualdo Tadino, Museo Civico Rocca Flea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_crocifisso_di_gualdo_tadino,_crocifisso_con_la_vergine,_giovanni_e_san_francesco,_1250-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The painted cross of Gualdo Tadino* is now in the Museo Civico of the Rocca Flea in that town. Until 1979 it was in the church of San Francesco at Gualdo Tadino. It measures 300 by 237 centimetres. Garrison gave it to an anonymous painter whom he called the Master of Gualdo Tadino. Todini later attributed it to the Master of Santa Chiara.
+The painted cross of Gualdo Tadino is now in the Museo Civico of the Rocca Flea in that town. Until 1979 it was in the church of San Francesco at Gualdo Tadino. It measures 300 by 237 centimetres. Garrison gave it to an anonymous painter whom he called the Master of Gualdo Tadino. Todini later attributed it to the Master of Santa Chiara.
 
 Christ hangs dead on the cross, his body bent to the left. His head with its gold halo falls on his shoulder. He wears a purple loincloth. Behind him the panel is covered with a red and gold pattern. At the ends of the arms stand the Virgin and Saint John.
 
@@ -453,7 +453,7 @@ This page includes it because of Todini's attribution. The reader can compare it
   <figcaption>Painted cross of Gualdo Tadino, detail with Saint Francis at the feet of Christ, second half of the thirteenth century. Gualdo Tadino, Museo Civico Rocca Flea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_crocifisso_di_gualdo_tadino,_crocifisso_con_la_vergine,_giovanni_e_san_francesco,_1250-1300_ca._07.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the foot of the cross of Gualdo Tadino. Saint Francis kneels at the feet of Christ. He wears his brown habit and a gold halo. He reaches towards the feet with his hands. The image shows the devotion of the founder to the crucified Christ.
+This detail shows the foot of the cross of Gualdo Tadino. Saint Francis kneels at the feet of Christ. He wears his brown habit and a gold halo. He reaches towards the feet with his hands. The image shows the devotion of the founder to the crucified Christ.
 
 The feet of Christ are set side by side, and each is pierced by its own nail. Blood flows from the wounds in long red streams. The streams run down onto the blue panel below. The painter has shown the blood with great insistence. The detail invites the viewer to meditate on the Passion.
 
@@ -474,7 +474,7 @@ The detail allows a close study of the painter's hand. The face of Francis is dr
   <figcaption>Assisi, basilica of Santa Chiara, upper part of the façade with the rose window, after 1257. Photo: <a href="https://commons.wikimedia.org/wiki/File:Facade_detail_-_Santa_Chiara_-_Assisi_2016.jpg">José Luiz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The façade of Santa Chiara* faces a large square at the south-eastern end of Assisi. It was built with the church from 1257 and completed before the consecration of 1265. The photograph shows its upper part, with the gable and the rose window. The façade is simple and flat, in the manner of Umbrian churches of the period. Its stone gives it its characteristic colour.
+The façade of Santa Chiara faces a large square at the south-eastern end of Assisi. It was built with the church from 1257 and completed before the consecration of 1265. The photograph shows its upper part, with the gable and the rose window. The façade is simple and flat, in the manner of Umbrian churches of the period. Its stone gives it its characteristic colour.
 
 The façade is built in horizontal bands of white and pink stone. The stone comes from Monte Subasio, the mountain above Assisi. The same stone is used in the basilica of San Francesco. Its warm colour changes with the light. The bands give the façade a lively surface.
 
@@ -495,7 +495,7 @@ The square in front of the church offers a wide view over the Umbrian plain. Pil
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Detail cropped for this page. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of the Maestro di San Francesco* is dated 1272. It comes from the Franciscan church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria. Its painter takes his name from a panel of Saint Francis in the Museo della Porziuncola. He also painted the nave of the lower church at Assisi. He was the leading painter of Umbria in the third quarter of the thirteenth century.
+The cross of the Maestro di San Francesco is dated 1272. It comes from the Franciscan church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria. Its painter takes his name from a panel of Saint Francis in the Museo della Porziuncola. He also painted the nave of the lower church at Assisi. He was the leading painter of Umbria in the third quarter of the thirteenth century.
 
 The dead Christ hangs on the cross, his body bent to the left. His head falls on his shoulder. His body is pale and thin, with a red loincloth. Behind him the panel is blue, with a patterned border. At the ends of the arms stand the Virgin and Saint John in full figure on gold.
 
@@ -516,7 +516,7 @@ Aubert had already noted points of contact between the Master of Santa Chiara an
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, detail with Saint Francis. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_07_francesco.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the foot of the cross of the Maestro di San Francesco. Saint Francis kneels at the feet of Christ and stretches out his hands towards them. He wears his brown habit and a gold halo. Blood runs from the wounds of the feet. The image is one of the finest early representations of this motif.
+This detail shows the foot of the cross of the Maestro di San Francesco. Saint Francis kneels at the feet of Christ and stretches out his hands towards them. He wears his brown habit and a gold halo. Blood runs from the wounds of the feet. The image is one of the finest early representations of this motif.
 
 The feet of Christ are large and pale. They are set side by side, and each is pierced by its own nail. Blood flows from the wounds in thin red streams. The painter has modelled them with soft shading.
 
@@ -537,7 +537,7 @@ The cross of 1272 helps to date other works of the period. It is one of the few 
   <figcaption>Giunta Pisano, Painted cross, about 1250, tempera and gold on panel. Bologna, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giunta_pisano,_crocifisso_di_s._domenico,_1250_ca._02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Giunta Pisano's cross* in San Domenico at Bologna is one of the masterpieces of the Pisan painter. It dates from about 1250. Giunta was the painter who gave the dead Christ, bent to the side, its classic form in Italian painting. His crosses were the model for the painted crosses of Umbria in the following decades. The cross of Santa Chiara belongs to this tradition.
+Giunta Pisano's cross in San Domenico at Bologna is one of the masterpieces of the Pisan painter. It dates from about 1250. Giunta was the painter who gave the dead Christ, bent to the side, its classic form in Italian painting. His crosses were the model for the painted crosses of Umbria in the following decades. The cross of Santa Chiara belongs to this tradition.
 
 Christ hangs dead on the cross, his body bent strongly to the left. His head with a gold halo falls on his shoulder. His body forms a long curve, from the arms to the feet. He wears a dark loincloth. The curve gives the figure a sense of weight and suffering.
 
@@ -558,7 +558,7 @@ Giunta's crosses were made for the churches of the mendicant orders. The Dominic
   <figcaption>Umbrian painter, Cross of San Damiano, late twelfth century, tempera on panel. Assisi, basilica of Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:13th-century_unknown_painters_-_Crucifix_of_San_Damiano_-_WGA23868.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of San Damiano* is the most famous painted cross of Assisi. According to tradition, it spoke to Francis in the small church of San Damiano. Christ told him to repair his house, which was falling into ruin. The cross later belonged to the nuns of San Damiano. When they moved to the new church of Santa Chiara in 1260, they took it with them.
+The cross of San Damiano is the most famous painted cross of Assisi. According to tradition, it spoke to Francis in the small church of San Damiano. Christ told him to repair his house, which was falling into ruin. The cross later belonged to the nuns of San Damiano. When they moved to the new church of Santa Chiara in 1260, they took it with them.
 
 The cross shows the living Christ, a *Christus triumphans*. He stands upright with open eyes and outstretched arms. He wears a white loincloth. His body is straight and calm, without signs of suffering. The black panel behind him makes the body stand out.
 

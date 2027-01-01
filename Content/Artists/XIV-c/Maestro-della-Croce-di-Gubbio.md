@@ -132,7 +132,7 @@ The entry first follows the history of the name and the debate on the three cros
 
 ## The Name and Its History
 
-*The* first scholar to group any of these works was Edward Garrison. In his illustrated index of Italian Romanesque panel painting, published in 1949, he listed two processional crosses under the name «Processional Cross Master». One was in the Pinacoteca of Perugia, the other in the Yale University Art Gallery. He described the painter as North Umbrian, of the early fourteenth century, trained in the ambient of Assisi, with both Cimabuesque and Cavallinesque features. The cross of Gubbio is not in his group.
+The first scholar to group any of these works was Edward Garrison. In his illustrated index of Italian Romanesque panel painting, published in 1949, he listed two processional crosses under the name «Processional Cross Master». One was in the Pinacoteca of Perugia, the other in the Yale University Art Gallery. He described the painter as North Umbrian, of the early fourteenth century, trained in the ambient of Assisi, with both Cimabuesque and Cavallinesque features. The cross of Gubbio is not in his group.
 
 The cross of Gubbio entered the group with Carlo Volpe. In 1968–1969 Volpe taught a course at the University of Bologna on the origins of Tuscan painting and its links with Assisi and Umbria. His lecture notes were copied for students and published only in 2025. In them Volpe placed the small cross of Perugia beside the large cross of Gubbio and called their author «il Maestro del Crocifisso di Gubbio». He added the Yale cross only with a «forse», perhaps.
 
@@ -146,7 +146,7 @@ A name of this kind is a working tool. It gathers works that look alike so that 
 
 ## Three Crosses: Rome, Cimabue or Giotto
 
-*The* group rests on three crosses of very different size. The cross of Gubbio is a monumental panel, about 243 by 168 centimetres according to the caption of the 2018 exhibition. The cross of Perugia is a small processional cross painted on both sides, 55.8 by 38 centimetres. The cross at Yale is of the same kind, 50.3 by 37.6 centimetres. The two small crosses were carried on a pole in processions or set on an altar on a foot.
+The group rests on three crosses of very different size. The cross of Gubbio is a monumental panel, about 243 by 168 centimetres according to the caption of the 2018 exhibition. The cross of Perugia is a small processional cross painted on both sides, 55.8 by 38 centimetres. The cross at Yale is of the same kind, 50.3 by 37.6 centimetres. The two small crosses were carried on a pole in processions or set on an altar on a foot.
 
 The debate on their style has two poles. One group of scholars stresses their Roman and Cimabuesque features. Boskovits dated the Perugia cross between 1285 and 1295, because he found in it no influence of Giotto, and linked its painter with the [Maestro della Cattura](/Content/Artists/XIII-c/Maestro-della-Cattura.html) of the Assisi nave. The other pole is Giotto. [Luciano Bellosi](/scholars.html#bellosi-luciano) noted in 1985 that the Christ of the Perugia cross recalls closely the Christ of Giotto's cross in Santa Maria Novella in Florence.
 
@@ -160,7 +160,7 @@ The three crosses share less than the name suggests. The Perugia and Yale crosse
 
 ## Proposed Identifications
 
-*Several* scholars have tried to give the master a documented name. The first proposal came from [Alessandro Conti](/scholars.html#conti-alessandro) in 1981. In his book on Bolognese illumination he suggested that the master was the First Perugian Illuminator of the choir books of San Domenico in Perugia. This anonymous illuminator had been singled out by Roberto Longhi in 1966. Marina Subbioni accepted the identification in 2006.
+Several scholars have tried to give the master a documented name. The first proposal came from [Alessandro Conti](/scholars.html#conti-alessandro) in 1981. In his book on Bolognese illumination he suggested that the master was the First Perugian Illuminator of the choir books of San Domenico in Perugia. This anonymous illuminator had been singled out by Roberto Longhi in 1966. Marina Subbioni accepted the identification in 2006.
 
 [Filippo Todini](/scholars.html#todini-filippo) proposed a different illuminator. In 1982 he divided the San Domenico choir books among a First and a Second Perugian Illuminator and Marino da Perugia. He found the Second Illuminator close enough to the Master of the Gubbio Cross to be perhaps the same artist. Lunghi recognised only two hands in the choir books. He identified the First Illuminator with Elemosina di Forte and the second with his son Marino.
 
@@ -174,7 +174,7 @@ Delpriori asked a different question in 2015. He wondered whether the Master of 
 
 ## The Wider Catalogue
 
-*Around* the three crosses scholars have placed other works, with less agreement. The most important is a fresco of the Crucifixion in the old refectory of the cathedral canons of Gubbio, now part of the Museo Diocesano. Maria Zoppis gave it to the master in 1983, according to the national catalogue, and Todini and the Fondazione Zeri followed. Lunghi doubted it, because the two deacon saints recall the Maestro Espressionista. Santanicchia gave it to a different anonymous painter, his «Maestro delle Maestà di Gubbio».
+Around the three crosses scholars have placed other works, with less agreement. The most important is a fresco of the Crucifixion in the old refectory of the cathedral canons of Gubbio, now part of the Museo Diocesano. Maria Zoppis gave it to the master in 1983, according to the national catalogue, and Todini and the Fondazione Zeri followed. Lunghi doubted it, because the two deacon saints recall the Maestro Espressionista. Santanicchia gave it to a different anonymous painter, his «Maestro delle Maestà di Gubbio».
 
 Santanicchia's name grouped several Madonnas of Gubbio. According to Ettore Sannipoli, Santanicchia used it in 1998 for a local painter active in the first two decades of the fourteenth century. Manuali and Todini had given some of the same works to the Master of the Gubbio Cross. The Fondazione Zeri lists the master among the attributions of a Madonna with angels from Santa Maria Nuova, now in the Museo Civico. The boundaries between the two anonymous painters are not settled.
 
@@ -188,7 +188,7 @@ Other works stand at the edge of the group. A crucifix in Sant'Andrea at Spello 
 
 ## Processional Crosses, Penitents and Patrons
 
-*The* two small crosses were made to be carried. Each has a peg at the foot to fit a pole for processions or a stand for an altar. Emanuele Zappasodi, cited by Sagini, notes that this type of double-sided cross was typical of Umbria. Each of its two faces carried a complete image. Many examples survive in Umbrian churches and museums.
+The two small crosses were made to be carried. Each has a peg at the foot to fit a pole for processions or a stand for an altar. Emanuele Zappasodi, cited by Sagini, notes that this type of double-sided cross was typical of Umbria. Each of its two faces carried a complete image. Many examples survive in Umbrian churches and museums.
 
 The Perugia cross carries two different images. On the front is the Crucifixion, with soldiers, the mourning Virgin and Saint John, and two kneeling Franciscan saints. On the back is the Flagellation, with Christ bound to the column between two tormentors, two mourning angels and a bishop saint. The Flagellation was the emblem of the flagellants, who whipped themselves in imitation of Christ. The movement of the disciplinati<a href="/endnotes.html#fn-disciplinati" class="footnote"><sup>2</sup></a> began at Perugia in 1260.
 
@@ -202,7 +202,7 @@ The patrons of these works were Franciscans, penitents and canons. Their devotio
 
 ## The State of Research
 
-*Three* exhibitions have brought the master's works together in the last decade. In 2016 the exhibition Francesco e la croce dipinta, at the Galleria Nazionale dell'Umbria, showed the Perugia cross with Sagini's entry. In 2018 the exhibition Gubbio al tempo di Giotto, curated by Benazzi, Lunghi and Neri Lusanna, showed the cross of Gubbio and the works of the painters of the city. In 2026 the exhibition Giotto e san Francesco, curated by Veruska Picchiarelli and Emanuele Zappasodi, showed the Perugia and Yale crosses side by side.
+Three exhibitions have brought the master's works together in the last decade. In 2016 the exhibition Francesco e la croce dipinta, at the Galleria Nazionale dell'Umbria, showed the Perugia cross with Sagini's entry. In 2018 the exhibition Gubbio al tempo di Giotto, curated by Benazzi, Lunghi and Neri Lusanna, showed the cross of Gubbio and the works of the painters of the city. In 2026 the exhibition Giotto e san Francesco, curated by Veruska Picchiarelli and Emanuele Zappasodi, showed the Perugia and Yale crosses side by side.
 
 The catalogue of Yale has changed the terms of the debate. It was published online in 2023 and in print in 2025. Kanter's entry describes the Yale cross in detail and lists its bibliography. It gives the cross to Elemosina di Forte and Marino di Elemosina and divides it between two hands. Yet the captions of its comparative figures still call the Perugia and Gubbio crosses works of the Master of the Gubbio Cross, with the name of Elemosina di Forte.
 
@@ -228,7 +228,7 @@ The master remains useful even if he is divided. His works show how quickly the 
   <figcaption>Maestro della Croce di Gubbio, Painted Cross, detail of the body of Christ. Gubbio, Museo Civico, Palazzo dei Consoli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_di_gubbio,_1290-1310_circa_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* is the work from which the master takes his name. It hangs in the second room of the main floor of the Palazzo dei Consoli, the town hall of medieval Gubbio, now the Museo Civico. It is a large painted cross of the shaped type, with panels at the ends of the arms. The caption of the exhibition of 2018 gave its size as 243 by 168 centimetres and its date as about 1295. Other sources date it between the end of the thirteenth century and about 1310.
+This is the work from which the master takes his name. It hangs in the second room of the main floor of the Palazzo dei Consoli, the town hall of medieval Gubbio, now the Museo Civico. It is a large painted cross of the shaped type, with panels at the ends of the arms. The caption of the exhibition of 2018 gave its size as 243 by 168 centimetres and its date as about 1295. Other sources date it between the end of the thirteenth century and about 1310.
 
 At the top is a round panel with Christ blessing and holding a book. Below it a plaque bears the letters I·N·R·I in red on a pale ground. The caption of 2018 gives the inscription as «JHC NAÇARENUS REX JUDEORUM», which cannot be read in the photograph. The two readings must stand side by side.
 
@@ -256,7 +256,7 @@ One guide calls its provenance unknown. The website of the Comune calls it a woo
   <figcaption>Maestro della Croce di Gubbio, Processional Cross, front, detail with Saint Francis and a Franciscan saint, perhaps Saint Anthony of Padua. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_di_gubbio,_croce_processionale_a_sue_facce,_1285-1290_ca.,_forse_dalla_confraternita_dei_disciplinati_di_pg,_02_s._francesco_e_un_francescano.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* small cross is the most studied work of the group. It is painted on both sides and has a peg at the foot to fit a pole or a stand. Marzia Sagini, in her entry of 2016, gives its size as 55.8 by 38 by 3.2 centimetres and dates it about 1290–1291. It belongs to the Accademia di Belle Arti of Perugia and is shown in the first room of the Galleria Nazionale dell'Umbria. It is first recorded in 1821.
+This small cross is the most studied work of the group. It is painted on both sides and has a peg at the foot to fit a pole or a stand. Marzia Sagini, in her entry of 2016, gives its size as 55.8 by 38 by 3.2 centimetres and dates it about 1290–1291. It belongs to the Accademia di Belle Arti of Perugia and is shown in the first room of the Galleria Nazionale dell'Umbria. It is first recorded in 1821.
 
 The front shows the Crucifixion. Christ hangs dead on a cross that was blue and is now almost black, with red borders. His head falls towards his shoulder, and his halo, tooled along its edge, turns behind the shoulder and continues under the arm. Sagini notes that this rare natural detail comes from Roman painting. His knees project forward, a sign of the slack muscles of death.
 
@@ -289,7 +289,7 @@ The cross has been central to every opinion on the master. Gnoli saw a pupil of 
   <figcaption>Maestro della Croce di Gubbio, Processional Cross, back, detail of a bishop saint. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_di_gubbio,_croce_processionale_a_sue_facce,_1285-1290_ca.,_forse_dalla_confraternita_dei_disciplinati_di_pg,_05_santo_vescovo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* back of the Perugia cross shows the Flagellation of Christ. Sagini calls it the most distinctive feature of the cross. Christ stands at the centre, bound to a column, between two men who whip him. Mourning angels fill the ends of the arms, and a bishop saint appears at the foot. The whole scene is fitted to the shape of the cross.
+The back of the Perugia cross shows the Flagellation of Christ. Sagini calls it the most distinctive feature of the cross. Christ stands at the centre, bound to a column, between two men who whip him. Mourning angels fill the ends of the arms, and a bishop saint appears at the foot. The whole scene is fitted to the shape of the cross.
 
 Christ is bound to a blue column. The column was once painted to imitate marble, but this surface has been lost. It is still visible above Christ's head and between his legs, and his hands are tied behind his back. Sagini describes the column in her entry.
 
@@ -337,7 +337,7 @@ The back is better preserved than the front in some parts. The figures of the to
   <figcaption>Elemosina di Forte and Marino di Elemosina (attributed), Double-sided Processional Cross, back, detail of the Virgin. New Haven, Yale University Art Gallery. Image: <a href="https://publications.artgallery.yale.edu/italian-paintings/catalogue/volume-1/north-italian-schools/72/">Yale University Art Gallery</a>, public domain.</figcaption>
 </figure>
 
-*This* cross was the second work of the original group. Garrison joined it to the Perugia cross in 1949, and Volpe added it, with a «perhaps», to his group in 1968–1969. It is now in the Yale University Art Gallery, which received it in 1943 with the bequest of Maitland Griggs. It was on the art market in Paris in 1926. The cross measures 50.3 by 37.6 centimetres, without its peg and beads.
+This cross was the second work of the original group. Garrison joined it to the Perugia cross in 1949, and Volpe added it, with a «perhaps», to his group in 1968–1969. It is now in the Yale University Art Gallery, which received it in 1943 with the bequest of Maitland Griggs. It was on the art market in Paris in 1926. The cross measures 50.3 by 37.6 centimetres, without its peg and beads.
 
 Both faces show the crucified Christ. The Virgin and Saint John stand in the side lobes, and a half-length angel fills the top lobe. On the front the angel looks to the left, on the back to the right. Above the head of Christ a red plaque bears the letters IC XC, the Greek abbreviation of the name of Jesus Christ. The gold ground is engraved with scrolls, and five red and blue roundels imitate enamel.
 
@@ -360,7 +360,7 @@ The photographs come from the Yale University Art Gallery, which publishes them 
   <figcaption>Maestro della Croce di Gubbio (attributed), Crucifixion with the Virgin, Saint John and Saints James and Marian, fresco, 250 × 300 cm, about 1290–1310 according to the Fondazione Zeri. Gubbio, Museo Diocesano, former refectory of the canons. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_crocifissione_di_gubbio,_crocifissione_tra_i_ss._giacomo_e_mariano,_xiii_secolo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* fresco is in the old refectory of the canons of the cathedral of Gubbio, now part of the Museo Diocesano. It fills a round-arched niche in the wall, framed by a painted border of leaves and two small stone columns. The national catalogue gives its size as 250 by 300 centimetres. It was restored by Loredana Ferranti and presented again to the public on 14 March 2023. The restoration recovered the colours from under a layer of dust.
+This fresco is in the old refectory of the canons of the cathedral of Gubbio, now part of the Museo Diocesano. It fills a round-arched niche in the wall, framed by a painted border of leaves and two small stone columns. The national catalogue gives its size as 250 by 300 centimetres. It was restored by Loredana Ferranti and presented again to the public on 14 March 2023. The restoration recovered the colours from under a layer of dust.
 
 The fresco shows the Crucifixion with four figures. The mourning Virgin stands at Christ's right, and Saint John at his left, with his hands joined. At the outer edges stand two deacons in red dalmatics, holding books. According to the national catalogue, inscriptions name them as James and Marian. These two martyrs are the patron saints of the cathedral of Gubbio.
 
@@ -383,7 +383,7 @@ The photograph is by Sailko on Wikimedia Commons. It shows the fresco with dull 
   <figcaption>Maestro del Farneto, Dossal with the Virgin and Child and Scenes of the Passion, about 1295–1305 according to the national catalogue, tempera on panel, 58.3 × 208 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 27. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_farneto,_dossale_con_madonna_col_bambino_e_storie_della_passione,_1290_ca.,_da_conv._del_farneto_a_colombella_di_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* dossal gives its name to the Maestro del Farneto. It comes from the sacristy of the Franciscan convent of the Farneto, near Colombella, north-east of Perugia. It entered the gallery after the suppression of religious houses in the 1860s. The national catalogue gives its size as 58.3 by 208 centimetres and dates it about 1295–1305. Other dates go back to 1280–1290.
+This dossal gives its name to the Maestro del Farneto. It comes from the sacristy of the Franciscan convent of the Farneto, near Colombella, north-east of Perugia. It entered the gallery after the suppression of religious houses in the 1860s. The national catalogue gives its size as 58.3 by 208 centimetres and dates it about 1295–1305. Other dates go back to 1280–1290.
 
 At the centre is the Virgin with the Child. She wears a dark mantle over a white veil, and the Child, in an orange robe, embraces her neck. On the left are the Betrayal of Christ and a second scene of the Passion. On the right are the Deposition from the Cross and the Lamentation over his body. The scenes are crowded with figures in bright red, green and blue.
 
@@ -406,7 +406,7 @@ The dossal was restored in 1918, 1953 and 1991–1992. The measurements and the 
   <figcaption>Crucifix with Saint Francis, early fourteenth century, tempera on panel. Spello, church of Sant'Andrea. Photo: <a href="https://commons.wikimedia.org/wiki/File:Spello,_s._andrea,_crocifisso_giottesco,_inizio_trecento,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* crucifix hangs in the church of Sant'Andrea at Spello. It shows the dead Christ on a blue cross, with Saint Francis kneeling at the foot. The cross has been cut, and its end panels are lost. It now hangs before the painted apse of the church. Sources date it about 1290 or in the first quarter of the fourteenth century.
+This crucifix hangs in the church of Sant'Andrea at Spello. It shows the dead Christ on a blue cross, with Saint Francis kneeling at the foot. The cross has been cut, and its end panels are lost. It now hangs before the painted apse of the church. Sources date it about 1290 or in the first quarter of the fourteenth century.
 
 The figure of Christ is slender and bent. His head falls on his shoulder, and his knees bend forward. The loincloth is white and transparent. Saint Francis, small at the foot of the cross, embraces the feet of Christ. The image repeats a type common in Umbria after the stigmatisation of Francis.
 
@@ -429,7 +429,7 @@ The photograph is by Sailko on Wikimedia Commons, with a CC BY-SA licence. It sh
   <figcaption>Madonna and Child with Two Angels, about 1310 according to the title of the photograph, tempera on panel. Gubbio, Museo Civico, Palazzo dei Consoli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_delle_maest%C3%A0,_madonna_col_bambino_e_due_angeli,_1310_circa.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* panel is in the Museo Civico of Gubbio. It shows the Virgin and Child with two angels, under a gabled top. The paint is badly damaged, and much of the lower half is lost. The Virgin's face, the Child and the angels are better preserved. The red ground behind the figures is patterned with small lozenges.
+This panel is in the Museo Civico of Gubbio. It shows the Virgin and Child with two angels, under a gabled top. The paint is badly damaged, and much of the lower half is lost. The Virgin's face, the Child and the angels are better preserved. The red ground behind the figures is patterned with small lozenges.
 
 The title of the photograph on Wikimedia Commons calls its painter the «Maestro delle maestà», the name proposed by Santanicchia. Santanicchia used this name in 1998 for an anonymous painter of Gubbio active in the first two decades of the fourteenth century. He gave to this painter several Madonnas of the city and the Crucifixion of the canons. He also proposed to remove the eponymous cross from the Gubbio master.
 
@@ -467,7 +467,7 @@ The photograph is by Sailko on Wikimedia Commons. It shows the panel on the wall
   <figcaption>Maestro Espressionista di Santa Chiara (perhaps Palmerino di Guido), Frescoes with Saints. Gubbio, San Francesco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_espressionista_di_santa_chiara_%28forse_palmerino_di_guido%29,_storie_francescane_e_santi,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These* works by other painters are shown for comparison. They appear in the debate on the master as models, rivals or neighbours. The first is the crucifix of Giotto in Santa Maria Novella in Florence. Bellosi compared the Christ of the Perugia cross with it, and Umbria's museum network names it as the model of the Gubbio cross. Its Christ hangs heavily, with the weight of a real body.
+These works by other painters are shown for comparison. They appear in the debate on the master as models, rivals or neighbours. The first is the crucifix of Giotto in Santa Maria Novella in Florence. Bellosi compared the Christ of the Perugia cross with it, and Umbria's museum network names it as the model of the Gubbio cross. Its Christ hangs heavily, with the weight of a real body.
 
 Giotto's Christ differs from the earlier type. His body does not curve in a graceful arc but sags under its weight. The head falls forward, not to the side. The knees are bent and the feet are placed one over the other. This new image spread quickly among the painters of Umbria.
 

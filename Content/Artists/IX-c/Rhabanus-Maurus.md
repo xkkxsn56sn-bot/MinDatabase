@@ -465,7 +465,7 @@ Hrabanus's works were collected in a six-volume edition at Cologne in 1626. [Jac
   <figcaption>Fulda or Mainz scriptorium, Hrabanus Maurus presented by Alcuin to Archbishop Otgar of Mainz, dedication picture of In honorem sanctae crucis, 820–840, pigments on parchment, 403 × 307 mm. Vienna, Österreichische Nationalbibliothek, Cod. 652, f. 1v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Raban-Maur_Alcuin_Otgar.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The dedication picture to Archbishop Otgar* opens the Vienna manuscript of the cross poems. Three men stand or sit against a blue-grey sky and an ochre ground. Their names are written above their heads in small letters. On the left is Hrabanus, called Rabanus, with Albinus abbas behind him. On the right sits Otgarius, bishop of Mainz.
+The dedication picture to Archbishop Otgar opens the Vienna manuscript of the cross poems. Three men stand or sit against a blue-grey sky and an ochre ground. Their names are written above their heads in small letters. On the left is Hrabanus, called Rabanus, with Albinus abbas behind him. On the right sits Otgarius, bishop of Mainz.
 
 Albinus was the name Alcuin used among the scholars of Charlemagne's court. He is shown as an old man with grey hair and a grey beard. He puts his arm round the shoulders of his pupil and pushes him gently forward. Alcuin had died in 804, long before this picture was painted. His presence is a sign of the book's origin, not a record of a real meeting.
 
@@ -488,7 +488,7 @@ The picture is often reproduced as an image of the Carolingian school. It shows 
   <figcaption>Fulda or Mainz scriptorium, Hrabanus Maurus offering his book to Pope Gregory IV, dedication picture of In honorem sanctae crucis, 820–840, pigments on parchment, 403 × 307 mm. Vienna, Österreichische Nationalbibliothek, Cod. 652, f. 2v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Gregory-IV_Raban-Maur.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The dedication picture to Pope Gregory IV* follows on the next leaf of the Vienna manuscript. A pope sits on a stepped seat at the centre. He takes a book from a monk who stands on the right. Two clerics in white albs stand on the left. The scene is framed by a broad red border filled with yellow capital letters.
+The dedication picture to Pope Gregory IV follows on the next leaf of the Vienna manuscript. A pope sits on a stepped seat at the centre. He takes a book from a monk who stands on the right. Two clerics in white albs stand on the left. The scene is framed by a broad red border filled with yellow capital letters.
 
 The letters of the frame form four Latin verses. They read: *Pontificem summum, Salvator Christe, tuere, / et salvum nobis pastorem in saecula serva, / praesul ut eximius sit rite Gregorius almae / ecclesiae custos doctorque fidelis in aula*. The verses ask Christ to protect the supreme pontiff and keep him safe as shepherd. They name him Gregory, guardian and faithful teacher of the Church. The letters at the corners are shared by two verses.
 
@@ -511,7 +511,7 @@ The painting is close in style to the picture of Otgar. The faces have the same 
   <figcaption>Fulda or Mainz scriptorium, Louis the Pious as soldier of Christ, dedicatory figure poem of In honorem sanctae crucis, 820–840, pigments on parchment, 403 × 307 mm. Vienna, Österreichische Nationalbibliothek, Cod. 652, f. 3v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Meister_der_Fuldaer_Schule_(II)_001.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Louis the Pious* stands upright over a grid of letters in this dedicatory figure poem. He wears a helmet, a short tunic and a blue cloak. In his right hand he holds a tall red cross. His left hand rests on a large red oval shield. A yellow halo surrounds his head.
+Louis the Pious stands upright over a grid of letters in this dedicatory figure poem. He wears a helmet, a short tunic and a blue cloak. In his right hand he holds a tall red cross. His left hand rests on a large red oval shield. A yellow halo surrounds his head.
 
 This is the only dedication written as a figure poem. Its letters form a poem in praise of the emperor. The letters inside the figure form further verses. Perrin shows that they must be read in a set order: the figure, the halo, the cross and the shield. The first verses ask Christ to place his sign on the emperor's head as a holy helmet.
 
@@ -534,7 +534,7 @@ In this photograph the page is shown with its letters clearly visible. The figur
   <figcaption>Fulda scriptorium, Hrabanus Maurus offering his book to Pope Gregory IV, dedication picture of In honorem sanctae crucis, second quarter of the ninth century, pigments on parchment. Amiens, Bibliothèque municipale, ms. 223, f. 2v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Liber_de_cruce_f8.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The dedication to Gregory IV* also opens the manuscript of Amiens. The picture is set in a frame on the upper part of the page. Three arches on slender columns divide the scene into three bays. Under the central arch a tonsured figure sits on a folding stool. A monk in a brown cowl offers him a book.
+The dedication to Gregory IV also opens the manuscript of Amiens. The picture is set in a frame on the upper part of the page. Three arches on slender columns divide the scene into three bays. Under the central arch a tonsured figure sits on a folding stool. A monk in a brown cowl offers him a book.
 
 The frame carries the same four verses as the Vienna picture. They pray for the supreme pontiff and name him Gregory. Here the name of Christ is written with an H, as *Christe*. No names are written above the figures. The frame alone identifies the scene as the dedication to the pope.
 
@@ -557,7 +557,7 @@ The Amiens picture differs from the Vienna picture in its setting. In Vienna the
   <figcaption>Fulda scriptorium, Christ with arms outstretched, figure poem I of In honorem sanctae crucis, second quarter of the ninth century, pigments on parchment. Amiens, Bibliothèque municipale, ms. 223, f. 6v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Liber_de_cruce_f16.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ with arms outstretched* is the first figure poem of the cycle. Christ stands frontally over the grid of letters. His arms are spread horizontally across the whole width of the page. His feet rest near the lower edge. His body itself takes the form of the cross.
+Christ with arms outstretched is the first figure poem of the cycle. Christ stands frontally over the grid of letters. His arms are spread horizontally across the whole width of the page. His feet rest near the lower edge. His body itself takes the form of the cross.
 
 His head is surrounded by a halo marked with a cross. He has dark hair and a dark beard. His face looks straight out at the reader. The halo is dark, with a yellow ring and a cross. The letters inside it are part of the woven verses.
 
@@ -580,7 +580,7 @@ The Amiens manuscript has the dark green frame and a clear, regular grid. Its co
   <figcaption>Fulda scriptorium, Cherubim and Seraphim, figure poem of In honorem sanctae crucis, second quarter of the ninth century, pigments on parchment. Amiens, Bibliothèque municipale, ms. 223, f. 9v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Liber_de_cruce_f22.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Cherubim and Seraphim* fill the four fields of this figure poem. A dark green cross divides the grid into four parts. In the two upper fields stand red figures with six wings. In the two lower fields stand figures with wide yellow wings. The cross itself carries a line of letters along each arm.
+Cherubim and Seraphim fill the four fields of this figure poem. A dark green cross divides the grid into four parts. In the two upper fields stand red figures with six wings. In the two lower fields stand figures with wide yellow wings. The cross itself carries a line of letters along each arm.
 
 The six-winged figures are seraphim. Their wings rise above their heads, spread at their sides and cover their bodies. Their small faces look out from among the feathers. They are drawn in red outline, with red feathers. The letters of the grid show through their bodies.
 
@@ -603,7 +603,7 @@ The same figure appears in the other early manuscripts. The Paris manuscript lat
   <figcaption>Unknown painter, The name of Adam, figure poem XII of In honorem sanctae crucis, early eleventh century, pigments on parchment, 42 × 34.5 cm. Bern, Burgerbibliothek, Cod. 9, f. 8v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bern,_Burgerbibliothek,_Cod._9,_f._8v_%E2%80%93_Hrabanus_Maurus,_Liber_de_Laudibus_Sanctae_Crucis.JPG">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The name of Adam* is written in four large letters on this page. At the top is a yellow A, shaped like an inverted V. On the left is a red A of the same form. On the right is a grey-green M. At the bottom is a dark brown triangle, the Greek letter delta.
+The name of Adam is written in four large letters on this page. At the top is a yellow A, shaped like an inverted V. On the left is a red A of the same form. On the right is a grey-green M. At the bottom is a dark brown triangle, the Greek letter delta.
 
 The four letters spell ADAM in Greek. They are placed at the four ends of an invisible cross. The prose explanation on the next page gives the meaning. The letters are the initials of the Greek names of the four quarters of the world. They stand for east, west, north and south: anatole, dysis, arktos and mesembria.
 
@@ -626,7 +626,7 @@ The page shows how far the figure poems could go into abstraction. There is no i
   <figcaption>Unknown painter, The Lamb and the symbols of the four evangelists, figure poem XV of In honorem sanctae crucis, early eleventh century, pigments on parchment, 42 × 34.5 cm. Bern, Burgerbibliothek, Cod. 9, f. 11v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bern,_Burgerbibliothek,_Cod._9,_f._11v_%E2%80%93_Hrabanus_Maurus,_Liber_de_Laudibus_Sanctae_Crucis.JPG">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Lamb and the four evangelists* form a cross on this page. At the centre stands a blue lamb with a golden halo. Above it is an eagle, below it a winged man. On the left is a winged lion, on the right a winged ox. The five figures mark the centre and the four ends of a cross.
+The Lamb and the four evangelists form a cross on this page. At the centre stands a blue lamb with a golden halo. Above it is an eagle, below it a winged man. On the left is a winged lion, on the right a winged ox. The five figures mark the centre and the four ends of a cross.
 
 The four creatures are the symbols of the evangelists. The man stands for Matthew, the lion for Mark, the ox for Luke and the eagle for John. They come from the visions of Ezekiel and the Apocalypse. In those visions the four living creatures surround the throne of God. Here they surround the Lamb.
 
@@ -649,7 +649,7 @@ This is the richest figure of the Bern manuscript. It combines figures, symbols 
   <figcaption>Unknown painter, The seven gifts of the Holy Spirit, figure poem XVI of In honorem sanctae crucis, early eleventh century, pigments on parchment, 42 × 34.5 cm. Bern, Burgerbibliothek, Cod. 9, f. 12v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bern,_Burgerbibliothek,_Cod._9,_f._12v_%E2%80%93_Hrabanus_Maurus,_Liber_de_Laudibus_Sanctae_Crucis.JPG">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The seven gifts of the Holy Spirit* are set like flowers on a cross. A large yellow cross fills the grid of letters. Along its arms are fourteen flowers with eight petals each. Some are dark brown, others blue, and a few are left as outlines. Each flower holds the name of a gift.
+The seven gifts of the Holy Spirit are set like flowers on a cross. A large yellow cross fills the grid of letters. Along its arms are fourteen flowers with eight petals each. Some are dark brown, others blue, and a few are left as outlines. Each flower holds the name of a gift.
 
 The seven gifts come from the prophet Isaiah. A shoot will come from the root of Jesse, and the spirit of the Lord will rest on him. It is the spirit of wisdom and understanding, of counsel and strength, of knowledge and piety, and of the fear of the Lord. The flowers carry these names: *sapientia, intellectus, consilium, fortitudo, scientia, pietas, timor*. Each name is preceded by *Spiritus*, written in short form.
 
@@ -672,7 +672,7 @@ The page shows how Hrabanus joined text and image. The names of the gifts are bo
   <figcaption>Unknown painter, The eight Beatitudes, figure poem XVII of In honorem sanctae crucis, early eleventh century, pigments on parchment, 42 × 34.5 cm. Bern, Burgerbibliothek, Cod. 9, f. 13v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bern,_Burgerbibliothek,_Cod._9,_f._13v_%E2%80%93_Hrabanus_Maurus,_Liber_de_Laudibus_Sanctae_Crucis.JPG">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The eight Beatitudes* are set in eight octagons on this page. The octagons are arranged in the form of a cross. Four stand in the upright and four in the crossbar. They are painted yellow, brown, blue, grey-green and pink. Each holds one verse.
+The eight Beatitudes are set in eight octagons on this page. The octagons are arranged in the form of a cross. Four stand in the upright and four in the crossbar. They are painted yellow, brown, blue, grey-green and pink. Each holds one verse.
 
 The Beatitudes are the blessings of the Sermon on the Mount. Blessed are the poor in spirit, the meek, those who mourn, those who hunger for justice. Blessed are the merciful, the pure in heart, the peacemakers and those persecuted for justice. Hrabanus gives each blessing its own verse. The prose explanation quotes them in red at the end of the next page.
 
@@ -695,7 +695,7 @@ The poem shows the moral teaching that runs through the book. The cross is not o
   <figcaption>Unknown painter, Hrabanus Maurus kneeling before the cross, figure poem XXVIII of In honorem sanctae crucis, early eleventh century, pigments on parchment, 42 × 34.5 cm. Bern, Burgerbibliothek, Cod. 9, f. 24v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bern,_Burgerbibliothek,_Cod._9,_f._24v_%E2%80%93_Hrabanus_Maurus,_Liber_de_Laudibus_Sanctae_Crucis.JPG">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Hrabanus kneeling before the cross* is the last figure poem of the cycle. A tall grey-green cross stands in the upper part of the grid. Below it and to the right kneels a small monk in a brown habit. He is tonsured and raises his hands toward the cross. The monk is Hrabanus himself.
+Hrabanus kneeling before the cross is the last figure poem of the cycle. A tall grey-green cross stands in the upper part of the grid. Below it and to the right kneels a small monk in a brown habit. He is tonsured and raises his hands toward the cross. The monk is Hrabanus himself.
 
 The letters inside the cross form a verse that reads the same forwards and backwards. Its letters run: *Oro te ramus aram ara sumar et oro*. The verse is a palindrome. It is a prayer of the kneeling author. The same verse runs along the upright and along the crossbar.
 
@@ -718,7 +718,7 @@ The same image appears in all the early manuscripts. In the Amiens copy the cros
   <figcaption>Fulda scriptorium, Hrabanus Maurus kneeling before the cross, figure poem XXVIII of In honorem sanctae crucis, second quarter of the ninth century, pigments on parchment. Amiens, Bibliothèque municipale, ms. 223, f. 33v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Liber_de_cruce_f70.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Hrabanus kneeling before the cross* in the Amiens manuscript is about two centuries older than the Bern page. It was copied at Fulda in the second quarter of the ninth century. The composition is the same: a cross above, a kneeling monk below. But the proportions are different. The cross is thinner and the monk smaller.
+Hrabanus kneeling before the cross in the Amiens manuscript is about two centuries older than the Bern page. It was copied at Fulda in the second quarter of the ninth century. The composition is the same: a cross above, a kneeling monk below. But the proportions are different. The cross is thinner and the monk smaller.
 
 The cross is a narrow dark green band. Its upright and crossbar carry the palindrome verse in light letters. It stands high in the grid, with its foot well above the lower edge. The monk kneels below its right arm. He is a tiny figure in an orange and brown habit.
 
@@ -741,7 +741,7 @@ The two pages together show the life of the book over two centuries. The author'
   <figcaption>Saint-Germain-des-Prés scriptorium, Figure poem with the names of Christ, from In honorem sanctae crucis, 1041–1060, pigments on parchment. Paris, Bibliothèque nationale de France, lat. 11685, f. 29v. Photo: <a href="https://commons.wikimedia.org/wiki/File:Francia,_in_onore_della_santa_croce,_di_raban_maur_(in_latino),_1050_ca._(bnf)_cristogramma.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A figure poem in an eleventh-century copy* lies open in this photograph. The manuscript is shown in a display case, opened at a double page. On the left is a figure poem with large red Greek letters. On the right is the prose explanation, in a single column. A decorated initial opens the text.
+A figure poem in an eleventh-century copy lies open in this photograph. The manuscript is shown in a display case, opened at a double page. On the left is a figure poem with large red Greek letters. On the right is the prose explanation, in a single column. A decorated initial opens the text.
 
 The poem is the one in which the names of Christ are written in Greek. Large letters are arranged over the grid in a vertical band and in groups around it. They spell words such as *Iesus*, *Soter* and *Aletheia*: Jesus, Saviour and Truth. The explanation in the Bern manuscript gives the names and counts the numbers of their letters. The same poem appears in all the early copies.
 
@@ -764,7 +764,7 @@ This photograph shows the manuscript as an object. Most images of the cross poem
   <figcaption>Montecassino scriptorium, The Year (Annus) with the signs of the zodiac, De rerum naturis X, 12, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 270. Photo: <a href="https://commons.wikimedia.org/wiki/File:Representation_of_the_twelve_months_of_the_year,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Year* appears as a crowned old man in this miniature of the Montecassino encyclopedia. His bust fills a medallion with a green ground. He has a long grey beard and wears a red garment. Two stylised stars stand beside him. Giulia Orofino reads them as day and night.
+The Year appears as a crowned old man in this miniature of the Montecassino encyclopedia. His bust fills a medallion with a green ground. He has a long grey beard and wears a red garment. Two stylised stars stand beside him. Giulia Orofino reads them as day and night.
 
 Around the medallion run twelve arcs outlined in red. Each holds a sign of the zodiac. The series runs clockwise from Cancer to Gemini. Most signs are accompanied by the bust of a man, bearded or beardless. Two of the men, beside Capricorn and Aquarius, wear hoods.
 
@@ -787,7 +787,7 @@ The miniature shows how the encyclopedia was made visual. The text speaks of tim
   <figcaption>Montecassino scriptorium, The heavens with the Sun, the Moon and the zodiac, De rerum naturis IX, 3, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 235. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sky_sun_moon_and_signs_of_zodiac,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The heavens* are shown as a great wheel in this miniature. In the inner circle are the busts of the Sun and the Moon. The Sun wears a halo of rays and a red garment. The Moon has a crescent on her head. Around them an outer ring is divided into twelve compartments.
+The heavens are shown as a great wheel in this miniature. In the inner circle are the busts of the Sun and the Moon. The Sun wears a halo of rays and a red garment. The Moon has a crescent on her head. Around them an outer ring is divided into twelve compartments.
 
 Each compartment holds a sign of the zodiac. The fishes, the ram and the bull can be seen at the top. The twins appear as two small standing figures, and the crab as a rounded shell. The archer, the scorpion and the other signs follow around the wheel. According to Orofino, the series begins with the Ram, named in a Beneventan inscription outside the wheel.
 
@@ -810,7 +810,7 @@ The wheel of the heavens is one of the most famous images of the book. It joins 
   <figcaption>Montecassino scriptorium, The Sun on his chariot, De rerum naturis IX, 9, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 239. Photo: <a href="https://commons.wikimedia.org/wiki/File:Allegorical_representation_of_the_Sun_Miniature,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Sun on his chariot* fills a round medallion in this miniature. The figure is identified by the letters SOL written at the right. He wears an ancient tunic and mantle. His halo is green, with rays. He raises his right hand and holds a globe and a torch in his left.
+The Sun on his chariot fills a round medallion in this miniature. The figure is identified by the letters SOL written at the right. He wears an ancient tunic and mantle. His halo is green, with rays. He raises his right hand and holds a globe and a torch in his left.
 
 Below him are the heads of his horses. Orofino describes a chariot drawn by four horses, set two by two in symmetry. Their heads turn outward, to the left and to the right. They are painted in green, red and blue. The chariot itself is hidden behind their bodies.
 
@@ -833,7 +833,7 @@ The miniature is one of the strongest images in the book. Its colours are intens
   <figcaption>Montecassino scriptorium, The Sibyls, De rerum naturis XV, 3, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 379. Photo: <a href="https://commons.wikimedia.org/wiki/File:Teaching_scene,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Sibyls* sit in two groups on a long bench in this miniature. The picture illustrates the chapter on the Sibyls, *De sibillis*. The text, taken from Isidore, names ten Sibyls, the prophetesses of the ancient world. The painter shows them as women in tunics and dalmatics. Their heads are covered by turbans knotted at the back.
+The Sibyls sit in two groups on a long bench in this miniature. The picture illustrates the chapter on the Sibyls, *De sibillis*. The text, taken from Isidore, names ten Sibyls, the prophetesses of the ancient world. The painter shows them as women in tunics and dalmatics. Their heads are covered by turbans knotted at the back.
 
 In each group the first two women write in large books. They hold pens and lean over the open pages. Behind them, the other Sibyls look on. Their faces are close together, almost overlapping. The two groups face each other across the centre of the bench.
 
@@ -856,7 +856,7 @@ The Sibyls belong to the part of the encyclopedia that deals with pagan religion
   <figcaption>Montecassino scriptorium, The kinds of monks, De rerum naturis IV, 6, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 70. Photo: <a href="https://commons.wikimedia.org/wiki/File:Investiture_of_a_Benedictine_Monk,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The kinds of monks* are shown in three figures in this miniature. A red heading above reads *De monachis*, On monks. On the left an abbot sits on a folding stool with a staff in his hand. In the centre a standing monk answers him. On the right a hermit with a staff stands before his cave.
+The kinds of monks are shown in three figures in this miniature. A red heading above reads *De monachis*, On monks. On the left an abbot sits on a folding stool with a staff in his hand. In the centre a standing monk answers him. On the right a hermit with a staff stands before his cave.
 
 The chapter, taken from Isidore, describes the different forms of monastic life. Cenobites live in community under an abbot. Anchorites and hermits live alone in the desert. The picture shows the cenobite speaking with his abbot and the hermit at his cave. The three figures sum up the forms of the monastic vocation.
 
@@ -879,7 +879,7 @@ The later copy in the Vatican, Pal. lat. 291, repeats the same composition. This
   <figcaption>Montecassino scriptorium, Musicians, De rerum naturis XVIII, 4, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 446. Photo: <a href="https://commons.wikimedia.org/wiki/File:Musicians_from_the_%22De_rerum_naturis%22_manuscript,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The musicians* illustrate the chapter on music and its parts. Three players and a single instrument fill the scene. On the left a bearded man dances while striking two green cymbals. In the centre a young man sits and plays a triangular stringed instrument. On the right a third man plays an instrument like a lute.
+The musicians illustrate the chapter on music and its parts. Three players and a single instrument fill the scene. On the left a bearded man dances while striking two green cymbals. In the centre a young man sits and plays a triangular stringed instrument. On the right a third man plays an instrument like a lute.
 
 The chapter follows Isidore in dividing sound into three kinds. The third kind belongs to strings and percussion. It includes the different kinds of cithara, the drum, the cymbals and the sistrum. All the instruments in the picture belong to this third kind. The picture follows the text closely.
 
@@ -902,7 +902,7 @@ The scene belongs to the part of the encyclopedia that deals with the arts. Musi
   <figcaption>Montecassino scriptorium, Two men at a meal, De rerum naturis, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132. Photo: <a href="https://commons.wikimedia.org/wiki/File:Table_of_the_wealthy,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Two men at a meal* sit at a table beneath a building in this miniature. They face each other across a table covered with a green cloth. On the table are round loaves, bowls and a knife. One man raises a cup, the other points with his hand. Both wear caps of red and white.
+Two men at a meal sit at a table beneath a building in this miniature. They face each other across a table covered with a green cloth. On the table are round loaves, bowls and a knife. One man raises a cup, the other points with his hand. Both wear caps of red and white.
 
 Above them rises a building with two arches. Its walls are red and green, with battlements on top. A small tent-like roof stands between the two towers. The men sit inside the building, as if in a hall. The architecture frames the scene.
 
@@ -925,7 +925,7 @@ Such buildings appear in many miniatures of the book. They mark the scene as tak
   <figcaption>Montecassino scriptorium, A vine dresser, De rerum naturis, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132. Photo: <a href="https://commons.wikimedia.org/wiki/File:Harvesting_grapes,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A vine dresser* works at a vine in this miniature. He is a young man in a short yellow tunic with bare legs. He holds the vine with one hand and a curved knife with the other. The vine is green, with yellow leaves and green bunches of grapes. He leans forward with his whole body.
+A vine dresser works at a vine in this miniature. He is a young man in a short yellow tunic with bare legs. He holds the vine with one hand and a curved knife with the other. The vine is green, with yellow leaves and green bunches of grapes. He leans forward with his whole body.
 
 The vine climbs in a curving line across the picture. Its leaves are drawn with lobed outlines. Its grapes hang in tight bunches. The plant is more a pattern than a study from nature. It fills the space beside the man.
 
@@ -948,7 +948,7 @@ The picture shows the gap between text and image noted by Cavallo. The text give
   <figcaption>Montecassino scriptorium, A glass blower at his furnace, De rerum naturis XVII, 10, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 429. Photo: <a href="https://commons.wikimedia.org/wiki/File:Glass_blower,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A glass blower* sits at his furnace in this miniature. He wears a green tunic and sits on a red stool. He blows through a long pipe into an opening of the furnace. The furnace is built of yellow bricks. Orange flames burst from its openings.
+A glass blower sits at his furnace in this miniature. He wears a green tunic and sits on a red stool. He blows through a long pipe into an opening of the furnace. The furnace is built of yellow bricks. Orange flames burst from its openings.
 
 The miniature illustrates the chapter on glass, *De vitro*. The text, taken from Isidore, tells the origin of glass and describes how it is made. The glass is melted in furnaces and then shaped. Some is blown, some turned on a lathe, some engraved like silver. The picture shows the moment of blowing.
 
@@ -971,7 +971,7 @@ Pictures of crafts like this are among the best-known pages of the book. They gi
   <figcaption>Montecassino scriptorium, A blacksmith at his anvil, De rerum naturis XIV, 25, 1023, pigments on parchment, codex 49 × 35 cm. Montecassino, Archivio dell'Abbazia, Casin. 132, p. 366. Photo: <a href="https://commons.wikimedia.org/wiki/File:Blacksmith_beating_iron,_from_the_manuscript_De_Universo_or_%22De_rerum_naturis%22,_Monte_Cassino_MS_Casin_132.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A blacksmith* raises his hammer over an anvil in this miniature. He wears a short red tunic and has bare legs. He holds the hammer high, close to his face. On the anvil lies a piece of iron. The anvil stands on a green block.
+A blacksmith raises his hammer over an anvil in this miniature. He wears a short red tunic and has bare legs. He holds the hammer high, close to his face. On the anvil lies a piece of iron. The anvil stands on a green block.
 
 The miniature illustrates the chapter on workshops, *De officinis*. The text explains two Latin words, *ergasterium* and *ergastulum*. The first is a workshop, the second a place where convicts were set to work. Orofino notes that the picture shows both. A smith works at the anvil, and two workers saw a block of marble.
 

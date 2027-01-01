@@ -119,7 +119,7 @@ The entry first discusses what Restoro says about himself and what has been attr
 
 ## What Restoro Says About Himself
 
-*Restoro* names his city twice. In the chapter on eclipses he writes that he was in Arezzo, «in which we were born», and that he made the book there. In the chapter on the ancient vases he repeats that Arezzo is the city «nella quale noi fummo nati», in which we were born. He uses the first person plural throughout the book, as scholastic writers did. [Annibale Mottana](/scholars.html#mottana-annibale) notes that this makes it hard to tell his own observations from his reading.
+Restoro names his city twice. In the chapter on eclipses he writes that he was in Arezzo, «in which we were born», and that he made the book there. In the chapter on the ancient vases he repeats that Arezzo is the city «nella quale noi fummo nati», in which we were born. He uses the first person plural throughout the book, as scholastic writers did. [Annibale Mottana](/scholars.html#mottana-annibale) notes that this makes it hard to tell his own observations from his reading.
 
 The earliest date in the book is an eclipse. Restoro describes a total eclipse of the sun seen at Arezzo on a Friday at the sixth hour, with the sun at twenty degrees of Gemini. The sky turned yellow, the day became night, Mercury and the stars appeared, and the air grew cold. The Dizionario Biografico identifies it as the eclipse of 3 June 1239. The sources infer that he saw it as an adult, so he was born before that date, perhaps by many years.
 
@@ -133,7 +133,7 @@ One phrase once made him a friar. In the Chigi manuscript, which Narducci printe
 
 ## The Vertighe Dossal and Other Proposals
 
-*The* dossal of Santa Maria delle Vertighe is a painted panel with the enthroned Virgin and Child at the centre and four stories of the Virgin at the sides. It is kept in the sanctuary of that name near Monte San Savino, south-west of Arezzo. At the foot of the Virgin's throne is a painted inscription. The national catalogue of Italian cultural heritage transcribes it, with gaps, as «MARGARITUS ET RESTAUR[…]ECERUNT HOC OPUS SUB ANNO DOMINI MCCL[…]III MSE AGUSTI». Margaritus and Restaur… made this work in the year of the Lord 12…3, in the month of August.
+The dossal of Santa Maria delle Vertighe is a painted panel with the enthroned Virgin and Child at the centre and four stories of the Virgin at the sides. It is kept in the sanctuary of that name near Monte San Savino, south-west of Arezzo. At the foot of the Virgin's throne is a painted inscription. The national catalogue of Italian cultural heritage transcribes it, with gaps, as «MARGARITUS ET RESTAUR[…]ECERUNT HOC OPUS SUB ANNO DOMINI MCCL[…]III MSE AGUSTI». Margaritus and Restaur… made this work in the year of the Lord 12…3, in the month of August.
 
 The inscription was long misread. According to the national catalogue, the word Restaur… was taken to mean a restoration, as if Margarito had only repaired an older panel. The panel was restored by [Andrea Rothe](/scholars.html#rothe-andrea) between 1968 and 1974. After the restoration Maetzke read the word as a personal name, the name of a painter who worked with Margarito. She published her reading in the Bollettino d'arte in 1973.
 
@@ -147,7 +147,7 @@ Other works have been attached to the name. Del Vita, in 1910, and Donato, in 19
 
 ## The Book and Its Method
 
-*The* Composizione del mondo is divided into two books. The first, of twenty-four chapters, describes the world: the heavens, the zodiac, the planets, the elements, the earth and its measurement. According to Morino, it fills less than a fifth of the whole. The second book, four times longer, gives the causes, the cascioni of the title. It is divided into eight distinzioni of different length, from three to twenty-four chapters.
+The Composizione del mondo is divided into two books. The first, of twenty-four chapters, describes the world: the heavens, the zodiac, the planets, the elements, the earth and its measurement. According to Morino, it fills less than a fifth of the whole. The second book, four times longer, gives the causes, the cascioni of the title. It is divided into eight distinzioni of different length, from three to twenty-four chapters.
 
 Three chapters stand outside the numbering. Morino marks them with the word bis. One, after the eleventh chapter of the fifth distinzione, is a translation of the ninth chapter of the astronomy of al-Farghānī<a href="/endnotes.html#fn-al-farghani" class="footnote"><sup>1</sup></a>, a long list of places arranged by climate. A second, in the last distinzione, deals with the length of the year. The third, II.8.4 bis, is the chapter on the ancient vases.
 
@@ -161,7 +161,7 @@ Some events help to date the book. Restoro saw a great comet, which he connects 
 
 ## The Vernacular and the Manuscripts
 
-*Restoro* wrote in the dialect of Arezzo. The Dizionario Biografico calls his book the first scientific treatise with original content written in an Italian vernacular. The Dictionary of Scientific Biography calls it the oldest surviving scientific text in Italian. Villani-Lubelli adds that it remained for a long time the only one. Restoro himself says that the noble province of Italy brought forth his book to tell new things that no one had written before.
+Restoro wrote in the dialect of Arezzo. The Dizionario Biografico calls his book the first scientific treatise with original content written in an Italian vernacular. The Dictionary of Scientific Biography calls it the oldest surviving scientific text in Italian. Villani-Lubelli adds that it remained for a long time the only one. Restoro himself says that the noble province of Italy brought forth his book to tell new things that no one had written before.
 
 The book shows the pride of a city. Arezzo was then independent and prosperous, with a studium where law and medicine were taught. It was the city of Margarito the painter and of the poet Guittone d'Arezzo<a href="/endnotes.html#fn-guittone-d-arezzo" class="footnote"><sup>3</sup></a>. Its fortunes declined after the battle of Campaldino<a href="/endnotes.html#fn-campaldino" class="footnote"><sup>4</sup></a> in 1289, when Florence defeated the Aretine Ghibellines<a href="/endnotes.html#fn-ghibellines" class="footnote"><sup>5</sup></a>. The philologist Domenico De Robertis suggested that without Campaldino and Dante<a href="/endnotes.html#fn-dante-alighieri" class="footnote"><sup>6</sup></a> the Italian language might have been founded on Aretine.
 
@@ -175,7 +175,7 @@ The margins carry later notes. Vincenzo Nannucci and Amalfi attributed some of t
 
 ## Editions and the History of Study
 
-*The* chapter on the vases was printed long before the book. Anton Francesco Gori published it in 1742, in a polemic on the alphabet of the ancient Tuscans. Giulio Anastasio Angelucci reprinted it in 1815, and Nannucci in his manual of early Italian literature in 1858. Francesco Fontani read a lecture on an old manuscript of Restoro at the Accademia della Crusca in 1815. For these writers Restoro was above all a witness to the antiquities of Arezzo.
+The chapter on the vases was printed long before the book. Anton Francesco Gori published it in 1742, in a polemic on the alphabet of the ancient Tuscans. Giulio Anastasio Angelucci reprinted it in 1815, and Nannucci in his manual of early Italian literature in 1858. Francesco Fontani read a lecture on an old manuscript of Restoro at the Accademia della Crusca in 1815. For these writers Restoro was above all a witness to the antiquities of Arezzo.
 
 The first edition of the whole book was Narducci's. It exists in two issues. The first, dated 1858 on the title page, has a short preface, knows only three complete manuscripts and states that Narducci had not seen the Riccardiano. The second, dated 1859, has a long preface with fourteen documents and the description of five manuscripts. Both print the same text, based on the Chigi manuscript, and the second adds a diplomatic transcription of it.
 
@@ -189,7 +189,7 @@ Recent studies have turned to Restoro the artist. Donato, in 1996, read his chap
 
 ## The Chapter on the Ancient Vases
 
-*The* chapter on the vases follows a chapter on the earth. Its subject is the most noble and marvellous work ever made of earth. In Narducci's text it begins: «Della quale feciono vasa per molti temporali li nobilissimi e li sottilissimi artefici anticamente nella nobile città d'Arezzo». Of this earth the most noble and skilful craftsmen made vases for a long time in the noble city of Arezzo. The city, Restoro adds, was once called Aorelia, or Orelia in the Riccardiano manuscript.
+The chapter on the vases follows a chapter on the earth. Its subject is the most noble and marvellous work ever made of earth. In Narducci's text it begins: «Della quale feciono vasa per molti temporali li nobilissimi e li sottilissimi artefici anticamente nella nobile città d'Arezzo». Of this earth the most noble and skilful craftsmen made vases for a long time in the noble city of Arezzo. The city, Restoro adds, was once called Aorelia, or Orelia in the Riccardiano manuscript.
 
 Restoro gives his learned sources first. He says that wise men mentioned these vases in their books, such as Isidore and «Sidilio». Austin found the passage in the Etymologies of Isidore of Seville, where the Aretine vases are named after the town where they are made and described as red. Isidore quotes a line of the poet Sedulius on a red earthenware bowl. Austin showed that Restoro knew Sedulius only through Isidore.
 
@@ -203,7 +203,7 @@ The last part describes the viewers. The connoisseurs, when they saw the fragmen
 
 ## The Artist in the Text
 
-*Restoro* returns often to the «savi desegnatori», the wise draughtsmen. In a chapter of the second book he says that they have a subtle mind to understand, devise and draw the things of the world. Their art, he writes, is known to few. He loves it almost more than any other, except the science of the stars. Without it, he adds, this book could not be composed or well understood.
+Restoro returns often to the «savi desegnatori», the wise draughtsmen. In a chapter of the second book he says that they have a subtle mind to understand, devise and draw the things of the world. Their art, he writes, is known to few. He loves it almost more than any other, except the science of the stars. Without it, he adds, this book could not be composed or well understood.
 
 He writes as a painter would. When he explains the spots of the moon, he says that the wise draughtsmen draw them in the likeness of a human face. In Narducci's text he describes how they paint the moon: a round body in a light colour, then the face in a liquid, rusty colour with shadow. Elsewhere he explains how the wise painters obtain azure by mixing light and dark. He also describes how the space of a figure was divided into ten equal parts, with the top part for the face.
 
@@ -229,7 +229,7 @@ These passages explain the interest of Restoro for the history of art. He looked
   <figcaption>Title page of the first edition of the Composizione del mondo, edited by Enrico Narducci, Rome, Tipografia delle scienze matematiche e fisiche, 1858. Detail cropped for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:La_composizione_del_mondo_di_Ristoro_d%27_Arezzo,_astronomo_ed_astrologo_del_secolo_XIII._Testo_italiano_ora_per_la_prima_volta_pubblicato_e_ridotto_a_purgata_lezione_da_Enrico_Narducci_(IA_lacomposizionedelmondo).pdf">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This* is the first page of the oldest manuscript of the Composizione. The manuscript is Ricc. 2164 in the Biblioteca Riccardiana in Florence. It was written at the end of the thirteenth century in the dialect of Arezzo, and it is the only Aretine witness of the work. Morino did not consider it the autograph, and Rossi did. Whether or not Restoro wrote it, it is the copy closest to him.
+This is the first page of the oldest manuscript of the Composizione. The manuscript is Ricc. 2164 in the Biblioteca Riccardiana in Florence. It was written at the end of the thirteenth century in the dialect of Arezzo, and it is the only Aretine witness of the work. Morino did not consider it the autograph, and Rossi did. Whether or not Restoro wrote it, it is the copy closest to him.
 
 The page opens with a heading in red. In the transcription of Amalfi it reads «Encomençasi el libro de la compositione del mondo colle sue cascioni, composto da restoro dareçço». Here begins the book of the composition of the world with its causes, composed by Restoro of Arezzo. The heading continues with the latitude and longitude of the city. The book thus begins by placing its author on the map of the heavens.
 
@@ -262,7 +262,7 @@ The image of fol. 1r comes from Wikimedia Commons, where it is published as a fa
   <figcaption>Margarito d'Arezzo, The Virgin and Child Enthroned, with Narrative Scenes, probably 1263–1264. London, National Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Margaritone_d%27arezzo_madonna_and_child_enthroned_with_narrative_scenes_london_ng.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This* panel is the only painting that may bear the name of Restoro. It is the dossal of the sanctuary of Santa Maria delle Vertighe, near Monte San Savino, south-west of Arezzo. At the centre is the Virgin enthroned with the Child. At the sides are four stories of the Virgin. The national catalogue gives the central panel as 127 by 84 centimetres and records five further side panels.
+This panel is the only painting that may bear the name of Restoro. It is the dossal of the sanctuary of Santa Maria delle Vertighe, near Monte San Savino, south-west of Arezzo. At the centre is the Virgin enthroned with the Child. At the sides are four stories of the Virgin. The national catalogue gives the central panel as 127 by 84 centimetres and records five further side panels.
 
 The inscription is painted at the foot of the Virgin's throne. The national catalogue transcribes it, with gaps, as «MARGARITUS ET RESTAUR[…]ECERUNT HOC OPUS SUB ANNO DOMINI MCCL[…]III MSE AGUSTI». It names Margarito and a second painter whose name is broken after the letters Restaur. Before the restoration the word was read as a mention of a restoration. Maetzke read it as a name, and proposed that the name was Restoro's.
 
@@ -300,7 +300,7 @@ The third figure is a dossal signed by Margarito alone, now in the National Gall
   <figcaption>Fragment of a mould for an Arretine bowl, workshop of Marcus Perennius Tigranus, 27 BC–AD 14. Cleveland, Cleveland Museum of Art, 1916.2009. Photo: <a href="https://commons.wikimedia.org/wiki/File:Clevelandart_1916.2009.jpg">Cleveland Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These* objects show how the vases that Restoro admired were made. The decorated bowls of Arezzo were not modelled by hand one by one. The potter first made a mould of fired clay, a deep bowl whose inner wall carried the decoration in hollow. The vessel was then thrown on the wheel inside the mould, so that its outer wall took the relief. When the clay dried and shrank, the vessel could be lifted out.
+These objects show how the vases that Restoro admired were made. The decorated bowls of Arezzo were not modelled by hand one by one. The potter first made a mould of fired clay, a deep bowl whose inner wall carried the decoration in hollow. The vessel was then thrown on the wheel inside the mould, so that its outer wall took the relief. When the clay dried and shrank, the vessel could be lifted out.
 
 The decoration of the mould was itself made with stamps. The potter owned a stock of small punches, each with a single figure, mask, garland or border. He pressed them one after another into the soft wall of the mould. The same punch could serve many moulds, and the same mould many vessels. This is why the same figures recur on bowls of different shape.
 
@@ -348,7 +348,7 @@ Restoro never mentions moulds. He believed that the vases were made of an earth 
   <figcaption>Two-handled cup with an inscription and hunting scenes, Arezzo. Arezzo, Museo Archeologico Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ceramica_sigillata_aretina,_tazza_con_iscrizione_e_scene_di_caccia_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These* cups are in the archaeological museum of Arezzo. They were made by the same workshops whose fragments Restoro found in the ground. Most have been reassembled from many pieces, and the gaps are filled with plaster. Their red gloss is bright where it survives. They show the range of subjects that Restoro listed in his chapter.
+These cups are in the archaeological museum of Arezzo. They were made by the same workshops whose fragments Restoro found in the ground. Most have been reassembled from many pieces, and the gaps are filled with plaster. Their red gloss is bright where it survives. They show the range of subjects that Restoro listed in his chapter.
 
 The first cup shows the grape harvest. Vine leaves and heavy bunches of grapes fill the frieze. Figures move among them, bending to gather the fruit. The description of the photograph identifies them as satyrs harvesting grapes. Restoro wrote that on the vases every kind of plant, leaf and flower was carved, and here the vine covers the whole surface.
 
@@ -386,7 +386,7 @@ Restoro saw only fragments, never complete vessels. He wrote that once almost ha
   <figcaption>Fragments of Aretine vases, plate I of Fabroni, Storia degli antichi vasi fittili aretini, Arezzo, 1841. Image: <a href="https://commons.wikimedia.org/wiki/File:Storia_degli_antichi_vasi_fittili_aretini,_con_9._tavole_incise_in_rame_(IA_storiadegliantic00fabr).pdf">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*These* pieces show the work of two of the great workshops of Arezzo and the rediscovery of Aretine ware in modern times. The first is a footed bowl in the Metropolitan Museum of Art in New York. It is signed by Marcus Perennius Tigranus, as owner of the workshop. The museum dates it between about 10 BC and AD 10. It is 18.4 centimetres high and almost intact.
+These pieces show the work of two of the great workshops of Arezzo and the rediscovery of Aretine ware in modern times. The first is a footed bowl in the Metropolitan Museum of Art in New York. It is signed by Marcus Perennius Tigranus, as owner of the workshop. The museum dates it between about 10 BC and AD 10. It is 18.4 centimetres high and almost intact.
 
 Its decoration is typical of the best Aretine work. A band of small rosettes runs below the moulded rim. Below it, women in short, fluttering dress move with raised hands under garlands hung across the field. Small objects hang from the garlands between them. The gloss is bright and even, the red that Restoro called the main colour of the vases.
 
@@ -409,7 +409,7 @@ Fabroni looked at fragments of the same kind as Restoro, more than five centurie
   <figcaption>Three medieval bells, one of them by Ristoro according to the title of the photograph, dated 1285, 1372 and 1278. Arezzo, Museo Nazionale d'Arte Medievale e Moderna. Photo: <a href="https://commons.wikimedia.org/wiki/File:Campane_di_ristoro_e_giovanni_gainnotti,_1285-1372-1278.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These* bells are in the Museo Nazionale d'Arte Medievale e Moderna in Arezzo. The photograph shows three bells of bronze, labelled 33, 34 and 35. Each has a crown of loops at the top and bands of raised letters round the shoulder. The largest stands in the middle. The inscriptions are worn and only partly legible in the photograph.
+These bells are in the Museo Nazionale d'Arte Medievale e Moderna in Arezzo. The photograph shows three bells of bronze, labelled 33, 34 and 35. Each has a crown of loops at the top and bands of raised letters round the shoulder. The largest stands in the middle. The inscriptions are worn and only partly legible in the photograph.
 
 The title of the photograph names two founders, Ristoro and Giovanni Gianotti, and three dates, 1285, 1372 and 1278. It does not say which bell belongs to which founder. The digits that can be read on the bells are compatible with the order of the dates, from left to right. In that case the bell of 1285 would be the small one at the left. This reading has not been confirmed by any catalogue.
 

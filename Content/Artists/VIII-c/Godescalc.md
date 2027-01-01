@@ -207,7 +207,7 @@ Godescalc's name has thus survived through a book that started a tradition. He i
   <figcaption>Godescalc, dedicatory poem, opening lines, folio 126v (detail), 781–783, gold on parchment tinted purple. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paris_BnF_nal_1206_fol_126va_detail.jpg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Dedicatory Poem* is the only source for the name of Godescalc. It begins on folio 126v, near the end of the book, and ends on folio 127r. This detail shows its first lines. They are written in gold on a purple ground. A painted border runs along the top and the right side of the page.
+The Dedicatory Poem is the only source for the name of Godescalc. It begins on folio 126v, near the end of the book, and ends on folio 127r. This detail shows its first lines. They are written in gold on a purple ground. A painted border runs along the top and the right side of the page.
 
 The first line is written in large rounded capitals. It reads «Aurea purpureis pinguntur grammata scedis», «golden letters are painted on purple pages». The words describe exactly what the reader sees. The poem thus begins by pointing to the book itself. The large letters mark the opening as a title.
 
@@ -230,7 +230,7 @@ The photograph is a detail from the digitized manuscript of the Bibliothèque na
   <figcaption>Godescalc Evangelistary, Christ in Majesty, folio 3r, 781–783, pigments, gold and silver on parchment, 310 × 210 mm. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Image digitally restored, with the background darkened, by the uploader. Photo: <a href="https://commons.wikimedia.org/wiki/File:Evangeliarium_-_%C3%A9vang%C3%A9liaire_dit_de_Charlemagne_ou_de_Godescalc_-_J%C3%A9sus-Christ_-_BNF_Gallica.jpg">Bibliothèque nationale de France, restored by Jebulon</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ in Majesty* is the fifth of the six miniatures that open the book. It follows the four Evangelists and precedes the Fountain of Life. Christ sits enthroned, facing the viewer. He is young and beardless, with long hair. The letters IHS and XPS, for Jesus Christ, stand in gold on either side of his head.
+Christ in Majesty is the fifth of the six miniatures that open the book. It follows the four Evangelists and precedes the Fountain of Life. Christ sits enthroned, facing the viewer. He is young and beardless, with long hair. The letters IHS and XPS, for Jesus Christ, stand in gold on either side of his head.
 
 His halo is large and gold, with a cross. He raises his right hand in blessing. In his left hand he holds a red book with a jewelled cover. He wears a dark blue tunic and a purple mantle decorated with gold squares. His bare feet rest on a low step.
 
@@ -253,7 +253,7 @@ The photograph comes from the digitized manuscript of the Bibliothèque national
   <figcaption>Godescalc Evangelistary, the Evangelist Luke, folio 2r, 781–783, pigments, gold and silver on parchment, 310 × 210 mm. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vangeli_di_godescalco_(evangelista_luca),_Ms._Lat_1203_f._1r._21x31_cm,_parigi_bibliotheque_nationale,_783_circa.jpg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Evangelist Luke* is one of the four Evangelist portraits that open the book. It is on folio 2r, after Matthew and Mark and before John. Luke sits on a cushioned bench and writes. He holds a pen in his right hand and an open book in his left. His symbol, the ox, appears above him.
+The Evangelist Luke is one of the four Evangelist portraits that open the book. It is on folio 2r, after Matthew and Mark and before John. Luke sits on a cushioned bench and writes. He holds a pen in his right hand and an open book in his left. His symbol, the ox, appears above him.
 
 Luke has short brown hair and a short beard. His gold halo is large and ringed with red. He wears a purple tunic and a grey-blue mantle. His eyes look to the side. The pose suggests a moment of inspiration.
 
@@ -276,7 +276,7 @@ The photograph comes from the digitized manuscript of the Bibliothèque national
   <figcaption>Godescalc Evangelistary, the Fountain of Life (folio 3v) and the opening of the reading for the vigil of Christmas (folio 4r), 781–783, pigments, gold and silver on parchment, each folio 310 × 210 mm. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Meister_der_Hofschule_Karls_des_Gro%C3%9Fen_002.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Fountain of Life and the Vigil of Christmas* shows two facing pages of the book. On the left, folio 3v, is the last of the six miniatures. On the right, folio 4r, begins the first reading of the year. The two pages were meant to be seen together. They mark the passage from the images to the text.
+The Fountain of Life and the Vigil of Christmas shows two facing pages of the book. On the left, folio 3v, is the last of the six miniatures. On the right, folio 4r, begins the first reading of the year. The two pages were meant to be seen together. They mark the passage from the images to the text.
 
 The Fountain of Life is a round building with columns and a conical roof. A cross stands on top. Between the columns is the water of the fountain. Birds gather around the building: cocks, peacocks, a stork, a heron and ducks. A stag stands at the right, and plants grow below.
 
@@ -299,7 +299,7 @@ The photograph was published by the Yorck Project, a German collection of reprod
   <figcaption>Godescalc, Gospel text in gold uncial (John 21:22–23), folio 6v (detail), 781–783, gold on parchment tinted purple. Paris, Bibliothèque nationale de France, nouv. acq. lat. 1203. Photo: <a href="https://commons.wikimedia.org/wiki/File:Btv1b6000718s.png">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Gospel Text in Gold* shows the writing that was Godescalc's main task. The letters are large uncials, written in gold on a purple ground. They form part of a reading from the Gospel of John. The words are «Sic eum volo manere donec veniam, quid ad te? Tu me sequere». They mean «If I will that he tarry till I come, what is that to thee? Follow thou me».
+The Gospel Text in Gold shows the writing that was Godescalc's main task. The letters are large uncials, written in gold on a purple ground. They form part of a reading from the Gospel of John. The words are «Sic eum volo manere donec veniam, quid ad te? Tu me sequere». They mean «If I will that he tarry till I come, what is that to thee? Follow thou me».
 
 The passage comes from the last chapter of the Gospel of John. It speaks of the beloved disciple, traditionally identified with John himself. It was read on the feast of Saint John the Evangelist. That feast falls on 27 December, two days after Christmas. The page thus belongs to the first readings of the year.
 
@@ -322,7 +322,7 @@ The photograph comes from the digitized manuscript of the Bibliothèque national
   <figcaption>Dagulf, Dagulf Psalter, incipit page, before 795, gold and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dagulf_4.jpg">scan from a published reproduction</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Dagulf Psalter* is the closest parallel to Godescalc's book. It was written by a scribe named Dagulf, on the order of Charlemagne, for Pope Hadrian I. It is now in Vienna, in the Österreichische Nationalbibliothek. Like Godescalc, Dagulf signed his book in a dedicatory poem. Together the two poems are the main evidence that these books were made for the king.
+The Dagulf Psalter is the closest parallel to Godescalc's book. It was written by a scribe named Dagulf, on the order of Charlemagne, for Pope Hadrian I. It is now in Vienna, in the Österreichische Nationalbibliothek. Like Godescalc, Dagulf signed his book in a dedicatory poem. Together the two poems are the main evidence that these books were made for the king.
 
 This page is the opening of the psalter. Its text is written in large gold capitals on a pale ground. It reads «In Christ's name begins the psalter of the translation of the Seventy interpreters, emended by Saint Jerome the priest». The translation of the Seventy is the Greek Old Testament. Jerome's revision of it is known as the Gallican psalter.
 
@@ -345,7 +345,7 @@ The photograph was scanned from a printed reproduction, an exhibition catalogue 
   <figcaption>Ada Gospels, the Evangelist Matthew, late eighth or early ninth century, pigments and gold on parchment. Trier, Stadtbibliothek, Hs. 22. Photo: <a href="https://commons.wikimedia.org/wiki/File:Meister_der_Ada-Gruppe_002.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Ada Gospels* are one of the major books of Charlemagne's court school. They take their name from Ada, who gave them to the abbey of Saint Maximin in Trier. They are now in the Stadtbibliothek of Trier. Florentine Mütherich placed their first part among the books that followed the Godescalc Evangelistary. Unlike Godescalc's book, they contain the full text of the four Gospels.
+The Ada Gospels are one of the major books of Charlemagne's court school. They take their name from Ada, who gave them to the abbey of Saint Maximin in Trier. They are now in the Stadtbibliothek of Trier. Florentine Mütherich placed their first part among the books that followed the Godescalc Evangelistary. Unlike Godescalc's book, they contain the full text of the four Gospels.
 
 This page shows the Evangelist Matthew. He sits on a high throne and writes in a book resting on a lectern. His symbol, a winged man, appears above him with a long scroll. Matthew wears a blue tunic and a pink mantle. His halo is gold.
 
@@ -368,7 +368,7 @@ The photograph was published by the Yorck Project and released into the public d
   <figcaption>Gospels of Saint-Médard of Soissons, the Fountain of Life, folio 6v, c. 800, pigments, gold and silver on parchment. Paris, Bibliothèque nationale de France, lat. 8850. Photo: <a href="https://commons.wikimedia.org/wiki/File:%C3%89vang%C3%A9liaire_Saint-M%C3%A9dard_de_Soissons_-_BNF_Lat8850_f6v.jpeg">Bibliothèque nationale de France</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Fountain of Life at Soissons* shows how a motif of Godescalc's book developed at the court. The page comes from the Gospels of Saint-Médard of Soissons, now in the Bibliothèque nationale de France. It is one of the later Gospel books of the court school. Florentine Mütherich noted that the Fountain of Life was already present in the Godescalc Evangelistary. The Soissons page shows it on a grander scale.
+The Fountain of Life at Soissons shows how a motif of Godescalc's book developed at the court. The page comes from the Gospels of Saint-Médard of Soissons, now in the Bibliothèque nationale de France. It is one of the later Gospel books of the court school. Florentine Mütherich noted that the Fountain of Life was already present in the Godescalc Evangelistary. The Soissons page shows it on a grander scale.
 
 The fountain is again a round temple with columns and a conical roof. Here a ring of columns carries gold capitals. A gold cross stands on the roof. Inside, the water of the fountain is painted blue. The temple stands on a stepped base.
 

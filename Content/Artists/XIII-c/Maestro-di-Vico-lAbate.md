@@ -229,7 +229,7 @@ The master of Vico l'Abate has thus dissolved into this history. His panel remai
   <figcaption>Coppo di Marcovaldo (formerly Maestro di Vico l'Abate), Saint Michael enthroned with six stories of his legend, c. 1255–1265, tempera on panel with a silver ground, 98 × 122 cm. San Casciano in Val di Pesa, Museo di Arte Sacra «Giuliano Ghelli», from Sant'Angelo a Vico l'Abate. Image: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_St_Michael_and_his_legend_1250-60_san_casciano_val_di_pesa_museum_of_sacred_art.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Dossal of Saint Michael* is the work that gave the Master of Vico l'Abate his name. It comes from the church of Sant'Angelo a Vico l'Abate, dedicated to the archangel. It is a wide, low panel, about 98 cm high and 122 or 124 cm wide. The archangel sits enthroned in the centre. Three stories of his legend are arranged on each side.
+The Dossal of Saint Michael is the work that gave the Master of Vico l'Abate his name. It comes from the church of Sant'Angelo a Vico l'Abate, dedicated to the archangel. It is a wide, low panel, about 98 cm high and 122 or 124 cm wide. The archangel sits enthroned in the centre. Three stories of his legend are arranged on each side.
 
 Michael is shown as a heavenly prince. He wears a crown, a pink tunic and a jewelled band crossed over his chest. He holds a long staff and a globe with a double cross. His wings are dark green, edged with white. His feet rest on a red cushion.
 
@@ -252,7 +252,7 @@ Dami called its author perhaps the best painter known in Florence before Cimabue
   <figcaption>Coppo di Marcovaldo (formerly Maestro di Vico l'Abate), Dossal of Saint Michael, detail of the archangel enthroned, c. 1255–1265, tempera on panel. San Casciano in Val di Pesa, Museo di Arte Sacra «Giuliano Ghelli». Image: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_St_Michael_and_his_legend_1250-60_san_casciano_val_di_pesa_museum_of_sacred_art.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Saint Michael Enthroned* fills the centre of the dossal. The archangel sits frontally on a throne. His face is pale and oval. His eyes are large and dark. His nose is long and thin, and his mouth is small and red.
+Saint Michael Enthroned fills the centre of the dossal. The archangel sits frontally on a throne. His face is pale and oval. His eyes are large and dark. His nose is long and thin, and his mouth is small and red.
 
 He wears a small jewelled crown over curly brown hair. Huge dark green wings spread behind him. Their edges are marked with white feathers. They fill the upper part of the central field. They frame the figure like a dark halo.
 
@@ -275,7 +275,7 @@ This detail is cut from the scan of the whole dossal. The printer's screen is vi
   <figcaption>Coppo di Marcovaldo (formerly Maestro di Vico l'Abate), Dossal of Saint Michael, the three stories on the left: the preparation of the thrones of the blessed, the battle against Lucifer, Pope Gregory and the Mausoleum of Hadrian, c. 1255–1265, tempera on panel, each scene about 27 × 32 cm. San Casciano in Val di Pesa, Museo di Arte Sacra «Giuliano Ghelli». Image: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_St_Michael_and_his_legend_1250-60_san_casciano_val_di_pesa_museum_of_sacred_art.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Stories on the Left* show three episodes of the legend of Saint Michael. They are painted one above the other, on the same dark ground as the central figure. Each scene is framed by a red border. Each measures about 27 × 32 cm. Together they form a column as tall as the archangel.
+The Stories on the Left show three episodes of the legend of Saint Michael. They are painted one above the other, on the same dark ground as the central figure. Each scene is framed by a red border. Each measures about 27 × 32 cm. Together they form a column as tall as the archangel.
 
 Dami read the top scene as Michael preparing the thrones of the blessed in paradise. A crowned angel in a jewelled robe stands at the left. At the right an angel with red and black wings climbs green rocks. He holds a red book. A figure sits at the summit of the rocks.
 
@@ -298,7 +298,7 @@ This detail is cut from the scan of the whole dossal. The printer's screen is vi
   <figcaption>Coppo di Marcovaldo (formerly Maestro di Vico l'Abate), Dossal of Saint Michael, the three stories on the right: the investiture of the archangel by Christ, the miracle of Monte Gargano, the apparition to a bishop (of Avranches?), c. 1255–1265, tempera on panel, each scene about 27 × 32 cm. San Casciano in Val di Pesa, Museo di Arte Sacra «Giuliano Ghelli». Image: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo_St_Michael_and_his_legend_1250-60_san_casciano_val_di_pesa_museum_of_sacred_art.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Stories on the Right* show three more episodes of the legend. Dami thought that the series began here, at the top right. The top scene shows Christ seated on a rock. He hands a flowering staff to the first of four angels. The angels wear jewelled dalmatics, the vestments of deacons.
+The Stories on the Right show three more episodes of the legend. Dami thought that the series began here, at the top right. The top scene shows Christ seated on a rock. He hands a flowering staff to the first of four angels. The angels wear jewelled dalmatics, the vestments of deacons.
 
 Dami read this scene as the investiture of the archangel. Christ gives Michael the sign of his office. The national catalogue describes it as Christ handing over the flowering rod. The four angels stand in a row, their faces turned towards Christ. Sandberg Vavalà noted their dalmatics as a Lucchese feature.
 
@@ -321,7 +321,7 @@ This detail is cut from the scan of the whole dossal. The printer's screen is vi
   <figcaption>Master of Cross 434 or Maestro di Vico l'Abate, Madonna and Child («Madonna dei Miracoli»), fragment, mid-thirteenth century, tempera on panel, 80 × 67 cm. Rosano (Rignano sull'Arno), monastery of Santa Maria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434_o_coppo,_madonna_di_rosano,_monastero_di_santa_maria.jpg">scan from A. Tartuferi, 2007</a> (2010 version of the file), public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Madonna of Rosano* belongs to the Benedictine nuns of Santa Maria at Rosano, east of Florence. They call it the «Madonna dei Miracoli». It is a fragment of a larger panel, cut down to an arched shape. It shows the Virgin from the chest up, with the Child in front of her. The national catalogue gives its size as 80 × 67 cm.
+The Madonna of Rosano belongs to the Benedictine nuns of Santa Maria at Rosano, east of Florence. They call it the «Madonna dei Miracoli». It is a fragment of a larger panel, cut down to an arched shape. It shows the Virgin from the chest up, with the Child in front of her. The national catalogue gives its size as 80 × 67 cm.
 
 The Virgin faces the viewer. Her face is long, with large eyes and a long straight nose. Her dark mantle covers her head. A star is painted on her forehead and on each shoulder. A wide halo surrounds her head.
 
@@ -344,7 +344,7 @@ The photograph is in black and white. It comes from a scan in a book by Tartufer
   <figcaption>Coppo di Marcovaldo, Madonna and Child enthroned with two angels (Madonna del Bordone), signed and dated 1261, the faces repainted by a Sienese painter about 1300, tempera and gold on panel, 225 × 125 cm. Siena, Santa Maria dei Servi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Coppo_di_marcovaldo,_madonna_col_bambino_in_trono,_1261,_con_facce_ridipinte_da_artista_senese_nel_xiv_secolo,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Coppo's Madonna del Bordone* is the only certain work of Coppo di Marcovaldo. It is in the church of Santa Maria dei Servi in Siena. Coppo signed and dated it in 1261. It is the basis for every attribution to him. It is also the main comparison for the dossal of Saint Michael.
+Coppo's Madonna del Bordone is the only certain work of Coppo di Marcovaldo. It is in the church of Santa Maria dei Servi in Siena. Coppo signed and dated it in 1261. It is the basis for every attribution to him. It is also the main comparison for the dossal of Saint Michael.
 
 Coppo was a Florentine painter. In February 1260 he was listed among the Florentines who were to fight against Siena. Boskovits thought that he was probably captured at the battle of Montaperti, on 4 September 1260, and taken to Siena as a prisoner. In 1261 he painted this panel for the Servites<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>3</sup></a> of Siena. The origin of the name «del Bordone» is discussed.
 
@@ -367,7 +367,7 @@ The photograph was taken in the church. The colours are warm under artificial li
   <figcaption>Maestro del Bigallo, Painted cross, c. 1230–1249, tempera and gold on panel, 179 × 121 cm. Florence, Museo del Bigallo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Bigallo,_crocifisso_con_angeli_e_i_dolenti,_1230-35_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Crucifix of the Maestro del Bigallo* gives its name to another anonymous Florentine painter. It is in the Museo del Bigallo in Florence. Christ hangs with his head upright. The Virgin and Saint John stand at full length beside his body. Angels appear at the ends of the arms.
+The Crucifix of the Maestro del Bigallo gives its name to another anonymous Florentine painter. It is in the Museo del Bigallo in Florence. Christ hangs with his head upright. The Virgin and Saint John stand at full length beside his body. Angels appear at the ends of the arms.
 
 Angelo Tartuferi calls the Maestro del Bigallo the most characteristic Florentine painter of the first half of the thirteenth century. He was once thought to have been trained in Lucca. Tartuferi places this crucifix about 1230. Many scholars had dated it to 1244, the year in which the confraternity of the Bigallo was founded. The museum belongs to the same confraternity.
 
@@ -390,7 +390,7 @@ The photograph was taken in the museum. The colours are dark and warm. The image
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories of his life and miracles, c. 1245–1250, tempera and gold on panel, 230 × 123 cm. Florence, Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Saint Francis of the Bardi Chapel* is the work closest to the dossal of Vico l'Abate. It has stood on the altar of the Bardi chapel of Santa Croce in Florence since 1595. Saint Francis stands frontally in his brown habit. Two angels appear in the gable above him. Twenty small scenes of his life and miracles surround him.
+The Saint Francis of the Bardi Chapel is the work closest to the dossal of Vico l'Abate. It has stood on the altar of the Bardi chapel of Santa Croce in Florence since 1595. Saint Francis stands frontally in his brown habit. Two angels appear in the gable above him. Twenty small scenes of his life and miracles surround him.
 
 The anonymous author is called the Maestro del San Francesco Bardi. Garrison dated his activity from about 1240 to about 1260. He saw him, like the master of Vico l'Abate, as a Florentine painter who had absorbed Lucchese art. Garrison kept the two painters distinct but closely linked. The dates of the panel remain debated.
 

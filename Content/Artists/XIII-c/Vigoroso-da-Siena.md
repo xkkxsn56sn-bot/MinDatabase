@@ -258,7 +258,7 @@ The dossal also reveals something about patronage. Cistercian nuns in Perugia or
   <figcaption>Vigoroso da Siena, Dossal with the Virgin and Child, Saints Mary Magdalene, John the Baptist, John the Evangelist and Juliana, the blessing Redeemer and four angels, 1291, tempera on panel, 153 × 233 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 32. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dossale_di_santa_giuliana,_1291,_da_s._giuliana_a_pg,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Dossal of Santa Giuliana* is the only work that can be given to Vigoroso with certainty. It is a wide panel with a gold ground. Five half-length figures stand under round arches. Five pointed cusps rise above them. The whole is closed by a red frame and a lettered strip at the bottom.
+The Dossal of Santa Giuliana is the only work that can be given to Vigoroso with certainty. It is a wide panel with a gold ground. Five half-length figures stand under round arches. Five pointed cusps rise above them. The whole is closed by a red frame and a lettered strip at the bottom.
 
 The Virgin and Child occupy the centre. On the left stand Saint Mary Magdalene and Saint John the Baptist. On the right stand Saint John the Evangelist and Saint Juliana. The central cusp holds the blessing Redeemer. The four smaller cusps hold angels.
 
@@ -281,7 +281,7 @@ The photograph was taken in the Galleria Nazionale dell'Umbria. It shows the pan
   <figcaption>Vigoroso da Siena, Dossal of Santa Giuliana, detail of the central cusp with the blessing Redeemer, 1291, tempera on panel. Perugia, Galleria Nazionale dell'Umbria, inv. 32. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dossale_di_santa_giuliana,_1291,_da_s._giuliana_a_pg,_05_redentore.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Blessing Redeemer* fills the central cusp of the dossal. Christ is shown half-length, facing the viewer. He blesses with his right hand. In his left he holds a small rolled scroll, tied with a red cord. Behind his head is a red cross-halo decorated with small lozenges.
+The Blessing Redeemer fills the central cusp of the dossal. Christ is shown half-length, facing the viewer. He blesses with his right hand. In his left he holds a small rolled scroll, tied with a red cord. Behind his head is a red cross-halo decorated with small lozenges.
 
 Christ wears a blue tunic and a pink mantle. Bellosi singled out this pink as a colour of Sienese tradition. He called it a «pink enamel». The same colour appears in painters of the previous generation in Siena. It returns later in the works of Duccio.
 
@@ -304,7 +304,7 @@ The photograph shows the cusp in close-up. It allows the brushwork of the face a
   <figcaption>Vigoroso da Siena, Dossal of Santa Giuliana, detail of the Virgin and Child, 1291, tempera on panel. Perugia, Galleria Nazionale dell'Umbria, inv. 32. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dossale_di_santa_giuliana,_1291,_da_s._giuliana_a_pg,_05_madonna_col_bambino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Virgin and Child* stand under the central arch of the dossal. The Virgin wears a very dark blue mantle that covers her head. A red edge frames her face. She holds the Child on her left arm. Her head is tilted towards him.
+The Virgin and Child stand under the central arch of the dossal. The Virgin wears a very dark blue mantle that covers her head. A red edge frames her face. She holds the Child on her left arm. Her head is tilted towards him.
 
 The Child wears a red garment. He has a cross-halo, decorated like that of the Redeemer above. He turns towards his mother and reaches out to her. His bare feet hang below her hand. His face is round, with large eyes.
 
@@ -327,7 +327,7 @@ The photograph shows the central arch and its figures. It allows the drawing of 
   <figcaption>Vigoroso da Siena, Dossal of Santa Giuliana, detail of Saint Mary Magdalene, 1291, tempera on panel. Perugia, Galleria Nazionale dell'Umbria, inv. 32. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dossale_di_santa_giuliana,_1291,_da_s._giuliana_a_pg,_02_maddalena.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Mary Magdalene* stands under the first arch on the left of the dossal. She is wrapped in a bright red mantle that also covers her head. Her right hand is raised to her breast. In her left she holds a small dark vessel. It is the jar of ointment with which she anointed Christ.
+Saint Mary Magdalene stands under the first arch on the left of the dossal. She is wrapped in a bright red mantle that also covers her head. Her right hand is raised to her breast. In her left she holds a small dark vessel. It is the jar of ointment with which she anointed Christ.
 
 The inscription below names her as SANCTA MARIA MADALENA. Her presence on the dossal suits a community of women. The national catalogue notes that she confirms the destination of the panel for nuns. She stands opposite Saint Juliana, at the other end of the row. The two female saints frame the two Saints John and the Virgin.
 
@@ -350,7 +350,7 @@ The photograph shows the arch and the figure in close-up. The zoom allows the lo
   <figcaption>Vigoroso da Siena, Dossal of Santa Giuliana, detail of Saint John the Baptist, 1291, tempera on panel. Perugia, Galleria Nazionale dell'Umbria, inv. 32. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dossale_di_santa_giuliana,_1291,_da_s._giuliana_a_pg,_03_giovanni_battista.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint John the Baptist* stands under the second arch from the left. He has long reddish hair and a full beard. He wears a dark garment and a reddish-brown mantle. A thin cross on a staff leans against his shoulder. With his right hand he points to a small white scroll.
+Saint John the Baptist stands under the second arch from the left. He has long reddish hair and a full beard. He wears a dark garment and a reddish-brown mantle. A thin cross on a staff leans against his shoulder. With his right hand he points to a small white scroll.
 
 The inscription below names him as SANCTUS IOHANNES BAPTISTA. He stands at the right hand of the Virgin. His counterpart on her left is Saint John the Evangelist. Santanicchia suggested that the two Saints John refer to the founder of the monastery, Cardinal John of Toledo. The national catalogue repeats this suggestion.
 
@@ -373,7 +373,7 @@ The photograph shows the arch and the figure. The zoom allows the face, the cros
   <figcaption>Vigoroso da Siena, Dossal of Santa Giuliana, detail of Saint John the Evangelist, 1291, tempera on panel. Perugia, Galleria Nazionale dell'Umbria, inv. 32. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dossale_di_santa_giuliana,_1291,_da_s._giuliana_a_pg,_06_giovanni_evangelista.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint John the Evangelist* stands under the second arch from the right. He is shown as a young man without a beard. His short hair is curly and reddish. He wears a dark green tunic and a red mantle. He holds a red book and raises his right hand before his chest.
+Saint John the Evangelist stands under the second arch from the right. He is shown as a young man without a beard. His short hair is curly and reddish. He wears a dark green tunic and a red mantle. He holds a red book and raises his right hand before his chest.
 
 The Evangelist stands at the left hand of the Virgin. He answers the Baptist, who stands at her right. The two Saints John frame the central group. Their presence may honour Cardinal John of Toledo, founder of the monastery. This reading was proposed by Santanicchia and is repeated by the national catalogue.
 
@@ -396,7 +396,7 @@ The photograph shows the arch and the figure. The zoom allows the face and the b
   <figcaption>Vigoroso da Siena, Dossal of Santa Giuliana, detail of the face of Saint John the Evangelist, 1291, tempera on panel. Perugia, Galleria Nazionale dell'Umbria, inv. 32. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dossale_di_santa_giuliana,_1291,_da_s._giuliana_a_pg,_07_giovanni_evangelista.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Face of Saint John the Evangelist* shows the painter's technique at close range. The head fills the picture. The eyes are large and brown, under arched brows. The nose is long and thin. The mouth is small and closed.
+The Face of Saint John the Evangelist shows the painter's technique at close range. The head fills the picture. The eyes are large and brown, under arched brows. The nose is long and thin. The mouth is small and closed.
 
 The flesh is built up in layers. A dark base gives the shadows. Over it the painter laid lighter tones and then thin strokes of white. Bellosi described this chiaroscuro as divided into very thin threads, laid with the tip of the brush. He found it most evident in the light parts of the faces, painted with white lead.
 
@@ -419,7 +419,7 @@ The photograph was taken very close to the panel. It shows every crack and loss 
   <figcaption>Vigoroso da Siena, Dossal of Santa Giuliana, detail of Saint Juliana, 1291, tempera on panel. Perugia, Galleria Nazionale dell'Umbria, inv. 32. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dossale_di_santa_giuliana,_1291,_da_s._giuliana_a_pg,_08_giuliana.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Juliana* stands under the first arch on the right. She wears a crown over a white veil. Her dress is red, with a rich pattern of small squares. Over it she wears a green mantle. She raises her right hand and holds a small white cross in her left.
+Saint Juliana stands under the first arch on the right. She wears a crown over a white veil. Her dress is red, with a rich pattern of small squares. Over it she wears a green mantle. She raises her right hand and holds a small white cross in her left.
 
 Saint Juliana was the patron of the monastery that commissioned the dossal. The inscription names her as SANCTA IULIANA. Her presence is the main reason to connect the panel with the Cistercian nuns of Santa Giuliana in Perugia. Santi made this connection in 1969. Later scholars have accepted it.
 
@@ -442,7 +442,7 @@ The photograph shows the arch and the figure. The zoom allows the crown and the 
   <figcaption>Attributed to Vigoroso da Siena (Bellosi), Initial M with the Twelve Apostles, second half of the thirteenth century, tempera and gold on parchment. Venice, Fondazione Giorgio Cini, inv. 55. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vigoroso_da_siena,_dodici_apostoli,_fondazione_cini_venezia,_seconda_met%C3%A0_del_XIII_secolo.jpg">anonymous</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Initial M with the Twelve Apostles* is a miniature probably cut out of a choir book. The letter M is formed by two bowls framed in gold and blue. Inside them the twelve apostles are arranged in two tiers. Each apostle has a gold halo. Above the letter are a red number and a line of text.
+The Initial M with the Twelve Apostles is a miniature probably cut out of a choir book. The letter M is formed by two bowls framed in gold and blue. Inside them the twelve apostles are arranged in two tiers. Each apostle has a gold halo. Above the letter are a red number and a line of text.
 
 The miniature is in the Fondazione Giorgio Cini in Venice, inventory 55. Zappasodi notes that it came from the Hoepli collection. Like many cut-out initials, it was removed from its book at an unknown date. The book itself has not been identified. Only the letter and a fragment of text survive.
 
@@ -465,7 +465,7 @@ The photograph was published on Commons from a website, not by the Fondazione Ci
   <figcaption>Johann Anton Ramboux, after Vigoroso da Siena, Virgin and Child, 1818–1843, pencil on paper, 376 × 583 mm (whole sheet; right half shown). Frankfurt am Main, Städel Museum, Bib. 2472 III 104A. Photo: <a href="https://commons.wikimedia.org/wiki/File:Klebeb%C3%A4nde,_Band_3,_Seite_104_(SM_bib2472iii104).png">Städel Museum</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Ramboux's Tracing of a Virgin and Child* is a nineteenth-century record of a painting by Vigoroso. Johann Anton Ramboux was a German painter who lived from 1790 to 1866. He spent many years in Italy and traced medieval paintings in outline. His tracings were bound in albums, now in the Städel Museum in Frankfurt. This sheet is in the third album.
+Ramboux's Tracing of a Virgin and Child is a nineteenth-century record of a painting by Vigoroso. Johann Anton Ramboux was a German painter who lived from 1790 to 1866. He spent many years in Italy and traced medieval paintings in outline. His tracings were bound in albums, now in the Städel Museum in Frankfurt. This sheet is in the third album.
 
 The sheet holds two tracings side by side. The left one is labelled «Matro Cecco / sec XIV». The right one, shown here, is labelled «Vigoroso / sec XIII». Both show the heads of a Virgin and Child. A later pencil note on the album page reads «Vigoroso A° 1292».
 
@@ -488,7 +488,7 @@ The image shows the right half of the album page. The yellowed tracing paper is 
   <figcaption>Cimabue, Crucifix, c. 1280, tempera on panel. Florence, Santa Croce; photograph by Fratelli Alinari, before 1900, showing the Cross before the flood of 1966. Photo: <a href="https://commons.wikimedia.org/wiki/File:Fotoreproductie_van_een_schildering_(vermoedelijk)_door_Cimabue,_voorstellende_Christus_aan_het_kruis_tussen_Maria_en_Johannes_FIRENZE_-_Chiesa_di_S._Croce._Il_Crocifisso._(titel_op_object),_RP-F-00-7987.jpg">Rijksmuseum</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Cimabue's Crucifix of Santa Croce* is one of the two works that Bellosi named as models for Vigoroso. It is a large painted Cross from the Franciscan church of Santa Croce in Florence. The dead Christ hangs with his body bent in a deep curve. The Virgin and Saint John mourn at the ends of the arms. The photograph shows the Cross as it was before 1966.
+Cimabue's Crucifix of Santa Croce is one of the two works that Bellosi named as models for Vigoroso. It is a large painted Cross from the Franciscan church of Santa Croce in Florence. The dead Christ hangs with his body bent in a deep curve. The Virgin and Saint John mourn at the ends of the arms. The photograph shows the Cross as it was before 1966.
 
 On 4 November 1966 the Arno flooded Florence. The Cross was then in the museum of Santa Croce and was submerged in water and mud. Much of its paint was lost. It was restored over many years and is now shown with its losses. Photographs taken before 1966 are therefore an important record.
 
@@ -511,7 +511,7 @@ The Cross is shown here for comparison. It is not by Vigoroso. The photograph al
   <figcaption>Cimabue, Virgin and Child in Majesty surrounded by six angels, c. 1280, tempera on panel. Paris, Musée du Louvre, INV 254. Photo: <a href="https://commons.wikimedia.org/wiki/File:La_Vierge_et_l%27Enfant_en_majest%C3%A9_entour%C3%A9s_de_six_anges_-_Cimabue_-_Mus%C3%A9e_du_Louvre_Peintures_INV_254_;_MR_159.jpg">Shonagon</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Cimabue's Maestà in the Louvre* is the second work that Bellosi named as a model for Vigoroso. The Virgin sits on a wooden throne with the Child on her knee. Six angels stand around the throne, three on each side. The panel is very tall, with a gabled top. Its frame is decorated with small medallions.
+Cimabue's Maestà in the Louvre is the second work that Bellosi named as a model for Vigoroso. The Virgin sits on a wooden throne with the Child on her knee. Six angels stand around the throne, three on each side. The panel is very tall, with a gabled top. Its frame is decorated with small medallions.
 
 The panel comes from the church of San Francesco in Pisa. It was taken to Paris in the early nineteenth century. It has been in the Louvre ever since. The museum restored it recently. The photograph shows it after the restoration.
 
@@ -534,7 +534,7 @@ The Maestà is shown here for comparison. It is not by Vigoroso. The photograph 
   <figcaption>Anonymous Florentine follower of Cimabue (associated with Vigoroso da Siena by Ferdinando Bologna), Painted Cross, c. 1280–1290, tempera on panel. Bagno a Ripoli, Santo Stefano a Paterno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifisso_su_tavola_della_fine_del_secolo_XIII,_chiesa_di_Santo_Stefano_a_Paterno_(Bagno_a_Ripoli).jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Painted Cross of Santo Stefano a Paterno* hangs in a small church near Florence, at Bagno a Ripoli. The dead Christ bends in a curve against a dark panel. The mourning Virgin and Saint John fill the ends of the arms. A red plaque with an inscription stands above the head. A roundel with a small half-length figure crowns the top.
+The Painted Cross of Santo Stefano a Paterno hangs in a small church near Florence, at Bagno a Ripoli. The dead Christ bends in a curve against a dark panel. The mourning Virgin and Saint John fill the ends of the arms. A red plaque with an inscription stands above the head. A roundel with a small half-length figure crowns the top.
 
 In 1960 Ferdinando Bologna associated the Cross with the dossal of Perugia. Both works depend closely on Cimabue. Marrone lists it among the works once linked with the painter. The Fondazione Zeri catalogues it as the work of an anonymous Florentine painter influenced by Cimabue. It dates it between about 1280 and 1290.
 

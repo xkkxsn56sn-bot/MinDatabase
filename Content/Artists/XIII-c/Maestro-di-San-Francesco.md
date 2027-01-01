@@ -140,7 +140,7 @@ The name was invented by <a href="/scholars.html#thode-heinrich">Henry Thode</a>
   <figcaption>Maestro di San Francesco (attributed), Saint Francis with Two Angels, thirteenth century, painted panel. Santa Maria degli Angeli, Assisi, Museo della Porziuncola. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_St._Francis._Saint_Francis_and_Angels,_13th_cent._,_Museo_della_Porziuncola,_Assisi.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This panel* gave the painter his modern name. Francis stands facing us in a grey-brown habit with a long knotted cord. His right hand holds a small gold cross before his chest. The left hand holds an open book. The wounds are visible on the hands and the feet. A slit in the habit shows the wound in the side; for Thode this was the first time that it was bared.
+This panel gave the painter his modern name. Francis stands facing us in a grey-brown habit with a long knotted cord. His right hand holds a small gold cross before his chest. The left hand holds an open book. The wounds are visible on the hands and the feet. A slit in the habit shows the wound in the side; for Thode this was the first time that it was bared.
 
 A dark cloth with a pattern of diamonds and a flowered border hangs behind the saint. Two angels stand behind it and are visible from the waist up. Each holds a staff and a red disc with a cross. The frame is set with red, blue and green pieces and with gilded discs. The name “Sanctus Franciscus” is written around the feet.
 
@@ -159,7 +159,7 @@ According to Ruth Wolff, the panel presents the wounds as seals, an idea of Bona
   <figcaption>The nave of the Lower Church of San Francesco, Assisi, seen from the entrance bay. Photograph printed in 1907. Cropped for this page. Image: <a href="https://archive.org/details/diemalerischedek00aube">Andreas Aubert, Die malerische Dekoration der San Francesco Kirche in Assisi, plate 2</a>, public domain.</figcaption>
 </figure>
 
-*The nave* is low and dark. Its walls and vaults were painted as one whole. The vaults show a starry sky, in which small convex mirrors caught the light. Broad bands of leaves, squares and cubes cover the ribs and frame the scenes. <a href="/scholars.html#tomei-alessandro">Alessandro Tomei</a> derives part of this ornament from French and English models. According to Romano, the painter also designed the frames and the ribs, and one plan governed the whole.
+The nave is low and dark. Its walls and vaults were painted as one whole. The vaults show a starry sky, in which small convex mirrors caught the light. Broad bands of leaves, squares and cubes cover the ribs and frame the scenes. <a href="/scholars.html#tomei-alessandro">Alessandro Tomei</a> derives part of this ornament from French and English models. According to Romano, the painter also designed the frames and the ribs, and one plan governed the whole.
 
 ### The programme
 
@@ -180,7 +180,7 @@ Romano sees different hands here. The Renunciation is close to painters trained 
   <figcaption>Maestro di San Francesco, Crucifixion, fragment with the Virgin, the holy women and Saint John, third quarter of the thirteenth century, wall painting. Assisi, San Francesco, Lower Church, north wall of the nave. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_Of_St_Francis_-_Scenes_from_the_Passion_of_Christ_-_Christ_on_the_Cross_-_WGA14500.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*In the second pair* Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>3</sup></a> sees Francis in a dream, holding up a falling church. The Crucifixion faces it. Little is left of Christ except an arm with a bleeding hand. Below it the Virgin bends towards John, and he takes her arm. Three women stand behind them. The halo of the Virgin is worked in gold, while those of the others are pale.
+In the second pair Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>3</sup></a> sees Francis in a dream, holding up a falling church. The Crucifixion faces it. Little is left of Christ except an arm with a bleeding hand. Below it the Virgin bends towards John, and he takes her arm. Three women stand behind them. The halo of the Virgin is worked in gold, while those of the others are pale.
 
 Gerhard Ruf, cited by Renner, recognised the exact moment. Christ is still alive and entrusts his mother to John. For Renner the pose of John answers that of Francis. John supports Mary as Francis supports the church of the Lateran, and Francis had called Mary the Virgin made Church. The Dream is not reproduced here; no free reproduction is available.
 
@@ -191,14 +191,14 @@ Gerhard Ruf, cited by Renner, recognised the exact moment. Christ is still alive
   <figcaption>Maestro di San Francesco, Sermon to the Birds, third quarter of the thirteenth century, wall painting. Assisi, San Francesco, Lower Church, south wall of the nave. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_Of_St_Francis_-_Scenes_from_the_Life_of_St_Francis_-_Francis_Preaching_to_the_Birds_-_WGA14503.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Francis bends* towards the birds with one hand stretched out. The other hand holds a red book. A hooded companion stands behind him. The birds stand in rows under a large tree. Smaller trees grow beside it.
+Francis bends towards the birds with one hand stretched out. The other hand holds a red book. A hooded companion stands behind him. The birds stand in rows under a large tree. Smaller trees grow beside it.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-14.jpg" alt="Right half of a wall painting, broken off on the left. A bearded man on a ladder holds the body of Christ, of which the legs remain. Saint John holds the hand of Christ to his face. A kneeling man works at the feet with pincers, and a woman raises a hand to her cheek.">
   <figcaption>Maestro di San Francesco, Deposition from the Cross, fragment, third quarter of the thirteenth century, wall painting. Assisi, San Francesco, Lower Church, north wall of the nave. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_Of_St_Francis_-_Scenes_from_the_Passion_of_Christ_-_Deposition_of_Christ_from_the_Cross_-_WGA14501.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*In the Deposition* an old man on the ladder supports the body. John presses the hand of Christ to his face. A kneeling man works at the feet with pincers. Behind John a woman lifts a hand to her cheek, and a small angel appears above. Christ has lost his head and chest. At the broken edge a strip of blue robe and a foot are what remains of the Virgin.
+In the Deposition an old man on the ladder supports the body. John presses the hand of Christ to his face. A kneeling man works at the feet with pincers. Behind John a woman lifts a hand to her cheek, and a small angel appears above. Christ has lost his head and chest. At the broken edge a strip of blue robe and a foot are what remains of the Virgin.
 
 Renner compares the tree of the birds with the cross. The followers of Francis gather around one, and those of Christ around the other. <a href="/scholars.html#scarpellini-pietro">Pietro Scarpellini</a> found the closest earlier Deposition in the wall paintings of the monastery of Mileševa, in Serbia.
 
@@ -209,14 +209,14 @@ Renner compares the tree of the birds with the cross. The followers of Francis g
   <figcaption>Maestro di San Francesco, Stigmatisation of Saint Francis, detail of the seraph, third quarter of the thirteenth century, wall painting. Assisi, San Francesco, Lower Church, south wall of the nave. Detail. Photograph printed in 1907. Cropped for this page. Image: <a href="https://archive.org/details/diemalerischedek00aube">Andreas Aubert, Die malerische Dekoration der San Francesco Kirche in Assisi, plate 5</a>, public domain.</figcaption>
 </figure>
 
-*Only the seraph* and the hem of the habit of Francis survive in the Stigmatisation. This old photograph shows the seraph. Its arms are open and its head leans to one side. Two wings cover the body, and the feet are bare. An inscription in verse runs under the scene. It partly repeats the verses of the panel of the Porziuncola.
+Only the seraph and the hem of the habit of Francis survive in the Stigmatisation. This old photograph shows the seraph. Its arms are open and its head leans to one side. Two wings cover the body, and the feet are bare. An inscription in verse runs under the scene. It partly repeats the verses of the panel of the Porziuncola.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-16.jpg" alt="Left half of a wall painting. The Virgin, in a dark mantle and with a gold halo, falls back with closed eyes into the arms of a woman. The dead Christ lies on a white slab, his flesh blackened. Two women and Saint John mourn behind it, and an angel flies above.">
   <figcaption>Maestro di San Francesco, Lamentation over the Dead Christ, fragment, third quarter of the thirteenth century, wall painting. Assisi, San Francesco, Lower Church, north wall of the nave. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_Of_St_Francis_-_Scenes_from_the_Passion_of_Christ_-_Lamentation_over_the_Dead_Christ_-_WGA14502.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*In the Lamentation* the dead Christ lies on a white slab. The Virgin faints. Her eyes are closed and she falls back into the arms of a woman. John and two other women mourn behind the slab. The body of Christ is dark because the white lead in the paint has blackened. Above the scene an inscription begins MULIERES SEDENTES AD MONUMENTUM, “The women sitting at the tomb”, and then breaks off.
+In the Lamentation the dead Christ lies on a white slab. The Virgin faints. Her eyes are closed and she falls back into the arms of a woman. John and two other women mourn behind the slab. The body of Christ is dark because the white lead in the paint has blackened. Above the scene an inscription begins MULIERES SEDENTES AD MONUMENTUM, “The women sitting at the tomb”, and then breaks off.
 
 Renner notes that the swoon is unusual, since the Virgin normally holds the head or the body of her son. He thinks that her pose answered that of Francis on the opposite wall. Both suffer with Christ.
 
@@ -263,35 +263,35 @@ San Francesco al Prato was the main Franciscan church of Perugia. Innocent IV<a 
   <figcaption>Maestro di San Francesco, Painted Cross from San Francesco al Prato, dated 1272, tempera on wood, 489 × 352 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 26. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Crusifix_Maestro_di_San_Francesco._Perugia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The cross* is almost five metres high and weighs 260 kilograms. It is made of two boards of poplar. Christ is dead. His head falls on his shoulder and his body bends in a long curve. Fields with a pattern like cloth fill the sides of the body.
+The cross is almost five metres high and weighs 260 kilograms. It is made of two boards of poplar. Christ is dead. His head falls on his shoulder and his body bends in a long curve. Fields with a pattern like cloth fill the sides of the body.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-17.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-17-zoom.jpg" alt="Top of the cross. A disc with a half-length blessing Christ holding a book. Below it the Virgin prays with raised hands between two angels in pink mantles. A red tablet carries an inscription in capitals.">
   <figcaption>Maestro di San Francesco, Painted Cross from San Francesco al Prato, 1272: Christ, the Virgin with two angels and the tablet. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_03_cristo_benedicente.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*At the top* Christ appears alive, half-length, in a disc. He blesses and holds an open book, whose text begins with EGO, “I”. Below him the Virgin prays with both hands raised, between two angels. The red tablet reads IHC NAZARENUS REX IUDEORUM, “Jesus of Nazareth, King of the Jews”. On the blue arms of the cross, beside the head, are the words REX GLORIE, “King of glory”.
+At the top Christ appears alive, half-length, in a disc. He blesses and holds an open book, whose text begins with EGO, “I”. Below him the Virgin prays with both hands raised, between two angels. The red tablet reads IHC NAZARENUS REX IUDEORUM, “Jesus of Nazareth, King of the Jews”. On the blue arms of the cross, beside the head, are the words REX GLORIE, “King of glory”.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-18.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-18-zoom.jpg" alt="Left end of the cross. The Virgin stands full-length on a gold ground in a dark mantle over a blue dress, with bowed head. Beside her is the bleeding hand of Christ on the blue arm of the cross.">
   <figcaption>Maestro di San Francesco, Painted Cross from San Francesco al Prato, 1272: the Virgin. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_04_maria_dolente.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Virgin* stands full-length at the end of the left arm. One hand is at her neck and the other points to her son. Her dark mantle ends in a zigzag edge of gold.
+The Virgin stands full-length at the end of the left arm. One hand is at her neck and the other points to her son. Her dark mantle ends in a zigzag edge of gold.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-19.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-19-zoom.jpg" alt="Right end of the cross. Saint John stands full-length on a gold ground, his cheek resting on his hand. He wears a red tunic and a pale mauve mantle.">
   <figcaption>Maestro di San Francesco, Painted Cross from San Francesco al Prato, 1272: Saint John. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_05_giovanni_dolente.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint John* stands at the other end. He rests his cheek on his hand, an old gesture of grief. The pale mantle over the red tunic falls in long, soft folds.
+Saint John stands at the other end. He rests his cheek on his hand, an old gesture of grief. The pale mantle over the red tunic falls in long, soft folds.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-20.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-20-zoom.jpg" alt="Foot of the cross. A small Saint Francis with a gold halo kneels and stretches both hands towards the large bleeding feet of Christ. His own hands and foot carry wounds. The ground is dark with a gold lattice.">
   <figcaption>Maestro di San Francesco, Painted Cross from San Francesco al Prato, 1272: Saint Francis at the feet of Christ. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_08_san_francesco.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Francis kneels* at the feet of Christ, much smaller than he is. He stretches out his hands towards the wounds without touching them. His own hands and foot are pierced too.
+Francis kneels at the feet of Christ, much smaller than he is. He stretches out his hands towards the wounds without touching them. His own hands and foot are pierced too.
 
 The motif has an older history. In 1236 [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html) painted a cross for San Francesco at Assisi, now lost. At its foot knelt Brother Elias<a href="/endnotes.html#fn-elia-cortona" class="footnote"><sup>6</sup></a>, who had ordered it. The image of Francis in this place became a model for many Franciscan crosses. An exhibition at Perugia in 2016 suggested that the cross of 1272 was perhaps the first of them. Renner thinks that it probably was not.
 
@@ -300,7 +300,7 @@ The motif has an older history. In 1236 [Giunta Pisano](/Content/Artists/XIII-c/
   <figcaption>Maestro di San Francesco, Painted Cross from San Francesco al Prato, 1272: the inscription with the date. Perugia, Galleria Nazionale dell'Umbria. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_09_sangue_e_iscrizione.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The inscription* reads ANNO DOMINI M.CC.LXXII T(EM)P(O)R(E) GREGORII P(A)P(E) X, “In the year of the Lord 1272, in the time of Pope Gregory X”. The pope is Gregory X<a href="/endnotes.html#fn-gregory-x" class="footnote"><sup>7</sup></a>. The text gives the year but not the painter. Many scholars think that the cross and the altarpiece were ordered together, while Romano placed some time between them. For Gordon the occasion was the tenth anniversary of the death of Egidio. Schultze thought of the election of the pope, which Cooper and Zappasodi find less likely.
+The inscription reads ANNO DOMINI M.CC.LXXII T(EM)P(O)R(E) GREGORII P(A)P(E) X, “In the year of the Lord 1272, in the time of Pope Gregory X”. The pope is Gregory X<a href="/endnotes.html#fn-gregory-x" class="footnote"><sup>7</sup></a>. The text gives the year but not the painter. Many scholars think that the cross and the altarpiece were ordered together, while Romano placed some time between them. For Gordon the occasion was the tenth anniversary of the death of Egidio. Schultze thought of the election of the pope, which Cooper and Zappasodi find less likely.
 
 The Italian state catalogue places the cross on the high altar. Cooper and Zappasodi leave the question open. It may have hung from a beam above the altar, or stood on a screen across the nave. It was chained to the ceiling. The back is painted red, in imitation of marble.
 
@@ -329,28 +329,28 @@ Egidio was buried in a carved sarcophagus of the fourth century, now in the orat
   <figcaption>Maestro di San Francesco, The Prophet Isaiah, c. 1272, tempera on wood, 54.5 × 25.5 cm. Assisi, San Francesco, Museo del Tesoro. Photo: <a href="https://commons.wikimedia.org/wiki/File:Frama_AssSC043.JPG">Frama</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Isaiah* stood next to the lost centre, at the left of the part that survives. His name is written between his feet. The scroll carries his words on the suffering servant, VERE LANGORES NOSTROS IPSE TULIT, “Truly he has borne our weaknesses”. The panel has been recorded at Assisi since 1919.
+Isaiah stood next to the lost centre, at the left of the part that survives. His name is written between his feet. The scroll carries his words on the suffering servant, VERE LANGORES NOSTROS IPSE TULIT, “Truly he has borne our weaknesses”. The panel has been recorded at Assisi since 1919.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-03.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-03-zoom.jpg" alt="Panel with a three-lobed top and a gold ground. The Virgin, standing on a stool, embraces the body of Christ as an old man on a ladder lowers it. Women hold one arm, Saint John holds the other, and a kneeling man pulls a nail from the feet.">
   <figcaption>Maestro di San Francesco, Deposition from the Cross, c. 1272, tempera on wood, 54 × 48.5 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 22. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:1_Master_of_Saint_Francis,_Double-sided_Polyptych._Deposition._c.1272._National_Gallery_of_Umbria,_Perugia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Deposition* repeats the scene painted in the nave at Assisi. Here it is complete. The Virgin has climbed on a small stool to take her son in her arms. An old man lowers the body from the ladder. Two women hold one hand of Christ and John holds the other. A kneeling man draws the nail from the feet with pincers. The cross is blue with a red edge.
+The Deposition repeats the scene painted in the nave at Assisi. Here it is complete. The Virgin has climbed on a small stool to take her son in her arms. An old man lowers the body from the ladder. Two women hold one hand of Christ and John holds the other. A kneeling man draws the nail from the feet with pincers. The cross is blue with a red edge.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-02.jpg" alt="Panel with a three-lobed top and a gold ground. The Virgin holds the dead Christ cheek to cheek. A woman in blue holds his feet and Saint John bends over his hand. Two men and three women mourn behind a dark red slab. An angel flies above.">
   <figcaption>Maestro di San Francesco, Lamentation over the Dead Christ, c. 1272, tempera on wood, 54 × 48.5 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 22. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:2_Master_of_Saint_Francis,_Double-sided_Polyptych._Lamentation._c.1272._National_Gallery_of_Umbria,_Perugia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Lamentation* is different from the one at Assisi. The Virgin does not faint. She holds her son and presses her cheek to his. A woman in blue holds his feet, and John bends over his hand. Next to the angel are the words RECEDAMUS AB HIS SEDIBUS, “Let us depart from this place”. Cooper and Zappasodi find the scene more intimate than the wall painting. They trace it to Byzantine painting of the later twelfth century.
+The Lamentation is different from the one at Assisi. The Virgin does not faint. She holds her son and presses her cheek to his. A woman in blue holds his feet, and John bends over his hand. Next to the angel are the words RECEDAMUS AB HIS SEDIBUS, “Let us depart from this place”. Cooper and Zappasodi find the scene more intimate than the wall painting. They trace it to Byzantine painting of the later twelfth century.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-23.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-23-zoom.jpg" alt="Panel with a three-lobed top. A young friar with a tonsure and a short beard raises his open right hand and holds an open book with red and black letters.">
   <figcaption>Maestro di San Francesco, Saint Anthony of Padua, c. 1272, tempera on wood, 49 × 23 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 21. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_frammenti_di_un_paliotto_a_due_facce,_da_s._francesco_al_prato_a_pg,_1272_ca._06_antonio_da_padova.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Anthony of Padua* closed the outer end, on the right. His book quotes Wisdom 7: INVOCAVI ET VENIT IN ME SPIRITUS SAPIENTIE ET INTELLECTUS, “I called, and the spirit of wisdom and understanding came to me”.
+Anthony of Padua closed the outer end, on the right. His book quotes Wisdom 7: INVOCAVI ET VENIT IN ME SPIRITUS SAPIENTIE ET INTELLECTUS, “I called, and the spirit of wisdom and understanding came to me”.
 
 #### The side of the apostles
 
@@ -359,37 +359,37 @@ Egidio was buried in a carved sarcophagus of the fourth century, now in the orat
   <figcaption>Maestro di San Francesco, Saint Francis, 46 × 21.7 cm, inv. 24, and Saint Peter, 48 × 23 cm, inv. 456, c. 1272, tempera on wood. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_frammenti_di_un_paliotto_a_due_facce,_da_s._francesco_al_prato_a_pg,_1272_ca._02_ss._francesco_e_pietro.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Francis* is on the left of this photograph. He stands in the row of the apostles as if he were one of them. He shows the wounds and holds a red cross. The book reads CHRISTO CONFIXUS SUM CRUCI, “With Christ I am nailed to the cross”, from the letter to the Galatians.
+Francis is on the left of this photograph. He stands in the row of the apostles as if he were one of them. He shows the wounds and holds a red cross. The book reads CHRISTO CONFIXUS SUM CRUCI, “With Christ I am nailed to the cross”, from the letter to the Galatians.
 
-*Peter*, on the right, holds the keys and a scroll. The panel was in the Stoclet collection in Brussels. It was later in Cleveland and Paris and with the dealer De Carlo. It was sold in Florence on 19 April 2001. Since 14 January 2002 it has been in the museum of Perugia.
+Peter, on the right, holds the keys and a scroll. The panel was in the Stoclet collection in Brussels. It was later in Cleveland and Paris and with the dealer De Carlo. It was sold in Florence on 19 April 2001. Since 14 January 2002 it has been in the museum of Perugia.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-05.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-05-zoom.jpg" alt="Panel with two apostles under one round arch on a gold ground. The one in front has a dark beard, a red patterned mantle and a closed book. A white-haired apostle stands close behind him.">
   <figcaption>Maestro di San Francesco, Saints Bartholomew and Simon, c. 1272, tempera on wood, 47.6 × 22.9 cm. New York, The Metropolitan Museum of Art, Robert Lehman Collection, 1975.1.104. Background darkened for this page. Image: <a href="https://www.metmuseum.org/art/collection/search/459046">The Metropolitan Museum of Art</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
 </figure>
 
-*Bartholomew and Simon* share one arch. One stands behind the other. The names are written on the arch. Schultze noticed that ancient sarcophagi also place two figures in one niche. The doubling left an arch free for Francis.
+Bartholomew and Simon share one arch. One stands behind the other. The names are written on the arch. Schultze noticed that ancient sarcophagi also place two figures in one niche. The doubling left an arch free for Francis.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-25.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-25-zoom.jpg" alt="Panel with a standing apostle under a round arch on a gold ground. He has a brown beard, a dark blue mantle over a pink tunic and a scroll in one hand. Letters run along the arch.">
   <figcaption>Maestro di San Francesco, Saint James the Less, c. 1272, tempera on wood, 48.3 × 22.5 cm. Washington, National Gallery of Art, 1952.5.15. Image: <a href="https://commons.wikimedia.org/wiki/File:5_Master_of_Saint_Francis._Double-sided_Polyptych._Saint_James_Minor._ca_1272_National_Gallery_of_Art,_Washington.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*James the Less* is named on the arch. The inscription begins SANCTUS IACOBUS ALPHEI, “Saint James, son of Alphaeus”. The dark blue mantle falls from his shoulders in broad curves. In the corners one can see the empty places of the glass discs.
+James the Less is named on the arch. The inscription begins SANCTUS IACOBUS ALPHEI, “Saint James, son of Alphaeus”. The dark blue mantle falls from his shoulders in broad curves. In the corners one can see the empty places of the glass discs.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-26.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-26-zoom.jpg" alt="Panel with a standing apostle under a round arch on a gold ground. He has short grey hair and a grey beard, a red tunic and a pale mauve mantle, and holds a tied scroll.">
   <figcaption>Maestro di San Francesco, Saint John the Evangelist, c. 1272, tempera on wood, 48.3 × 23.5 cm. Washington, National Gallery of Art, 1952.5.16. Image: <a href="https://commons.wikimedia.org/wiki/File:8_Master_of_Saint_Francis,_Double-sided_Polyptych._Saint_John_the_Evangelist._ca._1272,_National_Gallery_of_Art,_Washington.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*John the Evangelist* is shown as an old man, not as the youth of the Passion scenes. The two panels in Washington and that in New York had been in the Camposanto Teutonico in Rome until 1921.
+John the Evangelist is shown as an old man, not as the youth of the Passion scenes. The two panels in Washington and that in New York had been in the Camposanto Teutonico in Rome until 1921.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-27.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-27-zoom.jpg" alt="Panel with a standing apostle under a round arch on a gold ground. He has untidy hair and a pointed beard, a bright red tunic and a brown mantle. He turns his head down and raises one hand.">
   <figcaption>Maestro di San Francesco, Saint Andrew, c. 1272, tempera on wood, 48 × 22.5 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 23. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_frammenti_di_un_paliotto_a_due_facce,_da_s._francesco_al_prato_a_pg,_1272_ca._03_s._andrea.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Andrew* was long called Matthew. The restoration of the 1990s made the inscription legible again. He raises one hand as if he were speaking.
+Andrew was long called Matthew. The restoration of the 1990s made the inscription legible again. He raises one hand as if he were speaking.
 
 #### Its place in the history of altarpieces
 
@@ -404,28 +404,28 @@ Among Franciscan altarpieces that can be dated, Cooper and Zappasodi place this 
   <figcaption>Maestro di San Francesco (attributed), Double-sided processional cross, one side, c. 1270–1280, tempera on wood, 128 × 78 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 18. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_San_Francesco,_Croce_processionale_bifacciale,_1270-1280,_tempera_su_tavola,_cm_128,5x78._Perugia,_Galleria_Nazionale_dell%E2%80%99Umbria_recto.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This cross* was made for processions and is painted on both sides. The dead Christ appears on each. On this side the Virgin prays at the top between two angels. Below, she and John stand beside the body on a gold ground. Orange and blue discs decorate the ends of the arms. Romano found the cross very close to the works by the painter's own hand after the cleaning of 1993–94. The Fondazione Zeri dates it to about 1270–1280.
+This cross was made for processions and is painted on both sides. The dead Christ appears on each. On this side the Virgin prays at the top between two angels. Below, she and John stand beside the body on a gold ground. Orange and blue discs decorate the ends of the arms. Romano found the cross very close to the works by the painter's own hand after the cleaning of 1993–94. The Fondazione Zeri dates it to about 1270–1280.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-28.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-28-zoom.jpg" alt="Lower end of the cross. A friar in a dark habit kneels and presses his face to the bleeding foot of Christ. The blood runs down over a rock and reaches a white skull in a cave.">
   <figcaption>Maestro di San Francesco (attributed), Double-sided processional cross: Saint Francis and the skull of Adam. Perugia, Galleria Nazionale dell'Umbria, inv. 18. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_processionale_a_due_facce,_da_s.m._della_misericordia_a_pg,_1272_ca._04_francesco_e_teschio_di_adamo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Francis* presses his face to the foot of Christ and holds it with both hands. The blood runs past him, over the rock of Golgotha, and reaches the skull. The red letters above him give his name. On the cross of 1272 he only stretches out his hands.
+Francis presses his face to the foot of Christ and holds it with both hands. The blood runs past him, over the rock of Golgotha, and reaches the skull. The red letters above him give his name. On the cross of 1272 he only stretches out his hands.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-10.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-10-zoom.jpg" alt="Painted cross on a black ground. The dead Christ bends to the left between the Virgin in a dark mantle and Saint John in red. An inscription is at the top. There is no kneeling figure at the feet.">
   <figcaption>Maestro di San Francesco (attributed), Double-sided processional cross, the other side, c. 1270–1280, tempera on wood, 128 × 78 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 18. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_San_Francesco,_Croce_processionale_bifacciale,_1270-1280,_tempera_su_tavola,_cm_128,5x78._Perugia,_Galleria_Nazionale_dell%E2%80%99Umbria,_verso.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The other side* is simpler. The name of Jesus of Nazareth, King of the Jews, takes the place of the Virgin with the angels. There is no Francis and no skull.
+The other side is simpler. The name of Jesus of Nazareth, King of the Jews, takes the place of the Virgin with the angels. There is no Francis and no skull.
 
 <figure>
   <img src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-29.jpg" data-zoom-src="/Images/Maestro-di-San-Francesco/maestro-di-san-francesco-29-zoom.jpg" alt="The Virgin and Saint John on either side of the body of Christ, on a cracked gold ground. She wears a dark mantle over a pink dress, he a red mantle over a grey-green tunic. The brown loincloth has gold lines.">
   <figcaption>Maestro di San Francesco (attributed), Double-sided processional cross: the Virgin and Saint John. Perugia, Galleria Nazionale dell'Umbria, inv. 18. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_processionale_a_due_facce,_da_s.m._della_misericordia_a_pg,_1272_ca._07_dolenti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The two mourners* rest their heads on their hands. The colours are not the same as on the first side. Fine lines of gold follow the folds of the loincloth.
+The two mourners rest their heads on their hands. The colours are not the same as on the first side. Fine lines of gold follow the folds of the loincloth.
 
 ### The cross in London
 
@@ -434,7 +434,7 @@ Among Franciscan altarpieces that can be dated, Cooper and Zappasodi place this 
   <figcaption>Maestro di San Francesco or a close follower, Crucifix, about 1265–70, egg tempera on wood, 91.8 × 70.6 cm. London, National Gallery, NG6361. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Master_of_St_Francis._Crucifix_London_NG.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This cross* is one half of an object that was once painted on both sides. It was later cut in two. The figures stand beside the body of Christ, not at the ends of the arms. On the left Mary Magdalene, in red, holds up the Virgin, and another woman stands behind them. On the right are John, with a hand on his cheek, and a Roman soldier.
+This cross is one half of an object that was once painted on both sides. It was later cut in two. The figures stand beside the body of Christ, not at the ends of the arms. On the left Mary Magdalene, in red, holds up the Virgin, and another woman stands behind them. On the right are John, with a hand on his cheek, and a Roman soldier.
 
 Gilded discs fill the ends of the arms. They probably once held glass. The disc above the head may have held a relic. The ends of the arms were repainted and gilded again, and the inscription at the top is not original. The frame is.
 
@@ -447,7 +447,7 @@ The cross was in the Stoclet collection in 1925. The National Gallery bought it 
   <figcaption>Maestro di San Francesco (attributed), Painted Cross, before 1272 according to Gordon and Romano. Paris, Musée du Louvre. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_croce_dipinta,_umbria_1262-70_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross in Paris* resembles that in London in form and in the place of the figures. The Virgin joins her hands on her breast, and a woman stands behind her. John lifts a hand to his face, beside a man in a red mantle. The loincloth is white with dark stripes. Metal studs run along the frame. Gordon published the cross in 1984. According to the Italian state catalogue, she and Romano placed this cross and that in London a few years before 1272.
+The cross in Paris resembles that in London in form and in the place of the figures. The Virgin joins her hands on her breast, and a woman stands behind her. John lifts a hand to his face, beside a man in a red mantle. The loincloth is white with dark stripes. Metal studs run along the frame. Gordon published the cross in 1984. According to the Italian state catalogue, she and Romano placed this cross and that in London a few years before 1272.
 
 ## Other Attributions
 

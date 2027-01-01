@@ -222,7 +222,7 @@ On 26 September 1997 an earthquake struck Assisi. Parts of the vaults of the upp
   <figcaption>Maestro delle Storie di Isacco, Isaac Blessing Jacob, about 1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, third bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_of_the_Isaac_Stories_-_Scenes_from_the_Old_Testament_-_Isaac_Blessing_Jacob_-_WGA14569.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Isaac Blessing Jacob* is the first of the two scenes that give the master his name. It shows the moment told in Genesis 27, when the blind Isaac blesses his younger son Jacob in place of the elder, Esau. The fresco stands on the right wall of the nave of the upper church, in the third bay from the transept. It is the left one of the two scenes painted on either side of the window. A painted border with geometric patterns frames it.
+Isaac Blessing Jacob is the first of the two scenes that give the master his name. It shows the moment told in Genesis 27, when the blind Isaac blesses his younger son Jacob in place of the elder, Esau. The fresco stands on the right wall of the nave of the upper church, in the third bay from the transept. It is the left one of the two scenes painted on either side of the window. A painted border with geometric patterns frames it.
 
 The scene takes place inside a room built like a box. Thin columns stand at the corners and support an architrave decorated with bands of colour. At the back hang red curtains with a pattern of small motifs. At the right a narrow door opens in the side wall. The depth of the room is clearly marked by the side wall and the door.
 
@@ -245,7 +245,7 @@ The photograph comes from the Web Gallery of Art and shows the whole scene with 
   <figcaption>Maestro delle Storie di Isacco, Isaac Blessing Jacob, detail with Jacob, about 1290, fresco. Assisi, basilica of San Francesco, upper church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_079.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows Jacob, the younger son of Isaac, in the first of the two scenes. He stands at the right of the bed, holding the dish of meat. His face is turned to the left, towards his father. A gold halo surrounds his head. The detail allows us to see the painting at close range.
+This detail shows Jacob, the younger son of Isaac, in the first of the two scenes. He stands at the right of the bed, holding the dish of meat. His face is turned to the left, towards his father. A gold halo surrounds his head. The detail allows us to see the painting at close range.
 
 Jacob's face is young and smooth, with a straight nose and full lips. His curly hair falls to his neck in reddish-brown locks. The face is modelled with delicate shading at the cheek and the jaw. His eyes look steadily towards Isaac. The expression is calm, almost withdrawn.
 
@@ -268,7 +268,7 @@ The photograph comes from The Yorck Project, a collection of reproductions publi
   <figcaption>Maestro delle Storie di Isacco, Isaac and Esau, about 1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, third bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_080.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Isaac and Esau* is the second scene of the master. It is also called Isaac Rejecting Esau or Esau before Isaac, the title Mather used in 1923. It stands to the right of the window of the bay, beside Isaac Blessing Jacob. It shows the moment when Esau returns with the dish he has prepared. Isaac realizes that he has already blessed another son.
+Isaac and Esau is the second scene of the master. It is also called Isaac Rejecting Esau or Esau before Isaac, the title Mather used in 1923. It stands to the right of the window of the bay, beside Isaac Blessing Jacob. It shows the moment when Esau returns with the dish he has prepared. Isaac realizes that he has already blessed another son.
 
 Isaac lies on the bed, better preserved than in the first scene. He wears a red tunic, and a pale blue-green blanket covers his legs. His head is turned to the left and his eyes are blind. He raises his right hand as if speaking. With the left he reaches back towards Esau, as Thode described.
 
@@ -291,7 +291,7 @@ The photograph comes from The Yorck Project and shows the scene without its bord
   <figcaption>Maestro delle Storie di Isacco, Isaac and Esau, detail with Isaac, Esau and Rebecca, about 1290, fresco. Assisi, basilica of San Francesco, upper church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_of_the_Isaac_Stories_-_Scenes_from_the_Old_Testament_-_Isaac_Rejecting_Esau_(detail)_-_WGA14572.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the three main figures of Isaac and Esau. Isaac reclines at the left, Esau stands behind him and Rebecca at the right. The detail brings the faces closer than the photograph of the whole scene. It shows how the master gave each figure a different expression. The three figures form a group joined by their gazes.
+This detail shows the three main figures of Isaac and Esau. Isaac reclines at the left, Esau stands behind him and Rebecca at the right. The detail brings the faces closer than the photograph of the whole scene. It shows how the master gave each figure a different expression. The three figures form a group joined by their gazes.
 
 Isaac's head is large and noble. His long white beard falls in waves over his chest. His blind eyes look into the void. His raised hand seems to stop Esau, or to express his surprise. A broad gold halo surrounds his head.
 
@@ -314,7 +314,7 @@ The photograph comes from the Web Gallery of Art. It is a horizontal detail of t
   <figcaption>Assisi, basilica of San Francesco, upper church, right wall of the nave, third bay from the transept, with the Stories of Isaac beside the window and scenes VII–IX of the life of Saint Francis below. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_superiore_di_san_francesco,_maestro_di_isacco_e_storie_di_san_francesco_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This photograph* shows the bay in which the master worked. It is the third bay from the transept on the right wall of the nave, the second from the entrance. In the centre rises a tall window with two lights and stained glass. The two Stories of Isaac stand on either side of the window. Each is enclosed in a painted frame.
+This photograph shows the bay in which the master worked. It is the third bay from the transept on the right wall of the nave, the second from the entrance. In the centre rises a tall window with two lights and stained glass. The two Stories of Isaac stand on either side of the window. Each is enclosed in a painted frame.
 
 The two scenes occupy the middle register of the wall. Above them, in the lunettes under the vault, are older scenes, much damaged. The Expulsion from Paradise in this bay is probably by Jacopo Torriti according to Boskovits in the *Dizionario Biografico*; other scholars give it to the Maestro della Cattura or to Cimabue. Below the scenes of Isaac runs the lowest register, with the life of Saint Francis. The three registers thus show three phases of the work.
 
@@ -337,7 +337,7 @@ The view also shows the condition of the wall. The lunettes above are damaged, w
   <figcaption>Assisi, basilica of San Francesco, the nave of the upper church seen from the crossing. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Francesco_(Assisi)_06_05_2026_28.jpg">Effems</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This view* shows the nave of the upper church as a whole. It is taken from near the altar, looking towards the entrance wall with its rose window. On both sides, the walls are covered with frescoes in three registers. The vaults are painted blue with gold stars. The photograph shows the setting in which the master worked.
+This view shows the nave of the upper church as a whole. It is taken from near the altar, looking towards the entrance wall with its rose window. On both sides, the walls are covered with frescoes in three registers. The vaults are painted blue with gold stars. The photograph shows the setting in which the master worked.
 
 The nave has four bays. The decoration began at the crossing, in the foreground of the photograph, and moved towards the entrance. The painters worked from the top of the walls downwards. The Stories of Isaac are on the right wall as one faces the altar, the left in this photograph. They stand in the bay before the one nearest the entrance.
 
@@ -360,7 +360,7 @@ The photograph was taken in May 2026 and released into the public domain. It sho
   <figcaption>Vault of the Doctors of the Church, before 1997, fresco. Assisi, basilica of San Francesco, upper church, fourth bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_063.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The vault of the Doctors of the Church* covers the bay nearest the entrance of the upper church. It is the fourth bay from the transept. In its four webs sit Saint Gregory, Saint Augustine, Saint Ambrose and Saint Jerome. Each sits at a desk under a painted architecture. The vault was painted after the Stories of Isaac.
+The vault of the Doctors of the Church covers the bay nearest the entrance of the upper church. It is the fourth bay from the transept. In its four webs sit Saint Gregory, Saint Augustine, Saint Ambrose and Saint Jerome. Each sits at a desk under a painted architecture. The vault was painted after the Stories of Isaac.
 
 The four Doctors were the great teachers of the Latin Church. In 1295 Boniface VIII established their feast with a solemn rite. One entry of the *Enciclopedia dell'Arte Medievale* links the vault to this decree and places it after 1295. Other scholars place it immediately after the Isaac scenes, without a precise date. The question of its date remains open.
 
@@ -383,7 +383,7 @@ The photograph shows the whole vault from below in high resolution. The zoom all
   <figcaption>Saint Jerome with a scribe, from the vault of the Doctors of the Church, before 1997, fresco. Assisi, basilica of San Francesco, upper church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_Of_The_Isaac_Stories_-_The_Doctors_of_the_Church_(detail_of_St_Jerome)_-_WGA14567.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This web of the vault* shows Saint Jerome, as the inscription S. IERONIMUS DOCTOR states. It is the web that collapsed in the earthquake of 1997. The photograph shows it as it was before the collapse. It is one of the few good records of this part of the vault.
+This web of the vault shows Saint Jerome, as the inscription S. IERONIMUS DOCTOR states. It is the web that collapsed in the earthquake of 1997. The photograph shows it as it was before the collapse. It is one of the few good records of this part of the vault.
 
 Jerome sits at the left on a tall chair, under a canopy. He is an old man with a white beard, in a white robe and a red mantle. He reads a book placed on a desk. The desk stands on twisted columns, with shelves and a small cupboard above. The architecture rises in steps around him.
 
@@ -406,7 +406,7 @@ The photograph comes from the Web Gallery of Art. Its size does not allow a zoom
   <figcaption>Vault of the Doctors of the Church after the restoration, fresco. Assisi, basilica of San Francesco, upper church, fourth bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Chiesa_superiore_di_san_francesco,_volta_dei_dottori_della_chiesa.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This photograph* shows the vault of the Doctors as it appears today, after the restoration. It was taken from directly below, in 2012. A lamp hangs from the centre of the vault. The four webs with the Doctors are visible around it. One web shows large gaps in the painting.
+This photograph shows the vault of the Doctors as it appears today, after the restoration. It was taken from directly below, in 2012. A lamp hangs from the centre of the vault. The four webs with the Doctors are visible around it. One web shows large gaps in the painting.
 
 The damaged web is that of Saint Jerome. It fell during the earthquake of 26 September 1997. The fragments were collected from the floor of the nave and sorted. They were then put back in their places on the vault. Where fragments were missing, the plaster was left in a neutral tone.
 
@@ -429,7 +429,7 @@ The photograph is shared under a CC BY-SA licence. The zoom shows the four webs 
   <figcaption>The Lamentation over the dead Christ, detail, 1290s, fresco. Assisi, basilica of San Francesco, upper church, left wall of the nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Scenes_from_the_New_Testament_-_Lamentation_(detail)_-_WGA09161.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Lamentation* is one of the last scenes of the New Testament cycle on the left wall of the nave. It shows the mourning over the body of Christ after the Deposition. The detail shows the dead Christ, the Virgin, Saint John and some of the holy women. The scene is badly damaged, but its group of figures is still impressive. It is one of the works that some scholars attribute to the master of Isaac.
+The Lamentation is one of the last scenes of the New Testament cycle on the left wall of the nave. It shows the mourning over the body of Christ after the Deposition. The detail shows the dead Christ, the Virgin, Saint John and some of the holy women. The scene is badly damaged, but its group of figures is still impressive. It is one of the works that some scholars attribute to the master of Isaac.
 
 Christ lies across the lower part of the scene. His body is pale and stiff, with the wound in his side. The Virgin bends her face close to his and holds his head. Saint John leans over the body, his face full of grief. The heads with their gold haloes form a close group.
 
@@ -452,7 +452,7 @@ The photograph comes from the Web Gallery of Art. Its size does not allow a zoom
   <figcaption>Cimabue, Crucifixion, 1277–1280 or 1288–1292, fresco. Assisi, basilica of San Francesco, upper church, left transept. Image: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_crocifissione_del_transetto_sinistro.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Cimabue's Crucifixion* covers a wall of the left transept of the upper church. Cimabue and his workshop painted the transept and the apse before the decoration of the nave. Their date is discussed between the pontificates of Nicholas III and Nicholas IV. The Crucifixion is the most famous of their frescoes. It shows the art that the master of Isaac knew when he came to Assisi.
+Cimabue's Crucifixion covers a wall of the left transept of the upper church. Cimabue and his workshop painted the transept and the apse before the decoration of the nave. Their date is discussed between the pontificates of Nicholas III and Nicholas IV. The Crucifixion is the most famous of their frescoes. It shows the art that the master of Isaac knew when he came to Assisi.
 
 Christ hangs on a tall cross in the centre. His body bends strongly to the left. Angels fly around him, some with their arms raised in grief. Below, crowds stand on both sides of the cross. At the foot, a small friar, Saint Francis, kneels and embraces the wood.
 
@@ -475,7 +475,7 @@ The photograph shows the whole fresco with its frame at the bottom. Its yellow t
   <figcaption>Attributed to Jacopo Torriti, The Creation of the World, about 1288–1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, upper register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_Torriti_-_Creation_of_the_World_-_WGA23028.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Creation of the World* is the first scene of the Old Testament cycle on the right wall of the nave. It stands in the upper register, in the bay next to the crossing. Tomei attributes it to Jacopo Torriti himself, as most scholars do. Some, among them Bologna and Belting, gave it to a very close collaborator. Torriti probably directed the works when the decoration of the nave began under Nicholas IV. The scene shows the style of the painters who preceded the master of Isaac.
+The Creation of the World is the first scene of the Old Testament cycle on the right wall of the nave. It stands in the upper register, in the bay next to the crossing. Tomei attributes it to Jacopo Torriti himself, as most scholars do. Some, among them Bologna and Belting, gave it to a very close collaborator. Torriti probably directed the works when the decoration of the nave began under Nicholas IV. The scene shows the style of the painters who preceded the master of Isaac.
 
 The Creator appears at the top in a large circle of light. He has the face of Christ, with long hair and a beard. His arms are spread as he creates the world. The circle is surrounded by small figures of angels. The image follows a tradition of Roman and Byzantine art.
 
@@ -498,7 +498,7 @@ The photograph comes from the Web Gallery of Art. Its size does not allow a zoom
   <figcaption>Pietro Cavallini, apostles from the Last Judgement, about 1290, fresco. Rome, Santa Cecilia in Trastevere, nuns' choir. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_cavallini,_apostoli_da_un_giudizio_universale,_s._cecilia_in_trastevere,_1289-93_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These apostles* belong to the Last Judgement painted by Pietro Cavallini in the church of Santa Cecilia in Trastevere, Rome. The fresco survives on the inner wall of the façade, now in the choir of the nuns. It is dated to around 1290. The apostles sit on thrones on either side of Christ the Judge. The detail shows three of them.
+These apostles belong to the Last Judgement painted by Pietro Cavallini in the church of Santa Cecilia in Trastevere, Rome. The fresco survives on the inner wall of the façade, now in the choir of the nuns. It is dated to around 1290. The apostles sit on thrones on either side of Christ the Judge. The detail shows three of them.
 
 The apostles are seated on wooden thrones with high backs. They wear long tunics and mantles in soft colours: grey, red, green and mauve. Their faces are bearded and serious. Each has a gold halo. They turn slightly towards the centre of the composition.
 
@@ -521,7 +521,7 @@ The photograph was taken by Sailko and is shared under a CC BY licence. It has b
   <figcaption>Pietro Cavallini, The Birth of the Virgin, about 1291, mosaic. Rome, Santa Maria in Trastevere, apse. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_cavallini,_storie_della_vergine_commissionate_da_bernardo_stefaneschi,_1291,_nativit%C3%A0_di_maria.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Birth of the Virgin* is one of the mosaics of the life of the Virgin made by Pietro Cavallini in Santa Maria in Trastevere, Rome. The series decorates the lower part of the apse. It was made around 1291, in the same years as the Isaac scenes at Assisi. The mosaic shows Saint Anne after the birth of Mary. It offers a close comparison with the master's interiors.
+The Birth of the Virgin is one of the mosaics of the life of the Virgin made by Pietro Cavallini in Santa Maria in Trastevere, Rome. The series decorates the lower part of the apse. It was made around 1291, in the same years as the Isaac scenes at Assisi. The mosaic shows Saint Anne after the birth of Mary. It offers a close comparison with the master's interiors.
 
 Saint Anne lies on a bed at the left, in a dark mantle. Her head rests on a pillow and her body is wrapped in a long covering. Women come to her with food and drink. In the foreground, two midwives bathe the newborn Mary in a basin. The scene is full of domestic detail.
 
@@ -544,7 +544,7 @@ The photograph was taken by Sailko and is shared under a CC BY licence. The zoom
   <figcaption>The Homage of a Simple Man, scene I of the life of Saint Francis, about 1295–1300, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, first bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_064.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Homage of a Simple Man* is the first scene of the life of Saint Francis in the upper church. It stands on the lowest register of the right wall, in the bay next to the crossing. It shows the young Francis in the main square of Assisi. A simple man spreads his cloak on the ground before him. The man foresees the future holiness of the young merchant.
+The Homage of a Simple Man is the first scene of the life of Saint Francis in the upper church. It stands on the lowest register of the right wall, in the bay next to the crossing. It shows the young Francis in the main square of Assisi. A simple man spreads his cloak on the ground before him. The man foresees the future holiness of the young merchant.
 
 Francis steps forward at the centre, in a dark blue mantle, with a halo. The kneeling man spreads his cloak at his feet. Townsmen in red and white robes and hats watch the scene. Their gestures express surprise and discussion. The figures stand on a stage in front of the buildings.
 
@@ -567,7 +567,7 @@ The photograph comes from The Yorck Project. The zoom shows the faces, the templ
   <figcaption>Saint Francis Gives his Mantle to a Poor Man, scene II of the life of Saint Francis, about 1295–1300, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_068.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Francis Gives his Mantle to a Poor Man* is the second scene of the life of Saint Francis. It shows the young Francis meeting a poor knight on the road. Moved by pity, he gives him his own mantle. The episode comes from the life of the saint by Bonaventure. It shows Francis's love of poverty before his conversion.
+Saint Francis Gives his Mantle to a Poor Man is the second scene of the life of Saint Francis. It shows the young Francis meeting a poor knight on the road. Moved by pity, he gives him his own mantle. The episode comes from the life of the saint by Bonaventure. It shows Francis's love of poverty before his conversion.
 
 Francis stands at the centre, with a halo, in a pale blue tunic. He hands a yellow mantle to the poor man, who stands at the right in a red garment. The two figures face each other across the cloth. Behind Francis stands his horse, brown with a red saddle. The animal bows its head to graze.
 

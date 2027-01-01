@@ -277,7 +277,7 @@ The dossal of Vico l'Abate has been compared with the Bardi panel since 1925. Lo
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories of his life and miracles, c. 1245–1250, tempera and gold on panel, 230 × 123 cm. Florence, Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Bardi Panel* is the work that gave the master his name. It shows Saint Francis standing in the centre, almost life-size. Twenty small stories surround him. The panel has a gabled top, like a house. It measures about 230 × 123 cm.
+The Bardi Panel is the work that gave the master his name. It shows Saint Francis standing in the centre, almost life-size. Twenty small stories surround him. The panel has a gabled top, like a house. It measures about 230 × 123 cm.
 
 The central figure takes up most of the panel. It rises from the lower scenes almost to the top of the gable. Francis stands on a narrow strip of ground, with his bare feet turned outwards. His dark habit stands out against the gold. The gable above his head holds two angels and a scroll.
 
@@ -300,7 +300,7 @@ The same photograph appears on this site on the page of the Maestro di Vico l'Ab
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and two angels, central part of Saint Francis and twenty stories, c. 1245–1250, tempera and gold on panel, 190 × 48 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_08.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Francis and the Two Angels* shows the upper part of the central figure. Francis looks straight at the viewer. His face is long, with a high forehead, a long nose and a short pointed beard. His tonsure is visible under the raised hood. His expression is grave and fixed.
+Saint Francis and the Two Angels shows the upper part of the central figure. Francis looks straight at the viewer. His face is long, with a high forehead, a long nose and a short pointed beard. His tonsure is visible under the raised hood. His expression is grave and fixed.
 
 The hood is unusual. It rests on the back of the head and frames the face with a thick rolled edge. Its long point falls on the left shoulder like a bag. Bughetti noted the same rolled edge on the panel of Pescia. The pointed hood was later scraped away on the copy of the panel at Colle di Val d'Elsa.
 
@@ -323,7 +323,7 @@ The photograph was taken in 2021, after the panel had been cleaned. It shows the
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis, imprisoned by his father, is freed by his mother, c. 1245–1250, tempera and gold on panel, 30 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_02_liberazione_dalla_prigionia_e_rinuncia_dei_beni.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 1: Francis Freed by His Mother* opens the cycle at the top of the left column. It shows an episode of the young Francis, before his conversion was complete. His father had shut him up in the house to turn him from his new life. His mother set him free while the father was away. The scene measures about 30 × 35 cm, taller than the others because of the slope of the gable.
+Story 1: Francis Freed by His Mother opens the cycle at the top of the left column. It shows an episode of the young Francis, before his conversion was complete. His father had shut him up in the house to turn him from his new life. His mother set him free while the father was away. The scene measures about 30 × 35 cm, taller than the others because of the slope of the gable.
 
 The mother stands in the centre in a long pink dress. She bends forward and unties a red cord from her son's wrists. Francis stands at the right, against a thin column. He wears a simple pale blue tunic and has a halo but no beard. He looks down at his mother's hands.
 
@@ -346,7 +346,7 @@ The photograph shows the top left corner of the panel. Because the scene lies un
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis renounces his father's goods and strips before Bishop Guido and his father, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_02_liberazione_dalla_prigionia_e_rinuncia_dei_beni.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 2: The Renunciation of His Father's Goods* shows the decisive break between Francis and his family. His father had brought him before the bishop of Assisi to recover his money. Francis gave back everything, even his clothes. He declared that from then on he had only one father, in heaven. The bishop covered his nakedness with his own mantle.
+Story 2: The Renunciation of His Father's Goods shows the decisive break between Francis and his family. His father had brought him before the bishop of Assisi to recover his money. Francis gave back everything, even his clothes. He declared that from then on he had only one father, in heaven. The bishop covered his nakedness with his own mantle.
 
 The bishop sits on a throne at the right. He wears a white mitre, a red mantle and a white pallium with black crosses. He draws the edge of his mantle around Francis. A young cleric stands behind the throne, holding a book. The national catalogue names the bishop as Guido II of Assisi.
 
@@ -369,7 +369,7 @@ The photograph was taken from the same series as the previous detail. Both scene
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis designs the Franciscan habit before the bishop, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_03_scelta_dell%27abito_francescano_e_ascolto_della_lettura_del_vangelo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 3: Francis Designs the Habit* shows one of the most unusual scenes of the panel. Francis stands before the bishop and shows him the form of his new habit. The habit is shaped like a cross. It is painted black and floats in the air between the two figures. Thode believed that this scene was never painted again.
+Story 3: Francis Designs the Habit shows one of the most unusual scenes of the panel. Francis stands before the bishop and shows him the form of his new habit. The habit is shaped like a cross. It is painted black and floats in the air between the two figures. Thode believed that this scene was never painted again.
 
 Francis stands at the right in his pale blue tunic, with a halo. He holds a long thin stick and points at the habit. He raises his other hand in a gesture of speech. He is still beardless, as in the first two stories. From the next story onwards he wears the brown habit of the friars.
 
@@ -392,7 +392,7 @@ The photograph comes from a picture of the third and fourth stories of the left 
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis chooses evangelical poverty and takes off his shoes, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_03_scelta_dell%27abito_francescano_e_ascolto_della_lettura_del_vangelo.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 4: Francis Takes Off His Shoes* shows the moment when Francis found his rule of life. He was hearing Mass in the little church of the Porziuncola, near Assisi. The Gospel of the day told the apostles to carry no money and to wear no shoes. Francis took the words literally. He took off his shoes and kept only one tunic.
+Story 4: Francis Takes Off His Shoes shows the moment when Francis found his rule of life. He was hearing Mass in the little church of the Porziuncola, near Assisi. The Gospel of the day told the apostles to carry no money and to wear no shoes. Francis took the words literally. He took off his shoes and kept only one tunic.
 
 The altar stands in the centre, covered with a pale green cloth that falls in deep folds. A chalice stands on it. Behind the altar a priest in a red chasuble holds out an open book towards Francis. Bughetti could read the words on its pages. They announce a Gospel reading «according to Luke».
 
@@ -415,7 +415,7 @@ The photograph shows the scene complete, with its border and the ornamental band
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Innocent III approves the Franciscan Rule, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_04_approvazione_della_regola_e_presepe_di_greccio.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 5: The Approval of the Rule* shows Francis before the pope. With his first companions he went to Rome to ask approval for his way of life. Pope Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>5</sup></a> gave it by word of mouth, about 1209 or 1210. The written Rule was approved later by Pope Honorius III<a href="/endnotes.html#fn-pope-honorius-iii" class="footnote"><sup>6</sup></a>, in 1223. The scene shows the first approval.
+Story 5: The Approval of the Rule shows Francis before the pope. With his first companions he went to Rome to ask approval for his way of life. Pope Innocent III<a href="/endnotes.html#fn-innocent-iii" class="footnote"><sup>5</sup></a> gave it by word of mouth, about 1209 or 1210. The written Rule was approved later by Pope Honorius III<a href="/endnotes.html#fn-pope-honorius-iii" class="footnote"><sup>6</sup></a>, in 1223. The scene shows the first approval.
 
 The pope sits on a throne at the right. He wears a white mitre, a red mantle and a white pallium with black crosses. He raises his right hand in a gesture of speech. Francis kneels before him and holds out a red book, the text of the Rule. The book passes between their hands.
 
@@ -438,7 +438,7 @@ The photograph comes from a picture of the fifth and sixth stories of the left c
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis creates the crib at Greccio, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_04_approvazione_della_regola_e_presepe_di_greccio.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 6: The Crib at Greccio* shows the Christmas celebrated by Francis at Greccio, in the Rieti valley. It took place three years before his death, at Christmas 1223. Francis had a manger prepared, with hay, an ox and an ass. Mass was celebrated over the manger at night, before the friars and the people. Francis sang the Gospel as a deacon and preached on the birth of Christ.
+Story 6: The Crib at Greccio shows the Christmas celebrated by Francis at Greccio, in the Rieti valley. It took place three years before his death, at Christmas 1223. Francis had a manger prepared, with hay, an ox and an ass. Mass was celebrated over the manger at night, before the friars and the people. Francis sang the Gospel as a deacon and preached on the birth of Christ.
 
 A low blue arch frames the scene. In the centre a bearded priest in a dark chasuble stands behind the altar. The altar is covered with a red cloth, and an open book lies on it. Below the altar is a mound of ochre rock, hollowed into a cave. In the cave lies the Christ Child, wrapped in swaddling clothes, with the heads of the ox and the ass behind him.
 
@@ -461,7 +461,7 @@ The photograph comes from the same picture as the previous detail. The colours a
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis preaches to the birds, c. 1245–1250, tempera and gold on panel, 22 × 32.5 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_05_predica_agli_uccelli_e_agli_infedeli.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 7: The Sermon to the Birds* shows one of the best-known episodes of the life of Francis. Near Bevagna, Celano tells, Francis saw a great number of birds. He went to them and preached to them. The birds did not fly away until he had blessed them. The episode expressed his love for all creatures.
+Story 7: The Sermon to the Birds shows one of the best-known episodes of the life of Francis. Near Bevagna, Celano tells, Francis saw a great number of birds. He went to them and preached to them. The birds did not fly away until he had blessed them. The episode expressed his love for all creatures.
 
 Francis stands at the left with two friars close behind him. All three wear the dark brown habit with the hood raised. Francis raises his right hand towards the birds. Two red books appear in the group. The friars are tall and narrow, pressed together at the edge of the scene.
 
@@ -484,7 +484,7 @@ The photograph shows the scene with its border and part of the ornamental band a
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis preaches to the Muslims before the sultan, c. 1245–1250, tempera and gold on panel, 22 × 32.5 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_05_predica_agli_uccelli_e_agli_infedeli.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 8: The Sermon before the Sultan* shows Francis preaching to the Muslims. In 1219 Francis went to Egypt, where the crusaders were besieging Damietta. He crossed the lines and was brought before the sultan, al-Malik al-Kamil. He preached the Christian faith to him. The sultan received him with courtesy and let him go.
+Story 8: The Sermon before the Sultan shows Francis preaching to the Muslims. In 1219 Francis went to Egypt, where the crusaders were besieging Damietta. He crossed the lines and was brought before the sultan, al-Malik al-Kamil. He preached the Christian faith to him. The sultan received him with courtesy and let him go.
 
 Francis stands at the left, with one companion behind him. He has a halo and wears the brown habit. He holds out an open book, the Gospel, towards his hearers. He raises his other hand in speech. Behind him is a small part of a building with a blue roof.
 
@@ -507,7 +507,7 @@ The photograph comes from the same picture as the previous detail. The colours o
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis ransoms a lamb grazing among the goats, c. 1245–1250, tempera and gold on panel, 22 × 26 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_13_predica_con_l%27esempio_x2.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 9: Francis Ransoms a Lamb among the Goats* opens the four central scenes below the feet of the saint. Celano tells the story in his first Life. Francis was travelling in the March of Ancona with Brother Paul. In a field he saw a shepherd with a herd of goats, and among them a single lamb. The lamb reminded him of Christ, gentle among the Pharisees and the chief priests.
+Story 9: Francis Ransoms a Lamb among the Goats opens the four central scenes below the feet of the saint. Celano tells the story in his first Life. Francis was travelling in the March of Ancona with Brother Paul. In a field he saw a shepherd with a herd of goats, and among them a single lamb. The lamb reminded him of Christ, gentle among the Pharisees and the chief priests.
 
 Francis wanted to ransom the lamb, but the friars had nothing to pay with. A passing merchant offered the price. Francis took the lamb and went on to Osimo. In the scene he already holds the white lamb in his arms. The episode is not told by Bonaventure.
 
@@ -530,7 +530,7 @@ The photograph shows the scene with its border and with parts of the neighbourin
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis exchanges his mantle for two lambs destined for slaughter, c. 1245–1250, tempera and gold on panel, 22 × 26 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_13_predica_con_l%27esempio_x2.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 10: Francis Exchanges His Mantle for Two Lambs* follows the previous story in Celano's first Life. Francis was again in the March of Ancona with Brother Paul. He met a man carrying two lambs, tied and hanging from his shoulder. The man was taking them to market to be sold and killed. Francis gave him his mantle in exchange for the lambs.
+Story 10: Francis Exchanges His Mantle for Two Lambs follows the previous story in Celano's first Life. Francis was again in the March of Ancona with Brother Paul. He met a man carrying two lambs, tied and hanging from his shoulder. The man was taking them to market to be sold and killed. Francis gave him his mantle in exchange for the lambs.
 
 The man stands at the right. He wears a short dark red tunic and black hose. He carries a staff on his shoulder, with the two small white lambs hanging from it. He looks towards Francis. Pink and red rocks rise behind him.
 
@@ -553,7 +553,7 @@ The photograph comes from the same picture as the previous detail. The colours a
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis receives the stigmata, c. 1245–1250, tempera and gold on panel, 22 × 26 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_14_stimmate_ed_estrema_rinuncia_1.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 11: The Stigmata* shows the central mystical event of the life of Francis. In 1224, two years before his death, Francis was praying on the mountain of La Verna. He saw a seraph with six wings, fixed to a cross. Afterwards the marks of the nails appeared in his hands and feet, and a wound in his side. These marks are the stigmata.
+Story 11: The Stigmata shows the central mystical event of the life of Francis. In 1224, two years before his death, Francis was praying on the mountain of La Verna. He saw a seraph with six wings, fixed to a cross. Afterwards the marks of the nails appeared in his hands and feet, and a wound in his side. These marks are the stigmata.
 
 Francis kneels in the centre, before a steep ochre mountain. He has a halo and wears the brown habit. He raises both arms wide, with his palms open. His face is turned up towards the vision. The pose recalls the shape of the cross.
 
@@ -576,7 +576,7 @@ The photograph comes from a picture of the second pair of central scenes. The go
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis does public penance for breaking his fast, c. 1245–1250, tempera and gold on panel, 22 × 26 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_14_stimmate_ed_estrema_rinuncia_1.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 12: The Public Penance* shows Francis humiliating himself before the people of Assisi. During an illness he had eaten a little meat to regain his strength. When he recovered, he felt that he had deceived the people, who believed him always fasting. He had himself led through the town with a rope around his neck. He confessed his weakness to all.
+Story 12: The Public Penance shows Francis humiliating himself before the people of Assisi. During an illness he had eaten a little meat to regain his strength. When he recovered, he felt that he had deceived the people, who believed him always fasting. He had himself led through the town with a rope around his neck. He confessed his weakness to all.
 
 Francis sits in the centre on a red stool, beside a tall thin column. He is bare-chested and thin, with only a white cloth around his hips. A collar around his neck is fixed by a chain to the top of the column. He raises his hand and speaks. His brown habit lies on the ground at the left.
 
@@ -599,7 +599,7 @@ The photograph comes from the same picture as the previous detail. The gold grou
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis appears to Brother Monaldo at the chapter of Arles during the sermon of Saint Anthony, c. 1245–1250, tempera and gold on panel, 22 × 32.5 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_15_cura_dei_lebbrosi_ed_apparizione_al_capitolo_di_arles.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 13: The Apparition at Arles* opens the right column, at the bottom. The friars of Provence were gathered in chapter at Arles. Saint Anthony of Padua was preaching to them on the title of the cross, «Jesus of Nazareth, King of the Jews». A friar named Monaldo looked towards the door. He saw Francis raised in the air, with his arms stretched out like a cross, blessing the friars.
+Story 13: The Apparition at Arles opens the right column, at the bottom. The friars of Provence were gathered in chapter at Arles. Saint Anthony of Padua was preaching to them on the title of the cross, «Jesus of Nazareth, King of the Jews». A friar named Monaldo looked towards the door. He saw Francis raised in the air, with his arms stretched out like a cross, blessing the friars.
 
 Anthony stands at the left, before a pink arched doorway. He is old and bearded, with grey hair, and wears the brown habit. He raises his hands as he preaches. Bughetti noted that he has no halo, perhaps to avoid confusion with Francis. Anthony was canonized in 1232, so a halo would have been appropriate.
 
@@ -622,7 +622,7 @@ The photograph comes from a picture of the two lower scenes of the right column.
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis teaches the lepers, holding one on his knee and washing the feet of another, c. 1245–1250, tempera and gold on panel, 22 × 32.5 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_15_cura_dei_lebbrosi_ed_apparizione_al_capitolo_di_arles.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 14: Francis among the Lepers* shows the care of Francis for the sick. At the beginning of his conversion Francis went to live among the lepers. He served them with great care. He washed their feet, bound their sores and cleaned their wounds. Bonaventure adds that he even kissed their sores.
+Story 14: Francis among the Lepers shows the care of Francis for the sick. At the beginning of his conversion Francis went to live among the lepers. He served them with great care. He washed their feet, bound their sores and cleaned their wounds. Bonaventure adds that he even kissed their sores.
 
 The scene shows two moments. At the right Francis bends over a green basin. He washes the legs of a leper who sits on a bench. A towel hangs from his belt. Two other lepers sit beside the first, and raise their hands in wonder or gratitude.
 
@@ -645,7 +645,7 @@ The photograph comes from the same picture as the previous detail. The colours a
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: at the death of Francis his soul is carried to heaven by angels and cripples are healed, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_12_miracoli_alla_tomba_del_santo_ed_esequie.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 15: The Death of Francis* shows the saint on his bier. Francis died on 3 October 1226 at the Porziuncola, near Assisi. The friars gathered around his body. The scene shows the funeral, with the soul of Francis rising to heaven. It also shows the first miracles at his body.
+Story 15: The Death of Francis shows the saint on his bier. Francis died on 3 October 1226 at the Porziuncola, near Assisi. The friars gathered around his body. The scene shows the funeral, with the soul of Francis rising to heaven. It also shows the first miracles at his body.
 
 Francis lies on a bier covered with a red cloth with a pattern. Bughetti saw eagles in the pattern, as on the panel of Pistoia. His arms are crossed on his chest. His head rests on a pale cushion, and he wears his habit with the hood. His face is calm.
 
@@ -668,7 +668,7 @@ The photograph comes from a picture of two scenes of the right column. The red o
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: during the funeral Francis heals a girl with a twisted neck and drives demons out of a woman of Narni and of Pietro da Foligno, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_12_miracoli_alla_tomba_del_santo_ed_esequie.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 16: Miracles at the Funeral* gathers several miracles in a single scene. After his death, Francis was believed to work many miracles for those who prayed at his body or his tomb. Celano recorded many of them at the end of his first Life. The painter chose three. The Opera di Santa Croce identifies them as the healing of a girl with a twisted neck and the freeing of a woman of Narni and of Pietro da Foligno from demons.
+Story 16: Miracles at the Funeral gathers several miracles in a single scene. After his death, Francis was believed to work many miracles for those who prayed at his body or his tomb. Celano recorded many of them at the end of his first Life. The painter chose three. The Opera di Santa Croce identifies them as the healing of a girl with a twisted neck and the freeing of a woman of Narni and of Pietro da Foligno from demons.
 
 At the right stands a closed wooden chest, with a lock and a bolt. It contains the body of the saint. Two friars stand behind it and raise their arms. In front of the chest a girl lies on the patterned floor. She is the girl with the twisted neck, healed by the saint.
 
@@ -691,7 +691,7 @@ The photograph comes from the same picture as the previous detail. The colours a
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis is canonized by Gregory IX, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_11_scampato_naufragio_e_canonizzazione.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 17: The Canonization* shows the solemn proclamation of Francis as a saint. Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>7</sup></a> canonized him at Assisi on 16 July 1228, less than two years after his death. Bughetti places the ceremony in the church of San Giorgio, where Francis was first buried. Celano described the ceremony at length. His first Life was written at the request of the same pope.
+Story 17: The Canonization shows the solemn proclamation of Francis as a saint. Pope Gregory IX<a href="/endnotes.html#fn-gregory-ix" class="footnote"><sup>7</sup></a> canonized him at Assisi on 16 July 1228, less than two years after his death. Bughetti places the ceremony in the church of San Giorgio, where Francis was first buried. Celano described the ceremony at length. His first Life was written at the request of the same pope.
 
 The pope stands behind the altar at the right, under a pink arch. He wears a red mantle and a white pallium with black crosses. Three bearded churchmen in mitres stand beside him, dressed in different colours. Bughetti called them cardinals. The pope makes the gesture of proclamation.
 
@@ -714,7 +714,7 @@ The photograph comes from a picture of two scenes of the right column. The colou
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis saves from shipwreck a ship that had sailed from Ancona, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_11_scampato_naufragio_e_canonizzazione.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 18: The Ship Saved from Shipwreck* shows a miracle after the death of Francis. Some sailors of Ancona were caught in a dangerous storm. Expecting to drown, they called on Saint Francis. A great light appeared in the ship, and the sea became calm. It seemed that Francis could command the winds and the sea.
+Story 18: The Ship Saved from Shipwreck shows a miracle after the death of Francis. Some sailors of Ancona were caught in a dangerous storm. Expecting to drown, they called on Saint Francis. A great light appeared in the ship, and the sea became calm. It seemed that Francis could command the winds and the sea.
 
 The ship floats on dark blue waves with white crests. It is long and brown, with a curved prow. A white sail and a mast rise behind the sailors. Four heads look out from a small box on the mast. The national catalogue lists sails and oars.
 
@@ -737,7 +737,7 @@ The photograph comes from the same picture as the previous detail. The blue of t
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: grateful pilgrims and sailors bring candles to the tomb of Francis, c. 1245–1250, tempera and gold on panel, 26 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_10_guarigione_del_paralitico_da_narni_e_ringraziam._dei_marinai.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 19: Penitents with Candles at the Tomb* is the most mysterious scene of the panel. Ten men come from the door of a church towards the tomb of the saint. They are bare to the waist and wear white cloths around their hips. Each holds a tall candle. Bughetti saw that they also have ropes around their necks.
+Story 19: Penitents with Candles at the Tomb is the most mysterious scene of the panel. Ten men come from the door of a church towards the tomb of the saint. They are bare to the waist and wear white cloths around their hips. Each holds a tall candle. Bughetti saw that they also have ropes around their necks.
 
 The men walk in a close line, barefoot. Their bodies are thin, with ribs and muscles marked in dark lines. They turn towards the altar at the right. The first man stretches out his hand. Their candles rise like a row of thin sticks above their heads.
 
@@ -760,7 +760,7 @@ The photograph comes from a picture of the two upper scenes of the right column.
   <figcaption>Maestro del San Francesco Bardi (Coppo di Marcovaldo for the Opera di Santa Croce), Saint Francis and twenty stories: Francis heals Bartolomeo da Narni, c. 1245–1250, tempera and gold on panel, 30 × 35 cm. Florence, Santa Croce. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_San_Francesco_Bardi,_san_francesco_con_storie_della_sua_vita,_1250-70_circa,_10_guarigione_del_paralitico_da_narni_e_ringraziam._dei_marinai.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Story 20: Francis Heals Bartolomeo da Narni* closes the cycle at the top of the right column. It shows a crippled man of Narni, called Bartolomeo, healed in a bath. Francis appears and touches his withered leg. The man is cured. The Opera di Santa Croce describes the miracle as the healing of Bartolomeo from gout.
+Story 20: Francis Heals Bartolomeo da Narni closes the cycle at the top of the right column. It shows a crippled man of Narni, called Bartolomeo, healed in a bath. Francis appears and touches his withered leg. The man is cured. The Opera di Santa Croce describes the miracle as the healing of Bartolomeo from gout.
 
 At the left the young man stands in a bath of blue water within a yellow wall. He is thin and naked, except for a pink cloth around his hips. He leans on two crutches and stretches out one leg. Francis bends towards him from the right. With his hand he touches and blesses the foot.
 
@@ -783,7 +783,7 @@ The photograph shows the top right corner of the panel. Because the scene lies u
   <figcaption>Maestro della Croce 434 (formerly Maestro del San Francesco Bardi), the Stigmata of Saint Francis, c. 1240–1250, tempera and gold on panel, 81 × 51 cm. Florence, Gallerie degli Uffizi, inv. 1890 no. 8574. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_434,_stimmate_di_s._francesco,_1240-50_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Stigmata of the Uffizi* is the work most closely linked with the Bardi panel. It is a small panel, 81 × 51 cm, still in its original frame with metal studs. Francis kneels on rocky ground and raises both hands. A six-winged seraph fixed to a cross appears in the sky. Three gold rays come down from it to Francis.
+The Stigmata of the Uffizi is the work most closely linked with the Bardi panel. It is a small panel, 81 × 51 cm, still in its original frame with metal studs. Francis kneels on rocky ground and raises both hands. A six-winged seraph fixed to a cross appears in the sky. Three gold rays come down from it to Francis.
 
 The setting is La Verna. Behind Francis rise a tall pink chapel with a green roof and a steep ochre mountain. A tree with blue tufts grows at the top of the mountain. The name of the saint is written on the gold at the right. The national catalogue reads it as «S(anctus) Francisc(us)».
 
@@ -806,7 +806,7 @@ The photograph shows the panel in its case at the Uffizi. The frame and its stud
   <figcaption>Bonaventura Berlinghieri, Saint Francis and Six Stories (scenes from his life and miracles), 1235. Tempera and gold on panel, c. 160 × 123 cm (151 × 114 cm according to the diocese of Pescia). Pescia, Church of San Francesco. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonaventura_Berlinghieri,_San_Francesco_e_storie_della_sua_vita,_1235,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Saint Francis of Pescia* is the earliest dated panel of this type. It was painted by Bonaventura Berlinghieri of Lucca in 1235, only nine years after the death of Francis. Its inscription gives the date and the painter's name. Francis stands in the centre, with two angels beside his head. Six stories run down the sides.
+The Saint Francis of Pescia is the earliest dated panel of this type. It was painted by Bonaventura Berlinghieri of Lucca in 1235, only nine years after the death of Francis. Its inscription gives the date and the painter's name. Francis stands in the centre, with two angels beside his head. Six stories run down the sides.
 
 The Bardi panel follows the same scheme on a larger scale. Both panels have a gabled top and a standing figure of Francis in the centre. Both show the saint frontally, with his right hand raised and a book in his left. At Pescia the open palm faces the viewer; in the Bardi panel the hand blesses. Both show angels near his head. The Bardi panel has twenty stories instead of six.
 

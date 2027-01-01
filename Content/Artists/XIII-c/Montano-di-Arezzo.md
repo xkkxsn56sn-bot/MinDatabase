@@ -245,7 +245,7 @@ Bianco also questions the link between the Maestà and the document of 1310. Fou
   <figcaption>Montano d'Arezzo, Maestà (Madonna and Child enthroned with angels), late thirteenth or early fourteenth century, tempera and gold on panel, 430 × 210 cm. Mercogliano, abbey sanctuary of Montevergine, cappella antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_of_Mercogliano,_Sanctuary_of_Montevergine,_Mercogliano,_Italy.jpg">Gianfranco Vitolo</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Maestà of Montevergine* is the only surviving work that has traditionally been linked with the documents about Montano. It shows the Virgin enthroned with the Child. Two angels stand on the top of the throne. A row of angels kneels at its foot. The figures stand out against a ground of gold, tooled with a pattern of small lozenges.
+The Maestà of Montevergine is the only surviving work that has traditionally been linked with the documents about Montano. It shows the Virgin enthroned with the Child. Two angels stand on the top of the throne. A row of angels kneels at its foot. The figures stand out against a ground of gold, tooled with a pattern of small lozenges.
 
 The size of the panel is exceptional. It is 430 cm high and 210 cm wide. The Virgin is far larger than life. The panel was made to be seen from a distance, above an altar. When it hung in the new basilica, it was about fifteen metres above the floor.
 
@@ -268,7 +268,7 @@ The photograph shows the panel with candles and flowers in front of it. It is st
   <figcaption>Montano d'Arezzo, Maestà, detail of the Virgin and Child, late thirteenth or early fourteenth century, tempera and gold on panel. Mercogliano, abbey sanctuary of Montevergine. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mercogliano_(29707470344).jpg">Gianfranco Vitolo</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Virgin and Child* form the centre of the Maestà. This detail shows them from the Virgin's halo to her lap. Her face is long and oval. Her eyes are large and dark, and her nose is long and straight. Her small mouth is painted red.
+The Virgin and Child form the centre of the Maestà. This detail shows them from the Virgin's halo to her lap. Her face is long and oval. Her eyes are large and dark, and her nose is long and straight. Her small mouth is painted red.
 
 A curved line crosses the Virgin's neck. It marks the edge of the separate disc of wood on which the face is painted. The disc is set into the panel at the height of the neck. Angelelli explains it by the joint of the planks, which would have crossed the face. The vertical seam is visible to the left of the Child.
 
@@ -291,7 +291,7 @@ The photograph was taken close to the panel, under strong artificial light. It s
   <figcaption>Montano d'Arezzo, Maestà, detail of the face of the Virgin, late thirteenth or early fourteenth century, tempera and gold on panel. Mercogliano, abbey sanctuary of Montevergine. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mercogliano_(30251979771).jpg">Gianfranco Vitolo</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Face of the Virgin* is the heart of the image. It is painted on a disc of wood separate from the rest of the panel. The disc fits into the panel at the neck. Its edge is hidden by the veil and the halo. Only a thin seam betrays it.
+The Face of the Virgin is the heart of the image. It is painted on a disc of wood separate from the rest of the panel. The disc fits into the panel at the neck. Its edge is hidden by the veil and the halo. Only a thin seam betrays it.
 
 The face is pale, with pink cheeks. The eyes are large and brown, under thin arched brows. The nose is long and straight. The mouth is small and closed. The expression is grave and still.
 
@@ -314,7 +314,7 @@ The photograph shows the face in great detail. The light is strong and warm. The
   <figcaption>Anonymous engraver, The Madonna of Montevergine with her crown and votive jewels, 1898, engraving. Photo: <a href="https://commons.wikimedia.org/wiki/File:Avellino_(dintorni)_Maria_SS._di_Montevergine.jpg">anonymous engraving, 1898</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*An Engraving of 1898* shows the Maestà as the faithful saw it at the end of the nineteenth century. It was printed in 1898. The engraver reproduced the panel with its additions. The Virgin wears a large crown with an orb and a cross. Necklaces, pearls and garlands cover her breast.
+An Engraving of 1898 shows the Maestà as the faithful saw it at the end of the nineteenth century. It was printed in 1898. The engraver reproduced the panel with its additions. The Virgin wears a large crown with an orb and a cross. Necklaces, pearls and garlands cover her breast.
 
 The Child is also covered with jewels. Only his face and one hand remain visible. A round object hangs at the right of the throne, like a watch given as a gift. Such objects were votive offerings. They thanked the Virgin for favours received.
 
@@ -337,7 +337,7 @@ The engraving is in black and white and has lost much detail. The scan shows the
   <figcaption>Naples, Cathedral of Santa Maria Assunta, chapel of San Pietro (Minutolo chapel), view towards the tomb of Cardinal Enrico Minutolo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_Capece_Minutolo_047.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Minutolo Chapel* is the chapel of San Pietro in Naples Cathedral. This view looks towards its end. The great tomb of Cardinal Enrico Minutolo fills the centre. It has twisted columns, statues and a gabled canopy. Enrico rebuilt the end of the chapel as a polygonal tribune.
+The Minutolo Chapel is the chapel of San Pietro in Naples Cathedral. This view looks towards its end. The great tomb of Cardinal Enrico Minutolo fills the centre. It has twisted columns, statues and a gabled canopy. Enrico rebuilt the end of the chapel as a polygonal tribune.
 
 The older part of the chapel has two rectangular bays. Each has a cross vault. The walls of these bays carry the frescoes given to Montano. They are visible here on both sides, high up near the vaults. Much of the plaster is lost, and the gaps are filled with neutral grey.
 
@@ -360,7 +360,7 @@ The photograph shows the chapel as a whole. It was taken with a wide lens from t
   <figcaption>Montano d'Arezzo (attributed), Crucifixion with Archbishop Filippo Minutolo presented by Saints Peter and Aspren, fresco. Naples, Cathedral of Santa Maria Assunta, chapel of San Pietro (Minutolo chapel). Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_Capece_Minutolo_006-crop.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Crucifixion with Archbishop Filippo Minutolo* covers the altar wall of the older part of the chapel. Christ hangs on the cross against a blue ground. His head is bowed and his body is pale. Large parts of the scene are lost. The gaps are filled with grey plaster.
+The Crucifixion with Archbishop Filippo Minutolo covers the altar wall of the older part of the chapel. Christ hangs on the cross against a blue ground. His head is bowed and his body is pale. Large parts of the scene are lost. The gaps are filled with grey plaster.
 
 Below the cross, at the left, is a group of figures. A small figure in gold vestments kneels in prayer. Bianco identifies him as Archbishop Filippo Minutolo. He is presented to Christ by Saint Peter and by Saint Aspren, first bishop of Naples. The grey-bearded saint with a halo is Peter.
 
@@ -383,7 +383,7 @@ The photograph shows the fresco in raking light from the left. The shadows of th
   <figcaption>Montano d'Arezzo (attributed), Martyrdom of Saint Peter, fresco. Naples, Cathedral of Santa Maria Assunta, chapel of San Pietro (Minutolo chapel). Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_Capece_Minutolo_013-crop.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Martyrdom of Saint Peter* shows the apostle crucified head down. According to tradition he asked to die in this way. He did not wish to die like Christ. Here only fragments survive. The bare legs rise at the top of the cross, and the torso hangs below.
+The Martyrdom of Saint Peter shows the apostle crucified head down. According to tradition he asked to die in this way. He did not wish to die like Christ. Here only fragments survive. The bare legs rise at the top of the cross, and the torso hangs below.
 
 At the left stand three men who watch the execution. The first is a soldier in a steel cuirass and a pleated kilt. A red cloak hangs from his shoulder. Beside him are a young man and an old man with a white beard. Their faces are turned towards the saint.
 
@@ -406,7 +406,7 @@ The photograph was taken straight on, with even light. The losses are large, but
   <figcaption>Montano d'Arezzo (attributed), Christ Appears to Peter outside Rome («Domine, quo vadis?»), fresco. Naples, Cathedral of Santa Maria Assunta, chapel of San Pietro (Minutolo chapel). Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_Capece_Minutolo_055.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ Appears to Peter outside Rome* fills one of the lunettes of the chapel. The story comes from the apocryphal Acts of Peter. Peter was fleeing Rome to escape persecution. He met Christ on the road and asked him: «Domine, quo vadis?», Lord, where are you going? Christ answered that he was going to Rome to be crucified again.
+Christ Appears to Peter outside Rome fills one of the lunettes of the chapel. The story comes from the apocryphal Acts of Peter. Peter was fleeing Rome to escape persecution. He met Christ on the road and asked him: «Domine, quo vadis?», Lord, where are you going? Christ answered that he was going to Rome to be crucified again.
 
 Peter stands at the left. He is old, with grey hair and a grey beard. He is barefoot and wears a dark mantle. His hands are joined. He looks at Christ with surprise.
 
@@ -429,7 +429,7 @@ The photograph shows the lunette from below and at an angle. The rib of the vaul
   <figcaption>Montano d'Arezzo (attributed), The Meeting of Peter and Paul in Rome, fresco. Naples, Cathedral of Santa Maria Assunta, chapel of San Pietro (Minutolo chapel). Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_Capece_Minutolo_058-crop.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Meeting of Peter and Paul* fills the corner of a lunette in the Minutolo chapel. The two apostles embrace. Their faces touch, cheek to cheek. Their arms are around each other. Their halos overlap.
+The Meeting of Peter and Paul fills the corner of a lunette in the Minutolo chapel. The two apostles embrace. Their faces touch, cheek to cheek. Their arms are around each other. Their halos overlap.
 
 Paul stands at the left. He has a high bald forehead and a long dark beard. These are his traditional features in medieval art. His mantle is red, but its paint is badly worn. Only the outline of his body is clear.
 
@@ -452,7 +452,7 @@ The photograph shows the lunette from below, at an angle. The rib of the vault f
   <figcaption>Montano d'Arezzo (attributed), The False Beheading of Simon Magus, fresco. Naples, Cathedral of Santa Maria Assunta, chapel of San Pietro (Minutolo chapel). Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_Capece_Minutolo_036-crop.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The False Beheading of Simon Magus* tells a story from the legends of Saint Peter. Simon Magus was a magician who opposed Peter in Rome. He claimed that he could rise again after death. He had himself beheaded before the emperor Nero. By magic, a ram was beheaded in his place, while Simon hid.
+The False Beheading of Simon Magus tells a story from the legends of Saint Peter. Simon Magus was a magician who opposed Peter in Rome. He claimed that he could rise again after death. He had himself beheaded before the emperor Nero. By magic, a ram was beheaded in his place, while Simon hid.
 
 The fresco shows the moment of the trick. A soldier swings a long sword. At his feet lies the head of a ram, with curled horns. Behind the golden building at the right a blue-grey mantle flutters. Simon seems to vanish inside.
 
@@ -475,7 +475,7 @@ The photograph shows the lunette from below. The rib of the vault runs along the
   <figcaption>Montano d'Arezzo (attributed), Martyrdom of an apostle, fresco. Naples, Cathedral of Santa Maria Assunta, chapel of San Pietro (Minutolo chapel). Photo: <a href="https://commons.wikimedia.org/wiki/File:Cappella_Capece_Minutolo_056-crop.jpg">Dominik Matus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Martyrdom of an Apostle* belongs to the lower register of the Minutolo chapel. Three executioners attack a saint. He falls backwards under their blows. His yellow garment is streaked with red blood. The scene is violent and crowded.
+The Martyrdom of an Apostle belongs to the lower register of the Minutolo chapel. Three executioners attack a saint. He falls backwards under their blows. His yellow garment is streaked with red blood. The scene is violent and crowded.
 
 The executioner at the left is young. He wears a red cloak and a white tunic. He thrusts a sword into the saint's body. Behind him are two bearded old men in hoods, one red and one yellow. They raise a sword and a dagger.
 
@@ -498,7 +498,7 @@ The photograph shows the scene straight on. The losses at the edges are filled i
   <figcaption>Montano d'Arezzo (attributed), Nativity, fresco. Naples, San Lorenzo Maggiore, right arm of the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Montano_d'Arezzo,_Nativit%C3%A0,_1300_c.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Nativity in San Lorenzo Maggiore* is painted on a wall of the right arm of the transept. The Virgin lies on a long red mattress in a rocky landscape. Beside her is the manger, with the Child wrapped in swaddling clothes. An ox and an ass look on. Angels fly and bend over the scene.
+The Nativity in San Lorenzo Maggiore is painted on a wall of the right arm of the transept. The Virgin lies on a long red mattress in a rocky landscape. Beside her is the manger, with the Child wrapped in swaddling clothes. An ox and an ass look on. Angels fly and bend over the scene.
 
 At the left a haloed figure in red kneels and raises her hands. Below the Virgin, Joseph sits with a staff. A midwife holds the naked Child over a large basin, ready to bathe him. This bathing scene was a traditional part of the Nativity. At the upper right is another group of angels.
 
@@ -521,7 +521,7 @@ The photograph shows the fresco straight on, with even light. Large areas are lo
   <figcaption>Unknown Cavallinian painter (Bianco) or Montano d'Arezzo (Bologna), Dormition of the Virgin, fresco. Naples, San Lorenzo Maggiore, right arm of the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Montano_d'Arezzo,_Dormitio_Virginis,_1300_c.jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Dormition of the Virgin in San Lorenzo Maggiore* faces the Nativity across the transept. The dead Virgin lies on a bier. Her hands are crossed on her breast. The apostles bend over her from both sides. They mourn her death.
+The Dormition of the Virgin in San Lorenzo Maggiore faces the Nativity across the transept. The dead Virgin lies on a bier. Her hands are crossed on her breast. The apostles bend over her from both sides. They mourn her death.
 
 The Virgin wears a dark blue mantle with gold lines. Her face is calm, with closed eyes. Her halo is gold. The bier is covered with a red and blue chequered cloth. Behind the bier stands a tall figure in an orange robe, of which only a part survives.
 
@@ -544,7 +544,7 @@ The photograph shows the fresco straight on. The loss at the bottom centre inter
   <figcaption>Tuscan painters, Sermon of the Blessed Ambrose Sansedoni and other fragments, fourteenth century, fresco. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_toscana,_predica_di_ambrogio_sansedoni_e_altri_frammenti_del_xiv_secolo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A Wall in San Domenico at Arezzo* shows fresco fragments of several dates. San Domenico is the church of the Dominican friars of Arezzo. Its walls were painted by many hands in the fourteenth century. Most of the paintings are fragmentary. They form a patchwork of separate images.
+A Wall in San Domenico at Arezzo shows fresco fragments of several dates. San Domenico is the church of the Dominican friars of Arezzo. Its walls were painted by many hands in the fourteenth century. Most of the paintings are fragmentary. They form a patchwork of separate images.
 
 At the upper left a friar in a dark habit preaches. The friar is the Blessed Ambrose Sansedoni, a Dominican preacher of Siena, who died in 1287. He stands in a small pulpit beside a building with a red roof. Below are traces of a row of arches with figures.
 
@@ -567,7 +567,7 @@ The photograph shows the whole wall, with modern furniture. A confessional with 
   <figcaption>Cimabue, Crucifix, c. 1268–1271 according to Ciatti, tempera and gold on panel. Arezzo, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:CrocifissoCimabue-Arezzo-Photo_taken_by_Senet._April_20,_2010-Perspective_correction_and_crop_with_GIMP_by_Paolo_Villa_2019.jpg">Senet and Paolo Villa</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Cimabue's Crucifix in Arezzo* hangs in the church of San Domenico. It is one of Cimabue's earliest works. Christ hangs dead on the cross. His head falls on his right shoulder. His body curves strongly to the side.
+Cimabue's Crucifix in Arezzo hangs in the church of San Domenico. It is one of Cimabue's earliest works. Christ hangs dead on the cross. His head falls on his right shoulder. His body curves strongly to the side.
 
 The body is modelled with strong shading. The muscles of the chest and belly are drawn as separate forms. A pink loincloth falls in deep folds. The panel behind the body carries a pattern of red and gold. At the ends of the arms are the mourning Virgin and Saint John.
 

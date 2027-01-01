@@ -121,7 +121,7 @@ The entry first follows the history of the name and of the literature, from 1810
 
 ## The Name and the Literature
 
-*The* name is a museum number and claims nothing about the painter. In the civic museum of Pisa, opened at the end of the nineteenth century, the cross was first registered as no. 19 and then as no. 20, according to the national catalogue. [Osvald Sirén](/scholars.html#siren-osvald) still gave it as number 19 in the second room in 1922, and Garrison recorded it in 1949 as no. 20, formerly no. 19. The national catalogue uses the name Maestro della Croce n° 20 for the painter, in the entries both for the cross and for the fragment. Who first used the name has not been established.
+The name is a museum number and claims nothing about the painter. In the civic museum of Pisa, opened at the end of the nineteenth century, the cross was first registered as no. 19 and then as no. 20, according to the national catalogue. [Osvald Sirén](/scholars.html#siren-osvald) still gave it as number 19 in the second room in 1922, and Garrison recorded it in 1949 as no. 20, formerly no. 19. The national catalogue uses the name Maestro della Croce n° 20 for the painter, in the entries both for the cross and for the fragment. Who first used the name has not been established.
 
 Other names have circulated beside it. Older writers called the work simply the cross no. 20 of the civic museum, or the cross of the Camposanto. The Fondazione Zeri files it under an anonymous Pisan painter of the thirteenth century, with the alternative of an anonymous Greek-Pisan painter.
 
@@ -135,7 +135,7 @@ Later studies added dates and comparisons. Lazarev, in an article in *The Burlin
 
 ## From San Matteo to the Museum
 
-*The* cross comes from the Benedictine nunnery of San Matteo in Soarta, on the bank of the Arno in Pisa. The church of San Matteo is recorded as existing in 1027 and was rebuilt in the late twelfth century, according to the *Enciclopedia dell'Arte Medievale*. The catalogue entry of 2005 suggests that the cross was made for this church, which was being enlarged in the early thirteenth century. No document confirms the commission or the original place of the cross. Its patron is unknown.
+The cross comes from the Benedictine nunnery of San Matteo in Soarta, on the bank of the Arno in Pisa. The church of San Matteo is recorded as existing in 1027 and was rebuilt in the late twelfth century, according to the *Enciclopedia dell'Arte Medievale*. The catalogue entry of 2005 suggests that the cross was made for this church, which was being enlarged in the early thirteenth century. No document confirms the commission or the original place of the cross. Its patron is unknown.
 
 By the late eighteenth century the cross no longer hung in the church. According to the national catalogue, from at least 1787 it was in the corridor of the canonesses, a lay community of women of the Pisan aristocracy who shared part of the convent with the oblates of Mary. Ciampi saw it in the convent in 1810. Rosini wrote that it had been removed from the church of San Matteo to make room for a miraculous image. He is the only source for this reason.
 
@@ -149,7 +149,7 @@ Large painted crosses of this kind stood above the altar, on the triumphal arch 
 
 ## Skin, Gold and Restoration
 
-*The* cross is painted on an animal skin laid over a shaped wooden panel. The sources do not agree on the kind of skin. Ciampi, Rosini, Cavalcaselle, Sirén and Sandberg-Vavalà call it parchment. The technical field of the national catalogue gives leather, and its critical notes, by [Michele Bacci](/scholars.html#bacci-michele), speak of leather, perhaps horse hide. The catalogue entry of 2005 gives leather in its heading and parchment in its text.
+The cross is painted on an animal skin laid over a shaped wooden panel. The sources do not agree on the kind of skin. Ciampi, Rosini, Cavalcaselle, Sirén and Sandberg-Vavalà call it parchment. The technical field of the national catalogue gives leather, and its critical notes, by [Michele Bacci](/scholars.html#bacci-michele), speak of leather, perhaps horse hide. The catalogue entry of 2005 gives leather in its heading and parchment in its text.
 
 No published technical analysis of the support is known. The difference between parchment and leather is therefore one of description, not of proof. In either case the support is unusual in Tuscany, where crosses were painted on wood, usually covered with canvas. In Pisa it is known only for this cross and for the fragment from Santa Cecilia, according to the national catalogue. Sandberg-Vavalà took it, together with the delicacy of the scenes, as a sign that the painter worked mainly as an illuminator.
 
@@ -163,7 +163,7 @@ The material history matters for the judgement of style. The oil additions of th
 
 ## The Programme of the Cross
 
-*Christ* hangs dead on the cross, with his eyes closed and his head sunk on his right shoulder. His body is long and nearly upright, with the ribs marked by lines and with blood and water flowing from the wound in his side. He is fixed with four nails, and his feet rest side by side. His loincloth is long and dark, with a light zigzag hem and a long gilded band. Sandberg-Vavalà noted that the anatomy of the torso is close to that of Cross no. 15, which then hung in the same room.
+Christ hangs dead on the cross, with his eyes closed and his head sunk on his right shoulder. His body is long and nearly upright, with the ribs marked by lines and with blood and water flowing from the wound in his side. He is fixed with four nails, and his feet rest side by side. His loincloth is long and dark, with a light zigzag hem and a long gilded band. Sandberg-Vavalà noted that the anatomy of the torso is close to that of Cross no. 15, which then hung in the same room.
 
 The catalogue entry of 2005 proposes a further reading of the figure. Referring to an essay in the same catalogue, it suggests that the cross may show the Christus dormiens, Christ asleep in death and awaiting the Resurrection, as in the liturgy of Holy Saturday. The reading would account for the calm of the face, which earlier writers had noted. Van Marle had described the expression as sad but very peaceful.
 
@@ -177,7 +177,7 @@ Between the top panel and the head of Christ is the inscription. Its words are t
 
 ## Byzantium in Pisa
 
-*The* figure style of the cross is Byzantine. The figures are slender and long, the draperies are drawn with fine lines, and the colours are less bright than those of Pisan painters, as the catalogue entry of 2005 observes. The national catalogue relates the painting to Byzantine art of the time of the last Comnenian emperors. Bacci compared it with the frescoes of the church of the Virgin at Studenica in Serbia. The Lamentation and the Descent into Limbo follow Byzantine models.
+The figure style of the cross is Byzantine. The figures are slender and long, the draperies are drawn with fine lines, and the colours are less bright than those of Pisan painters, as the catalogue entry of 2005 observes. The national catalogue relates the painting to Byzantine art of the time of the last Comnenian emperors. Bacci compared it with the frescoes of the church of the Virgin at Studenica in Serbia. The Lamentation and the Descent into Limbo follow Byzantine models.
 
 The structure of the work is Pisan. The shaped cross, the Latin inscription and the scenes arranged in columns beside the body belong to the tradition of Pisan painted crosses. The catalogue entry of 2005 compares the sequence of scenes with the crosses of [San Frediano](/Content/Artists/XII-c/Maestro-della-Croce-di-San-Frediano.html), of the Santo Sepolcro and of Santa Cristina, now in Siena, all of the second half of the twelfth century. The *Enciclopedia dell'Arte Medievale* concludes that type and iconography show that the cross was made in Pisa and not imported. [Valerio Ascani](/scholars.html#ascani-valerio), the author of that entry, calls it certainly the work of a Constantinopolitan artist.
 
@@ -191,7 +191,7 @@ Judgements of the quality of the work have varied less than those of its date. S
 
 ## The Date and Giunta Pisano
 
-*The* national catalogue dates the cross after 1200 and before 1210, on the grounds of style and of the literature. The catalogue entry of 2005 gives the first decade of the thirteenth century. The Fondazione Zeri gives the first quarter of the century, about 1205–1224, and Garrison gave 1205–1225. Earlier, Cavalcaselle had proposed 1150–1200, and Sirén and van Marle the middle of the thirteenth century. Lazarev dated it about 1230 in 1936, according to the national catalogue, and to the fourth or fifth decade of the century in 1967, according to the *Enciclopedia dell'Arte Medievale*.
+The national catalogue dates the cross after 1200 and before 1210, on the grounds of style and of the literature. The catalogue entry of 2005 gives the first decade of the thirteenth century. The Fondazione Zeri gives the first quarter of the century, about 1205–1224, and Garrison gave 1205–1225. Earlier, Cavalcaselle had proposed 1150–1200, and Sirén and van Marle the middle of the thirteenth century. Lazarev dated it about 1230 in 1936, according to the national catalogue, and to the fourth or fifth decade of the century in 1967, according to the *Enciclopedia dell'Arte Medievale*.
 
 The early dates rest on the Byzantine character of the style. If the painter came to Pisa after 1204, the cross would follow that date closely, as the catalogue of 2005 implies. The dates around the middle of the century rest instead on the comparison with Giunta Pisano. Rosini and Sirén thought that the cross came after Giunta's work. Sandberg-Vavalà asked whether the painter might be older than Giunta and answered that we do not know.
 
@@ -217,7 +217,7 @@ Several questions remain open. The original place and patron of the cross are no
   <figcaption>Maestro della Croce n. 20, painted cross from San Matteo, the whole cross as displayed in the museum. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_pisano-bizantino,_crocifisso_di_san_matteo,_1200-1220_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* cross is the only complete work of the painter and the source of his name. It hangs in the Museo Nazionale di San Matteo in Pisa, in the room of the painted crosses. It is a large shaped cross, painted in tempera and gold on an animal skin laid over a wooden panel. It measures 298 by 233 centimetres, according to the national catalogue, the Fondazione Zeri and Garrison. Its inventory number is 5724, and it was formerly no. 20 of the civic museum.
+This cross is the only complete work of the painter and the source of his name. It hangs in the Museo Nazionale di San Matteo in Pisa, in the room of the painted crosses. It is a large shaped cross, painted in tempera and gold on an animal skin laid over a wooden panel. It measures 298 by 233 centimetres, according to the national catalogue, the Fondazione Zeri and Garrison. Its inventory number is 5724, and it was formerly no. 20 of the civic museum.
 
 The shape follows the Pisan type. A long upright and a crossbar carry the body of Christ, and the upright widens beside his body into two side panels with scenes. The ends of the crossbar form small panels with the mourners. A lobed top panel crowns the cross, and a small panel with the Descent into Limbo closes the foot. Sandberg-Vavalà noted that the top panel has an irregular outline.
 
@@ -250,7 +250,7 @@ The image of the whole cross comes from a photograph on Wikimedia Commons in the
   <figcaption>Maestro della Croce n. 20, painted cross from San Matteo, the loincloth, legs and feet of Christ. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_pisano-bizantino,_crocifisso_di_san_matteo,_1200-1220_ca._03.1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* figure of Christ is the centre of the programme. His body is long and thin, almost upright, with only a slight curve. The head falls on the right shoulder, the eyes are closed and the mouth is calm. Long dark hair falls over the shoulder. Van Marle described the expression as sad but very peaceful.
+The figure of Christ is the centre of the programme. His body is long and thin, almost upright, with only a slight curve. The head falls on the right shoulder, the eyes are closed and the mouth is calm. Long dark hair falls over the shoulder. Van Marle described the expression as sad but very peaceful.
 
 The body is modelled with restraint. The ribs and the muscles of the chest and belly are marked by curved lines, as Cavalcaselle observed. From the wound in the side flow blood and water, according to the national catalogue. The arms are long and stretched almost horizontally along the crossbar. The hands are nailed with the fingers bent.
 
@@ -278,7 +278,7 @@ These details show the meeting of two traditions. The dead Christ, the Anastasis
   <figcaption>Maestro della Croce n. 20, painted cross from San Matteo, the right arm with two holy women. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_pisano-bizantino,_crocifisso_di_san_matteo,_1200-1220_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*At* the ends of the crossbar stand four mourners, two on each side. On the left are the Virgin and Saint John, on the right two holy women. Each pair stands on a gold ground in a small rectangular panel. The arms of Christ reach almost to the edge of these panels. The mourners thus witness the death shown at the centre.
+At the ends of the crossbar stand four mourners, two on each side. On the left are the Virgin and Saint John, on the right two holy women. Each pair stands on a gold ground in a small rectangular panel. The arms of Christ reach almost to the edge of these panels. The mourners thus witness the death shown at the centre.
 
 The Virgin stands at the left, wrapped in a dark mantle. Sandberg-Vavalà noted her cap and double mantle, entirely Byzantine in type. Saint John stands beside her, young and beardless. Both incline their heads towards Christ. Their gestures are restrained.
 
@@ -311,7 +311,7 @@ The photographs are by Sailko on Wikimedia Commons. They show the whole length o
   <figcaption>Maestro della Croce n. 20, painted cross from San Matteo, the Entombment, lower scene on the left side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_pisano-bizantino,_crocifisso_di_san_matteo,_1200-1220_ca._08.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* left side panel holds three scenes of the burial of Christ, read from top to bottom. They are the Deposition, the Lamentation and the Entombment. Each stands in its own compartment on a gold ground. Together they continue the subject of the central figure, the dead Christ. Sandberg-Vavalà called them three scenes of mourning.
+The left side panel holds three scenes of the burial of Christ, read from top to bottom. They are the Deposition, the Lamentation and the Entombment. Each stands in its own compartment on a gold ground. Together they continue the subject of the central figure, the dead Christ. Sandberg-Vavalà called them three scenes of mourning.
 
 In the Deposition the body of Christ is lowered from a black cross. A man on a ladder holds the body, and below him another draws out the nails with pincers. The Virgin and John stand on either side, and two angels fly above the cross. Van Marle admired the tender way in which the arms of Christ are supported. Sandberg-Vavalà compared the composition with the bronze doors of Barisano da Trani.
 
@@ -349,7 +349,7 @@ These scenes stand closest to the dead Christ in subject. They show what happene
   <figcaption>Maestro della Croce n. 20, painted cross from San Matteo, the feet of Christ and the Descent into Limbo at the foot of the cross. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_pisano-bizantino,_crocifisso_di_san_matteo,_1200-1220_ca._12.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* right side panel holds three scenes that follow the Resurrection, again read from top to bottom. They are the holy women at the tomb, Christ with the disciples at Emmaus, and the Doubting Thomas. The Descent into Limbo at the foot of the cross completes the series. None of the scenes shows the Resurrection itself. The appearances of the risen Christ take its place.
+The right side panel holds three scenes that follow the Resurrection, again read from top to bottom. They are the holy women at the tomb, Christ with the disciples at Emmaus, and the Doubting Thomas. The Descent into Limbo at the foot of the cross completes the series. None of the scenes shows the Resurrection itself. The appearances of the risen Christ take its place.
 
 In the first scene three women approach the tomb from the left, carrying jars of ointment. An angel sits before a domed canopy that recalls the building of the Entombment. Sandberg-Vavalà mentioned four guards at the tomb. Van Marle admired the awe of the women before the angel. The empty tomb lies under the canopy.
 
@@ -372,7 +372,7 @@ These scenes show the painter's skill as a narrator. The figures are few, their 
   <figcaption>Maestro della Croce n. 20 (attributed), fragment of a painted cross with the halo and head of Christ, from Santa Cecilia, Pisa, painting on skin laid over panel, 43 × 49 cm. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_di_san_matteo,_nimbo_di_croce_dipinta,_1200-1220_ca._da_s._cecilia,_pisa.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* fragment is the only other work attributed to the painter. It is a round panel, 43 by 49 centimetres, from a large painted cross. It formed the projecting disc of the halo, with the head of Christ. It is painted on skin laid over the panel, like the cross of San Matteo, according to the critical notes of the national catalogue. It belongs to the collections of the Museo Nazionale di San Matteo in Pisa.
+This fragment is the only other work attributed to the painter. It is a round panel, 43 by 49 centimetres, from a large painted cross. It formed the projecting disc of the halo, with the head of Christ. It is painted on skin laid over the panel, like the cross of San Matteo, according to the critical notes of the national catalogue. It belongs to the collections of the Museo Nazionale di San Matteo in Pisa.
 
 The fragment comes from the church of Santa Cecilia in Pisa. In the early twentieth century it stood above the second altar of the right aisle, according to the national catalogue. The rest of the cross is lost. Its original form and size are unknown. Only the halo and the head survive.
 
@@ -405,7 +405,7 @@ The exhibition catalogue of 2005 discusses the fragment on page 114. Its entry i
   <figcaption>Pisa, the cloister of the former convent of San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pgr_Pisa_-_Museo_Nazionale_di_San_Matteo_-_Chiostro_o6o_1.jpg">Pere Garcia</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* church and convent of San Matteo stand on the north bank of the Arno in Pisa, in the district of Soarta. The church is recorded as existing in 1027, according to the *Enciclopedia dell'Arte Medievale*. It was rebuilt in the late twelfth century and partly remade later. Of the medieval building the left wall and the apse survive, with rows of oculi and lozenges. The convent beside it housed a community of Benedictine nuns.
+The church and convent of San Matteo stand on the north bank of the Arno in Pisa, in the district of Soarta. The church is recorded as existing in 1027, according to the *Enciclopedia dell'Arte Medievale*. It was rebuilt in the late twelfth century and partly remade later. Of the medieval building the left wall and the apse survive, with rows of oculi and lozenges. The convent beside it housed a community of Benedictine nuns.
 
 The catalogue entry of 2005 suggests that the cross was made for this church. The church was being enlarged in the early thirteenth century, in works that were never finished, according to the same entry. No document confirms the commission. The cross would then have hung in the nuns' church, perhaps above the altar or on a screen. Its later history in the convent shows that it was moved more than once.
 
@@ -428,7 +428,7 @@ The photographs are by Sabari68, Zairon and Pere Garcia on Wikimedia Commons. Th
   <figcaption>Pisa, Museo Nazionale di San Matteo, the room of the painted crosses. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa,_museo_di_san_matteo,_sala_dei_crocifissi.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* Museo Nazionale di San Matteo keeps the largest group of early painted crosses in Pisa. Several of them hang together in one room, as the photograph shows. The cross no. 20 hangs there among crosses of the twelfth and thirteenth centuries. In 2001 the national catalogue recorded it in the first room of the museum. The arrangement of the rooms has changed over time.
+The Museo Nazionale di San Matteo keeps the largest group of early painted crosses in Pisa. Several of them hang together in one room, as the photograph shows. The cross no. 20 hangs there among crosses of the twelfth and thirteenth centuries. In 2001 the national catalogue recorded it in the first room of the museum. The arrangement of the rooms has changed over time.
 
 Among the crosses of the museum are Cross no. 15 from the church of the Santo Sepolcro and the cross from San Paolo all'Orto. The museum also holds the cross of San Ranierino by Giunta Pisano. These works allow the cross of San Matteo to be compared with what came before and after it. The cross from San Paolo all'Orto and Cross no. 15 show the living Christ. The cross of Giunta shows the dead Christ in a new and more dramatic form.
 

@@ -122,7 +122,7 @@ The catalogue begins with the pages given to Adelricus: the portrait, the cabine
 
 ## The Name in the Manuscript
 
-*The* inscription of Adelricus is on fol. 3r, the cabinet of masks that introduces the Andria, the first play. The sources read it as follows, with a gap in the middle:
+The inscription of Adelricus is on fol. 3r, the cabinet of masks that introduces the Andria, the first play. The sources read it as follows, with a gap in the middle:
 
 > Miserere mei Deus se […] Adelricus me fecit
 {: .quote-latin}
@@ -158,7 +158,7 @@ The signature of Adelricus is rare. Teviotdale calls him the only named artist o
 
 ## Adelricus and the Other Painters
 
-*Three* painters worked on the Vatican Terence, according to von Büren, Pellegrin, Wright as reported by Ganz, and Muir and Turner. Beatrice Radden Keefe, in her catalogue of illustrated Terences of 2015, counts four, one of them probably Adelricus. Muir and Turner write that the artists were of varying ability and used different palettes. Teviotdale is more cautious: besides Adelricus she counts at least two painters, perhaps many.
+Three painters worked on the Vatican Terence, according to von Büren, Pellegrin, Wright as reported by Ganz, and Muir and Turner. Beatrice Radden Keefe, in her catalogue of illustrated Terences of 2015, counts four, one of them probably Adelricus. Muir and Turner write that the artists were of varying ability and used different palettes. Teviotdale is more cautious: besides Adelricus she counts at least two painters, perhaps many.
 
 Only one page is signed, the cabinet of masks on fol. 3r. The rest of his share is an attribution. Speciale gives him the portrait of the author and the few pictures of the first quire, probably as far as fol. 8v. There, she writes, the first of the two later painters worked over a drawing that had been left unfinished. The two then completed the cycle. The share of Adelricus was therefore small:
 
@@ -186,7 +186,7 @@ Roman Müller, in a paper of 2006, wrote that three persons took part in the pic
 
 ## Where and When
 
-*The* date of the Vatican Terence is generally placed around 820 to 830. [Bernhard Bischoff](/scholars.html#bischoff-bernhard) dated the hand of Hrodgarius to about 820 or 830. Michael Reeve gave 820 to 830, and Wright about 825. Ganz, reviewing Wright, speaks once of the second decade of the century and once of the 820s. Radden Keefe gives the first half of the century. Jones and Morey proposed a wider range, from 822 to 856. The online catalogue of the Vatican Library gives the early ninth century and names no place.
+The date of the Vatican Terence is generally placed around 820 to 830. [Bernhard Bischoff](/scholars.html#bischoff-bernhard) dated the hand of Hrodgarius to about 820 or 830. Michael Reeve gave 820 to 830, and Wright about 825. Ganz, reviewing Wright, speaks once of the second decade of the century and once of the 820s. Radden Keefe gives the first half of the century. Jones and Morey proposed a wider range, from 822 to 856. The online catalogue of the Vatican Library gives the early ninth century and names no place.
 
 The oldest view placed the manuscript at Corvey, founded in 822 as a daughter house of Corbie in Picardy. It goes back to the nineteenth century, according to Speciale, and rested first on the monk Hrodgarius, whom she calls Hrodegarius. The signature of Adelricus seemed to confirm it. Jones and Morey argued for Corvey from the names of the monks; John Grant and Müller also accepted it.
 
@@ -200,7 +200,7 @@ The third and fourth views are not wholly separate. Bischoff connected the manus
 
 ## The Lost Model and the Illustrated Terences
 
-*The* pictures of the Vatican Terence copy a lost manuscript of late antiquity. Scholars agree on this point but not on its date. [Charles Reginald Dodwell](/scholars.html#dodwell-charles-reginald) placed the origin of the cycle in the third century. Muir and Turner give the late fourth or early fifth century, Jones and Morey the early fifth, Wright about 400, in Rome. Speciale gives the fifth or sixth century.
+The pictures of the Vatican Terence copy a lost manuscript of late antiquity. Scholars agree on this point but not on its date. [Charles Reginald Dodwell](/scholars.html#dodwell-charles-reginald) placed the origin of the cycle in the third century. Muir and Turner give the late fourth or early fifth century, Jones and Morey the early fifth, Wright about 400, in Rome. Speciale gives the fifth or sixth century.
 
 Wright identified the lost model with the edition of Terence prepared by Calliopius around 400. [Alan Cameron](/scholars.html#cameron-alan) questioned the link between the pictures and that edition. Both views are reported here from the introduction of Muir and Turner. Ganz pointed to another trace of an old copy. Verses of the Heautontimorumenos were written in rustic capitals in a book made at Saint-Amand, Paris lat. 2109, at the same time as the Vatican Terence. He supposed that Saint-Amand owned a Terence in capitals, perhaps the very model that Wright tried to reconstruct.
 
@@ -214,7 +214,7 @@ The relation between the other manuscripts is debated. Wright thought that the V
 
 ## The Cycle of Pictures
 
-*The* manuscript contains Andria, Eunuchus, Heautontimorumenos, Adelphoe, Hecyra and Phormio, in this order. The portrait of Terence stands before the first play, on fol. 2r. A cabinet with the masks of the characters stands before each play except the Eunuchus, on fols. 3r, 35r, 50v, 65r and 77r. Within the plays, a picture introduces each new scene.
+The manuscript contains Andria, Eunuchus, Heautontimorumenos, Adelphoe, Hecyra and Phormio, in this order. The portrait of Terence stands before the first play, on fol. 2r. A cabinet with the masks of the characters stands before each play except the Eunuchus, on fols. 3r, 35r, 50v, 65r and 77r. Within the plays, a picture introduces each new scene.
 
 The sources count the pictures differently. Teviotdale and Radden Keefe give one hundred and fifty: the portrait, five cabinets and one hundred and forty-four smaller pictures. Ganz speaks of some one hundred and forty-one scenes. Müller gives one hundred and thirty-nine miniatures and the portrait. The Vatican Library speaks of more than one hundred and fifty.
 
@@ -224,7 +224,7 @@ Müller read the figures as a system of signs. The mask shows sex and age, the d
 
 ## The Later History of the Manuscript
 
-*Around* 1000 the Vatican Terence was in France, where the copy H 19 was made from it. Pellegrin's catalogue reports von Büren's suggestion that it passed through Auxerre and that Lupus of Ferrières may have annotated it. The glosses, known as the Commentum Brunsianum and the Commentum Monacense, are not older than the tenth century, according to Bischoff. They show that the book was read and studied. Ganz makes the same point, and recalls that two churchmen of the ninth century, Paschasius Radbertus of Corbie and Hincmar of Reims, knew the plays.
+Around 1000 the Vatican Terence was in France, where the copy H 19 was made from it. Pellegrin's catalogue reports von Büren's suggestion that it passed through Auxerre and that Lupus of Ferrières may have annotated it. The glosses, known as the Commentum Brunsianum and the Commentum Monacense, are not older than the tenth century, according to Bischoff. They show that the book was read and studied. Ganz makes the same point, and recalls that two churchmen of the ninth century, Paschasius Radbertus of Corbie and Hincmar of Reims, knew the plays.
 
 Pellegrin records that the manuscript entered the Vatican Library early in the pontificate of Sixtus IV. It appears in the inventories of 1475, 1481, 1518, 1533 and 1550. It should not be confused with the Bembo Terence, Vat. lat. 3226, which is older and has no pictures. Cassiano dal Pozzo borrowed the Vatican Terence from January 1633 to February 1634, and Camillo Massimo in August 1641 and in October and November 1642.
 
@@ -247,7 +247,7 @@ Photographs followed at the end of the nineteenth century. In 1893 Stephan Beiss
 
 ## Modern Research
 
-*Two* studies by Morey, both of 1926, opened modern research on the painter: the note on the signature and a longer article on the miniaturists of the manuscript. With Jones he published in 1931 the great study of the illustrated manuscripts of Terence. Later writers still cite it for the painters; it was not available for this entry.
+Two studies by Morey, both of 1926, opened modern research on the painter: the note on the signature and a longer article on the miniaturists of the manuscript. With Jones he published in 1931 the great study of the illustrated manuscripts of Terence. Later writers still cite it for the painters; it was not available for this entry.
 
 Bischoff studied the script and rejected the attribution to Corbie. Koehler and Mütherich included the manuscript in their corpus of Carolingian painting in 1971. [Kurt Weitzmann](/scholars.html#weitzmann-kurt) discussed it in his book on late antique and early Christian illumination in 1977. Dodwell used its gestures in his study of Anglo-Saxon gestures and the Roman stage, published in 2000. He argued that the first artist of the cycle knew the practice of the theatre, a conclusion that Marshall contested in a review of 2001.
 
@@ -268,7 +268,7 @@ The seven scenes of the first quire are reproduced below from two sets of engrav
   <figcaption>Adelricus (attributed), Portrait of Terence, c. 820–830. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3868, fol. 2r. Image: <a href="https://commons.wikimedia.org/wiki/File:Vaticana,_Vat._lat._3868_(2r).jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This* page opens the Vatican Terence with a portrait of the poet. Terence appears as a bust in a round medallion. The medallion is set in a square panel, held at the sides by two actors in masks. The panel stands on a pedestal, and above it is written TERENTI, of Terence.
+This page opens the Vatican Terence with a portrait of the poet. Terence appears as a bust in a round medallion. The medallion is set in a square panel, held at the sides by two actors in masks. The panel stands on a pedestal, and above it is written TERENTI, of Terence.
 
 The page is not signed. Speciale lists it among the pages that Adelricus painted, and Teviotdale writes that his refined technique is especially well represented here. Muir and Turner call it the finest painting in the book, by the most experienced of its artists. If the attribution is right, this is his best surviving work that can be shown in colour.
 
@@ -283,14 +283,14 @@ The composition goes back to the lost model. The same portrait stands in the Oxf
   <figcaption>Wolffgang, Portrait of Terence, signed engraving after fol. 2r of the Vatican Terence, in Christoph Heinrich von Berger, <em>Commentatio de personis vulgo larvis seu mascheris</em>, Frankfurt and Leipzig, 1723. Image: <a href="https://archive.org/details/b30506633/page/n5">Internet Archive</a> (Wellcome Collection), public domain.</figcaption>
 </figure>
 
-*This* engraving is the frontispiece of Berger's treatise of 1723, signed by Wolffgang of Berlin. It is a free version. The round medallion has become oval, the name is written on the ring and in another form, TERENTIO, and the crossed bars and the tendrils of the panel are gone. The actors keep their place and their gesture.
+This engraving is the frontispiece of Berger's treatise of 1723, signed by Wolffgang of Berlin. It is a free version. The round medallion has become oval, the name is written on the ring and in another form, TERENTIO, and the crossed bars and the tendrils of the panel are gone. The actors keep their place and their gesture.
 
 <figure>
   <img src="/Images/Adelricus/adelricus-30.jpg" alt="Engraving. A bearded man in a draped garment is shown as a bust in a round medallion, set in a square frame whose bars cross at the corners. Two actors in masks and long garments hold the frame at the sides. It stands on a pedestal inscribed TERENTJ.">
   <figcaption>Giovanni Battista Sintes, Portrait of Terence, signed engraving after fol. 2r of the Vatican Terence, in <em>P. Terentii Afri Comoediae</em>, ed. Carlo Cocquelines, I, Rome, 1767. Detail. Image: <a href="https://archive.org/details/gri_33125010703607/page/n34">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*This* engraving opens the edition of Cocquelines. It is signed «Io. Bapta Sintes sculp.». It keeps the crossed bars of the frame and the tendrils in the corners of the panel, which it makes heavier. The name of Terence has moved from the space above the panel to the pedestal, where Orsini's engraving of 1570 already had it.
+This engraving opens the edition of Cocquelines. It is signed «Io. Bapta Sintes sculp.». It keeps the crossed bars of the frame and the tendrils in the corners of the panel, which it makes heavier. The name of Terence has moved from the space above the panel to the pedestal, where Orsini's engraving of 1570 already had it.
 
 #### Cabinet of masks of the Andria, with the name of Adelricus (fol. 3r)
 
@@ -304,7 +304,7 @@ The composition goes back to the lost model. The same portrait stands in the Oxf
   <figcaption>Cabinet of masks of the Andria, engraving after fol. 3r of the Vatican Terence, in <em>P. Terentii Afri Comoediae</em>, ed. Carlo Cocquelines, I, Rome, 1767. The name of Adelricus is not reproduced. Detail. Image: <a href="https://archive.org/details/gri_33125010703607/page/n49">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*This* is the only signed page of Adelricus. Fol. 3r itself is not reproduced here, because the photographs of the Vatican Library are protected by copyright. Two engravings are shown in its place, of 1723 and of 1767. The name of Adelricus does not appear in either, even in the largest scans. The letters are tiny and pale, and Ganz notes that they are invisible in almost all reproductions of the page. The engravers may simply not have seen them.
+This is the only signed page of Adelricus. Fol. 3r itself is not reproduced here, because the photographs of the Vatican Library are protected by copyright. Two engravings are shown in its place, of 1723 and of 1767. The name of Adelricus does not appear in either, even in the largest scans. The letters are tiny and pale, and Ganz notes that they are invisible in almost all reproductions of the page. The engravers may simply not have seen them.
 
 The page introduces the Andria, the first play. A small temple front holds the masks of the characters on shelves. There are thirteen masks, three rows of four and one alone below them. In the manuscript they are painted in red, blue-grey, brown and pale tones. The pediment is triangular, with a blue field and a small jar, and its red and brown bands carry white tendrils. According to Ganz the inscription is on the right-hand side of the cornice; the other descriptions are quoted above.
 
@@ -319,7 +319,7 @@ Speciale gives the whole page to Adelricus, the painting with the inscription. T
   <figcaption>Andria, the speaker of the prologue, engraving after fol. 4r of the Vatican Terence, in Christoph Heinrich von Berger, <em>Commentatio de personis vulgo larvis seu mascheris</em>, Frankfurt and Leipzig, 1723. Detail. Image: <a href="https://archive.org/details/b30506633/page/n153">Internet Archive</a> (Wellcome Collection), public domain.</figcaption>
 </figure>
 
-*A* single masked actor speaks the prologue, in which Terence defends himself against his critics. He turns to the left and stretches out his right arm. In the manuscript he wears a pale tunic and a brown mask, and a red scarf crosses his chest; he holds the end of it in his left hand.
+A single masked actor speaks the prologue, in which Terence defends himself against his critics. He turns to the left and stretches out his right arm. In the manuscript he wears a pale tunic and a brown mask, and a red scarf crosses his chest; he holds the end of it in his left hand.
 
 The picture stands at the top of fol. 4r, above the first verse. It has no label in the manuscript; the word PROLOGO was added in the engraving. The page belongs to the first quire, so that Speciale's division makes it probably the work of Adelricus.
 
@@ -332,7 +332,7 @@ Only the engraving of 1723 is shown. In the edition of 1767 the prologue figures
   <figcaption>Adelricus (attributed), Andria, act I, scene 1: Simo, Sosia and two slaves, c. 820–830. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3868, fols. 4v–5r. Image: <a href="https://commons.wikimedia.org/wiki/File:Vaticana,_Vat._lat._3868_(4v-5r).jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This* opening shows the first scene of the first play. The picture is set into the text on the left page, fol. 4v; the right page, fol. 5r, has text only. The names of the speakers are in red, and notes in a smaller hand fill the margins.
+This opening shows the first scene of the first play. The picture is set into the text on the left page, fol. 4v; the right page, fol. 5r, has text only. The names of the speakers are in red, and notes in a smaller hand fill the margins.
 
 On the left stands Simo, an old man, in a long brown mantle. In front of him is his freedman Sosia, who holds a ladle or large spoon. Two slaves without names go towards the doorway on the right. One carries a vessel on his shoulder and holds a pale animal by its legs, hanging head down. The other has a branch or broom over his shoulder and a bunch of blue-grey fish on a ring. Radden Keefe describes the provisions as birds and fish. The small scan shown here does not make them clear; they can be seen in the digital copy of the Vatican Library.
 
@@ -350,7 +350,7 @@ This is the first picture of a scene of dialogue in the manuscript. It belongs t
   <figcaption>Andria, act I, scene 1: Simo, Sosia and two slaves, engraving after fol. 4v of the Vatican Terence, in <em>P. Terentii Afri Comoediae</em>, ed. Carlo Cocquelines, I, Rome, 1767. Detail. Image: <a href="https://archive.org/details/gri_33125010703607/page/n52">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*The* engravings make the objects easier to read than the small coloured scan: the ladle of Sosia, the vessel, the branch and the fish. What the first slave holds in his lower hand is less clear in both, and neither engraver seems to have understood it well. In 1767 the vase rests on his shoulder, as in the manuscript; in 1723 he holds it away from himself. Neither print shows that the mask of Sosia is much darker than the others.
+The engravings make the objects easier to read than the small coloured scan: the ladle of Sosia, the vessel, the branch and the fish. What the first slave holds in his lower hand is less clear in both, and neither engraver seems to have understood it well. In 1767 the vase rests on his shoulder, as in the manuscript; in 1723 he holds it away from himself. Neither print shows that the mask of Sosia is much darker than the others.
 
 #### Andria, act I, scene 2: Simo and Davus (fol. 6r)
 
@@ -364,7 +364,7 @@ This is the first picture of a scene of dialogue in the manuscript. It belongs t
   <figcaption>Andria, act I, scene 2: Simo and Davus, engraving after fol. 6r of the Vatican Terence, in <em>P. Terentii Afri Comoediae</em>, ed. Carlo Cocquelines, I, Rome, 1767. Detail. Image: <a href="https://archive.org/details/gri_33125010703607/page/n60">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*Simo* suspects that his slave Davus will try to prevent the wedding. He warns him that he will be whipped and sent to the mill for life. Simo stands in thought, a hand near his chin. Davus listens with folded arms, a cloth hanging over them, beside the door of the house.
+Simo suspects that his slave Davus will try to prevent the wedding. He warns him that he will be whipped and sent to the mill for life. Simo stands in thought, a hand near his chin. Davus listens with folded arms, a cloth hanging over them, beside the door of the house.
 
 In the manuscript the label of the old man is spelt SYMO; both engravings write SIMO.
 
@@ -380,7 +380,7 @@ In the manuscript the label of the old man is spelt SYMO; both engravings write 
   <figcaption>Andria, act I, scene 4: Mysis and a maid, engraving after fol. 6v of the Vatican Terence, in <em>P. Terentii Afri Comoediae</em>, ed. Carlo Cocquelines, I, Rome, 1767. Detail. Image: <a href="https://archive.org/details/gri_33125010703607/page/n65">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*Mysis* is the maid of Glycerium, the girl whom Pamphilus loves and who is about to give birth. She has been told to fetch the midwife Lesbia, and complains, as she goes out, that the woman drinks and cannot be trusted. She stands in the doorway and speaks to another servant, whom she calls Archylis. The label of the manuscript says only ANCILLA, maid. In the manuscript the maid holds her arm out almost level, as in the engraving of 1767; that of 1723 lowers it.
+Mysis is the maid of Glycerium, the girl whom Pamphilus loves and who is about to give birth. She has been told to fetch the midwife Lesbia, and complains, as she goes out, that the woman drinks and cannot be trusted. She stands in the doorway and speaks to another servant, whom she calls Archylis. The label of the manuscript says only ANCILLA, maid. In the manuscript the maid holds her arm out almost level, as in the engraving of 1767; that of 1723 lowers it.
 
 #### Andria, act I, scene 5: Pamphilus and Mysis (fol. 7r)
 
@@ -394,7 +394,7 @@ In the manuscript the label of the old man is spelt SYMO; both engravings write 
   <figcaption>Andria, act I, scene 5: Pamphilus and Mysis, engraving after fol. 7r of the Vatican Terence, in <em>P. Terentii Afri Comoediae</em>, ed. Carlo Cocquelines, I, Rome, 1767. Detail. Image: <a href="https://archive.org/details/gri_33125010703607/page/n66">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*Pamphilus* has just heard from his father that he must marry at once. Mysis overhears his complaint and fears for her mistress. He swears that he will not leave Glycerium. His hand on his chest suits the promise; Mysis, with her arms spread, shows alarm. The two engravings agree on these gestures.
+Pamphilus has just heard from his father that he must marry at once. Mysis overhears his complaint and fears for her mistress. He swears that he will not leave Glycerium. His hand on his chest suits the promise; Mysis, with her arms spread, shows alarm. The two engravings agree on these gestures.
 
 #### Andria, act II, scene 1: Charinus, Byrrhia and Pamphilus (fol. 8r)
 
@@ -408,7 +408,7 @@ In the manuscript the label of the old man is spelt SYMO; both engravings write 
   <figcaption>Andria, act II, scene 1: Charinus, Byrrhia and Pamphilus, engraving after fol. 8r of the Vatican Terence, in <em>P. Terentii Afri Comoediae</em>, ed. Carlo Cocquelines, I, Rome, 1767. Detail. Image: <a href="https://archive.org/details/gri_33125010703607/page/n70">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*Charinus* loves Philumena, the girl whom Pamphilus has been ordered to marry. His slave Byrrhia advises him to want what is possible, since he cannot have what he wants. Charinus then turns to Pamphilus for help. In the picture he clings to Byrrhia, while Pamphilus stands apart with a raised hand.
+Charinus loves Philumena, the girl whom Pamphilus has been ordered to marry. His slave Byrrhia advises him to want what is possible, since he cannot have what he wants. Charinus then turns to Pamphilus for help. In the picture he clings to Byrrhia, while Pamphilus stands apart with a raised hand.
 
 The labels in the manuscript were corrected. The names in red run Charinus, Pamphilus, Byrrhia, which does not fit the figures. The last two are marked with dots, and the right names are written above them in darker ink. The engraving of 1767 follows the correction. That of 1723 does not: it gives the pair on the left the names of the two young men and calls the figure on the right Byrrhia.
 
@@ -424,13 +424,13 @@ The labels in the manuscript were corrected. The names in red run Charinus, Pamp
   <figcaption>Andria, act II, scene 2: Davus, Pamphilus and Charinus, engraving after fol. 8v of the Vatican Terence, in <em>P. Terentii Afri Comoediae</em>, ed. Carlo Cocquelines, I, Rome, 1767. Detail. Image: <a href="https://archive.org/details/gri_33125010703607/page/n73">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*Davus* runs in with good news: he has found out that the wedding is only a pretence of Simo's. He is the running slave of Roman comedy, with outstretched arms and a flying scarf. The two young men stand close together, and one of them holds out a hand. The engraving of 1723 is headed act II, scene 1 by mistake.
+Davus runs in with good news: he has found out that the wedding is only a pretence of Simo's. He is the running slave of Roman comedy, with outstretched arms and a flying scarf. The two young men stand close together, and one of them holds out a hand. The engraving of 1723 is headed act II, scene 1 by mistake.
 
 This is the point at which the work of Adelricus probably ends. According to Speciale, he left the drawing unfinished, and the first of the two later painters worked over it. The picture is therefore a work of two hands.
 
 ### The Phormio, by the later painters
 
-*The* Phormio is the last play of the manuscript, on fols. 76v to 92r. None of its pictures is by Adelricus. They belong to the painters who completed the cycle, and are shown here because the play can be reproduced complete: a cabinet of masks, a prologue and twenty-four scenes.
+The Phormio is the last play of the manuscript, on fols. 76v to 92r. None of its pictures is by Adelricus. They belong to the painters who completed the cycle, and are shown here because the play can be reproduced complete: a cabinet of masks, a prologue and twenty-four scenes.
 
 The photographs were made in the Vatican for the classical department of Harvard, which staged the play in 1894. Morgan published them with his translation. They are in black and white, so that the palette of the painters cannot be judged. Morgan states that the first plate is reduced to about one third and the others are not reduced, and that the number under each plate is that of the verse before which the picture stands. Acts and scenes are numbered here as in Watson's study; Morgan's own division differs in places.
 
@@ -445,7 +445,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Cabinet of masks of the Phormio, c. 820–830. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 3868, fol. 77r. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate I. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14761157626).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* cabinet has the same function as that of the Andria on fol. 3r, but another form: an arch with a shell in place of the triangular pediment, and a vase on each side. The thirteen masks stand in rows of four, five and four. Some have beards, some wear headbands. A sword lies below the lowest shelf; its meaning for the play is not clear.
+The cabinet has the same function as that of the Andria on fol. 3r, but another form: an arch with a shell in place of the triangular pediment, and a vase on each side. The thirteen masks stand in rows of four, five and four. Some have beards, some wear headbands. A sword lies below the lowest shelf; its meaning for the play is not clear.
 
 #### Prologue
 
@@ -454,7 +454,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, prologue (verse 1): the speaker of the prologue, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate II. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n130">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*A* young man in a dark cloak speaks the prologue, one hand raised, a branch in the other. The editors of 1767 changed this figure in all the plays, according to Watson, so the photograph is the better witness.
+A young man in a dark cloak speaks the prologue, one hand raised, a branch in the other. The editors of 1767 changed this figure in all the plays, according to Watson, so the photograph is the better witness.
 
 #### Act I, scene 1: Davus
 
@@ -463,7 +463,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act I, scene 1 (verse 35): Davus, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate III. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n132">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*This* Davus is another slave than the one in the Andria. He brings his friend Geta a small sum that he owes him, and grumbles that poor men must always give presents to the rich. He holds the money in a bag.
+This Davus is another slave than the one in the Andria. He brings his friend Geta a small sum that he owes him, and grumbles that poor men must always give presents to the rich. He holds the money in a bag.
 
 #### Act I, scene 2: Geta and Davus
 
@@ -472,7 +472,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act I, scene 2 (verse 51): Geta and Davus, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate IV. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n134">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*Davus* hands over the bag, and Geta tells him what has happened while the fathers were abroad. The label reads GETA SERUI DAUUS II: the word for slaves is in the plural, and the numeral says that there are two of them.
+Davus hands over the bag, and Geta tells him what has happened while the fathers were abroad. The label reads GETA SERUI DAUUS II: the word for slaves is in the plural, and the numeral says that there are two of them.
 
 #### Act I, scene 3: Antipho and Phaedria
 
@@ -481,7 +481,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act I, scene 3 (verse 153): Antipho and Phaedria, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate V. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n136">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*Antipho* has his wife, but fears the return of his father. Phaedria, who cannot have the girl he loves, tells him that he is to be envied. Antipho holds a hand to his face; Phaedria answers with a raised hand. Notes by later readers stand in the margin.
+Antipho has his wife, but fears the return of his father. Phaedria, who cannot have the girl he loves, tells him that he is to be envied. Antipho holds a hand to his face; Phaedria answers with a raised hand. Notes by later readers stand in the margin.
 
 #### Act I, scene 4: Geta, Antipho and Phaedria
 
@@ -490,7 +490,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act I, scene 4 (verse 179): Geta, Antipho and Phaedria, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate VI. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14597638387).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Geta* brings the bad news that Demipho, the father of Antipho, has landed. He gestures with one hand and holds his cloak with the other. The two young men raise their hands. EIDEM after the name of Antipho is a plural and covers both: they were already on stage.
+Geta brings the bad news that Demipho, the father of Antipho, has landed. He gestures with one hand and holds his cloak with the other. The two young men raise their hands. EIDEM after the name of Antipho is a plural and covers both: they were already on stage.
 
 #### Act II, scene 1: Demipho, Phaedria and Geta
 
@@ -499,7 +499,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act II, scene 1 (verse 231): Demipho, Phaedria and Geta, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate VII. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14761161096).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Demipho* has learned of the marriage and is furious. Phaedria pleads for his cousin, and Geta explains that a lawsuit forced Antipho to marry. The old man stands wrapped in a dark mantle, a hand at his mouth. Geta stands in front of Phaedria and partly hides him. Watson suggested that Geta keeps this place from the end of the scene before, when he lay in ambush.
+Demipho has learned of the marriage and is furious. Phaedria pleads for his cousin, and Geta explains that a lawsuit forced Antipho to marry. The old man stands wrapped in a dark mantle, a hand at his mouth. Geta stands in front of Phaedria and partly hides him. Watson suggested that Geta keeps this place from the end of the scene before, when he lay in ambush.
 
 #### Act II, scene 2: Phormio and Geta
 
@@ -508,7 +508,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act II, scene 2 (verse 315): Phormio and Geta, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate VIII. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14783807192).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Phormio*, the parasite who gives the play its name, appears for the first time. He arranged the marriage through a lawsuit on a false claim, and now agrees to face the angry father. He stands calmly in a long mantle, while Geta stretches out an arm towards him. A thin dark line rises from his hand; the photograph does not show what it is. The small writing below is a gloss on the scene.
+Phormio, the parasite who gives the play its name, appears for the first time. He arranged the marriage through a lawsuit on a false claim, and now agrees to face the angry father. He stands calmly in a long mantle, while Geta stretches out an arm towards him. A thin dark line rises from his hand; the photograph does not show what it is. The small writing below is a gloss on the scene.
 
 #### Act II, scene 3: Demipho, Geta, Phormio and the advisers
 
@@ -517,7 +517,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act II, scene 3 (verse 348): Demipho, Geta, Phormio, Hegio, Cratinus and Crito, as labelled, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate IX. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14761162456).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Demipho* arrives with three friends as advisers. Phormio and Geta see him and stage a quarrel for his benefit: Geta defends his master, Phormio insults him. The third figure raises his arm in a broad gesture, and the man labelled CRATINUS makes the same one. In his other hand Cratinus holds an open tablet; Ganz identifies it as wax tablets, here and in the next scene. Watson thought that the first labels were misplaced, and that the third figure is Demipho and the first Phormio. Ganz notes that names stand beside the wrong figure in several scenes of the manuscript. The writing at the upper left is not a note. It is the end of verse 347, the last of the scene before: «ut lubet ludas licet».
+Demipho arrives with three friends as advisers. Phormio and Geta see him and stage a quarrel for his benefit: Geta defends his master, Phormio insults him. The third figure raises his arm in a broad gesture, and the man labelled CRATINUS makes the same one. In his other hand Cratinus holds an open tablet; Ganz identifies it as wax tablets, here and in the next scene. Watson thought that the first labels were misplaced, and that the third figure is Demipho and the first Phormio. Ganz notes that names stand beside the wrong figure in several scenes of the manuscript. The writing at the upper left is not a note. It is the end of verse 347, the last of the scene before: «ut lubet ludas licet».
 
 #### Act II, scene 4: Geta, Demipho and the advisers
 
@@ -526,7 +526,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act II, scene 4 (verse 441): Geta, Demipho, Cratinus, Hegio and Crito, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate X. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14781011391).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Demipho* asks his three advisers what to do. Cratinus says that the marriage can be undone, Hegio that it cannot, and Crito wants more time. Demipho is less certain than before. The painter distinguished the three: Cratinus is a bald old man with wax tablets in his hand, Hegio and Crito have young faces. On the left Geta is being sent to see whether Antipho has come home, as Watson noted.
+Demipho asks his three advisers what to do. Cratinus says that the marriage can be undone, Hegio that it cannot, and Crito wants more time. Demipho is less certain than before. The painter distinguished the three: Cratinus is a bald old man with wax tablets in his hand, Hegio and Crito have young faces. On the left Geta is being sent to see whether Antipho has come home, as Watson noted.
 
 #### Act III, scene 1: Antipho and Geta
 
@@ -535,7 +535,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act III, scene 1 (verse 465): Antipho and Geta, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XI. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14597641897).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Antipho* had run away before his father came. He returns ashamed, one hand at his face, and reproaches himself for leaving his wife to others. Geta, bent forward with a raised fist, tells him that Phormio has defended him well.
+Antipho had run away before his father came. He returns ashamed, one hand at his face, and reproaches himself for leaving his wife to others. Geta, bent forward with a raised fist, tells him that Phormio has defended him well.
 
 #### Act III, scene 2: Phaedria, Antipho, Dorio and Geta
 
@@ -544,7 +544,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act III, scene 2 (verse 485): Phaedria, Antipho, Dorio and Geta, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XII. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14781012811).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Phaedria* begs the slave dealer Dorio for three more days to find the price of the music girl. Dorio refuses: a soldier will pay the next morning. In his dark mantle he strides forward with an outstretched arm, while Geta bends low on the right. Watson read the picture as the end of the scene, when Dorio makes his last offer.
+Phaedria begs the slave dealer Dorio for three more days to find the price of the music girl. Dorio refuses: a soldier will pay the next morning. In his dark mantle he strides forward with an outstretched arm, while Geta bends low on the right. Watson read the picture as the end of the scene, when Dorio makes his last offer.
 
 #### Act III, scene 3: Phaedria, Antipho and Geta
 
@@ -553,7 +553,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act III, scene 3 (verse 534): Phaedria, Antipho and Geta, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XIII. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14784156245).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Phaedria* is in despair, a hand at his face. Antipho, who owes his own marriage to Geta and Phormio, stretches out his arm and asks Geta to find the thirty minae. Geta holds a hand to his mouth and thinks. The gestures lead the eye from left to right, from the one who needs help to the one who must find it.
+Phaedria is in despair, a hand at his face. Antipho, who owes his own marriage to Geta and Phormio, stretches out his arm and asks Geta to find the thirty minae. Geta holds a hand to his mouth and thinks. The gestures lead the eye from left to right, from the one who needs help to the one who must find it.
 
 #### Act IV, scene 1: Demipho and Chremes
 
@@ -562,7 +562,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act IV, scene 1 (verse 567): Demipho and Chremes, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XIV. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n154">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*Chremes*, the father of Phaedria, has come back from Lemnos. He had a second wife there in secret and a daughter, whom he wants to marry to Antipho; but mother and daughter have already left for Athens. The two brothers face each other. Watson remarked that nothing in the picture itself tells which is which.
+Chremes, the father of Phaedria, has come back from Lemnos. He had a second wife there in secret and a daughter, whom he wants to marry to Antipho; but mother and daughter have already left for Athens. The two brothers face each other. Watson remarked that nothing in the picture itself tells which is which.
 
 #### Act IV, scene 2: Geta
 
@@ -571,7 +571,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act IV, scene 2 (verse 591): Geta, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XV. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n156">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*Geta* comes back alone from Phormio, full of admiration: the parasite understood the plan before he had heard half of it. He holds out one hand as he speaks.
+Geta comes back alone from Phormio, full of admiration: the parasite understood the plan before he had heard half of it. He holds out one hand as he speaks.
 
 #### Act IV, scene 3: Antipho, Geta, Demipho and Chremes
 
@@ -580,7 +580,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act IV, scene 3 (verse 606): Antipho, Geta, Demipho and Chremes, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XVI. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14781015301).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Geta* tells the two old men that Phormio will take the girl away and marry her himself, if he is paid. The money is really meant for Phaedria. Antipho, unseen on the left, overhears and fears that he will lose his wife. Watson took the figure next to Geta as Demipho, bargaining over the sum.
+Geta tells the two old men that Phormio will take the girl away and marry her himself, if he is paid. The money is really meant for Phaedria. Antipho, unseen on the left, overhears and fears that he will lose his wife. Watson took the figure next to Geta as Demipho, bargaining over the sum.
 
 #### Act IV, scene 4: Antipho and Geta
 
@@ -589,7 +589,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act IV, scene 4 (verse 682): Antipho and Geta, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XVII. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14597453090).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Antipho* comes forward and curses Geta for the plan. Geta explains that it is a trick to gain time and money. He is shown in full movement, one hand at his face, the other holding the mantle that flies behind him. Antipho stands still with a raised hand.
+Antipho comes forward and curses Geta for the plan. Geta explains that it is a trick to gain time and money. He is shown in full movement, one hand at his face, the other holding the mantle that flies behind him. Antipho stands still with a raised hand.
 
 #### Act IV, scene 5: Demipho, Chremes and Geta
 
@@ -598,7 +598,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act IV, scene 5 (verse 713): Demipho, Chremes and Geta, as labelled, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XVIII. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n162">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*The* old men go to pay Phormio. Demipho wants witnesses, and Chremes urges him to hurry. The label calls the middle figure Chremes, but he holds the bag of money, and it is Demipho who pays. Watson concluded that the first two names were exchanged.
+The old men go to pay Phormio. Demipho wants witnesses, and Chremes urges him to hurry. The label calls the middle figure Chremes, but he holds the bag of money, and it is Demipho who pays. Watson concluded that the first two names were exchanged.
 
 #### Act V, scene 1: Sophrona and Chremes
 
@@ -607,7 +607,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act V, scene 1 (verse 728): Sophrona and Chremes, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XIX. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14597454520).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Sophrona*, the nurse of Phanium, comes out of the house of Demipho in distress. Chremes recognises her from Lemnos and learns that the girl whom Antipho has married is his own daughter. He bends towards her and holds the end of her mantle. The label calls her *anus*, old woman, but her face is smooth and young.
+Sophrona, the nurse of Phanium, comes out of the house of Demipho in distress. Chremes recognises her from Lemnos and learns that the girl whom Antipho has married is his own daughter. He bends towards her and holds the end of her mantle. The label calls her *anus*, old woman, but her face is smooth and young.
 
 #### Act V, scene 2: Demipho and Geta
 
@@ -616,7 +616,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act V, scene 2 (verse 766): Demipho and Geta, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XX. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n166">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*The* money has been paid. Demipho complains that people like himself make it profitable to be a rogue, and Geta agrees with every word. The old man holds a hand to his chin; the slave leans away with a raised fist.
+The money has been paid. Demipho complains that people like himself make it profitable to be a rogue, and Geta agrees with every word. The old man holds a hand to his chin; the slave leans away with a raised fist.
 
 #### Act V, scene 3: Demipho, Nausistrata and Chremes
 
@@ -625,7 +625,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act V, scene 3 (verse 784): Demipho, Nausistrata and Chremes, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XXI. Image: <a href="https://commons.wikimedia.org/wiki/File:Phormio._Translated_into_English_prose_by_M.H._Morgan,_with_a_new_prologue_by_J.B._Greenough,_and_with_the_Vatican_miniatures_accurately_reproduced_for_the_first_time_(1894)_(14597455640).jpg">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Demipho* has asked Nausistrata, the wife of Chremes, to speak to the girl. She steps forward with one hand raised and complains of her husband's way with her father's property. Chremes comes in with an outstretched arm: he now knows who the girl is and must stop them without saying why. Two doorways frame the group. Watson noted that Chremes enters only later in the scene, at about verse 795.
+Demipho has asked Nausistrata, the wife of Chremes, to speak to the girl. She steps forward with one hand raised and complains of her husband's way with her father's property. Chremes comes in with an outstretched arm: he now knows who the girl is and must stop them without saying why. Two doorways frame the group. Watson noted that Chremes enters only later in the scene, at about verse 795.
 
 #### Act V, scene 4: Antipho
 
@@ -634,7 +634,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act V, scene 4 (verse 820): Antipho, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XXII. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n170">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*Antipho* is glad that his cousin has what he wanted, but sees no way out of his own trouble. He stands alone, his face turned up and his hands raised.
+Antipho is glad that his cousin has what he wanted, but sees no way out of his own trouble. He stands alone, his face turned up and his hands raised.
 
 #### Act V, scene 5: Phormio and Antipho
 
@@ -643,7 +643,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act V, scene 5 (verse 829): Phormio and Antipho, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XXIII. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n172">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*Phormio* has paid the slave dealer, and Phaedria has his girl. He means to enjoy a few days of leisure at the old men's expense. He stretches out an arm as he speaks, and Antipho answers with a raised hand.
+Phormio has paid the slave dealer, and Phaedria has his girl. He means to enjoy a few days of leisure at the old men's expense. He stretches out an arm as he speaks, and Antipho answers with a raised hand.
 
 #### Act V, scene 6: Geta, Antipho and Phormio
 
@@ -652,7 +652,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act V, scene 6 (verse 841): Geta, Antipho and Phormio, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XXIV. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n174">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*Geta* rushes out of the house with the best news of the play: Phanium is the daughter of Chremes, and Antipho may keep her. In his speech he tells himself to throw his cloak over his shoulder and run, and the painter shows him stooping with the mantle drawn over his shoulders. Antipho and Phormio do not yet understand him.
+Geta rushes out of the house with the best news of the play: Phanium is the daughter of Chremes, and Antipho may keep her. In his speech he tells himself to throw his cloak over his shoulder and run, and the painter shows him stooping with the mantle drawn over his shoulders. Antipho and Phormio do not yet understand him.
 
 #### Act V, scene 8: Demipho, Phormio and Chremes
 
@@ -661,7 +661,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act V, scene 8 (verse 894): Demipho, Phormio and Chremes, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XXV. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n176">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*The* old men want their thirty minae back. Phormio, who now knows the secret of Chremes, refuses and threatens to tell his wife. Demipho seizes him, and Chremes puts a hand over his mouth. The copyist exchanged the last two names; another hand wrote the right ones, PHORMIO and CHREMES, above them. Scene 7, a speech of Phormio alone, has no plate in Morgan's book.
+The old men want their thirty minae back. Phormio, who now knows the secret of Chremes, refuses and threatens to tell his wife. Demipho seizes him, and Chremes puts a hand over his mouth. The copyist exchanged the last two names; another hand wrote the right ones, PHORMIO and CHREMES, above them. Scene 7, a speech of Phormio alone, has no plate in Morgan's book.
 
 #### Act V, scene 9: Nausistrata, Demipho, Chremes and Phormio
 
@@ -670,7 +670,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Painter of the Vatican Terence, Phormio, act V, scene 9 (verse 990): Nausistrata, Demipho, Chremes and Phormio, c. 820–830. Vat. lat. 3868. Photograph published in Morris Hicky Morgan, <em>Phormio</em> (Cambridge, Mass., 1894), plate XXVI. Detail. Image: <a href="https://archive.org/details/phormiotranslate00tereuoft/page/n178">Internet Archive</a> (Robarts Library, University of Toronto), public domain.</figcaption>
 </figure>
 
-*Nausistrata* comes out at Phormio's call and asks who is shouting for her. He tells her everything. She stands at the door with a hand at her face; Demipho and Chremes are between her and the parasite, who stretches out his arm. Watson took the picture as an illustration of the first verse of the scene. The label of Demipho has the word EIDEM, since the men are already on stage.
+Nausistrata comes out at Phormio's call and asks who is shouting for her. He tells her everything. She stands at the door with a hand at her face; Demipho and Chremes are between her and the parasite, who stretches out his arm. Watson took the picture as an illustration of the first verse of the scene. The label of Demipho has the word EIDEM, since the men are already on stage.
 
 ### Later copies and comparisons
 
@@ -681,7 +681,7 @@ The story, adapted from a Greek comedy by Apollodorus, turns on two cousins in A
   <figcaption>Portrait of Terence, engraving after fol. 2r of the Vatican Terence, in Fulvio Orsini, <em>Imagines et elogia virorum illustrium</em>, Rome, Antoine Lafréry, 1570, p. 42. Detail. Image: <a href="https://archive.org/details/gri_33125008440550/page/n45">Internet Archive</a> (Getty Research Institute), public domain.</figcaption>
 </figure>
 
-*This* is the first engraving made after the Vatican Terence, according to Radden Keefe. Orsini placed it in his collection of portraits of famous men of antiquity. The text below the picture says that the image was taken from a very old book of the Vatican Library, itself copied from an older one closer to the time of Terence.
+This is the first engraving made after the Vatican Terence, according to Radden Keefe. Orsini placed it in his collection of portraits of famous men of antiquity. The text below the picture says that the image was taken from a very old book of the Vatican Library, itself copied from an older one closer to the time of Terence.
 
 The engraver kept the whole page: the panel with its crossed bars, the tendrils in the corners, the two masked actors and the bust. He moved the name from above the panel to the pedestal and turned the pale signs of the ring into a regular zigzag. The portrait that Speciale gives to Adelricus was thus known in print from 1570, without his name.
 
@@ -692,7 +692,7 @@ The engraver kept the whole page: the panel with its crossed bars, the tendrils 
   <figcaption>Pieter van Cuyck, Portrait of Terence, 1726. Etching. Amsterdam, Rijksmuseum, RP-P-BI-6666. Image: <a href="https://commons.wikimedia.org/wiki/File:Portret_van_schrijver_Publius_Terentius_Afer_Terentius_in_antiquo_libro_Vaticanae_bibliothecae_(titel_op_object),_RP-P-BI-6666.jpg">Rijksmuseum, Amsterdam</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* print was made at The Hague by Pieter van Cuyck for an edition of Terence published there in 1726 by Thomas Johnson. The Rijksmuseum records it as an etching. Its inscription, «Terentius in antiquo libro Vaticanae bibliothecae», means Terence, in an ancient book of the Vatican Library.
+This print was made at The Hague by Pieter van Cuyck for an edition of Terence published there in 1726 by Thomas Johnson. The Rijksmuseum records it as an etching. Its inscription, «Terentius in antiquo libro Vaticanae bibliothecae», means Terence, in an ancient book of the Vatican Library.
 
 Only the inscription links it with the manuscript. On fol. 2r Terence is young, with short hair and a short beard. Here he is an older man with a full beard and a laurel wreath, and the masked actors are missing. The model that van Cuyck used is not known. The print of 1570 is much closer to the manuscript. That of van Cuyck uses the fame of the Vatican book, but does not show what its portrait looks like.
 
@@ -703,7 +703,7 @@ Only the inscription links it with the manuscript. On fol. 2r Terence is young, 
   <figcaption>Portrait of Terence, twelfth century. Pen drawing on parchment. Oxford, Bodleian Library, MS Auct. F. 2. 13, fol. 2v. Image: <a href="https://commons.wikimedia.org/wiki/File:Bodleian_Libraries,_Comedies_of_Terence_2v.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The* Oxford Terence repeats the composition of fol. 2r of the Vatican manuscript three centuries later. Two masked figures hold a square panel with the bust of the poet in a medallion, on a stepped pedestal. The figures are drawn in brown and red ink, tall and slender, with long draperies.
+The Oxford Terence repeats the composition of fol. 2r of the Vatican manuscript three centuries later. Two masked figures hold a square panel with the bust of the poet in a medallion, on a stepped pedestal. The figures are drawn in brown and red ink, tall and slender, with long draperies.
 
 Muir and Turner do not think that this manuscript descends from the Vatican Terence. If they are right, the two portraits go back separately to the late antique cycle, and what they share, the panel, the actors and the pedestal, comes from the model. The faint letters below the pedestal are reversed. They show through from the other side of the leaf.
 
@@ -714,7 +714,7 @@ Muir and Turner do not think that this manuscript descends from the Vatican Tere
   <figcaption>Cabinet of masks of the Andria, twelfth century. Pen drawing on parchment. Oxford, Bodleian Library, MS Auct. F. 2. 13, fol. 3r. Image: <a href="https://commons.wikimedia.org/wiki/File:Bodleian_Libraries,_Comedies_of_Terence_3r.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This* page corresponds to fol. 3r of the Vatican Terence, the page signed by Adelricus. The number and arrangement of the masks are the same, three rows of four and one below. The frame is different: towers and small roofs rise above the pediment.
+This page corresponds to fol. 3r of the Vatican Terence, the page signed by Adelricus. The number and arrangement of the masks are the same, three rows of four and one below. The frame is different: towers and small roofs rise above the pediment.
 
 There is no inscription like that of Adelricus. The large green letter at the lower right does not belong to this page. It is the initial P on the other side of the leaf, seen in reverse through the parchment.
 
@@ -727,7 +727,7 @@ There is no inscription like that of Adelricus. The large green letter at the lo
   <figcaption>Westwork of the abbey church of Corvey, built 873–885, with later towers. Höxter, Corvey. Photo: <a href="https://commons.wikimedia.org/wiki/File:St._Stephanus_und_Vitus_Corvey_Westwerk_01.jpg">Helmlechner</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Corvey*, on the river Weser in Westphalia, is shown here because the Vatican Terence was long thought to have been made there, and because the monk Aldricus, whom Morey identified with Adelricus, lived there. Neither point is proved.
+Corvey, on the river Weser in Westphalia, is shown here because the Vatican Terence was long thought to have been made there, and because the monk Aldricus, whom Morey identified with Adelricus, lived there. Neither point is proved.
 
 The westwork was built between 873 and 885, about fifty years after the manuscript, and cannot be connected with it. When the Vatican Terence was painted, the abbey had only just been founded.
 
@@ -740,7 +740,7 @@ Corvey had a notable writer in the tenth century, the historian Widukind. He ent
   <figcaption>Fragments of the Carolingian wall painting in the westwork of Corvey, with a scene from the story of Odysseus, late ninth century. Höxter, Corvey. Photo: <a href="https://commons.wikimedia.org/wiki/File:Wandmalereien_Westwerk_Corvey_01.jpg">Helmlechner</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These* fragments belong to the Carolingian decoration of the westwork. They include a scene of Odysseus and the sea monster Scylla. What survives here is slight: the legs of a figure, a red band and some blue-grey forms on bare plaster.
+These fragments belong to the Carolingian decoration of the westwork. They include a scene of Odysseus and the sea monster Scylla. What survives here is slight: the legs of a figure, a red band and some blue-grey forms on bare plaster.
 
 The painting is later than the Vatican Terence and has no link with it. It shows only that a subject from ancient poetry could be painted in a Carolingian abbey church.
 

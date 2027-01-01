@@ -122,7 +122,7 @@ This page describes the group as it stands after the restoration of the Cortona 
 
 ## The Name and the Group
 
-*The* first scholar to unite the two crosses was [Edward Garrison](/scholars.html#garrison-edward). In an article of 1951 he wrote that the crosses of Cortona and of the Loeser collection were by the same painter. He considered him a Sienese or Cortonese artist trained in Siena. He compared the crosses with those of San Gimignano, Volterra, Grosseto and the Società di Esecutori di Pie Disposizioni in Siena. His proposal was not taken up by later scholars for several decades.
+The first scholar to unite the two crosses was [Edward Garrison](/scholars.html#garrison-edward). In an article of 1951 he wrote that the crosses of Cortona and of the Loeser collection were by the same painter. He considered him a Sienese or Cortonese artist trained in Siena. He compared the crosses with those of San Gimignano, Volterra, Grosseto and the Società di Esecutori di Pie Disposizioni in Siena. His proposal was not taken up by later scholars for several decades.
 
 Other scholars grouped the Loeser cross with different works. [Carlo Volpe](/scholars.html#volpe-carlo) in 1954 thought it might be an early work of Duccio, painted before the Rucellai Madonna. [Luciano Bellosi](/scholars.html#bellosi-luciano) in 1998 gave it to the painter of the Madonna of San Remigio in Florence. He gave the same painter the cross of Santo Stefano a Paterno and the Cortona cross. Luiz Marques in 1987 linked the Loeser cross with a small cross in the Fogg Museum, which had belonged to a collector named d'Hendecourt.
 
@@ -136,7 +136,7 @@ Spina published her own proposal in 2025, in the proceedings of a conference hel
 
 ## The Cross in Palazzo Vecchio
 
-*The* cross that gives the painter his name is in the Museo di Palazzo Vecchio, Florence. It belonged to the American collector Charles Loeser, who lived in Florence from 1890. Loeser left part of his collection to the city of Florence in his will of 1926. He died in 1928, and the collection was displayed in Palazzo Vecchio in 1934. The cross was already in his possession by 1922.
+The cross that gives the painter his name is in the Museo di Palazzo Vecchio, Florence. It belonged to the American collector Charles Loeser, who lived in Florence from 1890. Loeser left part of his collection to the city of Florence in his will of 1926. He died in 1928, and the collection was displayed in Palazzo Vecchio in 1934. The cross was already in his possession by 1922.
 
 The cross is incomplete. The upper end of the vertical beam has been sawn off, with the roundel that once held the image of Christ blessing. The terminals of the arms, which probably held the mourning Virgin and Saint John, are also lost. The cross now measures about 135 by 130 centimetres. Vizzini estimated that, complete, it would have been about as large as the Cortona cross.
 
@@ -150,7 +150,7 @@ The halo of Christ is decorated with heart-shaped motifs. Cavigli noted that the
 
 ## The Cross from San Francesco in Cortona
 
-*The* second cross comes from the church of San Francesco in Cortona. It is now in the Museo dell'Accademia Etrusca e della Città di Cortona. In the seventeenth century it stood on the altar of the Baldacchini family in San Francesco. It passed to the Accademia Etrusca before 1808, when the convent was suppressed. It is the only work of the group whose original church is known.
+The second cross comes from the church of San Francesco in Cortona. It is now in the Museo dell'Accademia Etrusca e della Città di Cortona. In the seventeenth century it stood on the altar of the Baldacchini family in San Francesco. It passed to the Accademia Etrusca before 1808, when the convent was suppressed. It is the only work of the group whose original church is known.
 
 Giovanni Giura has suggested that the cross once stood on the screen that divided the church of San Francesco. No document confirms this. This was the first church, built in the mid-thirteenth century. Giura dates the start of the present one to the end of that century. According to the editors of the Cortona volume, the cross is the only work that survives from that first building. They also suggest that Margherita of Cortona may have prayed before it.
 
@@ -164,7 +164,7 @@ Earlier scholars gave the Cortona cross to different hands. Evelyn Sandberg Vava
 
 ## The Three Madonnas
 
-*Boskovits* gave the Master three half-length Madonnas of the same type. The Virgin holds the Child, who turns towards her and presses his cheek against hers. The Louvre panel was given to the museum by André Pératé in 1947. The Oberlin panel was bought by the Allen Memorial Art Museum in 1945. The third Madonna was published by Alastair Smart in 1984 as an early work of Duccio.
+Boskovits gave the Master three half-length Madonnas of the same type. The Virgin holds the Child, who turns towards her and presses his cheek against hers. The Louvre panel was given to the museum by André Pératé in 1947. The Oberlin panel was bought by the Allen Memorial Art Museum in 1945. The third Madonna was published by Alastair Smart in 1984 as an early work of Duccio.
 
 [Millard Meiss](/scholars.html#meiss-millard) published the Louvre Madonna in 1955. He considered it the work of a follower of Cimabue. In the same article he related it to the Oberlin Madonna, which he dated to about 1300. He thought both derived from a lost prototype of about 1285, probably Sienese. The Louvre and Oberlin panels both include a small figure of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>1</sup></a>.
 
@@ -178,7 +178,7 @@ Not all scholars accept the link. Bellosi considered the Sarti Madonna a Florent
 
 ## Between Cimabue and Duccio
 
-*The* crosses of the Master depend on the cross painted by Cimabue for Santa Croce, Florence. The curve of the body, the long arms and the fall of the head follow that model. Boskovits noted, however, close links with Sienese crosses. He cited the crosses of the Pie Disposizioni in Siena and of San Gimignano. The softer painting of the Master brings his figures close to Duccio.
+The crosses of the Master depend on the cross painted by Cimabue for Santa Croce, Florence. The curve of the body, the long arms and the fall of the head follow that model. Boskovits noted, however, close links with Sienese crosses. He cited the crosses of the Pie Disposizioni in Siena and of San Gimignano. The softer painting of the Master brings his figures close to Duccio.
 
 The decorative motifs point in the same direction. Boskovits compared the haloes of the two crosses with that of a Sienese cross in Grosseto. The heart-shaped motifs on a ground of crossed incised lines are very close to those of Duccio's Madonna of Crevole. The tooled scrolls of the Madonnas recall the halo of an angel in the Rucellai Madonna. These are workshop techniques rather than matters of style alone.
 
@@ -192,7 +192,7 @@ The dates of the group fall between about 1285 and 1300. The two crosses and the
 
 ## Sienese or Florentine?
 
-*Several* of the works that earlier scholars compared with the Loeser cross are Florentine. In 1976 Boskovits gathered a group of paintings around the name of Gaddo Gaddi, the father of Taddeo Gaddi. The group included the Madonna of San Remigio, the cross 1345 in the Galleria dell'Accademia, the cross of Paterno and the small cross in the Fogg Museum. It is discussed on this site on the page on Gaddo Gaddi. Boskovits did not include these works in the Master's group, because he considered them Florentine.
+Several of the works that earlier scholars compared with the Loeser cross are Florentine. In 1976 Boskovits gathered a group of paintings around the name of Gaddo Gaddi, the father of Taddeo Gaddi. The group included the Madonna of San Remigio, the cross 1345 in the Galleria dell'Accademia, the cross of Paterno and the small cross in the Fogg Museum. It is discussed on this site on the page on Gaddo Gaddi. Boskovits did not include these works in the Master's group, because he considered them Florentine.
 
 Tartuferi accepted the Gaddo Gaddi group in 1990. He wrote that the reference to Gaddo was only hypothetical, but that the group was stylistically homogeneous. He quoted a description of its painter as the highest and most independent voice in Florence between Cimabue and Giotto. He dated the group to the 1280s. These Florentine works are the closest parallels to the Master's crosses.
 
@@ -206,7 +206,7 @@ The question cannot yet be settled. No document connects any of the works with a
 
 ## The Panel of Blessed Margherita
 
-*Margherita* of Cortona died on 22 February 1297. She had lived in Cortona as a penitent under the guidance of the Franciscan friars. She was venerated as a saint from the time of her death, but she was canonised only in 1728. Her Life was written by her confessor, the friar Giunta Bevegnati, and approved in 1308. Her body still rests in the church of Santa Margherita in Cortona.
+Margherita of Cortona died on 22 February 1297. She had lived in Cortona as a penitent under the guidance of the Franciscan friars. She was venerated as a saint from the time of her death, but she was canonised only in 1728. Her Life was written by her confessor, the friar Giunta Bevegnati, and approved in 1308. Her body still rests in the church of Santa Margherita in Cortona.
 
 The panel in the Museo Diocesano shows Margherita standing, with scenes of her life around her. Below, her body lies on a bier, with the sick who come to be healed. The panel is badly damaged, especially in its lower part, which was burnt. It was restored by Leonetto Tintori in 1946–1947 and again in the 1980s. Its first recorded location, in 1634, is the house of the Franciscan tertiaries of San Girolamo in Cortona.
 
@@ -220,7 +220,7 @@ If the proposal is right, the Master worked twice for Cortona. The first commiss
 
 ## Related Works and Open Questions
 
-*Boskovits* placed three other panels close to the Master in 2021. The first is the small panel of the Madonna and Child with Saints in the National Gallery of Art, Washington. The second is a badly damaged Crucifixion in the Pinacoteca Nazionale of Siena. The third is a triptych in the Museum of Fine Arts, Budapest. The last two are closer to Duccio and raise problems concerning his youth.
+Boskovits placed three other panels close to the Master in 2021. The first is the small panel of the Madonna and Child with Saints in the National Gallery of Art, Washington. The second is a badly damaged Crucifixion in the Pinacoteca Nazionale of Siena. The third is a triptych in the Museum of Fine Arts, Budapest. The last two are closer to Duccio and raise problems concerning his youth.
 
 The Washington panel is the best known of these. It is described in the catalogue below. The Siena and Budapest panels have not been identified with certainty in the sources available for this page. A small Crucifixion in the deposits of the Pinacoteca of Siena and a triptych with the Madonna, the Stigmatization of Saint Francis and the Crucifixion in Budapest are possible candidates. Their identification must wait for a direct check of Boskovits's catalogue.
 
@@ -241,7 +241,7 @@ Many questions remain open. The origin of the Loeser cross and of the three Mado
   <figcaption>Maestro del Crocifisso Loeser, painted cross, c. 1285–1290. Tempera and gold on panel, c. 135 × 130 cm. Florence, Museo di Palazzo Vecchio, Loeser collection. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_di_cortona,_crocifisso_sagomato,_1290_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* cross gives the Master his name. It is in the Museo di Palazzo Vecchio, Florence, in the rooms of the Loeser collection. Charles Loeser owned it by 1922, when Sirén published it. Its earlier history is unknown. Vizzini describes it as a museum work without context.
+This cross gives the Master his name. It is in the Museo di Palazzo Vecchio, Florence, in the rooms of the Loeser collection. Charles Loeser owned it by 1922, when Sirén published it. Its earlier history is unknown. Vizzini describes it as a museum work without context.
 
 The cross is incomplete. The upper end of the vertical beam has been sawn off. The roundel that once held Christ blessing is therefore lost. The ends of the horizontal beam, which probably held the mourning Virgin and Saint John, are also missing. In its present form the cross measures about 135 by 130 centimetres.
 
@@ -264,7 +264,7 @@ The background of the photograph has been darkened for this page. The photograph
   <figcaption>Maestro del Crocifisso Loeser, painted cross, detail with the head of Christ and the halo, c. 1285–1290. Florence, Museo di Palazzo Vecchio, Loeser collection. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_di_cortona,_crocifisso_sagomato,_1290_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows the head of Christ on the Loeser cross. The head falls onto the right shoulder, and the eyes are closed. Long dark hair frames the face and falls in strands over the shoulder. A short beard covers the chin. The face is pale, with greenish shadows around the eyes and the nose.
+This detail shows the head of Christ on the Loeser cross. The head falls onto the right shoulder, and the eyes are closed. Long dark hair frames the face and falls in strands over the shoulder. A short beard covers the chin. The face is pale, with greenish shadows around the eyes and the nose.
 
 The type of the face derives from Cimabue. The long nose, the arched brows and the small mouth recall the Christ of the cross in Santa Croce. Sirén noted this resemblance in 1922. The modelling, however, is gentler. The transitions between light and shadow are smoother than in Cimabue.
 
@@ -287,7 +287,7 @@ The detail has been cropped from the photograph of the whole cross. It shows the
   <figcaption>Maestro del Crocifisso Loeser (attributed), Madonna and Child with the Stigmatization of Saint Francis, c. 1285. Tempera and gold on panel, 47.5 × 40.2 cm. Paris, Musée du Louvre, RF 1947-17. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_fiorentino,_madonna_col_bambino,_1300_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* panel is in the Musée du Louvre, Paris. It was given to the museum in 1947 by André Pératé, a former curator at Versailles. Its earlier history is unknown. It measures about 47.5 by 40 centimetres. Boskovits considered it the earliest of the three Madonnas of the group.
+This panel is in the Musée du Louvre, Paris. It was given to the museum in 1947 by André Pératé, a former curator at Versailles. Its earlier history is unknown. It measures about 47.5 by 40 centimetres. Boskovits considered it the earliest of the three Madonnas of the group.
 
 The Virgin is shown at half length. She holds the Child with both hands against her face. The Child presses his cheek against hers and looks up at her. He touches her chin with one hand. The type is a variant of the Byzantine image of the Virgin of tenderness.
 
@@ -310,7 +310,7 @@ The photograph was taken in the museum in 2013. It shows the panel in its displa
   <figcaption>Maestro del Crocifisso Loeser (attributed), Madonna and Child with the Stigmatization of Saint Francis, detail with the faces, c. 1285. Paris, Musée du Louvre, RF 1947-17. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambito_fiorentino,_madonna_col_bambino,_1300_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows the faces of the Virgin and Child in the Louvre panel. The two heads are pressed together, cheek to cheek. The Virgin looks out towards the viewer with large dark eyes. The Child looks up at her. His hand touches her chin in a gesture of affection.
+This detail shows the faces of the Virgin and Child in the Louvre panel. The two heads are pressed together, cheek to cheek. The Virgin looks out towards the viewer with large dark eyes. The Child looks up at her. His hand touches her chin in a gesture of affection.
 
 The Virgin's face is long and narrow. The nose is straight and thin, and the mouth is small and red. The cheeks are marked by round patches of red. The flesh is painted over a green underlayer, which shows in the shadows. The forms are clear and firm.
 
@@ -333,7 +333,7 @@ The detail has been cropped from the photograph of the whole panel. The faces ar
   <figcaption>Painter close to the Maestro del Crocifisso Loeser, Madonna and Child with Saint John the Baptist, Saint Peter and Two Angels, c. 1290. Tempera and gold on panel, 36 × 26 cm. Washington, National Gallery of Art, Samuel H. Kress Collection, 1952.5.60. Image: <a href="https://www.nga.gov/collection/art-object-page.41675.html">National Gallery of Art, Washington</a>, open access, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
-*This* small panel is in the National Gallery of Art, Washington. It measures 36 by 26 centimetres overall. The Virgin sits on a throne with the Child on her left knee. Saint John the Baptist stands at the lower left, and Saint Peter at the lower right. Two angels behind the throne hold a cloth of honour.
+This small panel is in the National Gallery of Art, Washington. It measures 36 by 26 centimetres overall. The Virgin sits on a throne with the Child on her left knee. Saint John the Baptist stands at the lower left, and Saint Peter at the lower right. Two angels behind the throne hold a cloth of honour.
 
 The Child sits frontally, blessing with his right hand and holding a scroll in his left. Boskovits described the composition as a variant of the Hodegetria. The Virgin does not point to her Son, as in the Byzantine type, but presents him to the viewer. Boskovits suggested that she is arranging his legs in the crossed position of judges and rulers. Her gesture is both maternal and solemn.
 
@@ -356,7 +356,7 @@ The image comes from the open access collection of the National Gallery of Art. 
   <figcaption>Painter close to the Maestro del Crocifisso Loeser, Madonna and Child with Saint John the Baptist, Saint Peter and Two Angels, detail with the Virgin and Child, c. 1290. Washington, National Gallery of Art, 1952.5.60. Detail cropped for this page. Image: <a href="https://www.nga.gov/collection/art-object-page.41675.html">National Gallery of Art, Washington</a>, open access, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</figcaption>
 </figure>
 
-*This* detail shows the Virgin and Child of the Washington panel. The Virgin's head is tilted slightly towards the Child. Her eyes are large and dark, and her nose is long and thin. Her dark blue mantle has a gold border. Under it she wears a red dress.
+This detail shows the Virgin and Child of the Washington panel. The Virgin's head is tilted slightly towards the Child. Her eyes are large and dark, and her nose is long and thin. Her dark blue mantle has a gold border. Under it she wears a red dress.
 
 The Child sits on her knee and blesses with his raised right hand. In his left hand he holds a rolled scroll. His red tunic is lit with fine gold lines. His face is small, with a firm look. His pose is frontal and solemn.
 
@@ -379,7 +379,7 @@ The detail has been cropped from the open access image of the National Gallery o
   <figcaption>Maestro del Crocifisso Loeser (?), Blessed Margherita of Cortona with Scenes from Her Life, c. 1297–1300. Tempera and gold on panel, 197.5 × 131 cm. Cortona, Museo Diocesano, on deposit from the monastery of Santa Chiara. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* panel shows <a href="/Content/Saints/Margherita-of-Cortona.html">Margherita of Cortona</a>, who died on 22 February 1297. She stands in the centre, with scenes of her life on either side. Below her, her body lies on a bier. The panel measures about 197.5 by 131 centimetres. It is now in the Museo Diocesano of Cortona, on deposit from the monastery of Santa Chiara.
+This panel shows <a href="/Content/Saints/Margherita-of-Cortona.html">Margherita of Cortona</a>, who died on 22 February 1297. She stands in the centre, with scenes of her life on either side. Below her, her body lies on a bier. The panel measures about 197.5 by 131 centimetres. It is now in the Museo Diocesano of Cortona, on deposit from the monastery of Santa Chiara.
 
 Margherita had come to Cortona as a young woman, after the death of her lover. She lived there as a penitent under the guidance of the Franciscan friars. She joined the Order of Penitence, later the Franciscan Third Order. The people of Cortona venerated her as a saint from the time of her death. She was canonised only in 1728.
 
@@ -402,7 +402,7 @@ The photograph shows the whole panel in the museum. The following entries show t
   <figcaption>Maestro del Crocifisso Loeser (?), Blessed Margherita of Cortona with Scenes from Her Life, detail with the figure of Margherita, c. 1297–1300. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows the figure of Margherita in the centre of the panel. She wears the white veil and the dark mantle of a member of the Franciscan Third Order. Under the mantle she wears a robe with large checks, the dress of a penitent. Her right hand rests on her breast. Her left hand holds a knotted cord, used for counting prayers.
+This detail shows the figure of Margherita in the centre of the panel. She wears the white veil and the dark mantle of a member of the Franciscan Third Order. Under the mantle she wears a robe with large checks, the dress of a penitent. Her right hand rests on her breast. Her left hand holds a knotted cord, used for counting prayers.
 
 Cannon noted that Margherita is shown throughout the panel as a member of the Third Order. The Third Order was formed only in 1289, after Margherita had begun her life of penance. Her dress is therefore partly an anachronism. It presents her as a model for the members of the order. The tertiaries of Cortona would have recognised their own dress in it.
 
@@ -425,7 +425,7 @@ The detail was photographed separately by the photographer of the whole panel. T
   <figcaption>Maestro del Crocifisso Loeser (?), Blessed Margherita of Cortona with Scenes from Her Life, detail: Margherita comes to Cortona to do penance, c. 1297–1300. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_02_cristo_indica_a_m._i_francescani.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* is the first scene of Margherita's life, at the upper left of the panel. Margherita kneels before a white church. Two Franciscan friars stand at the left. A figure in red flies through the sky and points towards them. In Cannon's reading, Margherita comes to Cortona at the bidding of Christ, who directs her to the friars.
+This is the first scene of Margherita's life, at the upper left of the panel. Margherita kneels before a white church. Two Franciscan friars stand at the left. A figure in red flies through the sky and points towards them. In Cannon's reading, Margherita comes to Cortona at the bidding of Christ, who directs her to the friars.
 
 Cannon read the scene as Margherita's arrival in Cortona to do penance. The church would be San Francesco in Cortona. Spina described the same scene as a heavenly apparition that shows Margherita the friars. Both readings agree on its meaning. Margherita begins her new life under the guidance of the Franciscans.
 
@@ -448,7 +448,7 @@ The paint is cracked and partly lost. The sky has lost much of its colour, and t
   <figcaption>Maestro del Crocifisso Loeser (?), Blessed Margherita of Cortona with Scenes from Her Life, detail: Margherita's profession and investiture, c. 1297–1300. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_03_m._riceve_l%27abito_di_penitente.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*In* the second scene Margherita is received by the Franciscan friars. Three friars stand before a white church. One of them cuts her hair, as a sign of her profession. Another holds the white veil of a penitent. Margherita kneels and bows her head.
+In the second scene Margherita is received by the Franciscan friars. Three friars stand before a white church. One of them cuts her hair, as a sign of her profession. Another holds the white veil of a penitent. Margherita kneels and bows her head.
 
 Cannon noted that the cutting of the hair was not part of the usual reception of a penitent. It recalls, rather, the entry of a nun into the Second Order. In the panel of Saint Clare in Assisi, Saint Francis cuts Clare's hair in a similar scene. The painter of Cortona thus presented Margherita's entry as a solemn event. The parallel with Clare is again deliberate.
 
@@ -471,7 +471,7 @@ The detail shows the scene at close range. The faces of the friars are among the
   <figcaption>Maestro del Crocifisso Loeser (?), Blessed Margherita of Cortona with Scenes from Her Life, detail: Margherita gives her possessions to the poor, c. 1297–1300. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_04_m._d%C3%A0_le_vesti_ai_poveri.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*In* the third scene Margherita stands in the doorway of a small cell. She hands a white garment to a group of poor people. They stand at the right and reach out to receive it. Margherita is wrapped in a brown mantle. According to Cannon and Spina, she has wrapped herself in the reed mat on which she slept.
+In the third scene Margherita stands in the doorway of a small cell. She hands a white garment to a group of poor people. They stand at the right and reach out to receive it. Margherita is wrapped in a brown mantle. According to Cannon and Spina, she has wrapped herself in the reed mat on which she slept.
 
 Cannon described the scene as Margherita giving her garments to the poor and wrapping herself in her mat. Spina called it the scene of poverty, in which she gives away her goods and covers herself with a mat. Both readings agree. The scene illustrates Margherita's renunciation of worldly goods. It follows her entry into the life of penance.
 
@@ -494,7 +494,7 @@ The detail shows the scene at a larger scale than the full view of the panel. It
   <figcaption>Maestro del Crocifisso Loeser (?), Blessed Margherita of Cortona with Scenes from Her Life, detail: the temptation of Margherita, c. 1297–1300. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_05_m._media_per_la_pace.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*In* this scene Margherita kneels in prayer before her cell. A man in a scarlet robe stands before her and holds out a round dark object. A small figure crouches at her knees. In the upper right corner a winged figure looks down. The scene shows Margherita's struggle with the devil.
+In this scene Margherita kneels in prayer before her cell. A man in a scarlet robe stands before her and holds out a round dark object. A small figure crouches at her knees. In the upper right corner a winged figure looks down. The scene shows Margherita's struggle with the devil.
 
 Cannon read the man in scarlet as the devil's page, described in Margherita's Life. In her reading, he holds out a mirror, to show Margherita the beauty she despised. The small figure at her knees would be a little dragon, another form of the devil. The winged figure is her guardian angel, who comes to support her. Cannon noted that her reading differs from earlier ones.
 
@@ -517,7 +517,7 @@ Cannon called the temptation scenes particularly damaged and difficult to interp
   <figcaption>Maestro del Crocifisso Loeser (?), Blessed Margherita of Cortona with Scenes from Her Life, detail: the vision of the throne prepared for Margherita in heaven, c. 1297–1300. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_11_visione_del_trono_in_paradiso.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*In* the last scene Christ appears to Margherita and shows her the throne prepared for her in heaven. Margherita stands or kneels at the left, in the doorway of her cell. Christ stands at the right and raises his hand towards the throne. A woman stands beside him. Above, against a dark semicircle, the throne appears between two red seraphim.
+In the last scene Christ appears to Margherita and shows her the throne prepared for her in heaven. Margherita stands or kneels at the left, in the doorway of her cell. Christ stands at the right and raises his hand towards the throne. A woman stands beside him. Above, against a dark semicircle, the throne appears between two red seraphim.
 
 Cannon identified the woman beside Christ as Mary Magdalene. In her reading, Christ presents the Magdalene to Margherita. He shows her that she too has a throne among the virgins of heaven. Spina identified the woman as the Virgin Mary, whom Christ holds by the hand. Both readings agree on the throne.
 
@@ -540,7 +540,7 @@ The scene is at the lower right of the panel. Its frame is red and gold on three
   <figcaption>Maestro del Crocifisso Loeser (?), Blessed Margherita of Cortona with Scenes from Her Life, detail: Margherita on her bier, c. 1297–1300. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_aretina_o_senese,_s._margherita_da_cortona_e_storie_della_sua_vita,_1298-99,_dal_monas._di_s._chiara_07_morte.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*At* the bottom of the panel Margherita's body lies on a bier. It is wrapped in white, with the head on a cushion at the right. The bier is covered by a red cloth. An inscription in white capitals runs along the cloth. Below, the sick approach the bier in the hope of a cure.
+At the bottom of the panel Margherita's body lies on a bier. It is wrapped in white, with the head on a cushion at the right. The bier is covered by a red cloth. An inscription in white capitals runs along the cloth. Below, the sick approach the bier in the hope of a cure.
 
 The inscription reads «S(ancta) Margarita devot[a] mulier». It calls Margherita a saint and a devout woman. Cannon noted that the panel calls her Sancta, although she was not canonised. It thus promoted her cult and her claim to sainthood. The letters are clear and regular.
 
@@ -563,7 +563,7 @@ The detail was photographed separately by the photographer of the whole panel. T
   <figcaption>Florentine painter, painted cross, c. 1280–1290. Tempera and gold on panel, c. 225 × 170 cm. Bagno a Ripoli (Florence), church of Santo Stefano a Paterno. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifisso_su_tavola_della_fine_del_secolo_XIII,_chiesa_di_Santo_Stefano_a_Paterno_(Bagno_a_Ripoli).jpg">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* cross hangs over the high altar of the church of Santo Stefano a Paterno, near Florence. It comes from the nearby oratory of the Holy Cross at Varliano, built by the Peruzzi family. It was moved to Santo Stefano after the earthquake of 1895. It measures about 225 by 170 centimetres. Unlike the Loeser cross, it keeps its roundel, its tabellone and its terminals.
+This cross hangs over the high altar of the church of Santo Stefano a Paterno, near Florence. It comes from the nearby oratory of the Holy Cross at Varliano, built by the Peruzzi family. It was moved to Santo Stefano after the earthquake of 1895. It measures about 225 by 170 centimetres. Unlike the Loeser cross, it keeps its roundel, its tabellone and its terminals.
 
 The tabellone carries the inscription HIC E[ST] IESUS NAZARENUS REX IUDEORUM. In the roundel at the top Christ appears in blessing. The mourning Virgin and Saint John occupy the ends of the arms. At the foot of the cross a large letter B is painted, with a cock above it. Proto Pisani suggested in 1986 that the monogram refers to the Florentine confraternity of the Bigallo.
 
@@ -586,7 +586,7 @@ The photograph shows the cross in its present position, hanging on chains before
   <figcaption>Florentine painter (Master of the San Remigio Madonna), Madonna and Child Enthroned with Two Angels, c. 1275–1290. Tempera and gold on panel, 142 × 76 cm. Florence, church of San Remigio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_remigio,_madonna_duecentesca.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* Madonna is in the church of San Remigio, Florence. It measures 142 by 76 centimetres. The panel has been cut on all sides. Until 1935 it was covered by a complete repainting, which was then removed. Its original location is not known.
+This Madonna is in the church of San Remigio, Florence. It measures 142 by 76 centimetres. The panel has been cut on all sides. Until 1935 it was covered by a complete repainting, which was then removed. Its original location is not known.
 
 The Virgin sits on a throne and holds the Child on her knee. Two small angels appear in the upper corners. The Child turns towards his mother and reaches up to her. The Virgin looks out towards the viewer. Behind the throne hangs a red cloth with a pattern.
 
@@ -609,7 +609,7 @@ The photograph shows strong reflections on the varnish. They cover parts of the 
   <figcaption>Cimabue, painted cross, c. 1280. Tempera and gold on panel. Florence, Santa Croce, sacristy. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue_Kruzifix_ca._1266_Santa_Croce_Florenz-1.jpg">Rufus46</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* is the cross painted by Cimabue for the Franciscan church of Santa Croce, Florence. It now hangs in the sacristy of the church. It is usually dated to the years around 1280. It is one of the most famous crosses of the thirteenth century. It was the model for the crosses of the Master.
+This is the cross painted by Cimabue for the Franciscan church of Santa Croce, Florence. It now hangs in the sacristy of the church. It is usually dated to the years around 1280. It is one of the most famous crosses of the thirteenth century. It was the model for the crosses of the Master.
 
 Christ hangs with his body curved in a strong arc. His head falls on his right shoulder. His long arms are stretched along the beam. The mourning Virgin and Saint John appear at the ends of the arms. The tabellone and the roundel complete the cross at the top.
 
@@ -632,7 +632,7 @@ The photograph was taken from below in the museum. Fragments of frescoes can be 
   <figcaption>Sienese painter (Dietisalvi di Speme?), painted cross, second half of the 13th century. Tempera and gold on panel. Siena, Museo della Società di Esecutori di Pie Disposizioni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Siena,_museo_pie_disposizione,_crocifisso_di_dietisalvi_di_speme.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* cross is in the museum of the Società di Esecutori di Pie Disposizioni in Siena. It is one of the Sienese crosses that Boskovits compared with the crosses of the Master. Garrison had already compared it with the Loeser and Cortona crosses in 1951. The comparison shows the Sienese side of the Master's art. The cross is shown here for that reason.
+This cross is in the museum of the Società di Esecutori di Pie Disposizioni in Siena. It is one of the Sienese crosses that Boskovits compared with the crosses of the Master. Garrison had already compared it with the Loeser and Cortona crosses in 1951. The comparison shows the Sienese side of the Master's art. The cross is shown here for that reason.
 
 Christ hangs with his head on his shoulder and his body curved. The body is greenish and softly modelled. A loincloth covers his hips. His halo is gold and decorated. The figure follows, like the Master's, the model of Cimabue.
 
@@ -655,7 +655,7 @@ The photograph shows the cross hanging on the wall of the museum. The light fall
   <figcaption>Duccio di Buoninsegna, Madonna and Child (Madonna of Crevole), early 1280s. Tempera and gold on panel. Siena, Museo dell'Opera del Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio_%E2%80%94_Crevole_Madonna.jpg">Gleb Simonov</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* Madonna is an early work of Duccio. It comes from the church of Santa Cecilia at Crevole, near Siena. It is now in the Museo dell'Opera del Duomo, Siena. It is usually placed in the early 1280s. It is shown here because of its links with the Master's works.
+This Madonna is an early work of Duccio. It comes from the church of Santa Cecilia at Crevole, near Siena. It is now in the Museo dell'Opera del Duomo, Siena. It is usually placed in the early 1280s. It is shown here because of its links with the Master's works.
 
 The Virgin holds the Child on her left arm. She lifts her right hand towards him. The Child leans back and reaches up to touch the edge of her veil. He is almost naked, with only a light cloth around his waist. Two small angels appear in the upper corners.
 
@@ -678,7 +678,7 @@ The photograph is offered on Wikimedia Commons in the public domain. It shows th
   <figcaption>Duccio di Buoninsegna, Rucellai Madonna, detail with an angel, 1285. Tempera and gold on panel. Florence, Galleria degli Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duccio,_madonna_rucellai,_1285,_05,1.jpg">Sailko</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows an angel of Duccio's Rucellai Madonna. The altarpiece was commissioned in 1285 by the Compagnia dei Laudesi<a href="/endnotes.html#fn-compagnia-dei-laudesi" class="footnote"><sup>4</sup></a> for the church of Santa Maria Novella, Florence. It is now in the Uffizi. Six angels kneel on either side of the Virgin's throne. This angel holds the throne with both hands.
+This detail shows an angel of Duccio's Rucellai Madonna. The altarpiece was commissioned in 1285 by the Compagnia dei Laudesi<a href="/endnotes.html#fn-compagnia-dei-laudesi" class="footnote"><sup>4</sup></a> for the church of Santa Maria Novella, Florence. It is now in the Uffizi. Six angels kneel on either side of the Virgin's throne. This angel holds the throne with both hands.
 
 The angel's halo is decorated with fine tooled scrolls. Boskovits, as reported by Spina, compared these scrolls with the tooled scrolls along the edges of the Master's Madonnas. He saw in them a Sienese use of gold. Spina also compared the halo of Margherita with the haloes of Duccio's angels and with the hanging behind the Rucellai Virgin. The Rucellai Madonna is therefore a key work for the decoration of the group.
 

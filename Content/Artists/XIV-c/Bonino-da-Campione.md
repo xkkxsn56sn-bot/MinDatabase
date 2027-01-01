@@ -120,7 +120,7 @@ This entry first follows the life and works of Bonino in the order of time. It t
 
 ## Campione and the Campionese Masters
 
-*Campione* lies on the eastern shore of the Lake of Lugano. In the Middle Ages it belonged to the abbey of Sant'Ambrogio in Milan and to the diocese of Milan. From the twelfth century its families of masons and sculptors worked in many cities of northern Italy. Historians call them the Campionese masters, or the Campionesi. They worked in Modena, Bergamo, Milan and other places as builders and sculptors.
+Campione lies on the eastern shore of the Lake of Lugano. In the Middle Ages it belonged to the abbey of Sant'Ambrogio in Milan and to the diocese of Milan. From the twelfth century its families of masons and sculptors worked in many cities of northern Italy. Historians call them the Campionese masters, or the Campionesi. They worked in Modena, Bergamo, Milan and other places as builders and sculptors.
 
 Bonino signed his tomb in Verona as a native of the diocese of Milan. In the reading of Meyer and of the Dizionario Biografico, the inscription calls him «Boninus de Campigliono Mediolanensis diocesis». This means Bonino of Campione, of the diocese of Milan. The form of the place name varies in the sources. At Verona, Scipione Maffei read «Campiglione» in 1732, Luigi Calvi read «Campiliono» in 1859 and Meyer read «Campigliono» in 1893. At Cremona, Vairani and Merzario give «Campinone». A full-resolution photograph of the Cremona sarcophagus shows a signature ending in «-piliono», with one L and no G, and not in «-none». The letters before it are too small to read with certainty.
 
@@ -134,7 +134,7 @@ The name of Bonino was shared by other artists. A Bonino di Jacopo da Milano wor
 
 ## Formation and the Question of Giovanni di Balduccio
 
-*Nothing* is known about the training of Bonino. His first attributed work, the tomb of Bishop Lambertini in Brescia, dates from after 1349. By then he was probably a mature master. Scholars have tried to reconstruct his formation from the style of his early works. They have reached three different answers.
+Nothing is known about the training of Bonino. His first attributed work, the tomb of Bishop Lambertini in Brescia, dates from after 1349. By then he was probably a mature master. Scholars have tried to reconstruct his formation from the style of his early works. They have reached three different answers.
 
 The first answer links Bonino with [Giovanni di Balduccio](/Content/Artists/XIV-c/Giovanni-di-Balduccio.html). The Pisan sculptor came to Milan in the 1330s and made the tomb of [Saint Peter Martyr](/Content/Saints/Saint-Peter-of-Verona.html) in Sant'Eustorgio, finished in 1339. Some writers think that Bonino trained in his workshop. [Wilhelm Valentiner](/scholars.html#valentiner-wilhelm-r) held this view in 1947, and [Pietro Toesca](/scholars.html#toesca-pietro) in 1951. The Thieme-Becker dictionary of 1910 also derived his style from the Pisan school through Balduccio.
 
@@ -148,7 +148,7 @@ The early works themselves show both traditions. The sarcophagi of Bonino are bo
 
 ## The Tomb of Bishop Lambertini in Brescia
 
-*The* earliest work attributed to Bonino is the tomb of Bishop Lambertini in the [Old Cathedral of Brescia](/Content/Churches/Duomo-Vecchio-Brescia.html). The bishop came from Bologna and died on 3 September 1349. His tomb was made after his death, probably by order of his executors. It is not signed and no document records it. The attribution to Bonino rests on style alone.
+The earliest work attributed to Bonino is the tomb of Bishop Lambertini in the [Old Cathedral of Brescia](/Content/Churches/Duomo-Vecchio-Brescia.html). The bishop came from Bologna and died on 3 September 1349. His tomb was made after his death, probably by order of his executors. It is not signed and no document records it. The attribution to Bonino rests on style alone.
 
 The tomb stands in an older arched recess in the wall of the Rotonda. It is a sarcophagus on brackets, with a front divided into panels. In the centre the Virgin and Child receive the kneeling bishop, presented by Saint Lawrence. Saints stand on both sides, and Saints Peter and Paul appear in the corner panels. Above the sarcophagus the effigy of the bishop lies between curtains under a small figure of Christ of Pity.
 
@@ -162,7 +162,7 @@ The tomb was restored in 1988. The hands of the bishop are damaged. The tomb is 
 
 ## Cremona, 1357: Folchino degli Schizzi and Saint Omobono
 
-*The* first signed work of Bonino is the sarcophagus of Folchino degli Schizzi in Cremona. Folchino was a knight and a lawyer. According to the inscription, he died on 10 July 1357. His tomb once stood inside the cathedral, near the altar of Saint Catherine. It is now on the outside of the cathedral, described by some writers as set into the wall and by others as under the porch.
+The first signed work of Bonino is the sarcophagus of Folchino degli Schizzi in Cremona. Folchino was a knight and a lawyer. According to the inscription, he died on 10 July 1357. His tomb once stood inside the cathedral, near the altar of Saint Catherine. It is now on the outside of the cathedral, described by some writers as set into the wall and by others as under the porch.
 
 The inscription was transcribed in the eighteenth century by Antonio Vairani. Giuseppe Merzario printed his transcription in 1893. It names Folchino as a noble knight and an expert in law, and records the date of his death. It also names the four cardinal virtues: Justice, Temperance, Fortitude and Prudence. It ends with the words «Magis[ter] Bonino de Campinone me fec[it]», that is, master Bonino of Campione made me.
 
@@ -176,7 +176,7 @@ Other works in Cremona have been attributed to Bonino. Toesca gave him a relief 
 
 ## Milan in the 1350s: Two Tombs in Sant'Eustorgio
 
-*In* the 1350s Bonino worked in Milan for the Visconti and for the families close to them. Two tombs in the Dominican church of Sant'Eustorgio are attributed to him or to his workshop. The first is the sarcophagus of Protaso Caimi, a knight. The second is the tomb of Stefano Visconti and his wife Valentina Doria in the chapel of the Visconti family. Both stand a few steps from the tomb of Saint Peter Martyr by Giovanni di Balduccio.
+In the 1350s Bonino worked in Milan for the Visconti and for the families close to them. Two tombs in the Dominican church of Sant'Eustorgio are attributed to him or to his workshop. The first is the sarcophagus of Protaso Caimi, a knight. The second is the tomb of Stefano Visconti and his wife Valentina Doria in the chapel of the Visconti family. Both stand a few steps from the tomb of Saint Peter Martyr by Giovanni di Balduccio.
 
 The sarcophagus of Protaso Caimi is dated about 1355 by Pistilli. The front is divided into three panels. In the centre the Virgin and Child bless the kneeling knight, who is presented by Saint John the Evangelist and Saint Peter. On the left stand Saints Paul, James and Peter Martyr, and on the right Saints Margaret, George and Mary Magdalene. According to a description of 1784 the tomb once had gilding and four statues, now lost.
 
@@ -190,7 +190,7 @@ The authorship of the tomb has been debated since the nineteenth century. Giusep
 
 ## Bernabò Visconti and the Equestrian Statue
 
-*Bernabò* Visconti ruled Milan from 1354 with his brothers, and from 1355 with his brother Galeazzo II alone. He was a harsh and ambitious prince, and in 1361 he was excommunicated for the first time by Pope Innocent VI<a href="/endnotes.html#fn-innocent-vi" class="footnote"><sup>2</sup></a>. Federica Siddi calls Bonino his favourite sculptor. For Bernabò Bonino made a marble statue of the lord on horseback, life size. This statue was later placed on top of his tomb.
+Bernabò Visconti ruled Milan from 1354 with his brothers, and from 1355 with his brother Galeazzo II alone. He was a harsh and ambitious prince, and in 1361 he was excommunicated for the first time by Pope Innocent VI<a href="/endnotes.html#fn-innocent-vi" class="footnote"><sup>2</sup></a>. Federica Siddi calls Bonino his favourite sculptor. For Bernabò Bonino made a marble statue of the lord on horseback, life size. This statue was later placed on top of his tomb.
 
 The statue was made for the church of San Giovanni in Conca in Milan. The chronicler Pietro Azario described it before 1363. According to Azario it stood on the high altar of the church. Vergani links the statue with the conflict of 1361 between Bernabò and the archbishop Roberto Visconti. In those years Bernabò claimed to be pope and emperor in his own lands, according to sources quoted by Vergani.
 
@@ -204,7 +204,7 @@ Two female figures stand beside the horse. According to Azario they are Fortitud
 
 ## The Tomb of Bernabò Visconti
 
-*The* tomb of Bernabò was made long after the statue. Bernabò was overthrown and arrested by his nephew Gian Galeazzo in May 1385. He died in prison at Trezzo on 19 December 1385. The tomb was then completed and placed in San Giovanni in Conca. The equestrian statue was set on top of it.
+The tomb of Bernabò was made long after the statue. Bernabò was overthrown and arrested by his nephew Gian Galeazzo in May 1385. He died in prison at Trezzo on 19 December 1385. The tomb was then completed and placed in San Giovanni in Conca. The equestrian statue was set on top of it.
 
 The date of the tomb is disputed. The Dizionario Biografico places it between 1380 and 1385, and Pistilli after 1376. Vergani dates it between 1384 and 1386. In his view Bernabò began the tomb only after the death of his wife Regina della Scala in April 1384. The work was then finished in haste after his death, perhaps by order of Gian Galeazzo.
 
@@ -218,7 +218,7 @@ The tomb left San Giovanni in Conca in the nineteenth century. It was kept at Br
 
 ## Verona: the Commission of Cansignorio della Scala
 
-*Cansignorio* della Scala became lord of Verona in 1359, after he killed his brother Cangrande II. He ruled the city until his death in October 1375. His tomb stands beside the small church of Santa Maria Antica, among the tombs of his family. These tombs, raised on columns in the open air, are known as the Arche Scaligere. The tomb of Cansignorio is the largest of them.
+Cansignorio della Scala became lord of Verona in 1359, after he killed his brother Cangrande II. He ruled the city until his death in October 1375. His tomb stands beside the small church of Santa Maria Antica, among the tombs of his family. These tombs, raised on columns in the open air, are known as the Arche Scaligere. The tomb of Cansignorio is the largest of them.
 
 The tomb is signed. An inscription says that Bonino made and carved the work and calls him a man of the diocese of Milan. Scipione Maffei read the name as «Campiglione» in 1732. Meyer read «Campigliono» in 1893, and so do the Dizionario Biografico and the Enciclopedia dell'Arte Medievale. Calvi gave «Campiliono» in 1859. A second inscription, in verse, names both Bonino as sculptor and a certain Gaspare as «recultor».
 
@@ -232,7 +232,7 @@ The identity of Gaspare is unknown. Pistilli suggested that he designed the arch
 
 ## The Tomb of Cansignorio: Structure, Hands and Colour
 
-*The* tomb of Cansignorio has a hexagonal plan. An iron grille surrounds it, carried by six piers. On each pier stands a tabernacle with the statue of a warrior saint. Meyer gives their names from the inscriptions: George, Martin, Quirinus, Louis, Valentine and Sigismund. Meyer praised the wrought-iron grille of the Scaliger tombs as perhaps the best work of its kind of the fourteenth century in Italy.
+The tomb of Cansignorio has a hexagonal plan. An iron grille surrounds it, carried by six piers. On each pier stands a tabernacle with the statue of a warrior saint. Meyer gives their names from the inscriptions: George, Martin, Quirinus, Louis, Valentine and Sigismund. Meyer praised the wrought-iron grille of the Scaliger tombs as perhaps the best work of its kind of the fourteenth century in Italy.
 
 In the centre six twisted columns carry a canopy with pointed arches. Under the canopy stands the sarcophagus, supported by winged children. The effigy of Cansignorio lies on the lid, watched over by angels. Above the canopy a cornice and a balustrade run around a hexagonal pyramid. The pyramid carries a hexagonal base with the twelve Apostles in niches and the statue of Cansignorio on horseback.
 
@@ -246,7 +246,7 @@ The stone of the tomb is also discussed. Fassina and his colleagues describe it 
 
 ## Virtues and Madonnas
 
-*Besides* the large tombs, a number of single statues are attributed to Bonino. Most of them are small marble figures of the Virgin and Child or of Virtues. None of them is signed or documented. Their attribution rests on comparison with the tombs. Some may have come from dismantled tombs.
+Besides the large tombs, a number of single statues are attributed to Bonino. Most of them are small marble figures of the Virgin and Child or of Virtues. None of them is signed or documented. Their attribution rests on comparison with the tombs. Some may have come from dismantled tombs.
 
 Two statues of Virtues are in the National Gallery of Art in Washington. They represent Justice and Prudence and came to the museum with the Kress collection in 1960. They were earlier in the Bardini and Liechtenstein collections. In 1931 Kronfeld gave them to an anonymous Neapolitan sculptor. Later scholars, from Suida and Shapley in 1956 to Middeldorf in 1976, gave them to Bonino.
 
@@ -260,7 +260,7 @@ These statues share some features. The Virgin wears a crown and a mantle with de
 
 ## Reliefs in Milan and Recent Proposals
 
-*Several* reliefs in Milan have been attributed to Bonino. The best known is a Crucifixion in the church of San Nazaro, which came from the church of Sant'Antonio Abate. Toesca gave it to Bonino in 1951, followed by Baroni, Franco Russoli and Rossana Bossaglia. Siddi dates it between 1380 and 1390 and praises its quiet figure of Christ. Pistilli, however, considered the attribution not verifiable.
+Several reliefs in Milan have been attributed to Bonino. The best known is a Crucifixion in the church of San Nazaro, which came from the church of Sant'Antonio Abate. Toesca gave it to Bonino in 1951, followed by Baroni, Franco Russoli and Rossana Bossaglia. Siddi dates it between 1380 and 1390 and praises its quiet figure of Christ. Pistilli, however, considered the attribution not verifiable.
 
 In the church of San Marco there are several fourteenth-century tombs and reliefs. Meyer gave Bonino a relief above the tomb of the Aliprandi family. Baroni added three reliefs with the Virgin and saints, the Coronation of the Virgin and the Deposition. Fernanda de' Maffei gave him the lintel of the main door, with half-figures in square frames. Pistilli judged all these attributions not verifiable.
 
@@ -274,7 +274,7 @@ Some proposals have also been rejected. A Madonna from the Ospedale Maggiore, on
 
 ## The Cathedral of Milan and the Last Years
 
-*In* 1386 Gian Galeazzo Visconti and the city of Milan began the new cathedral. Several masters from Campione worked in its building yard in the first years. The records of the cathedral name a Bonino da Campione in 1388. On 6 January 1388 he appears in a list of stone carvers, paid seven soldi a day. On 20 March 1388 he spoke at a meeting on the building.
+In 1386 Gian Galeazzo Visconti and the city of Milan began the new cathedral. Several masters from Campione worked in its building yard in the first years. The records of the cathedral name a Bonino da Campione in 1388. On 6 January 1388 he appears in a list of stone carvers, paid seven soldi a day. On 20 March 1388 he spoke at a meeting on the building.
 
 The meeting of 20 March 1388 was held before the vicar of the city and the council of the Twelve of Provision. Several masters spoke, among them Marco, Giacomo and Zeno da Campione. They criticised errors in the work already done. Bonino agreed with them and added another error. In his view the piers of the nave were turned towards the door of the façade.
 
@@ -288,7 +288,7 @@ Federica Siddi gives a different date in the same volume. She writes that Bonino
 
 ## Workshop, Followers and Heirs
 
-*Bonino* ran a large workshop. The size of his tombs required many hands. At Verona the inscription names Gaspare beside him, and Napione identified at least two other assistants. In Milan the tomb of Bernabò shows several hands of uneven quality. Works of his circle are dated as late as about 1405.
+Bonino ran a large workshop. The size of his tombs required many hands. At Verona the inscription names Gaspare beside him, and Napione identified at least two other assistants. In Milan the tomb of Bernabò shows several hands of uneven quality. Works of his circle are dated as late as about 1405.
 
 Several works in the Castello Sforzesco are given to his circle or workshop. The tomb of Regina della Scala, the wife of Bernabò, who died in 1384, came from San Giovanni in Conca. Meyer saw in it the direction of Bonino, and Baroni gave it to his close assistants. The sarcophagus of Giovanni da Fagnano, who died in 1376, is also given to his circle. The sarcophagus of Vieri da Bassignana, of about 1405, is given to his workshop or school.
 
@@ -302,7 +302,7 @@ Siddi connects a fragment of a marble Crucifix at Rastignano, near Bologna, with
 
 ## Fortune and Criticism
 
-*Scipione* Maffei published the signature of Bonino in his Verona illustrata of 1732. In the nineteenth century the name of Bonino became a convenient label for Lombard tombs. Defendente Sacchi gave him the tomb of Saint Augustine in Pavia and the tomb of Azzone Visconti<a href="/endnotes.html#fn-azzone-visconti" class="footnote"><sup>4</sup></a>. Calvi added the tomb of Giovanni della Scala in Verona and tombs in Venice. Giuseppe Mongeri gave him the tomb of Lanfranco Settala in San Marco.
+Scipione Maffei published the signature of Bonino in his Verona illustrata of 1732. In the nineteenth century the name of Bonino became a convenient label for Lombard tombs. Defendente Sacchi gave him the tomb of Saint Augustine in Pavia and the tomb of Azzone Visconti<a href="/endnotes.html#fn-azzone-visconti" class="footnote"><sup>4</sup></a>. Calvi added the tomb of Giovanni della Scala in Verona and tombs in Venice. Giuseppe Mongeri gave him the tomb of Lanfranco Settala in San Marco.
 
 Giuseppe Merzario collected these opinions in his history of the Comacine masters in 1893. He reported the signatures of Cremona and Verona and the documents of the cathedral. He also repeated the attributions of Sacchi and Calvi. His book is still useful for the transcriptions of lost inscriptions. Its attributions, however, are not followed by modern scholars.
 
@@ -323,7 +323,7 @@ Recent research has turned to new questions. Vergani has studied the history of 
   <figcaption>Bonino da Campione (attributed), Tomb of Bishop Lambertini, after 3 September 1349. Marble. Brescia, Old Cathedral (Duomo Vecchio). Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_arca_Balduino_Lambertini_di_Bonino_da_Campione_1349_Brescia.jpg">Wolfgang Moroder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* is the earliest work attributed to Bonino da Campione. It is the tomb of Bishop Lambertini, who came from Bologna and died in Brescia on 3 September 1349. The tomb stands in the Old Cathedral of Brescia, the round church known as the Rotonda. It is set in an arched recess in the thick outer wall of the church. The photograph shows the whole tomb within its recess.
+This is the earliest work attributed to Bonino da Campione. It is the tomb of Bishop Lambertini, who came from Bologna and died in Brescia on 3 September 1349. The tomb stands in the Old Cathedral of Brescia, the round church known as the Rotonda. It is set in an arched recess in the thick outer wall of the church. The photograph shows the whole tomb within its recess.
 
 The recess is older than the tomb. Its arch is built of large blocks of stone, like the rest of the Romanesque wall. Pistilli noted that the sculptor adapted his tomb to this existing space. The sarcophagus rests on brackets fixed to the back wall. The upper part rises into the curve of the arch.
 
@@ -346,7 +346,7 @@ The tomb was restored in 1988. The national catalogue gives its size as 200 by 2
   <figcaption>Bonino da Campione (attributed), Tomb of Bishop Lambertini, after 1349, detail of the sarcophagus and the effigy. Marble. Brescia, Old Cathedral (Duomo Vecchio). Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Duomo_vecchio_arca_Balduino_Lambertini_di_Bonino_da_Campione_1349_Brescia.jpg">Wolfgang Moroder</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail of the previous photograph shows the tomb of Bishop Lambertini more closely. The sarcophagus fills most of the picture. The effigy of the bishop is visible on the sloping lid above.
+This detail of the previous photograph shows the tomb of Bishop Lambertini more closely. The sarcophagus fills most of the picture. The effigy of the bishop is visible on the sloping lid above.
 
 The front of the sarcophagus has a simple frame. Mouldings run along the top and the bottom. The corner panels are slightly set back and hold the half-length figures of Saints Peter and Paul. Between them the central panel shows a crowded row of figures. They stand close together, as on many Lombard tombs of the period.
 
@@ -369,7 +369,7 @@ The detail comes from the photograph by Wolfgang Moroder shown in the previous e
   <figcaption>Tomb of Bishop Lambertini, after 1349, with the coats of arms and the inscription below it. Marble and stone. Brescia, Old Cathedral (Duomo Vecchio). Photo: <a href="https://commons.wikimedia.org/wiki/File:Lambertini_da_Bologna_-_Lapide_in_Duomo_Vecchio_-_Brescia_(Foto_Luca_Giarelli).jpg">Luca Giarelli</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Below* the tomb of Bishop Lambertini a stone tablet records his name and death. The tablet is set into the wall under the sarcophagus. Above it are three shields with the arms of the bishop. The photograph shows the tablet and the shields in their place under the tomb. The inscription can be read.
+Below the tomb of Bishop Lambertini a stone tablet records his name and death. The tablet is set into the wall under the sarcophagus. Above it are three shields with the arms of the bishop. The photograph shows the tablet and the shields in their place under the tomb. The inscription can be read.
 
 The inscription has five lines in Gothic capital letters. It reads: «Sepulcrum reverendi in Christo patris et domini domini Lambertini de Bononia olim bone memorie episcopi Brixie qui obiit die tercio septembris millesimo trecentesimo XL nono». This means: the tomb of the reverend father in Christ, the lord Lambertino of Bologna, of good memory, bishop of Brescia, who died on the third day of September in the year 1349. The words are abbreviated on the stone. The national catalogue transcribes them with their abbreviations.
 
@@ -392,7 +392,7 @@ The photograph was taken by Luca Giarelli and published on Wikimedia Commons und
   <figcaption>Bonino da Campione (attributed) or his workshop, Sarcophagus of Protaso Caimi, c. 1355. Marble. Milan, Sant'Eustorgio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_campionese,_sarcofago_di_protaso_caimi,_1360_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* sarcophagus of Protaso Caimi stands in the church of Sant'Eustorgio in Milan. Protaso Caimi was a Milanese knight. His family held a chapel in the church. The sarcophagus is a box on brackets with a front divided into three panels. The photograph shows the whole front.
+The sarcophagus of Protaso Caimi stands in the church of Sant'Eustorgio in Milan. Protaso Caimi was a Milanese knight. His family held a chapel in the church. The sarcophagus is a box on brackets with a front divided into three panels. The photograph shows the whole front.
 
 The panels are almost square and framed by deep mouldings. Each holds a group of figures standing on a ledge. The left panel shows three saints: Paul, James and Peter Martyr. The central panel shows the Virgin and Child with the kneeling knight and his patron saints. The right panel shows Saints Margaret, George and Mary Magdalene.
 
@@ -415,7 +415,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione (attributed) or his workshop, Sarcophagus of Protaso Caimi, c. 1355, left panel: Saints Paul, James and Peter Martyr. Marble. Milan, Sant'Eustorgio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_campionese,_sarcofago_di_protaso_caimi,_1360_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* left panel of the sarcophagus shows three standing saints. They stand side by side on a ledge, close together. Each holds a book and an attribute. The panel is framed by a deep moulding. The figures fill the panel from the ledge almost to the top.
+The left panel of the sarcophagus shows three standing saints. They stand side by side on a ledge, close together. Each holds a book and an attribute. The panel is framed by a deep moulding. The figures fill the panel from the ledge almost to the top.
 
 The first saint is Paul. He holds a long sword, the instrument of his martyrdom, against his shoulder. He has a high forehead and a long beard. His mantle falls in heavy folds over his arm. He holds a closed book in his left hand.
 
@@ -438,7 +438,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione (attributed) or his workshop, Sarcophagus of Protaso Caimi, c. 1355, central panel: the Virgin and Child with Protaso Caimi presented by Saints John the Evangelist and Peter. Marble. Milan, Sant'Eustorgio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_campionese,_sarcofago_di_protaso_caimi,_1360_ca._03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* central panel of the sarcophagus shows the dead knight before the Virgin. The Virgin sits on the left, crowned, on a low bench. The Child stands on her knee and turns to the knight. The knight kneels before them with his hands joined in prayer. Saints stand behind him.
+The central panel of the sarcophagus shows the dead knight before the Virgin. The Virgin sits on the left, crowned, on a low bench. The Child stands on her knee and turns to the knight. The knight kneels before them with his hands joined in prayer. Saints stand behind him.
 
 The Virgin wears a crown and a mantle that falls over her knees. She holds the Child with both hands. Her face is round and calm. The Child raises his hand in blessing. According to the national catalogue he blesses the warrior.
 
@@ -461,7 +461,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione (attributed) or his workshop, Sarcophagus of Protaso Caimi, c. 1355, right panel: Saints Margaret, George and Mary Magdalene. Marble. Milan, Sant'Eustorgio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_campionese,_sarcofago_di_protaso_caimi,_1360_ca._04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* right panel of the sarcophagus shows two female saints and a warrior saint. They stand on a ledge in a deep moulded frame. Saint George is in the centre, between Saint Margaret and Saint Mary Magdalene. The two women look towards the centre. The warrior faces the viewer.
+The right panel of the sarcophagus shows two female saints and a warrior saint. They stand on a ledge in a deep moulded frame. Saint George is in the centre, between Saint Margaret and Saint Mary Magdalene. The two women look towards the centre. The warrior faces the viewer.
 
 Saint Margaret stands on the left. She holds a small dragon under her arm. According to her legend she was swallowed by a dragon and came out of its body unharmed. Her other hand holds an object, now damaged. Her hair falls loose on her shoulders.
 
@@ -484,7 +484,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione, Sarcophagus of Folchino degli Schizzi, 1357. Marble. Cremona Cathedral, exterior. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_campione,_sarcofago_di_folchino_schizzi,_m._1357.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* is the first signed work of Bonino da Campione. It is the sarcophagus of Folchino degli Schizzi, a knight and lawyer of Cremona. According to the inscription he died on 10 July 1357. The sarcophagus stood originally inside the cathedral, near the altar of Saint Catherine. It is now on the outside of the cathedral.
+This is the first signed work of Bonino da Campione. It is the sarcophagus of Folchino degli Schizzi, a knight and lawyer of Cremona. According to the inscription he died on 10 July 1357. The sarcophagus stood originally inside the cathedral, near the altar of Saint Catherine. It is now on the outside of the cathedral.
 
 The front of the sarcophagus has three panels. The central panel is wider than the side panels. It shows a crowded scene with a seated figure in the centre and kneeling and standing figures around it. Each side panel shows two standing women. Small brackets with carved heads support the sarcophagus.
 
@@ -507,7 +507,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione (attributed) and others, Tomb of Stefano Visconti and Valentina Doria, shortly after 1359. Marble with traces of gilding. Milan, Sant'Eustorgio, Visconti chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio_e_poi_bonino_da_campione,_monumento_funebre_di_stefano_visconti,_m._1327.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* tomb of Stefano Visconti and his wife Valentina Doria stands in a chapel of Sant'Eustorgio in Milan. Stefano was the father of Bernabò and Galeazzo II Visconti. He died suddenly on 4 July 1327. Valentina died in 1359. The tomb was made after her death, for both of them.
+The tomb of Stefano Visconti and his wife Valentina Doria stands in a chapel of Sant'Eustorgio in Milan. Stefano was the father of Bernabò and Galeazzo II Visconti. He died suddenly on 4 July 1327. Valentina died in 1359. The tomb was made after her death, for both of them.
 
 The photograph shows the tomb within its chapel. It is a tall wall tomb on twisted columns. The columns carry a base, on which the sarcophagus rests. Above it rises a canopy with a pointed gable and pinnacles. A medallion with a seated figure fills the gable.
 
@@ -530,7 +530,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione (attributed), Tomb of Stefano Visconti and Valentina Doria, shortly after 1359, the sarcophagus. Marble with traces of gilding. Milan, Sant'Eustorgio, Visconti chapel. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio_e_poi_bonino_da_campione,_monumento_funebre_di_stefano_visconti,_m._1327.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* photograph shows the sarcophagus of the tomb of Stefano Visconti and Valentina Doria. It is the part of the tomb most often given to Bonino. Meyer argued that the sarcophagus could not be by Giovanni di Balduccio. Pistilli thought that it was probably the only part carved by Bonino. The photograph shows the front from slightly below.
+This photograph shows the sarcophagus of the tomb of Stefano Visconti and Valentina Doria. It is the part of the tomb most often given to Bonino. Meyer argued that the sarcophagus could not be by Giovanni di Balduccio. Pistilli thought that it was probably the only part carved by Bonino. The photograph shows the front from slightly below.
 
 The front is a single long panel. It is framed by deep mouldings and rests on a heavy base. Above it, the dark pyramid with the statue of the Virgin is visible. On both sides the twisted columns of the canopy frame the view.
 
@@ -553,7 +553,7 @@ The image is a detail of the photograph by Sailko shown in the previous entry. T
   <figcaption>Bonino da Campione (attributed), Tomb of Stefano Visconti and Valentina Doria, shortly after 1359, detail of the relief: saints and the Virgin and Child. Marble with traces of gilding. Milan, Sant'Eustorgio, Visconti chapel. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio_e_poi_bonino_da_campione,_monumento_funebre_di_stefano_visconti,_m._1327.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows the left half of the relief of the tomb of Stefano Visconti. Three saints stand on the left. The Virgin sits on her throne on the right. Between them a small figure kneels, held by the saint nearest to the Virgin. This is Stefano Visconti, presented by his patron saint.
+This detail shows the left half of the relief of the tomb of Stefano Visconti. Three saints stand on the left. The Virgin sits on her throne on the right. Between them a small figure kneels, held by the saint nearest to the Virgin. This is Stefano Visconti, presented by his patron saint.
 
 The saints stand close together. They wear long mantles with deep, curving folds. Their heads are large and their faces long. Their hair and beards fall in long locks. The carving of the hair is fine and regular.
 
@@ -576,7 +576,7 @@ The image is a closer detail of the same photograph by Sailko. The relief is see
   <figcaption>Bonino da Campione (attributed), Tomb of Stefano Visconti and Valentina Doria, the relief of the sarcophagus. Photograph by C. Lose, Milan, published in Alfred Gotthold Meyer, Lombardische Denkmäler des vierzehnten Jahrhunderts (Stuttgart 1893), p. 105. Image: <a href="https://archive.org/details/lombrschedenkmlr00agmeyer/page/n142/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*This* old photograph shows the whole relief of the sarcophagus of Stefano Visconti and Valentina Doria. It was published by Alfred Gotthold Meyer in 1893, in his book on Lombard sculpture of the fourteenth century. The photograph was taken by Lose, a photographer in Milan. Meyer printed it as an illustration in the text, on page 105. It shows the relief straight on and without the canopy.
+This old photograph shows the whole relief of the sarcophagus of Stefano Visconti and Valentina Doria. It was published by Alfred Gotthold Meyer in 1893, in his book on Lombard sculpture of the fourteenth century. The photograph was taken by Lose, a photographer in Milan. Meyer printed it as an illustration in the text, on page 105. It shows the relief straight on and without the canopy.
 
 The composition is clear in this view. The Virgin sits in the centre on a raised throne. Stefano kneels on the left and Valentina on the right. Each is presented by a patron saint. Three saints stand on each side of the central group.
 
@@ -599,7 +599,7 @@ The image is cropped from the scan of Meyer's book made by the Internet Archive.
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, equestrian statue, before 1363. Marble with traces of gilding and colour. Milan, Castello Sforzesco, Museo d'Arte Antica, from San Giovanni in Conca. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_bernab%C3%B2_visconti,_1385-90_ca.,_da_s._giovanni_in_conca_03.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* equestrian statue of Bernabò Visconti is the most famous work attributed to Bonino. It shows the lord of Milan on horseback, life size. The statue is carved in white marble. It was finished before 1363, when Pietro Azario described it. It was later placed on top of the tomb of Bernabò.
+The equestrian statue of Bernabò Visconti is the most famous work attributed to Bonino. It shows the lord of Milan on horseback, life size. The statue is carved in white marble. It was finished before 1363, when Pietro Azario described it. It was later placed on top of the tomb of Bernabò.
 
 The photograph shows the statue from the left side. The horse stands still, with all four hooves on the base. The rider sits upright in the saddle. He holds the reins in his left hand. His right hand is raised slightly, and Meyer thought that it once held a sword or a lance.
 
@@ -622,7 +622,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, the equestrian statue seen from the front, before 1363. Marble with traces of gilding and colour. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_bernab%C3%B2_visconti,_1385-90_ca.,_da_s._giovanni_in_conca_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* view shows the equestrian statue of Bernabò Visconti from the front. The horse faces the viewer directly. Its head rises high, with pricked ears. A strap crosses its chest. The rider is almost hidden behind the head of the horse.
+This view shows the equestrian statue of Bernabò Visconti from the front. The horse faces the viewer directly. Its head rises high, with pricked ears. A strap crosses its chest. The rider is almost hidden behind the head of the horse.
 
 The front view stresses the height of the monument. The statue stands on the top of the sarcophagus, far above the viewer. The base of the statue is decorated with gilded fleurs-de-lis. Below it runs a band with an inscription. Two small statues stand at the corners of the sarcophagus.
 
@@ -645,7 +645,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, detail of the rider, before 1363. Marble. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_Bernab%C3%B2_Visconti,_1385-90_ca.,_da_s._Giovanni_in_Conca_02-edit.jpg">Sailko, edited by MenkinAlRire</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows the figure of Bernabò Visconti on his horse. The rider is seen from below, as viewers saw him in the church. He sits upright, with his body facing forward. His head is turned slightly to the side. He wears a beard and a close-fitting cap.
+This detail shows the figure of Bernabò Visconti on his horse. The rider is seen from below, as viewers saw him in the church. He sits upright, with his body facing forward. His head is turned slightly to the side. He wears a beard and a close-fitting cap.
 
 The head is a portrait. Meyer wrote that the face, with a divided beard and a moustache, was clearly a portrait. He found it, however, coarsely carved. The head was carved from a separate block and set onto the body from the beginning. Vergani described this joint and studied its meaning.
 
@@ -668,7 +668,7 @@ The photograph was taken by Sailko and edited by MenkinAlRire. It was published 
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, the Virtue under the horse with sword and scales, identified as Justice, before 1363. Marble with gilding. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_bernab%C3%B2_visconti,_1385-90_ca.,_da_s._giovanni_in_conca_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Two* female figures stand beside the pillar under the horse of Bernabò. They are Virtues, figures of moral qualities. This entry shows one of them. She holds an object with a crossbar and hanging pans, which Meyer described as a sword and a pair of scales. These are the attributes of Justice.
+Two female figures stand beside the pillar under the horse of Bernabò. They are Virtues, figures of moral qualities. This entry shows one of them. She holds an object with a crossbar and hanging pans, which Meyer described as a sword and a pair of scales. These are the attributes of Justice.
 
 The identification of the two Virtues is disputed. Pietro Azario, who saw the statue before 1363, named Fortitude and Justice. Venturi and the Zeri photo archive follow the same reading. The Lombardia Beni Culturali catalogue calls them Fortitude and Temperance. The attributes visible in the photographs agree with Meyer's description of a figure of Justice.
 
@@ -691,7 +691,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, the Virtue with the lion, identified as Fortitude, before 1363. Marble with traces of colour. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_bernab%C3%B2_visconti,_1385-90_ca.,_da_s._giovanni_in_conca_05.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* second Virtue under the horse of Bernabò rests her hand on the head of a lion. The lion is an attribute of Fortitude, the virtue of strength and courage. All sources agree on this identification. She stands on the other side of the pillar from Justice. Together the two figures frame the support of the horse.
+The second Virtue under the horse of Bernabò rests her hand on the head of a lion. The lion is an attribute of Fortitude, the virtue of strength and courage. All sources agree on this identification. She stands on the other side of the pillar from Justice. Together the two figures frame the support of the horse.
 
 The figure wears a long gown with a high waist. Her sleeves are long and tight at the wrist. A scroll falls along her left arm. Meyer reported that the scroll bore the word «souraine». He thought that the word referred to sovereign power.
 
@@ -714,7 +714,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, sarcophagus, the Crucifixion with saints and Bernabò, c. 1380–1386. Marble with gilding. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_bernab%C3%B2_visconti,_1385-90_ca.,_da_s._giovanni_in_conca,_rilievi_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* side of the sarcophagus of Bernabò shows the Crucifixion. Christ hangs on the cross in the centre. Saints stand on both sides in a long row. On the left a knight presents a kneeling man to the cross. The kneeling man is Bernabò Visconti.
+This side of the sarcophagus of Bernabò shows the Crucifixion. Christ hangs on the cross in the centre. Saints stand on both sides in a long row. On the left a knight presents a kneeling man to the cross. The kneeling man is Bernabò Visconti.
 
 A band of lettering runs along the top of the relief. It gives the names of the saints below. The first names on the left read Saint Christopher, Saint Catherine and Saint George. In the centre the names of Saint Mary and Saint Mary Magdalene follow. On the right the band names Saint John, a saint who seems to be Eugenius, and Saint Anthony.
 
@@ -737,7 +737,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, sarcophagus, detail of the Crucifixion: Saint George presents Bernabò, c. 1380–1386. Marble. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_bernab%C3%B2_visconti,_1385-90_ca.,_da_s._giovanni_in_conca,_rilievi_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows the centre of the Crucifixion relief on the sarcophagus of Bernabò. Christ hangs on the cross, his head bowed. Above him a small tablet bears the letters INRI. On the left Saint George presents the kneeling Bernabò. On the right Mary Magdalene kneels at the foot of the cross.
+This detail shows the centre of the Crucifixion relief on the sarcophagus of Bernabò. Christ hangs on the cross, his head bowed. Above him a small tablet bears the letters INRI. On the left Saint George presents the kneeling Bernabò. On the right Mary Magdalene kneels at the foot of the cross.
 
 Saint George wears armour and a sword. He stands behind Bernabò and lays his hand on his shoulder. This is the gesture of a patron saint presenting his protégé. The same gesture appears on the tombs of Protaso Caimi and Stefano Visconti. Here it is given to a warrior saint, as befits a lord.
 
@@ -760,7 +760,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, sarcophagus, Christ of Pity with saints, c. 1380–1386. Marble with gilding. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_bernab%C3%B2_visconti,_1385-90_ca.,_da_s._giovanni_in_conca,_rilievi_05.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* side of the sarcophagus opposite the Crucifixion shows Christ of Pity. The dead Christ rises from his tomb in the centre. Two angels hold a cloth behind him. Saints stand on both sides. A band of lettering above gives their names.
+The side of the sarcophagus opposite the Crucifixion shows Christ of Pity. The dead Christ rises from his tomb in the centre. Two angels hold a cloth behind him. Saints stand on both sides. A band of lettering above gives their names.
 
 The band begins on the left with Saint Barnabas. Barnabas was the name saint of Bernabò Visconti. His place at the head of the row is therefore significant. The band continues with other saints and, in the centre, with the name of Christ. On the right it names Saint John the Evangelist and other saints.
 
@@ -783,7 +783,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, sarcophagus, detail: Christ of Pity between the Virgin and Saint John, c. 1380–1386. Marble with traces of gilding. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_monumento_sepolcrale_di_bernab%C3%B2_visconti,_1385-90_ca.,_da_s._giovanni_in_conca,_rilievi_07.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* detail shows the central group of the side of the sarcophagus with Christ of Pity. The dead Christ rises from a stone tomb. His hands are crossed in front of his body. His head falls on his right shoulder. His long hair falls in waves on his shoulders.
+This detail shows the central group of the side of the sarcophagus with Christ of Pity. The dead Christ rises from a stone tomb. His hands are crossed in front of his body. His head falls on his right shoulder. His long hair falls in waves on his shoulders.
 
 Two small angels hold up a cloth behind Christ. They stand on the edge of the relief and stretch out their arms. The cloth falls in folds behind the figure of Christ. Traces of gold are visible on it. The cloth turns the scene into a kind of display, as if the body were shown to the faithful.
 
@@ -806,7 +806,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, the supports of the sarcophagus and their capitals, c. 1380–1386. Marble with gilding. Milan, Castello Sforzesco, Museo d'Arte Antica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_-_Castello_Sforzesco_0237.JPG">Phyrexian</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* sarcophagus of Bernabò rests on twelve supports. According to the museum catalogue there are six columns around six octagonal piers. Each support ends in a carved capital. This detail shows the supports from one corner of the monument. Some of the capitals are still partly covered with gold.
+The sarcophagus of Bernabò rests on twelve supports. According to the museum catalogue there are six columns around six octagonal piers. Each support ends in a carved capital. This detail shows the supports from one corner of the monument. Some of the capitals are still partly covered with gold.
 
 The capitals are decorated with leaves. Those of the round columns have broad, smooth leaves with curled tips. Those of the octagonal piers are richer. Their leaves are deeply undercut, so that they stand out from the core of the capital, and small volutes curl at the corners. The carving creates strong shadows.
 
@@ -829,7 +829,7 @@ The image is a detail of a photograph by Phyrexian, published on Wikimedia Commo
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, painted columns of the sarcophagus, c. 1380–1386. Marble with painted decoration. Milan, Castello Sforzesco, Museo d'Arte Antica. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Milano_-_Castello_Sforzesco_0237.JPG">Phyrexian</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* columns of the sarcophagus of Bernabò were painted. This detail shows two of them, with an octagonal pier between them. Dark wavy bands are visible on the shafts. Elsewhere on the columns dark lines draw stems, leaves and tall lilies on the pale marble.
+The columns of the sarcophagus of Bernabò were painted. This detail shows two of them, with an octagonal pier between them. Dark wavy bands are visible on the shafts. Elsewhere on the columns dark lines draw stems, leaves and tall lilies on the pale marble.
 
 Meyer described this painted decoration in 1893. He wrote that the shafts were still covered with painted branches of lily-like flowers, pomegranate motifs and Moorish ornaments. He found them so fine that he almost doubted their date in the fourteenth century. He thought them only poor remains of the original colour of the monument. For him the lost colour once softened the hardness of the sculpture.
 
@@ -852,7 +852,7 @@ The image is a closer detail of the same photograph by Phyrexian. The bands are 
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, in the Museo Archeologico at Brera, Milan. Photograph by Alinari, published in Alfred Gotthold Meyer, Lombardische Denkmäler des vierzehnten Jahrhunderts (Stuttgart 1893), plate facing p. 98. Image: <a href="https://archive.org/details/lombrschedenkmlr00agmeyer/page/n134/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*This* photograph shows the monument of Bernabò Visconti at the end of the nineteenth century. Meyer published it in 1893 as a full-page plate. The photograph was taken by the Alinari firm of Florence. It shows the monument in the Museo Archeologico of Milan. This museum was housed in the former church of Santa Maria di Brera.
+This photograph shows the monument of Bernabò Visconti at the end of the nineteenth century. Meyer published it in 1893 as a full-page plate. The photograph was taken by the Alinari firm of Florence. It shows the monument in the Museo Archeologico of Milan. This museum was housed in the former church of Santa Maria di Brera.
 
 The monument had left San Giovanni in Conca earlier in the century. The museum catalogue gives the dates of its journey. It was at Brera in 1813 and 1814 and entered the Museo Patrio di Archeologia in 1867. Meyer gives the year 1811 for its arrival at Brera. In 1898, five years after Meyer's book, it was moved to the Castello Sforzesco.
 
@@ -875,7 +875,7 @@ The image is cropped from the scan of Meyer's book made by the Internet Archive.
   <figcaption>Bonino da Campione and assistants, Monument of Bernabò Visconti, in the Castello Sforzesco, Milan. Photograph published in Francesco Malaguzzi Valeri, Milano (Bergamo 1906). Image: <a href="https://commons.wikimedia.org/wiki/File:Milano_(1906">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* photograph shows the monument of Bernabò Visconti in the early twentieth century. It was published in 1906 by Francesco Malaguzzi Valeri in a book on Milan. The monument had come to the Castello Sforzesco in 1898. The photograph shows it in one of its early settings there. Reliefs and fragments hang on the walls around it.
+This photograph shows the monument of Bernabò Visconti in the early twentieth century. It was published in 1906 by Francesco Malaguzzi Valeri in a book on Milan. The monument had come to the Castello Sforzesco in 1898. The photograph shows it in one of its early settings there. Reliefs and fragments hang on the walls around it.
 
 Francesco Malaguzzi Valeri was a historian of Lombard art. He also wrote the article on Bonino in the Thieme-Becker dictionary in 1910. In that article he took a severe view of the monument of Bernabò. He called the tomb of Bernabò and the tomb of Regina della Scala weak imitations of Giovanni di Balduccio. Later scholars did not accept this view.
 
@@ -898,7 +898,7 @@ The image comes from the scan of the book made by the Internet Archive and publi
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala, c. 1370–1376. Marble. Verona, Arche Scaligere, beside Santa Maria Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_Arca_di_Cansignorio_(1375">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* tomb of Cansignorio della Scala stands in Verona, beside the small church of Santa Maria Antica. It is the largest of the tombs of the della Scala family, known as the Arche Scaligere. Bonino signed it, with an inscription that calls him a man of the diocese of Milan. Cansignorio died in October 1375. The tomb was finished around this time, perhaps by 1376.
+The tomb of Cansignorio della Scala stands in Verona, beside the small church of Santa Maria Antica. It is the largest of the tombs of the della Scala family, known as the Arche Scaligere. Bonino signed it, with an inscription that calls him a man of the diocese of Milan. Cansignorio died in October 1375. The tomb was finished around this time, perhaps by 1376.
 
 The photograph shows the tomb from the front. The bell tower of Santa Maria Antica rises on the left. The tomb is surrounded by an iron grille. Six slender tabernacles stand on the piers of the grille. Each holds a statue of a warrior saint.
 
@@ -921,7 +921,7 @@ The photograph was taken by Mongolo1984 and published on Wikimedia Commons under
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala, c. 1370–1376, the upper part with the equestrian statue. Marble. Verona, Arche Scaligere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_Arca_di_Cansignorio_(1375">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* photograph shows the upper part of the tomb of Cansignorio from below. The spire rises in several stages above the canopy. At the top stands the statue of Cansignorio on horseback, holding a lance. Below him is a hexagonal base with niches. In the niches stand the twelve Apostles.
+This photograph shows the upper part of the tomb of Cansignorio from below. The spire rises in several stages above the canopy. At the top stands the statue of Cansignorio on horseback, holding a lance. Below him is a hexagonal base with niches. In the niches stand the twelve Apostles.
 
 The canopy below is crowned by gables and pinnacles. Each gable is decorated with a medallion. Statues stand in niches between the gables. Winged helmets and finials crown the pinnacles, according to Meyer. Meyer noted the broken gables of the upper tabernacles as a sign of late Gothic taste.
 
@@ -944,7 +944,7 @@ The photograph was taken by Mongolo1984 and published on Wikimedia Commons under
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala, c. 1370–1376, the enclosure with the tabernacles of the warrior saints. Marble and wrought iron. Verona, Arche Scaligere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arche_Scaligere-XE2F2282a.jpg">Claconvr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* tomb of Cansignorio is surrounded by an enclosure of stone piers and iron grilles. This photograph shows it from close by, with a crenellated brick building behind. On the piers stand tall tabernacles. In each tabernacle stands the statue of a warrior saint. The grille fills the spaces between the piers.
+The tomb of Cansignorio is surrounded by an enclosure of stone piers and iron grilles. This photograph shows it from close by, with a crenellated brick building behind. On the piers stand tall tabernacles. In each tabernacle stands the statue of a warrior saint. The grille fills the spaces between the piers.
 
 Meyer gave the names of the six warrior saints from their inscriptions. They are Saint George, Saint Martin, Saint Quirinus, Saint Louis the king, Saint Valentine and Saint Sigismund. They wear armour of the fourteenth century. They carry no sign of holiness, such as a halo. Meyer saw them as life-size statues of men in contemporary costume with the names of saints.
 
@@ -967,7 +967,7 @@ The photograph was taken by Claconvr and published on Wikimedia Commons under a 
   <figcaption>The Arche Scaligere in Verona, with the tomb of Cansignorio della Scala by Bonino da Campione (c. 1370–1376) and the tombs of Mastino II and other members of the family. Verona, Santa Maria Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arche_scaligere_(Verona">Didier Descouens</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* photograph shows the whole group of the Arche Scaligere in Verona. The tombs of the della Scala family stand in a small enclosure beside the church of Santa Maria Antica. An iron grille on a stone base surrounds them. The tomb of Cansignorio is the tall tomb on the left. The tomb of Mastino II rises further back.
+This photograph shows the whole group of the Arche Scaligere in Verona. The tombs of the della Scala family stand in a small enclosure beside the church of Santa Maria Antica. An iron grille on a stone base surrounds them. The tomb of Cansignorio is the tall tomb on the left. The tomb of Mastino II rises further back.
 
 The della Scala family ruled Verona from the thirteenth century to 1387. Its members were buried beside Santa Maria Antica, their family church. The earliest tombs are simple sarcophagi. Cangrande I, who died in 1329, received a tomb above the door of the church, crowned by his equestrian statue. Mastino II, who died in 1351, and Cansignorio, who died in 1375, received great free-standing tombs.
 
@@ -990,7 +990,7 @@ The photograph was taken by Didier Descouens and published on Wikimedia Commons 
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala, c. 1370–1376, the canopy and the tabernacles. Marble. Verona, Arche Scaligere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Verona_Arche_Scaligere_Grabmal_f%C3%BCr_Cansignorio_della_Scala_2.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* view shows the tomb of Cansignorio from the side, under a cloudy sky. The central canopy is open on all sides. Its pointed arches allow the sarcophagus to be seen inside. Six tabernacles stand around it on the piers of the enclosure. The spire rises above, crowned by the equestrian statue.
+This view shows the tomb of Cansignorio from the side, under a cloudy sky. The central canopy is open on all sides. Its pointed arches allow the sarcophagus to be seen inside. Six tabernacles stand around it on the piers of the enclosure. The spire rises above, crowned by the equestrian statue.
 
 The canopy rests on six twisted columns. Meyer described these columns as sturdy and richly ornamented, with capitals of Corinthian type. They replace the slender columns of the tomb of Mastino II. The arches are cusped, with nine small round arches inside each large one. Meyer compared this feature with the porches of Giovanni da Campione in Bergamo.
 
@@ -1013,7 +1013,7 @@ The photograph was taken by Zairon and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala, c. 1370–1376, the spire; in the foreground a statue on a pier of the enclosure of the Arche Scaligere. Marble. Verona. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arche_Scaligere_02.jpg">Mauzzan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* photograph shows the spire of the tomb of Cansignorio against a blue sky. The equestrian statue stands at the top. Below it the hexagonal base holds the Apostles in its niches. Lower down, gables and pinnacles crown the canopy. In the foreground, on the right, a statue stands on a pier of the enclosure.
+This photograph shows the spire of the tomb of Cansignorio against a blue sky. The equestrian statue stands at the top. Below it the hexagonal base holds the Apostles in its niches. Lower down, gables and pinnacles crown the canopy. In the foreground, on the right, a statue stands on a pier of the enclosure.
 
 The statue in the foreground is a woman in a long mantle. She holds a model of a fortress in her hands. Meyer described four such statues on the piers of the enclosure of the Scaliger tombs. Two of them hold fortresses, and one, perhaps Justice, holds a cut-off head. He wrote that their meaning could no longer be determined with certainty.
 
@@ -1036,7 +1036,7 @@ The photograph was taken by Mauzzan and published on Wikimedia Commons under a C
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala, c. 1370–1376, the equestrian statue at the top of the tomb. Marble. Verona, Arche Scaligere. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scaliger_Tombs_(Arche_scaligere">Dimitris Kamaras</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*At* the top of the tomb stands the statue of Cansignorio on horseback. The lord wears armour and a close-fitting helmet with an open face. He holds a long lance upright in his right hand. The horse stands still on its four legs. The statue rises against the sky high above the square.
+At the top of the tomb stands the statue of Cansignorio on horseback. The lord wears armour and a close-fitting helmet with an open face. He holds a long lance upright in his right hand. The horse stands still on its four legs. The statue rises against the sky high above the square.
 
 Pistilli considered the equestrian statue the work of Bonino himself. Meyer, on the other hand, judged it harshly. He found the horse motionless and wooden and the rider stiff like a doll. He also regretted that Bonino did not give the horse a caparison or the rider a crest. He compared the statue unfavourably with those of Cangrande and Mastino II.
 
@@ -1059,7 +1059,7 @@ The photograph was taken by Dimitris Kamaras and published on Wikimedia Commons 
   <figcaption>Bonino da Campione and assistants, Crest of the della Scala family, probably from the tomb of Cansignorio della Scala, c. 1375. Soft stone, white marble and iron. Verona, Museo degli Affreschi G.B. Cavalcaselle, inv. 4954. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bottega_di_bonino_da_campione,_cimiero_dei_della_scala,_dalla_tomba_di_cansignorio,_1375_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* fragment is a crest, the ornament that knights wore on top of their helmets. It is displayed in the cloister area of the Museo degli Affreschi G.B. Cavalcaselle in Verona, the museum at the tomb of Juliet, with the inventory number 4954. The museum gives it to Bonino da Campione and assistants and dates it about 1375, on the basis of its style.
+This fragment is a crest, the ornament that knights wore on top of their helmets. It is displayed in the cloister area of the Museo degli Affreschi G.B. Cavalcaselle in Verona, the museum at the tomb of Juliet, with the inventory number 4954. The museum gives it to Bonino da Campione and assistants and dates it about 1375, on the basis of its style.
 
 The museum describes the work as a copy of a Scaliger crest, fixed with mortar to an older fragment of marble. The pins that held the wings remain. The left pin still carries a fragment of its wing.
 
@@ -1086,7 +1086,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala. Photograph by R. Lotze, Verona, published in Alfred Gotthold Meyer, Lombardische Denkmäler des vierzehnten Jahrhunderts (Stuttgart 1893), p. 91. Image: <a href="https://archive.org/details/lombrschedenkmlr00agmeyer/page/n124/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*This* photograph shows the tomb of Cansignorio at the end of the nineteenth century. Meyer published it in 1893 as an illustration in his text. The photograph was taken by Lotze, a photographer in Verona. It shows the whole tomb from the front. Houses with shutters stand on the right.
+This photograph shows the tomb of Cansignorio at the end of the nineteenth century. Meyer published it in 1893 as an illustration in his text. The photograph was taken by Lotze, a photographer in Verona. It shows the whole tomb from the front. Houses with shutters stand on the right.
 
 Meyer devoted the fifth chapter of his book to Bonino and the tomb of Cansignorio. He began with the tomb because it is signed. It offered, he wrote, a rare chance to study one of the Campionese masters on a secure basis. He then compared it with other works in Milan and Verona. Later scholars followed the same approach.
 
@@ -1109,7 +1109,7 @@ The image is cropped from the scan of Meyer's book made by the Internet Archive.
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala, detail of the canopy and the sarcophagus. Photograph by R. Lotze, Verona, published in Alfred Gotthold Meyer, Lombardische Denkmäler des vierzehnten Jahrhunderts (Stuttgart 1893), plate facing p. 94. Image: <a href="https://archive.org/details/lombrschedenkmlr00agmeyer/page/n128/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*This* plate shows the heart of the tomb of Cansignorio: the sarcophagus under the canopy. Meyer published it in 1893 as a full-page plate. The photograph was taken by Lotze, of Verona. It shows the canopy from close by. It shows details that are hard to see from the square.
+This plate shows the heart of the tomb of Cansignorio: the sarcophagus under the canopy. Meyer published it in 1893 as a full-page plate. The photograph was taken by Lotze, of Verona. It shows the canopy from close by. It shows details that are hard to see from the square.
 
 The sarcophagus stands in the centre under a cusped arch. Small winged children support it. Meyer saw these winged children as a motif of the Renaissance. The front of the sarcophagus bears a relief. The effigy of Cansignorio lies on the lid.
 
@@ -1132,7 +1132,7 @@ The image is cropped from the scan of Meyer's book made by the Internet Archive.
   <figcaption>Anton Brioschi, The Scaliger Tombs in Verona, late nineteenth or early twentieth century. Painting. Location not known. Image: <a href="https://commons.wikimedia.org/wiki/File:Anton_Brioschi_Scagliergr%C3%A4ber_in_Verona.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This* painting by Anton Brioschi shows the Arche Scaligere in their urban setting. The tombs rise on the right behind their iron grille. The church of Santa Maria Antica stands beside them. A street passes under a large arch in the centre. The scene is bathed in sunlight.
+This painting by Anton Brioschi shows the Arche Scaligere in their urban setting. The tombs rise on the right behind their iron grille. The church of Santa Maria Antica stands beside them. A street passes under a large arch in the centre. The scene is bathed in sunlight.
 
 Anton Brioschi was a painter active in the late nineteenth century. His painting belongs to a tradition of views of Italian cities. Such views were popular with travellers and collectors. The Arche Scaligere were one of the most famous sights of Verona. They appeared in many paintings, prints and photographs.
 
@@ -1155,7 +1155,7 @@ The image is reproduced from Wikimedia Commons, where it is marked as being in t
   <figcaption>Bonino da Campione, Tomb of Cansignorio della Scala. Photograph by Jakob August Lorent, nineteenth century. Image: <a href="https://commons.wikimedia.org/wiki/File:Verona-_The_Scaliger_Monument_(SM_stf122">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This* early photograph shows the upper part of the tomb of Cansignorio. It was taken by the photographer Jakob August Lorent. Lorent photographed monuments in several Italian cities in the nineteenth century. The print is mounted on card, with handwriting below. The photograph is published on Wikimedia Commons in very high resolution.
+This early photograph shows the upper part of the tomb of Cansignorio. It was taken by the photographer Jakob August Lorent. Lorent photographed monuments in several Italian cities in the nineteenth century. The print is mounted on card, with handwriting below. The photograph is published on Wikimedia Commons in very high resolution.
 
 The tomb is seen from the side of the palace behind it. The windows and balcony of the palace frame the view. The upper part of the tomb is shown in detail. The gables, the pinnacles and the spire stand out against the wall. The equestrian statue rises at the top.
 
@@ -1178,7 +1178,7 @@ The image is reproduced from Wikimedia Commons. The owner of the print has marke
   <figcaption>Tomb of Cansignorio della Scala by Bonino da Campione, engraving. From Materials and Documents of Architecture and Sculpture, Classified Alphabetically (1915). Image: <a href="https://commons.wikimedia.org/wiki/File:Materials_and_documents_of_architecture_and_sculpture_-_classified_alphabetically_(1915">Internet Archive Book Images</a>, no known copyright restrictions, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* engraving shows the tomb of Cansignorio as a model of Gothic architecture. It comes from a collection of plates published in 1915. The collection was called Materials and Documents of Architecture and Sculpture. It gathered models of buildings and ornaments for architects and students. The title band gives the subject in French, English and German.
+This engraving shows the tomb of Cansignorio as a model of Gothic architecture. It comes from a collection of plates published in 1915. The collection was called Materials and Documents of Architecture and Sculpture. It gathered models of buildings and ornaments for architects and students. The title band gives the subject in French, English and German.
 
 The plate calls the monument the tomb of the Scaliger in Verona. It does not name Cansignorio or Bonino. The engraving shows the tomb from the front. The iron grille surrounds it. A simple sarcophagus lies in the left foreground.
 
@@ -1201,7 +1201,7 @@ The image comes from the scan of the book made by the Internet Archive and publi
   <figcaption>Bonino da Campione (attributed), Justice, c. 1357 or c. 1360–1370. Marble. Washington, National Gallery of Art, Samuel H. Kress Collection, 1960.5.5. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_Justice,_c._1357,_NGA_46013.jpg">National Gallery of Art, Washington</a>, <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* small marble statue represents Justice. It is in the National Gallery of Art in Washington. It came to the museum in 1960 with the collection of Samuel Kress. A companion statue of Prudence is in the same museum. Both are attributed to Bonino da Campione.
+This small marble statue represents Justice. It is in the National Gallery of Art in Washington. It came to the museum in 1960 with the collection of Samuel Kress. A companion statue of Prudence is in the same museum. Both are attributed to Bonino da Campione.
 
 The figure stands on a square base. She bows her head and looks down. She holds a pair of scales in front of her body. The scales have a beam and two hanging pans. What seems to be the hilt of a sword appears under her hand.
 
@@ -1224,7 +1224,7 @@ The photograph was taken by the National Gallery of Art and released into the pu
   <figcaption>Bonino da Campione (attributed), Crucifixion with the Virgin and Mary Magdalene, c. 1380–1390. Marble. Milan, San Nazaro in Brolo, from Sant'Antonio Abate. Photo: <a href="https://commons.wikimedia.org/wiki/File:5793_-_Milano_-_San_Nazaro_-_Bonino_da_Campione,_Crocifissione_-_Foto_Giovanni_Dall%27Orto_-_7-Feb-2008.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* relief of the Crucifixion is in the church of San Nazaro in Milan. It came from the church of Sant'Antonio Abate. It shows Christ on the cross with two kneeling women. The Zeri photo archive identifies them as the Virgin and Mary Magdalene. The relief is set into a wall above a modern base.
+This relief of the Crucifixion is in the church of San Nazaro in Milan. It came from the church of Sant'Antonio Abate. It shows Christ on the cross with two kneeling women. The Zeri photo archive identifies them as the Virgin and Mary Magdalene. The relief is set into a wall above a modern base.
 
 Christ hangs on the cross in the centre. His arms are stretched out straight. His head falls on his shoulder. His body is thin and his loincloth knotted. A small tablet is fixed to the top of the cross.
 
@@ -1247,7 +1247,7 @@ The photograph was taken by Giovanni Dall'Orto in 2008 and published on Wikimedi
   <figcaption>Bonino da Campione (attributed), Madonna Litta, c. 1370–1375. Marble, inv. 2001. Milan, Castello Sforzesco, Museo d'Arte Antica, on deposit from the Ospedale Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_campione,_madonna_col_bambino,_1360_ca.,_da_osp._maggiore.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* standing statue of the Virgin and Child came from the Ospedale Maggiore of Milan. It is the statue known as the Madonna Litta, inventory number 2001. This statue belonged to the Ospedale Maggiore from 1914. It has been in the Castello Sforzesco since 2004, on temporary deposit from the hospital.
+This standing statue of the Virgin and Child came from the Ospedale Maggiore of Milan. It is the statue known as the Madonna Litta, inventory number 2001. This statue belonged to the Ospedale Maggiore from 1914. It has been in the Castello Sforzesco since 2004, on temporary deposit from the hospital.
 
 The Madonna Litta comes from the church of Santa Maria delle Selve at Vedano al Lambro, north of Milan. It is documented there from 1568. The regional catalogue gives its height as 79.5 centimetres. The statue is narrow, only 22.5 centimetres wide. Carlo Travi dated it between 1370 and 1375 in 2012.
 
@@ -1270,7 +1270,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione (attributed), Madonna and Child, c. 1360–1375. Marble. Detroit Institute of Arts. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_campione,_madonna_seduta_col_bambino,_1360-75_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* marble statue shows the Virgin seated with the Child. It is in the Detroit Institute of Arts. Wilhelm Valentiner published it as a work of Bonino in 1938. Valentiner was then director of the museum. The photograph on Wikimedia Commons dates it between 1360 and 1375.
+This marble statue shows the Virgin seated with the Child. It is in the Detroit Institute of Arts. Wilhelm Valentiner published it as a work of Bonino in 1938. Valentiner was then director of the museum. The photograph on Wikimedia Commons dates it between 1360 and 1375.
 
 The Virgin sits on a low bench. She wears a crown and a mantle that covers her head. She bends her head towards the Child and smiles. With one hand she holds a fold of her mantle. Her other hand supports the Child.
 
@@ -1293,7 +1293,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Bonino da Campione (attributed) or a Campionese sculptor, Altar frontal with stories of the Virgin, fourteenth century. Marble. Carpiano, parish church, from the Certosa of Pavia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Altare_Chiesa_di_Carpiano.jpg">Gabriele Bellotti</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* marble altar frontal is in the parish church of Carpiano, near Milan. It comes from the Certosa of Pavia, according to Venturi. It shows stories of the Virgin in three panels. The panels are framed by mouldings. An altar cloth covers the top of the altar.
+This marble altar frontal is in the parish church of Carpiano, near Milan. It comes from the Certosa of Pavia, according to Venturi. It shows stories of the Virgin in three panels. The panels are framed by mouldings. An altar cloth covers the top of the altar.
 
 The left panel shows a gathering of figures inside a building. A figure in a long robe stands on the left, and others crowd around. The scene may show an episode of the early life of the Virgin. The details are hard to read at this distance. The figures are carved in high relief.
 
@@ -1316,7 +1316,7 @@ The photograph was taken by Gabriele Bellotti and published on Wikimedia Commons
   <figcaption>Bonino da Campione (attributed), Lintel of the main door with half-figures of saints and symbols of the Evangelists, fourteenth century. Marble. Milan, San Marco. Photo: <a href="https://commons.wikimedia.org/wiki/File:IMG_4158_-_Milano_-_Evangelisti_-_Chiesa_di_San_Marco_-_Foto_Giovanni_Dall%27Orto_20-jan_2007.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* lintel crowns the main door of the church of San Marco in Milan. It is decorated with half-figures in square frames. Fernanda de' Maffei gave it to Bonino in 1958. Pistilli judged the attribution not verifiable. The lintel is shown here below the mosaic of the lunette.
+This lintel crowns the main door of the church of San Marco in Milan. It is decorated with half-figures in square frames. Fernanda de' Maffei gave it to Bonino in 1958. Pistilli judged the attribution not verifiable. The lintel is shown here below the mosaic of the lunette.
 
 The frames contain saints and symbols. On the left a bishop holds a crozier and a book. Next to him a winged figure holds a scroll. Then a winged lion holds a book. On the right a bearded saint holds an open book.
 
@@ -1339,7 +1339,7 @@ The photograph was taken by Giovanni Dall'Orto in 2007 and published on Wikimedi
   <figcaption>Circle of Bonino da Campione, Sarcophagus of Regina della Scala, after 1384. Marble. Milan, Castello Sforzesco, Museo d'Arte Antica, from San Giovanni in Conca. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_sarcofago_di_regina_della_scala,_da_s._giovanni_in_conca,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* sarcophagus is thought to be the tomb of Regina della Scala, the wife of Bernabò Visconti. Regina was the sister of Cansignorio della Scala. She died in 1384. Her tomb came from San Giovanni in Conca, like the tomb of her husband. It is now in the Castello Sforzesco.
+This sarcophagus is thought to be the tomb of Regina della Scala, the wife of Bernabò Visconti. Regina was the sister of Cansignorio della Scala. She died in 1384. Her tomb came from San Giovanni in Conca, like the tomb of her husband. It is now in the Castello Sforzesco.
 
 The sarcophagus rests on six slender octagonal piers. Meyer described their capitals as rich and composite. The sarcophagus has a heavy plain lid. Its front is divided into three panels. The panels are framed by mouldings.
 
@@ -1362,7 +1362,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Circle of Bonino da Campione, Sarcophagus of Regina della Scala, after 1384, central panel: Christ of Pity with two angels. Marble. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_Campione,_sarcofago_di_regina_della_scala,_da_s._giovanni_in_conca,_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* panel is the centre of the front of the sarcophagus of Regina della Scala. It shows Christ of Pity, the dead Christ rising from his tomb. Two angels hold a cloth behind him. The panel is framed by a deep moulding. It is shown here from close by.
+This panel is the centre of the front of the sarcophagus of Regina della Scala. It shows Christ of Pity, the dead Christ rising from his tomb. Two angels hold a cloth behind him. The panel is framed by a deep moulding. It is shown here from close by.
 
 Christ rises from the tomb up to his waist. His arms are crossed over his body. His head bends to one side and his eyes are closed. A halo surrounds his head. His long hair falls on his shoulders.
 
@@ -1385,7 +1385,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>Circle or workshop of Bonino da Campione, Crucifixion with the Virgin, Saint John and a saint, perhaps Andrew, c. 1350–1390. Marble. Milan, Museo Diocesano, from San Martino at Bollate. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bonino_da_campione_(bottega">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* relief is in the Museo Diocesano in Milan. It came from the church of San Martino at Bollate, near Milan. It has two panels in moulded frames. The larger panel shows the Crucifixion with two mourners. The smaller panel shows a standing saint.
+This relief is in the Museo Diocesano in Milan. It came from the church of San Martino at Bollate, near Milan. It has two panels in moulded frames. The larger panel shows the Crucifixion with two mourners. The smaller panel shows a standing saint.
 
 Christ hangs on the cross in the centre of the left panel. A tablet is fixed at the top of the cross. At the foot of the cross two figures sit or kneel on the ground. They are the Virgin and Saint John. They bend their heads in grief.
 
@@ -1408,7 +1408,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
   <figcaption>School of Bonino da Campione, Madonna and Child, known as the Madonna of Mercy, fourteenth century. Marble. Milan, San Nicolao. Photo: <a href="https://commons.wikimedia.org/wiki/File:1834_-_Milano_-_San_Nicolao_-_Scuola_di_Bonino_da_Campione,_Madonna_della_Misericordia_-_Foto_Giovanni_Dall%27Orto_-_18-May-2007.jpg">Giovanni Dall'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5/it/deed.en">CC BY-SA 2.5 IT</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* small marble statue of the Virgin and Child is in the church of San Nicolao in Milan. It is placed in a niche of a later altar, richly gilded and inlaid. Two small crowns rest on the ledge in front of it. The statue is venerated as the Madonna of Mercy. The photograph shows it in this setting.
+This small marble statue of the Virgin and Child is in the church of San Nicolao in Milan. It is placed in a niche of a later altar, richly gilded and inlaid. Two small crowns rest on the ledge in front of it. The statue is venerated as the Madonna of Mercy. The photograph shows it in this setting.
 
 The Virgin sits on a throne. She holds the Child on her knee. The Child raises his hand. The Virgin looks out towards the viewer. Her mantle covers her head and falls over her knees.
 
@@ -1431,7 +1431,7 @@ The photograph was taken by Giovanni Dall'Orto in 2007 and published on Wikimedi
   <figcaption>Workshop or school of Bonino da Campione, Sarcophagus of Vieri da Bassignana, c. 1405, relief with four Virtues. Marble. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Castello_sforzesco_museo_115.jpg">Carlo Dell'Orto</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* relief belongs to the sarcophagus of Vieri da Bassignana in the Castello Sforzesco. The regional catalogue dates it about 1405. It gives the sarcophagus to the workshop or school of Bonino. The relief shows four standing women. They are probably Virtues.
+This relief belongs to the sarcophagus of Vieri da Bassignana in the Castello Sforzesco. The regional catalogue dates it about 1405. It gives the sarcophagus to the workshop or school of Bonino. The relief shows four standing women. They are probably Virtues.
 
 The first woman holds a sword point down. The sword is an attribute of Justice. The second holds an object at her waist. The third holds a book. The fourth holds a small object at her chest.
 
@@ -1454,7 +1454,7 @@ The photograph was taken by Carlo Dell'Orto and published on Wikimedia Commons u
   <figcaption>Workshop of Bonino da Campione, Virgin and Child with a knight presented by Saint Francis and a bishop saint, fourteenth century. Marble. Milan, Castello Sforzesco, Museo d'Arte Antica. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arte_campionese,_rilievo_con_la_madonna_col_bambino,_guerriero_e_santi,_xiv_secolo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* relief shows a knight kneeling before the Virgin and Child. He is presented by two saints: a bishop and a friar. The relief is in the Castello Sforzesco in Milan. The title of the photograph on Wikimedia Commons calls it Campionese art of the fourteenth century. The regional catalogue gives a relief with this subject to the workshop of Bonino.
+This relief shows a knight kneeling before the Virgin and Child. He is presented by two saints: a bishop and a friar. The relief is in the Castello Sforzesco in Milan. The title of the photograph on Wikimedia Commons calls it Campionese art of the fourteenth century. The regional catalogue gives a relief with this subject to the workshop of Bonino.
 
 The Virgin sits on a bench on the left. She wears a crown and a mantle. The Child stands on her knee. He holds a small round object. He turns towards the knight.
 
@@ -1474,7 +1474,7 @@ The photograph was taken by Sailko and published on Wikimedia Commons under a CC
 
 The work is not reproduced here; no free reproduction is available.
 
-*This* marble sarcophagus is in the church of San Marco in Milan. The name of the dead man is not known. The title of a photograph on Wikimedia Commons gives it to a Campionese master of the fourteenth century. The front shows a long relief between two narrow panels. The sarcophagus rests on small brackets.
+This marble sarcophagus is in the church of San Marco in Milan. The name of the dead man is not known. The title of a photograph on Wikimedia Commons gives it to a Campionese master of the fourteenth century. The front shows a long relief between two narrow panels. The sarcophagus rests on small brackets.
 
 On the left the Virgin sits with the Child on her knee. One of the three Magi kneels before her and offers a bowl. The other two stand behind him with their gifts, and one of them raises his hand. On the right two people kneel with joined hands, presented by three saints. The first saint is Lawrence, who holds his gridiron. The last wears the habit of a friar.
 
@@ -1495,7 +1495,7 @@ The sarcophagus shows how widely the type created by Bonino and his contemporari
   <figcaption>Reliefs in San Marco, Milan: upper tier attributed to Bonino da Campione by Meyer; lower tier, the sarcophagus of Salvarino Aliprandi, by the Master of the Aliprandi Sarcophagus. Photograph by C. Lose, Milan, published in Alfred Gotthold Meyer, Lombardische Denkmäler des vierzehnten Jahrhunderts (Stuttgart 1893), plate facing p. 106. Rotated for this page. Image: <a href="https://archive.org/details/lombrschedenkmlr00agmeyer/page/n144/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*This* plate shows two tiers of reliefs in the church of San Marco in Milan. Meyer published it in 1893. The photograph was taken by Lose, a photographer in Milan. In the book the plate is printed sideways. It is shown here turned upright.
+This plate shows two tiers of reliefs in the church of San Marco in Milan. Meyer published it in 1893. The photograph was taken by Lose, a photographer in Milan. In the book the plate is printed sideways. It is shown here turned upright.
 
 The upper tier has three panels. The left panel shows the Virgin and Child with kneeling figures. The central panel shows the Coronation of the Virgin, surrounded by angels. The right panel shows the Lamentation over the dead Christ. Two statues of angels holding candlesticks stand at the ends.
 
@@ -1518,7 +1518,7 @@ The image is cropped from the scan of Meyer's book made by the Internet Archive.
   <figcaption>Tomb of Saint Augustine, begun 1362. Marble. Pavia, San Pietro in Ciel d'Oro, then in the cathedral at the time of the photograph. Photograph by C. Lose, Milan, published in Alfred Gotthold Meyer, Lombardische Denkmäler des vierzehnten Jahrhunderts (Stuttgart 1893), p. 34. Image: <a href="https://archive.org/details/lombrschedenkmlr00agmeyer/page/n60/mode/1up">Internet Archive</a>, public domain.</figcaption>
 </figure>
 
-*The* tomb of Saint Augustine in Pavia was once attributed to Bonino. It is a large marble monument in several tiers. It was begun on 14 December 1362, according to Meyer. In 1399 Gian Galeazzo Visconti still ordered his heirs to have it finished, and it was probably complete in 1402, according to the Lombardy heritage catalogue. The photograph published by Meyer shows it in the cathedral of Pavia, where it stood in his time.
+The tomb of Saint Augustine in Pavia was once attributed to Bonino. It is a large marble monument in several tiers. It was begun on 14 December 1362, according to Meyer. In 1399 Gian Galeazzo Visconti still ordered his heirs to have it finished, and it was probably complete in 1402, according to the Lombardy heritage catalogue. The photograph published by Meyer shows it in the cathedral of Pavia, where it stood in his time.
 
 The tomb was made for the church of San Pietro in Ciel d'Oro, where the relics of Saint Augustine are kept. It was first placed in the sacristy. Meyer reported that it was moved to the church of the Gesù in 1799 and then to the cathedral. It remained in pieces until 1820 and was put together again in 1832. It is now again in San Pietro in Ciel d'Oro.
 

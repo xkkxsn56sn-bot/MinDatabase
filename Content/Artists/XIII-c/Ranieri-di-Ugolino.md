@@ -248,7 +248,7 @@ Ranieri's place is modest but clear. He closes the history of a Pisan workshop t
   <figcaption>Ranieri di Ugolino, Painted cross, signed, after 1277 (about 1280–1290), tempera and gold on panel, 240 × 180 cm. Pisa, Museo Nazionale di San Matteo, inv. 4895, from the hospital of Santa Chiara. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_di_ugolino,_croce_di_santa_chiara,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Cross of Santa Chiara* is the only work signed by Ranieri di Ugolino. It is a large shaped cross, 240 cm high and 180 cm wide. Christ hangs dead, with his arms spread along a dark band. The Virgin and Saint John appear at half length at the ends of the arms. A roundel with the blessing Redeemer crowns the top.
+The Cross of Santa Chiara is the only work signed by Ranieri di Ugolino. It is a large shaped cross, 240 cm high and 180 cm wide. Christ hangs dead, with his arms spread along a dark band. The Virgin and Saint John appear at half length at the ends of the arms. A roundel with the blessing Redeemer crowns the top.
 
 The cross comes from the hospital of Santa Chiara in Pisa. It hung in the men's ward of the hospital. It entered the city museum in 1894. It is now in the Museo Nazionale di San Matteo. Its inventory number is 4895.
 
@@ -271,7 +271,7 @@ The photograph was taken in the museum with a raking light. The background has b
   <figcaption>Ranieri di Ugolino, Painted cross, detail of the upper part with the blessing Redeemer, the Virgin and Saint John, after 1277, tempera and gold on panel. Pisa, Museo Nazionale di San Matteo, inv. 4895. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_di_ugolino,_croce_di_santa_chiara,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Upper Part of the Cross* holds the images that frame the dead Christ. At the top is a small roundel with the blessing Redeemer. Below it is a rectangular plaque. It carried the inscription «Iesus Nazarenus Rex Iudeorum». Today the letters are no longer legible in the photograph.
+The Upper Part of the Cross holds the images that frame the dead Christ. At the top is a small roundel with the blessing Redeemer. Below it is a rectangular plaque. It carried the inscription «Iesus Nazarenus Rex Iudeorum». Today the letters are no longer legible in the photograph.
 
 The roundel shows Christ alive, at half length. He blesses with his right hand. This image of the living Christ above the dead one was common in Pisan crosses. It shows Christ alive above the dead Christ. The roundel is small and darkened.
 
@@ -294,7 +294,7 @@ This detail is cut from the photograph of the whole cross. The mourners are smal
   <figcaption>Ranieri di Ugolino, Painted cross, detail of the body of Christ, after 1277, tempera and gold on panel. Pisa, Museo Nazionale di San Matteo, inv. 4895. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_di_ugolino,_croce_di_santa_chiara,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Body of Christ* is the core of the cross. This detail shows it from the halo to the thighs. The damage is clear. The face is lost, and a broad band of paint is missing across the chest. The pale preparation shows through.
+The Body of Christ is the core of the cross. This detail shows it from the halo to the thighs. The damage is clear. The face is lost, and a broad band of paint is missing across the chest. The pale preparation shows through.
 
 The surviving flesh is greenish. In panel painting of this period, flesh was usually built up over a green underlayer. Where the upper layers are worn, the green appears. The modelling of the shoulders and belly can still be followed. The body curves slightly to one side.
 
@@ -317,7 +317,7 @@ This detail is cut from the photograph of the whole cross. The zoom shows the fo
   <figcaption>Ranieri di Ugolino, Painted cross, detail of the feet of Christ and the area of the signature, after 1277, tempera and gold on panel. Pisa, Museo Nazionale di San Matteo, inv. 4895. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ranieri_di_ugolino,_croce_di_santa_chiara,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Feet of Christ and the Signature* show the lower end of the cross. The feet of Christ are crossed, one over the other. A single nail fixes them to the wood. They rest on a dark rectangular footrest. A red and black border frames it.
+The Feet of Christ and the Signature show the lower end of the cross. The feet of Christ are crossed, one over the other. A single nail fixes them to the wood. They rest on a dark rectangular footrest. A red and black border frames it.
 
 Sandberg Vavalà noted the crossed feet with a single nail. She called the Christ «almost Gothic, almost of the Trecento». Lazarev called the crossed legs a «purely Gothic» detail. In the crosses of Enrico and Ugolino di Tedice, the feet are placed side by side. Ranieri's cross follows the new type.
 
@@ -340,7 +340,7 @@ This detail is cut from the photograph of the whole cross. The area is small, so
   <figcaption>Ugolino di Tedice, Painted cross, signed, third quarter of the thirteenth century, tempera on panel, height 90 cm. Saint Petersburg, State Hermitage Museum, inv. ГЭ-4167. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Uglino_di_Tedice_crus..jpg">State Hermitage Museum</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Ugolino di Tedice's Cross in the Hermitage* is the work of Ranieri's father. It bears the signature of an «Ugolinus». Lazarev published it in 1936 and identified its author with Ugolino di Tedice. He wrote about it again in 1955. The cross has been in the Hermitage since 1926.
+Ugolino di Tedice's Cross in the Hermitage is the work of Ranieri's father. It bears the signature of an «Ugolinus». Lazarev published it in 1936 and identified its author with Ugolino di Tedice. He wrote about it again in 1955. The cross has been in the Hermitage since 1926.
 
 The cross is smaller than Ranieri's. It is 90 cm high. Its width is given as 62 cm by the museum's digital collection and as 82 cm by the Fondazione Zeri. Its date is debated. Garrison placed it soon after the middle of the century, Lazarev about 1260–1265.
 
@@ -363,7 +363,7 @@ The image is a scan from a printed source, uploaded to Commons with a reference 
   <figcaption>Enrico di Tedice, Painted cross with Stories of the Passion, about 1245–1260, tempera and gold on panel, 267 × 210 cm. Pisa, church of San Martino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrico_di_tedice,_crocifisso_di_san_martino,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Enrico di Tedice's Cross in San Martino* is the work of Ranieri's uncle. It still hangs in the church of San Martino in Pisa. It measures 267 × 210 cm. It once bore the signature «Enricus quondam Tedici me pinxit». The signature is now lost, but it was recorded in the past.
+Enrico di Tedice's Cross in San Martino is the work of Ranieri's uncle. It still hangs in the church of San Martino in Pisa. It measures 267 × 210 cm. It once bore the signature «Enricus quondam Tedici me pinxit». The signature is now lost, but it was recorded in the past.
 
 Christ hangs dead, with his head bowed. His long hair falls on his shoulders. His body is pale, with a strongly patterned chest and belly. A brown loincloth covers his hips. His straight legs end in feet placed side by side.
 
@@ -386,7 +386,7 @@ The photograph shows the cross in the church, against a white wall. The backgrou
   <figcaption>Giunta Pisano, Painted cross, signed, about 1240–1250, tempera and gold on panel. Pisa, Museo Nazionale di San Matteo, from the church of San Ranierino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crucifijo_de_Giunta_Pisano_(Pisa).JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Giunta Pisano's Cross of San Ranierino* is the model behind Ranieri's cross. Giunta was the leading painter of Pisa in the second quarter of the thirteenth century. Three crosses signed by him survive: at Assisi, at Bologna and in Pisa. This one stood first in the church of the monastery of Sant'Anna. It later passed to the church of Santi Ranieri e Leonardo, known as San Ranierino.
+Giunta Pisano's Cross of San Ranierino is the model behind Ranieri's cross. Giunta was the leading painter of Pisa in the second quarter of the thirteenth century. Three crosses signed by him survive: at Assisi, at Bologna and in Pisa. This one stood first in the church of the monastery of Sant'Anna. It later passed to the church of Santi Ranieri e Leonardo, known as San Ranierino.
 
 Christ hangs dead. His body curves strongly to one side. His head falls on his shoulder. Blood flows from his hands and feet. He wears a white loincloth with a knotted belt.
 
@@ -409,7 +409,7 @@ The photograph was taken in the museum, slightly from the side. A wooden statue 
   <figcaption>Master of San Martino, Madonna and Child enthroned with Stories of Joachim and Anna and Saint Martin sharing his cloak, second half of the thirteenth century, tempera and gold on panel, 165 × 129.5 cm. Pisa, Museo Nazionale di San Matteo, inv. 1584, from San Martino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_martino,_madonna_di_san_martino,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Madonna of San Martino* gives its name to an anonymous Pisan painter, the Master of San Martino. It comes from the church of San Martino in Pisa, where Enrico di Tedice's cross still hangs. It is now in the Museo Nazionale di San Matteo. It measures 165 × 129.5 cm. Garrison and Cuppini gave it to Ranieri di Ugolino.
+The Madonna of San Martino gives its name to an anonymous Pisan painter, the Master of San Martino. It comes from the church of San Martino in Pisa, where Enrico di Tedice's cross still hangs. It is now in the Museo Nazionale di San Matteo. It measures 165 × 129.5 cm. Garrison and Cuppini gave it to Ranieri di Ugolino.
 
 The Virgin sits enthroned in the centre. She wears a dark blue mantle over a red dress. She holds the Child on her left arm. The Child wears a violet garment. Small angels appear at the top of the panel.
 
@@ -432,7 +432,7 @@ The photograph shows the panel in the museum. The panel fills almost the whole i
   <figcaption>Master of San Martino, Saint Anne enthroned with the Child Mary and two angels, second half of the thirteenth century, tempera and gold on panel, 126 × 76.5 cm. Pisa, Museo Nazionale di San Matteo, inv. 1585. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_martino,_sant%27anna_in_trono_con_la_madonna_bambina_e_angeli,_1290-1300_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Anne with the Child Mary* is the second certain work of the Master of San Martino. It comes from the church of Sant'Anna in Pisa. It is now in the Museo Nazionale di San Matteo. It measures 126 × 76.5 cm. Garrison gave it to Ranieri di Ugolino, following Offner.
+Saint Anne with the Child Mary is the second certain work of the Master of San Martino. It comes from the church of Sant'Anna in Pisa. It is now in the Museo Nazionale di San Matteo. It measures 126 × 76.5 cm. Garrison gave it to Ranieri di Ugolino, following Offner.
 
 Saint Anne sits on a wide throne. She wears a large red mantle and a white veil. She raises her right hand before her chest. On her left knee sits the Child Mary, in a dark blue dress. Mary raises both her hands.
 
@@ -455,7 +455,7 @@ The photograph shows the panel in the museum. The panel is lit from the left, an
   <figcaption>Attributed by the museum to Ranieri di Ugolino, Double-sided processional cross, face with the Crucifixion and four Evangelists, tempera and gold on panel, 56.5 × 43.7 cm. Luxembourg, Musée national d'archéologie, d'histoire et d'art, inv. 1942-074/009. Background darkened for this page. Photo: <a href="https://collections.mnaha.lu/object/mnha14620/">Tom Lucas, MNAHA</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
 </figure>
 
-*The Luxembourg Cross* is a small cross painted on both faces. It measures 56.5 × 43.7 cm. The Musée national d'archéologie, d'histoire et d'art in Luxembourg bought it in 1936. The museum gives it to Ranieri di Ugolino as «attributed to», with a date of 1290–1310. The only publication it cites is its own catalogue of 1976.
+The Luxembourg Cross is a small cross painted on both faces. It measures 56.5 × 43.7 cm. The Musée national d'archéologie, d'histoire et d'art in Luxembourg bought it in 1936. The museum gives it to Ranieri di Ugolino as «attributed to», with a date of 1290–1310. The only publication it cites is its own catalogue of 1976.
 
 This face shows Christ crucified on a black cross against a gold ground. Christ wears the crown of thorns. His head is bowed, and his body is thin and pale. He wears a white loincloth. His feet are crossed.
 
@@ -478,7 +478,7 @@ The photograph was made by the museum and is free of rights. The background has 
   <figcaption>Attributed by the museum to Ranieri di Ugolino, Double-sided processional cross, face with the Crucifixion, the Virgin, Saint John, a Franciscan saint and Mary Magdalene, tempera and gold on panel, 56.5 × 43.7 cm. Luxembourg, Musée national d'archéologie, d'histoire et d'art, inv. 1942-074/009. Background darkened for this page. Photo: <a href="https://collections.mnaha.lu/object/mnha14620/">Tom Lucas, MNAHA</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption>
 </figure>
 
-*The Luxembourg Cross: the Face with the Mourners* shows the other side of the same cross. Christ again hangs on a black cross. He wears the crown of thorns and a white loincloth. Above him are the pelican and the scroll with INRI. Below him is the skull on its rocky ground.
+The Luxembourg Cross: the Face with the Mourners shows the other side of the same cross. Christ again hangs on a black cross. He wears the crown of thorns and a white loincloth. Above him are the pelican and the scroll with INRI. Below him is the skull on its rocky ground.
 
 The terminals hold four figures. At the left is the Virgin in a dark mantle, her hands clasped. At the right is Saint John, also with clasped hands. At the top is a friar in a grey habit with a book. At the bottom is Mary Magdalene, with long hair and a red mantle.
 

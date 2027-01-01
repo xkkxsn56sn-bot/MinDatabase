@@ -111,7 +111,7 @@ The Latin texts are given in full or in long extracts. No complete English trans
 
 ## What the Verses Say of Dagulf
 
-*Folio* 4 carries two poems in gold minuscule, one on each side. [Ernst Dümmler](/scholars.html#dummler-ernst) edited them in 1881 among the poems of the Carolingian age. In the first, King Charles speaks to Pope Hadrian and offers him the psalter:
+Folio 4 carries two poems in gold minuscule, one on each side. [Ernst Dümmler](/scholars.html#dummler-ernst) edited them in 1881 among the poems of the Carolingian age. In the first, King Charles speaks to Pope Hadrian and offers him the psalter:
 
 > Hadriano summo papae patrique beato<br>
 > Rex Carolus salve mando valeque, pater.<br>
@@ -207,7 +207,7 @@ Neither poem is signed as a composition. Dümmler thought that Dagulf wrote both
 
 ## Deodatus and the Letter of Alcuin
 
-*Another* poem names Dagulf as a teacher. Dümmler printed it after the two dedications. His source was Harley 3685 in the British Library, a paper manuscript of the fifteenth century, where the title is «Ad Moulinum de Dagulfo scriptore», to Moulinus about the scribe Dagulf. On one page of his edition the number is misprinted as 3658. Beer drew attention to a second copy, in a Carolingian manuscript at Angers, Bibliothèque publique, 18 (14), where the name of Deodatus is missing.
+Another poem names Dagulf as a teacher. Dümmler printed it after the two dedications. His source was Harley 3685 in the British Library, a paper manuscript of the fifteenth century, where the title is «Ad Moulinum de Dagulfo scriptore», to Moulinus about the scribe Dagulf. On one page of his edition the number is misprinted as 3658. Beer drew attention to a second copy, in a Carolingian manuscript at Angers, Bibliothèque publique, 18 (14), where the name of Deodatus is missing.
 
 > Aspicis eximia rutilans en luce, Mouline,<br>
 > Scripsit et ornavit hoc Deodatus ovans,<br>
@@ -287,13 +287,13 @@ Albinus is Alcuin's own name for himself. The letter goes on to recall the conve
 
 ## A Gift for Hadrian I
 
-*The* king's poem states the purpose of the book, and it is the only source to do so. Charles met Hadrian in Rome in 774, in 781 and in 787. The Godescalc Evangelistary, the first dated book of the court school, was begun after the journey of 781 and finished by 783. The psalter belongs to the same friendship. The pope is asked to hold the book in his hand and to pray for the giver.
+The king's poem states the purpose of the book, and it is the only source to do so. Charles met Hadrian in Rome in 774, in 781 and in 787. The Godescalc Evangelistary, the first dated book of the court school, was begun after the journey of 781 and finished by 783. The psalter belongs to the same friendship. The pope is asked to hold the book in his hand and to pray for the giver.
 
 Whether he ever held it is disputed. Hermann Albert Schumacher argued in 1866 that the gift had been delivered, and Beer agreed that this could hardly be doubted. [Anton Chroust](/scholars.html#chroust-anton), as [Hermann Julius Hermann](/scholars.html#hermann-hermann-julius) reports, left two ways open. Hadrian might have received the book and passed it on to the church of Bremen. Or his death might have prevented delivery, and Charles then gave the book to Willehad of Bremen or to his successor. The catalogue of the Vienna library calls the pope's ownership doubtful, and its conservators wrote in 2023 that he presumably never received it. No source records the arrival of the psalter in Rome.
 
 ## The Book and Its Texts
 
-*The* manuscript has 161 leaves of about 192 by 120 millimetres. The parchment is calfskin from very young animals and was not dyed. The written pages keep the pale colour of the skin. The purple and blue of the ornamented pages were laid on with a brush.
+The manuscript has 161 leaves of about 192 by 120 millimetres. The parchment is calfskin from very young animals and was not dyed. The written pages keep the pale colour of the skin. The purple and blue of the ornamented pages were laid on with a brush.
 
 Beer described how the leaves are put together, and the arrangement matters for the poems. Folio 4, with the two dedications, is a single leaf that was evidently placed in front of the rest. The prefaces fill folios 5 to 22. Folios 23 and 24r were left blank. The Psalms begin a new gathering on folio 25 and run to folio 145v. Folios 1 to 3 and 159 to 161 are of later parchment. The poems therefore stand on a leaf that is physically separate from the text they present.
 
@@ -316,7 +316,7 @@ The Psalms are followed by the canticles, from folio 146r. They are songs of Isa
 
 ## Gold Script and Ornamented Pages
 
-*Gold* is the ordinary ink of this book. The conservators of the Vienna library found it almost pure, with traces of copper, and ground in coarse particles that reflect the light as the leaves are turned. They think that the writing was polished. The titles in the text are in red uncial. On the ornamented pages gold alternates with silver, which has corroded and now looks grey or black.
+Gold is the ordinary ink of this book. The conservators of the Vienna library found it almost pure, with traces of copper, and ground in coarse particles that reflect the light as the leaves are turned. They think that the writing was polished. The titles in the text are in red uncial. On the ornamented pages gold alternates with silver, which has corroded and now looks grey or black.
 
 [Elias Avery Lowe](/scholars.html#lowe-elias-avery) described the script as a graceful and well-developed Caroline minuscule, and called the manuscript a milestone in the history of that script. Dagulf uses two forms of the letter *a* and few ligatures. From folio 146 Lowe saw a second scribe, who almost always uses one form. [Kurt Holter](/scholars.html#holter-kurt) and [Lawrence Nees](/scholars.html#nees-lawrence) also considered a second hand in the canticles, as the conservators report. The gold does not help to separate the two, since its composition is the same throughout.
 
@@ -328,7 +328,7 @@ Who painted these pages? [Bernhard Bischoff](/scholars.html#bischoff-bernhard), 
 
 ## The Ivory Covers
 
-*The* poem on folio 4v describes four scenes on the ivory tablets of the binding. They are the origin of the psalter, the king singing in the choir, and the return of the text's beauty through the zeal of a man, told in two lines. Two plaques in the Louvre, MR 370 and MR 371, match the verses. Each is about 16.8 by 8.1 centimetres and carries two scenes.
+The poem on folio 4v describes four scenes on the ivory tablets of the binding. They are the origin of the psalter, the king singing in the choir, and the return of the text's beauty through the zeal of a man, told in two lines. Two plaques in the Louvre, MR 370 and MR 371, match the verses. Each is about 16.8 by 8.1 centimetres and carries two scenes.
 
 [Émile Molinier](/scholars.html#molinier-emile) catalogued them in 1896 without knowing the link. He recognised David on the first. On the second he saw the ordination of an exorcist and of a reader, and he dated both to the end of the ninth or the beginning of the tenth century. In 1905 [Adolph Goldschmidt](/scholars.html#goldschmidt-adolph) showed that the scenes follow Dagulf's lines and that the plaques came from the binding of the psalter. Beer tested the proportions with plaster casts sent from the Louvre and found that they suit the leaves. He also noted the raised strips at the top and bottom of the plaques, made to slide into a frame.
 
@@ -352,7 +352,7 @@ The thorns are the errors that had returned to the text. Poem, prefaces and cove
 
 ## Date and Authorship
 
-*The* limits of the date are the reign of Charles as the poem presents him, still king and not emperor, and the death of Hadrian on 25 December 795. Hermann and Unterkircher placed the psalter between 783 and 795. The catalogue of the Vienna library gives 782–795, and Lowe only «before 795».
+The limits of the date are the reign of Charles as the poem presents him, still king and not emperor, and the death of Hadrian on 25 December 795. Hermann and Unterkircher placed the psalter between 783 and 795. The catalogue of the Vienna library gives 782–795, and Lowe only «before 795».
 
 In 1866 Josef Haupt challenged this. He gave the book to Charles the Bald and Pope Hadrian II, pope from 867 to 872, chiefly because the script seemed to him of the ninth century. Schumacher answered at once that sixty years could not be measured so exactly from the shape of letters. [Samuel Berger](/scholars.html#berger-samuel) still hesitated. Chroust and Goldschmidt returned to Charlemagne, and Beer settled the matter by comparing a psalter written for Charles the Bald, now Paris, Bibliothèque nationale de France, lat. 1152, whose script is quite different.
 
@@ -360,7 +360,7 @@ Within the accepted limits opinions still differ. Holter, as Christine Bachman r
 
 ## Dagulf and the Court School
 
-*The* psalter belongs to the manuscripts of the court school of Charlemagne, also called the Ada group after the Ada Gospels in Trier. Menzel was the first to connect it with this group, in 1889. The closest comparison is the [Godescalc Evangelistary](/Content/Codex/Godescalc-Evangelistary.html).
+The psalter belongs to the manuscripts of the court school of Charlemagne, also called the Ada group after the Ada Gospels in Trier. Menzel was the first to connect it with this group, in 1889. The closest comparison is the [Godescalc Evangelistary](/Content/Codex/Godescalc-Evangelistary.html).
 
 Beer found that the gold minuscule of the psalter comes nearest to the pages in minuscule at the end of that book, folios 126v and 127r. The initial A at the opening of Dagulf's poem repeats a form used there. The verses are related too. [Godescalc](/Content/Artists/VIII-c/Godescalc.html)'s poem begins:
 
@@ -376,7 +376,7 @@ The ornament also belongs to the group. Hermann compared the gold frames edged i
 
 ## From Bremen to Vienna
 
-*The* tradition of Bremen tells another story from that of the poems. In the seventeenth century the notary Johann Henseler wrote it on folios 1r to 2v of the psalter:
+The tradition of Bremen tells another story from that of the poems. In the seventeenth century the notary Johann Henseler wrote it on folios 1r to 2v of the psalter:
 
 > Hocce Psalmorum Davidicorum codice Beata Hildegardis Caroli Magni Coniux dum viveret, usa fuit. Quem dein Ipse Imperator in Sui ac suae Coniugis memoriam, inter coetera Cimelia, Ecclesiae Bremensi Anno Christi DCCLXXXVIII donavit. In qua octo integris saeculis et quod excurrit adservatus, et veluti Sacer habitus; ac annuatim stato tempore cum reliquis eiusdem Ecclesiae Sanctorum Reliquiis publice Populo ostensus.
 {: .quote-latin}
@@ -427,7 +427,7 @@ The entries follow the order of the manuscript, and the two ivories come last. G
   <figcaption>Dagulf Psalter: present binding, nineteenth century. Leather over pasteboard. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*The* psalter no longer has the covers for which it was made. Its binding is of dark reddish-brown grained leather. Blind lines run along the edges and form an inner frame with a flower at each corner. Hermann dated it to Vienna about the middle of the nineteenth century, Hofmann to the early part of the century. It replaced the blue silk that Lambeck saw. Nothing on the outside now recalls the ivory tablets of the poem.
+The psalter no longer has the covers for which it was made. Its binding is of dark reddish-brown grained leather. Blind lines run along the edges and form an inner frame with a flower at each corner. Hermann dated it to Vienna about the middle of the nineteenth century, Hofmann to the early part of the century. It replaced the blue silk that Lambeck saw. Nothing on the outside now recalls the ivory tablets of the poem.
 
 ### The Notes of Johann Henseler (Folios 1r–2v)
 
@@ -451,7 +451,7 @@ The entries follow the order of the manuscript, and the two ivories come last. G
   <figcaption>Johann Henseler, the Low German testimony and the notary's attestation, seventeenth century, f. 2v. Ink on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Four* pages of later parchment carry the notary's account, given in full extracts above. It begins with the statement on Hildegard and the year 788. Then come the two testimonies, each with a heading. The first ends on folio 2r with the psalter of the queen. The Low German text on folio 2v is followed by a Latin version. At the foot Henseler declares that everything agrees with the parchments of the church:
+Four pages of later parchment carry the notary's account, given in full extracts above. It begins with the statement on Hildegard and the year 788. Then come the two testimonies, each with a heading. The first ends on folio 2r with the psalter of the queen. The Low German text on folio 2v is followed by a Latin version. At the foot Henseler declares that everything agrees with the parchments of the church:
 
 > Isthaec Testimonia ipsis Ecclesiae Bremensis membranis, ex quibus de verbo ad verbum exscripta sunt, esse per omnia conformia, attestor hac mea manu Joannes Henseler.
 {: .quote-latin}
@@ -468,7 +468,7 @@ He signs as a notary by imperial authority. The note gives no date of writing.
   <figcaption>Dagulf, Dagulf Psalter, f. 4r: dedicatory poem of King Charles to Pope Hadrian I, before 795. Gold on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*The* king's poem has twenty lines, arranged as ten couplets. The script is Caroline minuscule in gold. The first letter of each couplet is a larger capital placed in the margin. The page has no frame, no title and no painted ornament. The plain page suits the words of the poem, which calls the book a small gift of modest splendour. Peter Lambeck and Adam Kollar were the first to publish the text.
+The king's poem has twenty lines, arranged as ten couplets. The script is Caroline minuscule in gold. The first letter of each couplet is a larger capital placed in the margin. The page has no frame, no title and no painted ornament. The plain page suits the words of the poem, which calls the book a small gift of modest splendour. Peter Lambeck and Adam Kollar were the first to publish the text.
 
 ### Dagulf's Poem to the King (Folio 4v)
 
@@ -482,7 +482,7 @@ He signs as a notary by imperial authority. The note gives no date of writing.
   <figcaption>Dagulf, Dagulf Psalter, f. 4v, detail of lines 13–18, with the name «dagulfi» in the fifteenth line. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Dagulf's* poem has eighteen lines, or nine couplets, in the same script and arrangement. The lower third of the page is blank. The name stands in the fifteenth line, in the same gold letters as the rest and without any emphasis. Dümmler noted that the line before it echoes a poem of Theodulf of Orléans. The initial A of «Aurea» is the letter that Beer compared with the Godescalc Evangelistary.
+Dagulf's poem has eighteen lines, or nine couplets, in the same script and arrangement. The lower third of the page is blank. The name stands in the fifteenth line, in the same gold letters as the rest and without any emphasis. Dümmler noted that the line before it echoes a poem of Theodulf of Orléans. The initial A of «Aurea» is the letter that Beer compared with the Godescalc Evangelistary.
 
 ### The Creeds (Folio 5r)
 
@@ -491,7 +491,7 @@ He signs as a notary by imperial authority. The note gives no date of writing.
   <figcaption>Dagulf, Dagulf Psalter, f. 5r: beginning of the prefatory texts, with the creed of the Council of Nicaea. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*The* prefaces begin on this page. Red uncial is used for the titles and gold uncial for the first line of the text. The title and opening read:
+The prefaces begin on this page. Red uncial is used for the titles and gold uncial for the first line of the text. The title and opening read:
 
 > Exemplum fidei Niceni concilii CCCXVIII episcoporum.<br>
 > Credimus in unum Deum patrem omnipotentem.
@@ -521,7 +521,7 @@ The large C is filled with pale blue. Part of the first red word has been rubbed
   <figcaption>Dagulf, Dagulf Psalter, f. 11r: «Origo prophetiae David regis», on the origin of the Psalms, before 795. Gold and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Folio* 10v has no title. It opens with a paraphrase of the Lord's Prayer in hexameters, and the *Gloria in excelsis* follows in the lower half. The first line of the paraphrase reads:
+Folio 10v has no title. It opens with a paraphrase of the Lord's Prayer in hexameters, and the *Gloria in excelsis* follows in the lower half. The first line of the paraphrase reads:
 
 > Siderio genitor residens in vertice caeli.
 {: .quote-latin}
@@ -548,7 +548,7 @@ The scribe wrote «qui» twice, at the end of one line and the beginning of the 
   <figcaption>Dagulf, Dagulf Psalter, f. 12r: beginning of Jerome's preface to his corrected psalter, before 795. Gold and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Jerome's* preface begins in the middle of the page, under a red title:
+Jerome's preface begins in the middle of the page, under a red title:
 
 > Item unde supra Hieronimi.<br>
 > Psalterium Romae dudum positus emendaram.
@@ -577,7 +577,7 @@ The sentence on the ploughed field and the thorns, quoted above, stands lower on
   <figcaption>Dagulf, Dagulf Psalter, f. 19r: end of Jerome's reply and beginning of another letter, on the five books of the Psalms, before 795. Gold and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Three* pages contain the correspondence shown on the second ivory. The titles are in red uncial, and each letter opens with an initial in gold and blue:
+Three pages contain the correspondence shown on the second ivory. The titles are in red uncial, and each letter opens with an initial in gold and blue:
 
 > In Christi nomine incipit epistola papae Damasi ad Hieronimum presbyterum.<br>
 > Damasus episcopus fratri et conpresbitero Hieronimo.
@@ -619,7 +619,7 @@ On folio 19r a further text explains how the Hebrews divide the Psalms into five
   <figcaption>Dagulf, Dagulf Psalter, f. 21r: end of the verses of Damasus and Jerome and beginning of the extract from Isidore, before 795. Gold and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*The* verses are divided between two speakers. Small red letters, *d* for Damasus and *h* for Hieronymus, mark who speaks. The title and first line read:
+The verses are divided between two speakers. Small red letters, *d* for Damasus and *h* for Hieronymus, mark who speaks. The title and first line read:
 
 > Item unde supra Damasi et Hieronimi.<br>
 > Psallere qui docuit dulci modolamine sanctos.
@@ -638,7 +638,7 @@ The verses end on folio 21r. The extract from Isidore follows under the title «
   <figcaption>Dagulf, Dagulf Psalter, f. 24v: title page of the Psalms, before 795. Gold, silver and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Reproduced from the catalogue Der Bremer Dom (1979). Image: <a href="https://commons.wikimedia.org/wiki/File:Dagulf_4.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The* title page faces the first Psalm. Its eleven lines of gold capitals stand on the bare parchment, and small triangular points separate the words:
+The title page faces the first Psalm. Its eleven lines of gold capitals stand on the bare parchment, and small triangular points separate the words:
 
 > In Christi nomine incipit psalterium de translatione Septuaginta interpretum emendatum a sancto Hieronimo presbitero in novo.
 {: .quote-latin}
@@ -669,7 +669,7 @@ In the corners are the only human figures painted in the book. Each square held 
   <figcaption>Dagulf, Dagulf Psalter, f. 25v: text page with the continuation of Psalm 1. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*The* first Psalm opens on a purple ground. A heading in uncial runs along the top. It is in silver, now dark, and is hard to read:
+The first Psalm opens on a purple ground. A heading in uncial runs along the top. It is in silver, now dark, and is hard to read:
 
 > In nomine sanctae Trinitatis incipit liber psalterii.
 {: .quote-latin}
@@ -709,7 +709,7 @@ On the verso the text goes on in gold minuscule. Marks of the ornamented page sh
   <figcaption>Dagulf, Dagulf Psalter, f. 48r: opening of Psalm 31, «Beati quorum», before 795. Gold and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*These* two pages show the ordinary decoration of the Psalms. A number in the margin and a title in red uncial introduce each psalm. A gold initial filled with colour begins the text, and smaller coloured letters begin the verses. The title of Psalm 10 gives the speaker as well as the author:
+These two pages show the ordinary decoration of the Psalms. A number in the margin and a title in red uncial introduce each psalm. A gold initial filled with colour begins the text, and smaller coloured letters begin the verses. The title of Psalm 10 gives the speaker as well as the author:
 
 > In finem. Psalmus David. Vox Christi ad Patrem.<br>
 > In Domino confido.
@@ -743,7 +743,7 @@ The last syllable of «penitentium» is written above the line. Beer printed the
   <figcaption>Dagulf, Dagulf Psalter, f. 67v: opening of Psalm 51, «Quid gloriaris», before 795. Gold, silver and pigments on parchment, the blue ground painted with indigo or woad. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Folio* 67r ends Psalm 50 in gold minuscule. A dark blue rectangle edged in red covers the lower part of the page, and the title of Psalm 51 is written on the paint in silver capitals:
+Folio 67r ends Psalm 50 in gold minuscule. A dark blue rectangle edged in red covers the lower part of the page, and the title of Psalm 51 is written on the paint in silver capitals:
 
 > In finem intellectus David cum venit Doech Idumeus adnuntiavit Saul et dic[…] venit David in domo Abimelech.
 {: .quote-latin}
@@ -782,7 +782,7 @@ Gold and silver alternate in the lines of capitals. The last words are in gold m
   <figcaption>Dagulf, Dagulf Psalter, f. 109r: continuation of Psalm 101, facing the ornamented page. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Three* lines of minuscule on folio 108r end Psalm 100. The title of Psalm 101 fills the page below in red capitals, some of them touched with gold and blue:
+Three lines of minuscule on folio 108r end Psalm 100. The title of Psalm 101 fills the page below in red capitals, some of them touched with gold and blue:
 
 > Oratio pauperis cum anxiaretur et coram Domino fuderit precem suam.
 {: .quote-latin}
@@ -811,7 +811,7 @@ The blue is lighter than on folio 67v because much of it has been rubbed off. It
   <figcaption>Dagulf, Dagulf Psalter, f. 120v: opening of Psalm 109, «Dixit Dominus», before 795. Gold, silver and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Psalm* 109 begins in the middle of a text page, but its initial is far larger than usual. The D is built from interlace in gold, blue, red and purple. The first words follow in capitals, some of them darkened. Beer reproduced the page among the richest of the book. The red title and the opening read:
+Psalm 109 begins in the middle of a text page, but its initial is far larger than usual. The D is built from interlace in gold, blue, red and purple. The first words follow in capitals, some of them darkened. Beer reproduced the page among the richest of the book. The red title and the opening read:
 
 > Alleluia. Psalmus David. Vox ecclesiae et Christi ad Patrem.<br>
 > Dixit Dominus Domino meo: sede a dextris meis.
@@ -828,7 +828,7 @@ The blue is lighter than on folio 67v because much of it has been rubbed off. It
   <figcaption>Dagulf, Dagulf Psalter, f. 125r: opening of Psalm 118, «Beati inmaculati», before 795. Gold, silver and pigments on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*Psalm* 118 is divided by the letters of the Hebrew alphabet, and each part has its own title. The first part, Aleph, opens with a large B filled with interlace:
+Psalm 118 is divided by the letters of the Hebrew alphabet, and each part has its own title. The first part, Aleph, opens with a large B filled with interlace:
 
 > Aleph. Alleluia. Vox Christi ad Patrem de Iudaeis et de passione sua et de adventu suo et eius regno et iudicio.<br>
 > Beati inmaculati in via.
@@ -865,7 +865,7 @@ The next part begins lower on the page:
   <figcaption>Dagulf Psalter, f. 156v: the Lord's Prayer and the Creed. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*The* Psalms end on folio 145v with Psalm 150, under a one-word title in red:
+The Psalms end on folio 145v with Psalm 150, under a one-word title in red:
 
 > Alleluia.<br>
 > Laudate Dominum in sanctis eius.
@@ -931,7 +931,7 @@ The black «amen» at the end of the prayer was added by another hand.
   <figcaption>Dagulf Psalter, f. 158v: end of the Athanasian Creed and of the original manuscript, before 795. Gold on parchment. Vienna, Österreichische Nationalbibliothek, Cod. 1861. Image: <a href="https://viewer.onb.ac.at/10004A84">Austrian National Library</a>, public domain.</figcaption>
 </figure>
 
-*The* last text of the original book is the creed that bears the name of Athanasius. Its title is in red and its first letter is a Q filled with grey and yellow:
+The last text of the original book is the creed that bears the name of Athanasius. Its title is in red and its first letter is a Q filled with grey and yellow:
 
 > Fides sancti Athanasii episcopi Alexandrini.<br>
 > Quicumque vult salvus esse, ante omnia opus est ut teneat catholicam fidem.
@@ -973,7 +973,7 @@ The rest of the page is blank. There is no colophon. The three leaves that follo
   <figcaption>Ivory cover of the Dagulf Psalter, MR 370, detail of the lower scene: David playing the harp. Paris, Musée du Louvre. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Plaque_-_David_ordonnant_la_r%C3%A9daction_des_Psaumes_puis_les_chantant_-_Mus%C3%A9e_du_Louvre_Objets_d%27art_MR_370.jpg">Jebulon</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A* border of leaves surrounds two scenes. In the upper one David stands and speaks with raised hands to a group of men with books or tablets. In front of him a stand holds what Beer and Molinier took for an inkwell. Two soldiers accompany him. The four men on the right are the makers of the psalms named on folio 11r. This is the «first origin» of line 7 of the poem.
+A border of leaves surrounds two scenes. In the upper one David stands and speaks with raised hands to a group of men with books or tablets. In front of him a stand holds what Beer and Molinier took for an inkwell. Two soldiers accompany him. The four men on the right are the makers of the psalms named on folio 11r. This is the «first origin» of line 7 of the poem.
 
 In the lower scene the king sits at the centre and plays a large harp. Around him are musicians and guards. Beer recognised cymbals on one side and a stringed instrument on the other. This is the king of learned speech who sings in the choir, in line 8.
 
@@ -996,13 +996,13 @@ Molinier described the medallions. The symbols of the four Evangelists are in th
   <figcaption>Ivory cover of the Dagulf Psalter, MR 371, detail of the lower scene: Jerome dictating the corrected text of the Psalms. Paris, Musée du Louvre. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Plaque_-_Saint_J%C3%A9r%C3%B4me_corrigeant_le_texte_des_Psaumes_-_Mus%C3%A9e_du_Louvre_Objets_d%27art_MR_371.jpg">Jebulon</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* second plaque has the same size and border. The upper scene shows five men before a row of columns. Near the centre an object passes from hand to hand. Goldschmidt recognised Boniface, who brings Jerome the letter of Damasus. In the lower scene a scribe writes at a desk on the left. On the right sits a bearded man with an open book, whom Goldschmidt identified as Jerome dictating. Other figures stand behind them.
+The second plaque has the same size and border. The upper scene shows five men before a row of columns. Near the centre an object passes from hand to hand. Goldschmidt recognised Boniface, who brings Jerome the letter of Damasus. In the lower scene a scribe writes at a desk on the left. On the right sits a bearded man with an open book, whom Goldschmidt identified as Jerome dictating. Other figures stand behind them.
 
 These are lines 9 and 10 of the poem, on the beauty that returned when the thorns were cleared. In the band between the scenes is the hand of God. Molinier saw a cherub on each side of it. In the corners he identified Peter with the keys, perhaps Paul with a book, and two other apostles. The two plaques form a pair, and they tell in four scenes what the prefaces tell in words.
 
 ## Conclusion
 
-*Dagulf* is a name in a few verses and a hand in one book. The poems establish that he made the golden psalter for King Charles before the end of 795, and that he trained a pupil who could both write and adorn. They leave open who composed them, who painted the great initials, and who carved the ivories. They do not say whether the pope ever received the gift, or how it came to Bremen. What can still be seen is the work itself, in which gold script, ornament and carved covers were planned around one text.
+Dagulf is a name in a few verses and a hand in one book. The poems establish that he made the golden psalter for King Charles before the end of 795, and that he trained a pupil who could both write and adorn. They leave open who composed them, who painted the great initials, and who carved the ivories. They do not say whether the pope ever received the gift, or how it came to Bremen. What can still be seen is the work itself, in which gold script, ornament and carved covers were planned around one text.
 
 ## Sources
 

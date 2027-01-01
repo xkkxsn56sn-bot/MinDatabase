@@ -231,7 +231,7 @@ The catalogue below shows the works of the crypt in the order of the vaults and 
   <figcaption>Secondo Maestro di Anagni, Vault XII with the Ark among the Philistine cities and the Virgin orans, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_61.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Vault XII* is the work on which Toesca built his idea of the Ornamental Painter. Smith, Zeri and the later literature agree in giving it to this master. It continues the story of the Ark of the Covenant, begun by the Painter of the Translations in the neighbouring vault XIII. There the Philistines defeat Israel and carry the Ark away. Here the Ark has arrived among their cities.
+Vault XII is the work on which Toesca built his idea of the Ornamental Painter. Smith, Zeri and the later literature agree in giving it to this master. It continues the story of the Ark of the Covenant, begun by the Painter of the Translations in the neighbouring vault XIII. There the Philistines defeat Israel and carry the Ark away. Here the Ark has arrived among their cities.
 
 The story comes from the fifth and sixth chapters of the First Book of Samuel. The Philistines placed the Ark in the temple of their god Dagon at Ashdod. The next morning the idol lay fallen on its face before the Ark. Then the people of the Philistine cities were struck by a plague. They decided to send the Ark back with an offering of gold.
 
@@ -254,7 +254,7 @@ The photograph was taken from below and shows the whole vault, with part of the 
   <figcaption>Secondo Maestro di Anagni, The Virgin orans, medallion of vault XII, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7486.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Virgin orans* fills the medallion at the centre of vault XII. Toesca reproduced it in a plate of his article with the title «Il Pittore Ornatista: Madonna orante». It was for him the clearest example of the painter's way of drawing a face. Smith also chose this bust when he described the modelling of the Ornate Master. Zeri's archive records it with the stories of the Ark in the same vault.
+The Virgin orans fills the medallion at the centre of vault XII. Toesca reproduced it in a plate of his article with the title «Il Pittore Ornatista: Madonna orante». It was for him the clearest example of the painter's way of drawing a face. Smith also chose this bust when he described the modelling of the Ornate Master. Zeri's archive records it with the stories of the Ark in the same vault.
 
 The Virgin is shown from the waist up. She raises both hands at the level of her shoulders, with the palms turned outwards. This is the ancient gesture of prayer, called orans from the Latin word for praying. In Christian art it often marks the Virgin as the image of the praying Church. Here she prays at the centre of a vault that tells of the punishment of idolaters.
 
@@ -277,7 +277,7 @@ The photograph comes from the Atlante dell'arte italiana and shows the medallion
   <figcaption>Secondo Maestro di Anagni, Vault XII, the city of Ascalon, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni21_(2).jpg">Cruz.croce</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Ascalon* is one of the four Philistine cities in vault XII. Its name is written in white capitals on the red band at the foot of the field. Smith listed it last among the four cities of the vault. The photograph shows the field from close below, with the bands of ornament around it. It gives a clearer view than the photograph of the whole vault.
+Ascalon is one of the four Philistine cities in vault XII. Its name is written in white capitals on the red band at the foot of the field. Smith listed it last among the four cities of the vault. The photograph shows the field from close below, with the bands of ornament around it. It gives a clearer view than the photograph of the whole vault.
 
 The scene shows the making of the golden offering. In the First Book of Samuel the Philistines send back the Ark with five golden tumours and five golden mice. The mice stand for the plague that had struck their land. Here the craftsmen are making them. Toesca described this vault as showing smiths at work on objects of gold.
 
@@ -300,7 +300,7 @@ The bands that frame the field are a good example of the master's ornament. Yell
   <figcaption>Secondo Maestro di Anagni, Vault XII, the city of Ekron (Accaron), fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_ekron.jpg">unknown photographer</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Ekron*, called Accaron in the Latin Bible, is another of the cities in vault XII. Its name is written on the red band at the foot of the field. In the First Book of Samuel the Ark was taken last to Ekron. The people of the city cried out that it would kill them, and they asked for it to be sent away. The scene in the vault seems to show the people of the city before their leaders.
+Ekron, called Accaron in the Latin Bible, is another of the cities in vault XII. Its name is written on the red band at the foot of the field. In the First Book of Samuel the Ark was taken last to Ekron. The people of the city cried out that it would kill them, and they asked for it to be sent away. The scene in the vault seems to show the people of the city before their leaders.
 
 At the top of the field a tall bearded man stands behind the wall. He wears a white turban and a mantle of dark red over a lighter robe. He holds out a long white scroll with several lines of writing. The writing is partly damaged and cannot be read with certainty in the photograph. His gesture is that of a man speaking to a crowd.
 
@@ -323,7 +323,7 @@ The photograph, by an unknown photographer, is published on Wikimedia Commons as
   <figcaption>Secondo Maestro di Anagni, Vault XI with the return of the Ark, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_58.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Vault XI* continues the story of the Ark from vault XII. All the lists give it to the Second Master, though Toesca's footnote calls it XIII by an apparent slip. The Fondazione Zeri describes its subject as the return of the Ark from Azotum. Smith noted that the vault has no dividing bands. He wrote that its general style is that of the previous vault.
+Vault XI continues the story of the Ark from vault XII. All the lists give it to the Second Master, though Toesca's footnote calls it XIII by an apparent slip. The Fondazione Zeri describes its subject as the return of the Ark from Azotum. Smith noted that the vault has no dividing bands. He wrote that its general style is that of the previous vault.
 
 In the First Book of Samuel the Philistines placed the Ark on a new cart. They yoked to it two cows that had never borne a yoke, and they let the cows go where they wished. The cows went straight to Beth-Shemesh, in the land of Israel. The lords of the Philistines followed them as far as the border. Smith read the names Azotum and Besamis, for Beth-Shemesh, in the vault.
 
@@ -346,7 +346,7 @@ The photograph shows the whole vault from below, with part of the next vault at 
   <figcaption>Secondo Maestro di Anagni, Vault XI, the Ark on the cart near Azotum, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7477.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Ark on the cart* is a detail of vault XI. The photograph comes from the Atlante dell'arte italiana and shows the part of the vault nearest the city of Azotum. The Ark has just left the city, drawn by the two cows. Above them, a group of men holds a long scroll. The detail allows the reader to study the master's narrative manner closely.
+The Ark on the cart is a detail of vault XI. The photograph comes from the Atlante dell'arte italiana and shows the part of the vault nearest the city of Azotum. The Ark has just left the city, drawn by the two cows. Above them, a group of men holds a long scroll. The detail allows the reader to study the master's narrative manner closely.
 
 The Ark is painted as a golden chest with a roof like that of a small house. Its sides are divided into panels, each with a stone of green, blue or red at the centre. A small golden structure with its own roof crowns the top. The whole looks more like a reliquary of the thirteenth century than like the Ark described in the Bible. The painter gave the sacred object the form of the precious caskets of his own time.
 
@@ -369,7 +369,7 @@ The photograph was taken from close below, with even light, and the colours are 
   <figcaption>Secondo Maestro di Anagni, A Tetramorph, vault III, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7484.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A Tetramorph* fills one field of vault III. Toesca, Smith and Zeri all give this vault to the Second Master. A tetramorph is a creature with four faces, taken from the vision of the prophet Ezekiel. In his first chapter Ezekiel saw living creatures with the faces of a man, a lion, an ox and an eagle. Christian writers linked these four faces with the four Evangelists.
+A Tetramorph fills one field of vault III. Toesca, Smith and Zeri all give this vault to the Second Master. A tetramorph is a creature with four faces, taken from the vision of the prophet Ezekiel. In his first chapter Ezekiel saw living creatures with the faces of a man, a lion, an ox and an eagle. Christian writers linked these four faces with the four Evangelists.
 
 The vault holds several such creatures, one in each field. Smith called them the Tetramorphs and gave them, with the angels of vault IV, to the Ornate Master. Toesca wrote that in these two vaults the painter's gifts as a decorator prevailed again. He praised the golden scrolls, which he compared to the work of a goldsmith. He also compared their complex design to that of a miniaturist.
 
@@ -392,7 +392,7 @@ The photograph comes from the Atlante dell'arte italiana and was taken from belo
   <figcaption>Secondo Maestro di Anagni, The martyrdom of Saint John the Evangelist at the Latin Gate and a miracle of Saint Magnus, fresco. Anagni, Cathedral, crypt of San Magno, wall below vault III. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_009.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The martyrdom of Saint John and the miracle of Saint Magnus* are painted side by side on the wall below vault III. Toesca described both stories and gave them to the Ornamental Painter. Smith called them the scenes of Saint John in oil and Saint Magnus at the well. He too gave the wall and its vault to the Ornate Master. The painting is one of the best preserved in his part of the crypt.
+The martyrdom of Saint John and the miracle of Saint Magnus are painted side by side on the wall below vault III. Toesca described both stories and gave them to the Ornamental Painter. Smith called them the scenes of Saint John in oil and Saint Magnus at the well. He too gave the wall and its vault to the Ornate Master. The painting is one of the best preserved in his part of the crypt.
 
 The left scene shows the martyrdom of Saint John the Evangelist at the Latin Gate of Rome. According to legend, the Emperor Domitian had John placed in a vessel of boiling oil. The saint came out unharmed. The feast of John at the Latin Gate recalls this event. Toesca noted that the painter also showed the cutting of the saint's hair with shears.
 
@@ -415,7 +415,7 @@ The photograph shows the whole wall under its arch, with the bands of ornament a
   <figcaption>Secondo Maestro di Anagni, Christ enthroned among four saints, fresco. Anagni, Cathedral, crypt of San Magno, wall of bay IV. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_59.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ enthroned among four saints* is painted on the wall of bay IV, below the vault with angels. Toesca gave it to the Ornamental Painter and wrote that it showed his nature better than any other work. Smith wrote that both the wall and the vault were painted by the Ornate Master. The Fondazione Zeri records it on «wall 5» and cites Matthiae's discussion of it. All three sources agree on the attribution.
+Christ enthroned among four saints is painted on the wall of bay IV, below the vault with angels. Toesca gave it to the Ornamental Painter and wrote that it showed his nature better than any other work. Smith wrote that both the wall and the vault were painted by the Ornate Master. The Fondazione Zeri records it on «wall 5» and cites Matthiae's discussion of it. All three sources agree on the attribution.
 
 Christ sits at the centre, larger than the saints. He wears a red robe and a dark mantle that covers his shoulders and knees. His halo is golden and decorated with fine patterns. Toesca noted that the throne and the halo were ornamented with the skill of a master of niello. Much of this ornament is now faded in the lower part of the wall.
 
@@ -450,7 +450,7 @@ Reynolds took the abbreviation IPI for the name of Hippolytus, and so her transl
   <figcaption>Secondo Maestro di Anagni (attributed by Michael Q. Smith), Vault VIII with four angels around the monogram of Christ, fresco. Anagni, Cathedral, crypt of San Magno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_019.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Vault VIII* is the most disputed work in the catalogue of the Second Master. Smith gave it to the Ornate Master and called its figures «Half-Angels». The Fondazione Zeri gives it to the First Master. Toesca gave it to a pupil of the Painter of the Translations, together with vaults XV and XVI. It is shown here as a disputed work.
+Vault VIII is the most disputed work in the catalogue of the Second Master. Smith gave it to the Ornate Master and called its figures «Half-Angels». The Fondazione Zeri gives it to the First Master. Toesca gave it to a pupil of the Painter of the Translations, together with vaults XV and XVI. It is shown here as a disputed work.
 
 A diagonal cross divides the vault into four triangles. Its arms run from the corners to the centre. They are painted in blue and red, with a pale twisted cord along the middle. Narrow lines of red and white separate the bands.
 
@@ -477,7 +477,7 @@ The photograph was taken by Acquario51 from below. It shows the medallion and al
   <figcaption>Unknown Roman painter, The baptism of Constantine, 1246, fresco. Rome, Santi Quattro Coronati, chapel of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:SanSilvestro_frescoes_ConstantineSilvestro_Scene6_NorthWall.jpg">LeZibou</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Baptism of Constantine* is one of the scenes in the chapel of San Silvestro at the Santi Quattro Coronati in Rome. It is not a work of the Second Master. It is shown because Toesca compared it directly with the martyrdom of Saint John at Anagni. He found the central part of the two scenes very similar. An inscription records the dedication of the chapel in 1246.
+The Baptism of Constantine is one of the scenes in the chapel of San Silvestro at the Santi Quattro Coronati in Rome. It is not a work of the Second Master. It is shown because Toesca compared it directly with the martyrdom of Saint John at Anagni. He found the central part of the two scenes very similar. An inscription records the dedication of the chapel in 1246.
 
 The story comes from the legend of Pope Silvester. According to this legend, the Emperor Constantine was cured of leprosy and baptised by the pope. The chapel tells the whole story on its walls. In this scene the emperor stands in the font. Silvester baptises him before the clergy and the court.
 
@@ -500,7 +500,7 @@ Toesca and Smith both concluded that the painter of San Silvestro was not the Se
   <figcaption>Unknown Roman painter, Christ the Judge with the Virgin, John the Baptist and the apostles, 1246, fresco. Rome, Santi Quattro Coronati, chapel of San Silvestro. Photo: <a href="https://commons.wikimedia.org/wiki/File:SanSilvestro_frescoes_LastJudgement_Center_WestWall.jpg">LeZibou</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ the Judge and the apostles* is painted on the end wall of the chapel of San Silvestro. It is the centre of a Last Judgement, the second scene from this chapel shown here. Toesca compared the apostles beside Christ with the saints around Christ in the crypt of Anagni. Smith described the scene and used it in his comparison with the Ornate Master. Neither scholar gave it to the painter of Anagni.
+Christ the Judge and the apostles is painted on the end wall of the chapel of San Silvestro. It is the centre of a Last Judgement, the second scene from this chapel shown here. Toesca compared the apostles beside Christ with the saints around Christ in the crypt of Anagni. Smith described the scene and used it in his comparison with the Ornate Master. Neither scholar gave it to the painter of Anagni.
 
 Christ sits at the centre on a broad throne. He is bare to the waist and shows the wound in his side. A pale mantle covers his legs, and his feet rest on a red cushion. He raises his right hand, open towards the viewer. His face is long, with a short beard and dark hair.
 
@@ -523,7 +523,7 @@ The photograph shows the centre of the wall and has been taken from the front. A
   <figcaption>Unknown painters, The apse of the basilica of Sant'Elia, late eleventh or early twelfth century, fresco. Castel Sant'Elia (Viterbo), basilica of Sant'Elia. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sant-Elia-Abside.JPG">Stefano Suozzo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The apse of Sant'Elia* at Castel Sant'Elia, near Nepi, is painted with Christ among saints. It is much older than the crypt of Anagni. Smith compared it with the Ornate Master in his article of 1965. He found links in the ornament of borders and friezes. He also saw a stylistic link between the standing Virgins of this church and the manner of the Ornate Master.
+The apse of Sant'Elia at Castel Sant'Elia, near Nepi, is painted with Christ among saints. It is much older than the crypt of Anagni. Smith compared it with the Ornate Master in his article of 1965. He found links in the ornament of borders and friezes. He also saw a stylistic link between the standing Virgins of this church and the manner of the Ornate Master.
 
 Smith reported that Garrison had dated these frescoes to about 1115. In the appendix of his article he called them eleventh-century. The date of the paintings is therefore placed around the end of the eleventh century or the beginning of the twelfth. They are thus more than a century older than the frescoes of Anagni. Smith used them to show how conservative the style of the Ornate Master was.
 

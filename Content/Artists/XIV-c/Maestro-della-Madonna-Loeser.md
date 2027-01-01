@@ -218,7 +218,7 @@ The Saint Clare shows the limits of the master's catalogue. Its surface is very 
   <figcaption>Maestro della Madonna Loeser, Madonna and Child, central panel of the Loeser polyptych, tempera and gold on panel, 86 × 59 cm (Metropolitan Museum catalogue, 1980; 79 × 56 cm according to the Fondazione Zeri). Florence, Palazzo Vecchio, Loeser bequest, inv. MCF-LOE 1933-22. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Collezione_loeser,_pietro_lorenzetti,_madonna_col_bambino.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Loeser Madonna* is the panel that gives the master his name. It belonged to the collector Charles Alexander Loeser and came with his bequest to Palazzo Vecchio in Florence. It is the central panel of a polyptych whose side panels are now in New York, Assisi, La Spezia and France. The Fondazione Zeri records a photograph of it at the exhibition of Sienese art held in Siena in 1904. The panel is still catalogued in Florence as a work of Pietro Lorenzetti.
+The Loeser Madonna is the panel that gives the master his name. It belonged to the collector Charles Alexander Loeser and came with his bequest to Palazzo Vecchio in Florence. It is the central panel of a polyptych whose side panels are now in New York, Assisi, La Spezia and France. The Fondazione Zeri records a photograph of it at the exhibition of Sienese art held in Siena in 1904. The panel is still catalogued in Florence as a work of Pietro Lorenzetti.
 
 The Virgin is shown at half length under a painted round arch. She holds the Child on her left arm and supports his body with her right hand. Her head bends to the side, and her eyes look vaguely towards the Child. A dark mantle with fine striations covers her head and shoulders over a red dress. A thin gold border runs along the edge of the mantle.
 
@@ -241,7 +241,7 @@ The photograph shows the panel in its display case in Palazzo Vecchio. It has be
   <figcaption>Maestro della Madonna Loeser, Saint Catherine of Alexandria, panel of the Loeser polyptych, tempera and gold on panel, 66 × 41.3 cm. New York, Metropolitan Museum of Art, Rogers Fund, 1913, 13.212. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_MET_SF_Lorenzetti.jpg">The Metropolitan Museum of Art</a>, public domain (CC0), via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Saint Catherine* is one of the side panels of the Loeser polyptych. It was bought by the Metropolitan Museum in 1913 from the Lucerne dealers Böhler and Steinmeyer. It had earlier been in the collection of G. F. Reber at Barmen, as a work of [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html). The museum catalogues it as a work of Pietro Lorenzetti. Maginnis published it as a work of the master.
+This Saint Catherine is one of the side panels of the Loeser polyptych. It was bought by the Metropolitan Museum in 1913 from the Lucerne dealers Böhler and Steinmeyer. It had earlier been in the collection of G. F. Reber at Barmen, as a work of [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html). The museum catalogues it as a work of Pietro Lorenzetti. Maginnis published it as a work of the master.
 
 The saint stands at half length under a round arch. She faces the viewer, with a pale oval face and long blond hair. A gold crown rests on her head. She holds the palm of martyrdom in her right hand. With her left she gathers a fold of her mantle.
 
@@ -264,7 +264,7 @@ The image comes from the Metropolitan Museum's open-access collection. It shows 
   <figcaption>Maestro della Madonna Loeser, Female saint (Saint Margaret?), panel of the Loeser polyptych, tempera and gold on panel, 67 × 45.6 cm. Assisi, Museo del Tesoro della Basilica di San Francesco, F. M. Perkins collection. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_santa_cecilia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This young saint* belongs to the collection of Frederick Mason Perkins, now kept in the Museo del Tesoro of the basilica of San Francesco at Assisi. Before Perkins, it belonged to the Grassi collection in Florence. It is one of the side panels of the Loeser polyptych. Federico Zeri published it in his catalogue of the Perkins collection in 1988. Maginnis listed it as a Saint Margaret, with a question mark.
+This young saint belongs to the collection of Frederick Mason Perkins, now kept in the Museo del Tesoro of the basilica of San Francesco at Assisi. Before Perkins, it belonged to the Grassi collection in Florence. It is one of the side panels of the Loeser polyptych. Federico Zeri published it in his catalogue of the Perkins collection in 1988. Maginnis listed it as a Saint Margaret, with a question mark.
 
 The identity of the saint is uncertain. Most authors call her Saint Margaret. A note on a photograph in the Zeri archive calls her Saint Dorothy. She carries no dragon, the usual sign of Saint Margaret.
 
@@ -287,7 +287,7 @@ The image comes from Wikimedia Commons, where it is published as a public-domain
   <figcaption>Maestro della Madonna Loeser, Saint (James or John the Evangelist?), panel of the Loeser polyptych, tempera and gold on panel, 68 × 45.5 cm. La Spezia, Museo Civico Amedeo Lia, inv. 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_san_giovanni_evangelista.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This saint* is now in the Museo Civico Amedeo Lia at La Spezia, where it bears inventory number 1. Federico Zeri published it in 1968 as a Saint John the Evangelist by Pietro Lorenzetti. In the same article he joined it to the Loeser polyptych. Laclotte, informed by Carlo Volpe, identified the figure instead as Saint James. Maginnis called it Saint James, with a question mark.
+This saint is now in the Museo Civico Amedeo Lia at La Spezia, where it bears inventory number 1. Federico Zeri published it in 1968 as a Saint John the Evangelist by Pietro Lorenzetti. In the same article he joined it to the Loeser polyptych. Laclotte, informed by Carlo Volpe, identified the figure instead as Saint James. Maginnis called it Saint James, with a question mark.
 
 The saint is shown at half length under a round arch. He is bald, with a short dark beard and a broad face. He turns three quarters to the right, towards the centre of the altarpiece. His blue tunic shows at the neck and the chest. His hands are crossed at the waist.
 
@@ -310,7 +310,7 @@ The photograph was taken in the museum by Sailko. It shows the panel without its
   <figcaption>Maestro della Madonna Loeser, Saint Peter, tempera and gold on panel, 78 × 42 cm. Vatican City, Pinacoteca Vaticana, no. 163. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vatican_Museums_2020_P09_Pietro_Lorenzetti_Saint_Peter.jpg">Fallaner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Saint Peter* and the Saint John the Baptist that follows are in the Vatican Pinacoteca. They are the largest works that Maginnis gave to the master. [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico) recorded their sizes as 78 by 42 and 81 by 41 centimetres. Both are often given to Pietro Lorenzetti. They are usually published under his name.
+This Saint Peter and the Saint John the Baptist that follows are in the Vatican Pinacoteca. They are the largest works that Maginnis gave to the master. [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico) recorded their sizes as 78 by 42 and 81 by 41 centimetres. Both are often given to Pietro Lorenzetti. They are usually published under his name.
 
 Cesare Brandi proposed in 1948 that the two saints were the lost side panels of Pietro's Carmine altarpiece of 1329. The true side panels have since been identified, among them a Saint John the Baptist now in Pasadena. Maginnis agreed, however, that the Vatican saints depend closely on that altarpiece. The shape of the arch and the angels in the spandrels come from it. Saint Peter's face, he wrote, owes a debt to the prophet Elisha of the Carmine altarpiece.
 
@@ -333,7 +333,7 @@ The photograph was taken in the Vatican museums in 2020. It shows the figure clo
   <figcaption>Maestro della Madonna Loeser, Saint John the Baptist, tempera and gold on panel, 81 × 41 cm. Vatican City, Pinacoteca Vaticana, no. 166. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vatican_Museums_2020_P08_Pietro_Lorenzetti_Saint_John_the_Baptist.jpg">Fallaner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint John the Baptist* is the companion of the Saint Peter in the Vatican. The two panels share the same pointed arch, the same angels in the spandrels and the same tooling. Ragghianti, who recorded their sizes, gave them to Pietro. He did not suggest, however, that they belonged together. Maginnis treated them as a pair.
+Saint John the Baptist is the companion of the Saint Peter in the Vatican. The two panels share the same pointed arch, the same angels in the spandrels and the same tooling. Ragghianti, who recorded their sizes, gave them to Pietro. He did not suggest, however, that they belonged together. Maginnis treated them as a pair.
 
 The Baptist stands at half length, facing the viewer. His long dark hair and beard fall in waves over his shoulders. His face is long and thin, with deep-set eyes. He holds a thin cross-staff in his right hand. A large red-orange cloak is knotted on his chest.
 
@@ -356,7 +356,7 @@ The photograph was taken in the Vatican museums in 2020. It shows the figure clo
   <figcaption>Maestro della Madonna Loeser (?), Madonna and Child, from San Giovanni Battista at Campriano (Murlo), tempera and gold on panel. Siena, Pinacoteca Nazionale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino,_da_s._g._battista_a_campriano_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Madonna* comes from the church of San Giovanni Battista at Campriano, near Murlo, south of Siena. It is now in the Pinacoteca Nazionale of Siena. Maginnis considered it the earliest work of the master. He dated it to the 1330s. He admitted, however, that its condition made the attribution debatable.
+This Madonna comes from the church of San Giovanni Battista at Campriano, near Murlo, south of Siena. It is now in the Pinacoteca Nazionale of Siena. Maginnis considered it the earliest work of the master. He dated it to the 1330s. He admitted, however, that its condition made the attribution debatable.
 
 The panel has a long and varied history of attributions. Frederick Mason Perkins published it in 1931 as the work of an unknown painter close to Bartolo di Fredi and Luca di Tommè. In 1933 Péter gave it to the Dijon Master. Carli placed it in 1955 between Lippo Vanni and Niccolò di Ser Sozzo. Berenson listed it under Pietro in 1968, and [Piero Torriti](/scholars.html#torriti-piero) gave it to Pietro, perhaps with an assistant, in 1977.
 
@@ -379,7 +379,7 @@ The photograph was taken in the Pinacoteca by Sailko. The light background besid
   <figcaption>Maestro della Madonna Loeser, with assistance, Madonna and Child Enthroned with Saints and Angels, tempera and gold on panel. Baltimore, Walters Art Museum, 37.731. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Virgin_and_Child_with_Saints_and_Angels_-_Walters_37731.jpg">Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* is in the Walters Art Museum at Baltimore. The museum and Federico Zeri, who catalogued it in 1976, give it to Pietro Lorenzetti. Maginnis gave it to the master working with an assistant. He saw in it strong similarities with the Berenson diptych. Its small size suits private devotion.
+This small panel is in the Walters Art Museum at Baltimore. The museum and Federico Zeri, who catalogued it in 1976, give it to Pietro Lorenzetti. Maginnis gave it to the master working with an assistant. He saw in it strong similarities with the Berenson diptych. Its small size suits private devotion.
 
 The Virgin sits enthroned in the centre, in a dark blue mantle. She holds the Child on her lap. Two standing saints flank the throne, a bishop on the left and another saint on the right. Two pairs of angels stand behind them. Marble steps lead up to the throne.
 
@@ -402,7 +402,7 @@ The image comes from the Walters Art Museum. The grey background has been darken
   <figcaption>Workshop of the Maestro della Madonna Loeser (Maginnis), Madonna and Child Enthroned with Saints Agnes and Catherine and Angels, tempera and gold on panel. Milan, Museo Poldi Pezzoli, inv. 1575. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino_tra_le_ss._agnese_e_caterina_d%27alessandria,_1342_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* in the Museo Poldi Pezzoli at Milan was one of the first works in DeWald's group of the Dijon Master. The museum and Zeri give it to Pietro Lorenzetti, and Volpe catalogued it under Pietro in 1989. Maginnis called it a work of the master's workshop. It shares its central design with the Dijon triptych.
+This small panel in the Museo Poldi Pezzoli at Milan was one of the first works in DeWald's group of the Dijon Master. The museum and Zeri give it to Pietro Lorenzetti, and Volpe catalogued it under Pietro in 1989. Maginnis called it a work of the master's workshop. It shares its central design with the Dijon triptych.
 
 The panel has a tall pointed gable with a crocketed frame. In the gable a small half-length Christ blesses. Below, the Virgin sits enthroned with the Child on her lap. She wears a dark blue mantle, and the Child a red robe. Behind her rises a crowd of angels.
 
@@ -425,7 +425,7 @@ The photograph was taken in the museum by Sailko. The pink wall behind the panel
   <figcaption>Workshop of the Maestro della Madonna Loeser (Maginnis), Triptych, centre panel 44 × 25 cm, wings 41.5 × 13.2 cm, tempera and gold on panel. Dijon, Musée des Beaux-Arts. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_-_Atelier_de_-_La_Vierge_et_l%27Enfant_entour%C3%A9s_de_quatre_anges,_deux_saintes,_saint_Pierre_et_saint_Jean-Baptiste,_vers_1340,_Inv._G_1.jpg">Musée des Beaux-Arts de Dijon</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Dijon triptych* gave its name to DeWald's Master of the Dijon Triptych. It is a small portable altarpiece in the Musée des Beaux-Arts at Dijon. The museum catalogues it as a work of the workshop of the Lorenzetti, about 1340. Zeri, in 1971, also gave it to Pietro's workshop. Maginnis called it a workshop production in which the master had a minimal role.
+The Dijon triptych gave its name to DeWald's Master of the Dijon Triptych. It is a small portable altarpiece in the Musée des Beaux-Arts at Dijon. The museum catalogues it as a work of the workshop of the Lorenzetti, about 1340. Zeri, in 1971, also gave it to Pietro's workshop. Maginnis called it a workshop production in which the master had a minimal role.
 
 The central panel shows the Virgin enthroned with the Child. She wears a blue mantle and sits on a draped throne. Saints stand around her, among them Peter with his keys and John the Baptist. Angels crowd behind the throne. Two female saints stand near the Virgin.
 
@@ -448,7 +448,7 @@ The image comes from the museum's database through Wikimedia Commons. It is smal
   <figcaption>Maestro della Madonna Loeser (?), or Pietro Lorenzetti, Madonna and Child with Saint John the Baptist and a Kneeling Knight, detached fresco from the cloister of the convent. Siena, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_Madonna_col_Bambino,_san_Giovanni_Battista_e_un_cavaliere_genuflesso,_dal_chiostro_del_convento,_1325_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This fresco fragment* comes from the cloister of the Dominican convent of San Domenico at Siena. It was discovered in the twentieth century and published by Enzo Carli in 1965. Carli saw in it the key to the problem of the Dijon Master. He believed that it proved the identity of that master with Pietro Lorenzetti. Maginnis discussed it at length and left its attribution open.
+This fresco fragment comes from the cloister of the Dominican convent of San Domenico at Siena. It was discovered in the twentieth century and published by Enzo Carli in 1965. Carli saw in it the key to the problem of the Dijon Master. He believed that it proved the identity of that master with Pietro Lorenzetti. Maginnis discussed it at length and left its attribution open.
 
 The fragment shows the Virgin on the left, holding the Child. The Child reaches out with his right arm. On the right Saint John the Baptist, with long hair and beard, raises his hand. He presents a kneeling man to the Child. The man wears armour and a white hood, and prays.
 
@@ -471,7 +471,7 @@ The photograph was taken by Sailko. The zoom shows the faces and the kneeling kn
   <figcaption>Follower of Pietro Lorenzetti (Maginnis) or Pietro Lorenzetti, Madonna and Child Enthroned with Saints Paul, John the Evangelist, John the Baptist and Peter and Angels, about 1345, tempera and gold on poplar, 34.8 × 30.8 cm. Berlin, Staatliche Museen, Gemäldegalerie, inv. 1384. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_-_Thronende_Maria_mit_dem_Kind,_anbetenden_Engeln_und_den_Heiligen_Paulus,_Johannes_dem_Evangelisten,_Johannes_dem_T%C3%A4ufer_und_Petrus,_um_1345,_1384.jpg">Staatliche Museen zu Berlin, Gemäldegalerie</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* is in the Gemäldegalerie in Berlin. It was bought in 1821 from the collection of the merchant Edward Solly. DeWald knew it at Münster and included it in his group of the Dijon Master. Maginnis rejected it from the master's work. He could not imagine, he wrote, why it was ever included with the others.
+This small panel is in the Gemäldegalerie in Berlin. It was bought in 1821 from the collection of the merchant Edward Solly. DeWald knew it at Münster and included it in his group of the Dijon Master. Maginnis rejected it from the master's work. He could not imagine, he wrote, why it was ever included with the others.
 
 The Virgin sits on a Gothic throne with a red and gold canopy. She wears a blue mantle over a red dress. The Child in pink embraces her and presses his cheek to hers. The base of the throne is decorated with a pattern of quatrefoils. The scene is set on a gold ground.
 
@@ -494,7 +494,7 @@ The image comes from the Berlin museums and is published as public domain. It sh
   <figcaption>Maestro della Madonna Loeser, Saint Clare, about 1335, tempera and gold on panel, 59.7 × 28.4 cm. Athens (Georgia), Georgia Museum of Art, Samuel H. Kress Study Collection, 1961.1890. Detail cropped for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Claire_by_the_master_of_the_Loeser_Madonna,_1335,_Georgia_Museum_of_Art.jpg">Samuel H. Kress Foundation</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Saint Clare* is in the Georgia Museum of Art at Athens, Georgia. It came there in 1961 with the study collection of the Samuel H. Kress Foundation. Kress had bought it in 1936 from Alessandro Contini Bonacossi in Florence, and it had earlier belonged to Achillito Chiesa in Milan. It was shown at the National Gallery of Art in Washington from 1941 to 1954. Maginnis gave it to the master in 1989.
+This Saint Clare is in the Georgia Museum of Art at Athens, Georgia. It came there in 1961 with the study collection of the Samuel H. Kress Foundation. Kress had bought it in 1936 from Alessandro Contini Bonacossi in Florence, and it had earlier belonged to Achillito Chiesa in Milan. It was shown at the National Gallery of Art in Washington from 1941 to 1954. Maginnis gave it to the master in 1989.
 
 Clare is shown in three-quarter view, turned to the left and cut below the waist. She wears a grey tunic, a brown mantle and a black veil with a white edge. A knotted cord serves as her belt, in imitation of Saint Francis<a href="/endnotes.html#fn-francis-assisi" class="footnote"><sup>4</sup></a>. Her face is long and pale, with a serious expression. A tooled halo surrounds her head.
 
@@ -517,7 +517,7 @@ The image comes from the Kress Foundation through Wikimedia Commons. A small pla
   <figcaption>Pietro Lorenzetti, Carmine altarpiece, central panel with the Virgin and Child, Saint Nicholas, the prophet Elijah and angels, and predella, signed and dated 1329, tempera and gold on panel. Siena, Pinacoteca Nazionale. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Carmine_Lorenzetti_02.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Carmine altarpiece* is Pietro Lorenzetti's signed and dated work of 1329. It was painted for the Carmelite church of Siena and is now in the Pinacoteca Nazionale. It is shown here for comparison. Maginnis used it as one of two fixed points for Pietro's style in the 1330s. The other is the Uffizi Madonna of 1340, shown in the next entry.
+The Carmine altarpiece is Pietro Lorenzetti's signed and dated work of 1329. It was painted for the Carmelite church of Siena and is now in the Pinacoteca Nazionale. It is shown here for comparison. Maginnis used it as one of two fixed points for Pietro's style in the 1330s. The other is the Uffizi Madonna of 1340, shown in the next entry.
 
 The Virgin sits on a red throne in the centre. She wears a dark blue mantle over a white veil and holds the Child on her knee. On the left stands Saint Nicholas in a bishop's cope. On the right stands the prophet Elijah, founder of the Carmelites in their tradition, in a white mantle. Four angels lean over the throne under trefoil arches.
 
@@ -540,7 +540,7 @@ The photograph shows the central panel with its predella in the Pinacoteca. It h
   <figcaption>Pietro Lorenzetti, Madonna and Child Enthroned with Angels, signed and dated 1340, tempera and gold on panel, from San Francesco at Pistoia. Florence, Gallerie degli Uffizi. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino_in_trono_e_angeli,_1340_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Uffizi Madonna* is Pietro Lorenzetti's signed and dated work of 1340. It comes from the church of San Francesco at Pistoia and is now in the Uffizi in Florence. It is shown here for comparison. With the Carmine altarpiece of 1329, it was for Maginnis one of the two brackets for Pietro's style in the 1330s. The Loeser Madonna, he argued, cannot be placed between them.
+The Uffizi Madonna is Pietro Lorenzetti's signed and dated work of 1340. It comes from the church of San Francesco at Pistoia and is now in the Uffizi in Florence. It is shown here for comparison. With the Carmine altarpiece of 1329, it was for Maginnis one of the two brackets for Pietro's style in the 1330s. The Loeser Madonna, he argued, cannot be placed between them.
 
 The Virgin sits on a tall throne, holding the Child in her arms. She wears a deep blue mantle with a gold star on the shoulder. The Child in pink touches her chin and looks into her face. Four angels stand on each side of the throne. The two in front hold a precious cloth.
 
@@ -563,7 +563,7 @@ The photograph was taken in the Uffizi by Francesco Bini. It has been cropped to
   <figcaption>Pietro Lorenzetti, Madonna and Child Enthroned with Angels, detail with the faces of the Virgin and Child, 1340. Florence, Gallerie degli Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_in_trono_col_bambino_e_angeli,_1340_ca.,_da_s._francesco_a_pistoia_04.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the faces of the Virgin and Child in Pietro's Uffizi Madonna. It allows a close comparison with the Loeser Madonna. The photograph was taken at an exhibition in Pistoia. The light is even and the detail sharp. The surface shows a fine network of cracks.
+This detail shows the faces of the Virgin and Child in Pietro's Uffizi Madonna. It allows a close comparison with the Loeser Madonna. The photograph was taken at an exhibition in Pistoia. The light is even and the detail sharp. The surface shows a fine network of cracks.
 
 The Child looks up into his mother's face. His hand touches her chin. His profile is soft, with a round cheek and parted lips. His eyes are fixed on hers. The gesture binds the two figures.
 
@@ -586,7 +586,7 @@ The photograph shows only a small part of the panel. The zoom shows the brushwor
   <figcaption>Luca di Tommè, Madonna and Child Enthroned with Saints Louis of Toulouse and Michael, tempera and gold on panel. Los Angeles County Museum of Art. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:WLA_lacma_Virgin_and_Child_with_Sts_Louis_of_Toulouse_and_Michael.jpg">Los Angeles County Museum of Art</a>, public domain (CC0), via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* by Luca di Tommè is in the Los Angeles County Museum of Art. Maginnis called it an early work of the painter. It is shown here because Maginnis saw in it the influence of the master's workshop. Luca di Tommè was one of the leading painters of Siena in the third quarter of the fourteenth century. The site has a page on him.
+This small panel by Luca di Tommè is in the Los Angeles County Museum of Art. Maginnis called it an early work of the painter. It is shown here because Maginnis saw in it the influence of the master's workshop. Luca di Tommè was one of the leading painters of Siena in the third quarter of the fourteenth century. The site has a page on him.
 
 The Virgin sits enthroned in the centre, in a dark blue mantle. She holds the Child, dressed in red, on her lap. Two angels stand behind her. A gabled panel rises above, with a medallion of a saint. The figures stand on a gold ground.
 

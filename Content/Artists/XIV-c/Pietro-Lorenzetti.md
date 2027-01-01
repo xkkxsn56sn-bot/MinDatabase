@@ -267,7 +267,7 @@ The catalogue on this page follows Pietro's career through about thirty works. I
   <figcaption>Pietro Lorenzetti, Madonna and Child, central panel of the Monticchiello polyptych, about 1315, tempera and gold on panel. Pienza, Museo Diocesano, from Santi Leonardo e Cristoforo at Monticchiello. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_di_monticchiello.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This Madonna* was the central panel of a polyptych in the church of Santi Leonardo e Cristoforo at Monticchiello, south of Siena. It is now in the Museo Diocesano at Pienza. Three saints from the same altarpiece are in the Museo Horne in Florence, and a fourth in the Musée de Tessé at Le Mans. Ernest DeWald first connected the panels in 1929. The DBI dates the altarpiece to about 1315.
+This Madonna was the central panel of a polyptych in the church of Santi Leonardo e Cristoforo at Monticchiello, south of Siena. It is now in the Museo Diocesano at Pienza. Three saints from the same altarpiece are in the Museo Horne in Florence, and a fourth in the Musée de Tessé at Le Mans. Ernest DeWald first connected the panels in 1929. The DBI dates the altarpiece to about 1315.
 
 The Virgin is shown at half length under a round arch. She wears a dark blue mantle over a white veil, with a green lining at her shoulder. She bends her head towards the Child, who presses against her. One of his hands holds her shoulder, while the other rests in her palm. The two faces almost touch.
 
@@ -290,7 +290,7 @@ The image comes from Wikimedia Commons and is a public-domain reproduction. It i
   <figcaption>Pietro Lorenzetti, Saint Leonard (?), Saint Catherine of Alexandria and Saint Margaret (?), side panels of the Monticchiello polyptych, before 1320, tempera and gold on panel. Florence, Museo Horne. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti,_Tre_santi,_1315_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These three saints* come from the Monticchiello polyptych. They were joined in a single frame in the nineteenth century and are now in the Museo Horne in Florence. The museum identifies them as Saint Leonard, Saint Catherine of Alexandria and Saint Margaret of Antioch. Maginnis called them Saint Benedict, Saint Catherine and Saint Agnes. The museum dates them before 1320.
+These three saints come from the Monticchiello polyptych. They were joined in a single frame in the nineteenth century and are now in the Museo Horne in Florence. The museum identifies them as Saint Leonard, Saint Catherine of Alexandria and Saint Margaret of Antioch. Maginnis called them Saint Benedict, Saint Catherine and Saint Agnes. The museum dates them before 1320.
 
 On the left stands a young saint in a black habit. He holds a staff with a curved handle and a red book. The museum names him Leonard, the patron of the church of Monticchiello. His face is calm and young, with short brown hair. The dark habit is almost without folds.
 
@@ -313,7 +313,7 @@ The photograph was taken in the Museo Horne by Francesco Bini. It shows the thre
   <figcaption>Pietro Lorenzetti, Saint Agatha or Saint Margaret, panel of the Monticchiello polyptych, about 1315, tempera and gold on panel, 64.9 × 33.3 cm. Le Mans, Musée de Tessé, 10.13. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sainte_agathe-1315-Pietro_Lorenzetti-musee_de_tesse-le_mans.jpg">Cyrille Largillier</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This female saint* is in the Musée de Tessé at Le Mans in France. The museum records it under the double title Saint Agatha and Saint Margaret. It came from the church of Santi Leonardo e Cristoforo at Monticchiello. It was in the collection of Évariste Fouret and was bought by the museum in 1863. Berenson attributed it to Pietro in 1909, and Philip Pouncey confirmed the attribution in 1986.
+This female saint is in the Musée de Tessé at Le Mans in France. The museum records it under the double title Saint Agatha and Saint Margaret. It came from the church of Santi Leonardo e Cristoforo at Monticchiello. It was in the collection of Évariste Fouret and was bought by the museum in 1863. Berenson attributed it to Pietro in 1909, and Philip Pouncey confirmed the attribution in 1986.
 
 The saint is shown at half length, turned slightly to the right. Her hair is braided and wound round her head. She wears a pale yellow dress with a blue-grey lining. A row of small buttons runs down the opening at her neck. She holds a slender cross and raises her left hand.
 
@@ -336,7 +336,7 @@ The photograph was taken in the museum and is released into the public domain. I
   <figcaption>Pietro Lorenzetti and assistant, Shaped crucifix, before 1320, tempera on panel and linen. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_crocifisso_sagomato,_1315-20_ca._(cortona,_museo_diocesano)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This crucifix* is a rare object. The figure of Christ is cut out along its outline, rather than painted on a cross with a background. Maginnis called it an independent cut-away crucifix, a type later associated with Lorenzo Monaco. It is now in the Museo Diocesano of Cortona. According to a note in the Frick Art Reference Library, it was discovered about 1943 in a wall cupboard of a convent in Cortona.
+This crucifix is a rare object. The figure of Christ is cut out along its outline, rather than painted on a cross with a background. Maginnis called it an independent cut-away crucifix, a type later associated with Lorenzo Monaco. It is now in the Museo Diocesano of Cortona. According to a note in the Frick Art Reference Library, it was discovered about 1943 in a wall cupboard of a convent in Cortona.
 
 [Ugo Procacci](/scholars.html#procacci-ugo) and [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico) attributed it to Pietro. Ragghianti published it in 1949, suggesting that Pietro may have had assistance. [Miklós Boskovits](/scholars.html#boskovits-miklos) dated it very early, around Pietro's first activity at Assisi or a first stay in Florence. The DBI calls it an innovative processional object. Maginnis gave it to Pietro and an assistant.
 
@@ -359,7 +359,7 @@ The photograph was taken by Sailko in the museum. The crucifix stands against a 
   <figcaption>Pietro Lorenzetti, with assistance (?), Christ on the Cross with the Virgin and Saints Clare, John the Evangelist and Francis, about 1320, tempera and gold on panel, 45.4 × 36.3 cm (sight). Cambridge (Massachusetts), Harvard Art Museums, Fogg Museum, 1943.119. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Christ_on_the_Cross_with_the_Virgin_and_Saints_Clare,_John_the_Evangelist,_and_Francis_-_1943.119_-_Fogg_Museum.jpg">Harvard Art Museums</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small Crucifixion* is in the Fogg Museum at Harvard. It was sold through [Bernard Berenson](/scholars.html#berenson-bernard) to Grenville L. Winthrop in New York in 1918 and came to the museum with his bequest in 1943. Millard Meiss first published it in 1955 as a work of Pietro, perhaps with an assistant. The museum dates it about 1320. Maginnis placed it before the Arezzo polyptych.
+This small Crucifixion is in the Fogg Museum at Harvard. It was sold through [Bernard Berenson](/scholars.html#berenson-bernard) to Grenville L. Winthrop in New York in 1918 and came to the museum with his bequest in 1943. Millard Meiss first published it in 1955 as a work of Pietro, perhaps with an assistant. The museum dates it about 1320. Maginnis placed it before the Arezzo polyptych.
 
 Christ hangs on a tall cross against the gold ground. Angels in coloured clouds fly on either side, some lamenting and one catching the blood. The Virgin stands on the left in a blue mantle, and Saint John on the right in red. Between them kneel a nun, identified as Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>8</sup></a>, and Saint Francis. Blood runs down the cross to the skull at its foot.
 
@@ -382,7 +382,7 @@ The image comes from the Harvard Art Museums and is in the public domain. The pa
   <figcaption>Pietro Lorenzetti, Painted cross, before 1319, tempera and gold on panel. Cortona, Museo Diocesano, from San Marco. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_crocifisso.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This large painted cross* comes from the church of San Marco at Cortona and is now in the Museo Diocesano. Its terminals have an unusual star shape. Maginnis associated this form with Segna di Bonaventura and his circle. The DBI dates the cross before 1319. In that year Segna, working at Arezzo, quoted it in his cross for the Badia.
+This large painted cross comes from the church of San Marco at Cortona and is now in the Museo Diocesano. Its terminals have an unusual star shape. Maginnis associated this form with Segna di Bonaventura and his circle. The DBI dates the cross before 1319. In that year Segna, working at Arezzo, quoted it in his cross for the Badia.
 
 Christ hangs dead against a gold panel framed by narrow decorated strips, while the arms of the cross are dark. His head falls to his right, and his body is long and slightly curved. In the side terminals the Virgin and Saint John mourn. At the top, a terminal shows the blessing Christ, identified by the DBI as God the Father. The titulus is small and placed just above the head.
 
@@ -405,7 +405,7 @@ The image is a public-domain reproduction from Wikimedia Commons. The white back
   <figcaption>Pietro Lorenzetti, Madonna and Child Enthroned with Four Angels, signed, about 1320, tempera and gold on panel. Cortona, Museo Diocesano, from the cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino_in_trono_e_quattro_angeli,_1320-30_ca.,_dal_duomo_di_cortona_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Madonna* comes from the cathedral of Cortona and is now in the Museo Diocesano. It is the only signed but undated panel by Pietro. The inscription along the base reads "Petrus Laurentii hanc pinx(it) dextra Senensis". It is similar to the signature of the Arezzo polyptych. Older photographs show the panel in a later frame that hid the inscription.
+This Madonna comes from the cathedral of Cortona and is now in the Museo Diocesano. It is the only signed but undated panel by Pietro. The inscription along the base reads "Petrus Laurentii hanc pinx(it) dextra Senensis". It is similar to the signature of the Arezzo polyptych. Older photographs show the panel in a later frame that hid the inscription.
 
 The Virgin sits on a pale marble throne. She wears a dark blue mantle lined with white ermine. The Child, in red, sits high on her arm, with his wrist and forearm resting on her shoulder. Both heads are set at the same angle, in three-quarter profile. Mother and Child gaze almost directly into each other's eyes.
 
@@ -428,7 +428,7 @@ The photograph was taken by Sailko in the museum. It shows the panel without a f
   <figcaption>Pietro Lorenzetti and workshop, frescoes of the left transept, Lower Church of San Francesco, Assisi, with the vault and the arch towards the Orsini Chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Transetto_sinistro_della_basilica_inferiore_di_Assisi_06.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The left transept* of the Lower Church of San Francesco at Assisi is decorated entirely with frescoes by Pietro and his workshop. The Lower Church was built over the tomb of Saint Francis. Its transepts were painted in the first decades of the fourteenth century. The right transept holds the stories of the Infancy of Christ by Giotto's workshop. The left transept holds Pietro's Passion of Christ.
+The left transept of the Lower Church of San Francesco at Assisi is decorated entirely with frescoes by Pietro and his workshop. The Lower Church was built over the tomb of Saint Francis. Its transepts were painted in the first decades of the fourteenth century. The right transept holds the stories of the Infancy of Christ by Giotto's workshop. The left transept holds Pietro's Passion of Christ.
 
 The photograph shows part of the vault and the arch that leads into the Orsini Chapel, also called the Chapel of Saint John the Baptist. The scenes of the Passion fill the compartments of the vault. Each is framed by broad decorated bands with medallions of angels and prophets. The chapel beyond has blue walls and tall windows. A painted altarpiece by Pietro decorates its wall.
 
@@ -451,7 +451,7 @@ The photograph was taken by Sailko from the floor of the transept. The light fro
   <figcaption>Pietro Lorenzetti, Madonna and Child between Saint John the Baptist and Saint Francis, painted altarpiece, about 1310–1320, fresco. Assisi, Lower Church of San Francesco, Orsini Chapel. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Madonna_and_Child_with_St_Francis_and_St_John_the_Baptist_-_WGA13526.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This painted altarpiece* decorates the wall of the Orsini Chapel, the Chapel of Saint John the Baptist, at the end of the left transept. It imitates a triptych with three pointed arches. In the centre the Virgin holds the Child. Saint John the Baptist stands on the left and Saint Francis on the right. The gold ground and the frames are painted in fresco.
+This painted altarpiece decorates the wall of the Orsini Chapel, the Chapel of Saint John the Baptist, at the end of the left transept. It imitates a triptych with three pointed arches. In the centre the Virgin holds the Child. Saint John the Baptist stands on the left and Saint Francis on the right. The gold ground and the frames are painted in fresco.
 
 The DBI considers this the first phase of Pietro's work at Assisi. It follows Max Seidel, who dated it a few years after 1310. Volpe and [Cristina De Benedictis](/scholars.html#de-benedictis-cristina) also begin Pietro's career at Assisi around 1310 with this work. The Zeri archive dates it between 1310 and 1320. Maginnis left it out of his study, but considered it an early work, just before or at the start of the Passion cycle.
 
@@ -474,7 +474,7 @@ The image comes from the Web Gallery of Art through Wikimedia Commons. It shows 
   <figcaption>Pietro Lorenzetti and workshop, Entry into Jerusalem, fresco. Assisi, Lower Church of San Francesco, left transept, vault. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Entry_of_Christ_into_Jerusalem_-_WGA13502.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Entry into Jerusalem* opens the Passion cycle in the vault of the left transept. Christ rides a donkey towards the gate of the city. The apostles follow him on the left. A crowd comes out of Jerusalem to meet him. Men spread their cloaks before the animal.
+The Entry into Jerusalem opens the Passion cycle in the vault of the left transept. Christ rides a donkey towards the gate of the city. The apostles follow him on the left. A crowd comes out of Jerusalem to meet him. Men spread their cloaks before the animal.
 
 Maginnis counted some thirty-seven figures in the scene. Children and adults spill out of the Golden Gate. Boys gather branches in a tree in the upper part. Christ is followed by all twelve apostles, Judas recognizable by the lack of a halo. The donkey is accompanied by its colt.
 
@@ -497,7 +497,7 @@ The image comes from the Web Gallery of Art. It shows the scene without its deco
   <figcaption>Pietro Lorenzetti and workshop, The Last Supper, fresco. Assisi, Lower Church of San Francesco, left transept, vault. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_ultima_cena,_assisi_basilica_inferiore,_1310-1320.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Last Supper* takes place in an elaborate hexagonal loggia. Its roof is decorated with gilded ornament and small statues. Christ and the apostles sit round a table. Saint John leans on Christ's breast. Judas sits on the near side of the table.
+The Last Supper takes place in an elaborate hexagonal loggia. Its roof is decorated with gilded ornament and small statues. Christ and the apostles sit round a table. Saint John leans on Christ's breast. Judas sits on the near side of the table.
 
 Maginnis described the arrangement of the figures. The main figures are gathered in a circle seen in depth. Christ sits at the back, yet his prominence is assured. The architecture fits the dimensions of the picture field. The structures end just below the upper border.
 
@@ -520,7 +520,7 @@ The image comes from Wikimedia Commons and reproduces the Web Gallery of Art pho
   <figcaption>Pietro Lorenzetti and workshop, The Capture of Christ, fresco. Assisi, Lower Church of San Francesco, left transept, vault. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_The_Capture_of_Christ_-_WGA13507.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Capture of Christ* takes place at night on the Mount of Olives. Judas kisses Christ in the centre of the scene. Soldiers crowd round them with spears, lanterns and torches. Apostles flee on the right. The walls of Jerusalem appear in the upper left corner.
+The Capture of Christ takes place at night on the Mount of Olives. Judas kisses Christ in the centre of the scene. Soldiers crowd round them with spears, lanterns and torches. Apostles flee on the right. The walls of Jerusalem appear in the upper left corner.
 
 Maginnis noted how Christ is set apart from the turmoil. He is framed by a soldier on one side and by Judas on the other. The secondary figures surround the central pair. The composition places single figures within larger motifs. These motifs are fully contained within the picture field.
 
@@ -543,7 +543,7 @@ The image comes from the Web Gallery of Art. It is too small for a zoom. The col
   <figcaption>Pietro Lorenzetti and workshop, The Crucifixion, fresco. Assisi, Lower Church of San Francesco, left transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Crucifixion_-_WGA13513_.jpg">Dennis Jarvis</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Crucifixion* is the largest scene of the transept. It fills the whole wall below the vault. Christ hangs on a tall cross between the two thieves. Angels grieve in the dark blue sky. A great crowd of soldiers and bystanders fills the lower part.
+The Crucifixion is the largest scene of the transept. It fills the whole wall below the vault. Christ hangs on a tall cross between the two thieves. Angels grieve in the dark blue sky. A great crowd of soldiers and bystanders fills the lower part.
 
 Maginnis counted some seventy-six figures in the surviving parts. They wear a rich variety of armour and costume. He noted that the fresco is the earliest monumental Crucifixion to show the two thieves as well as Christ and a great crowd. It expanded the scene of Duccio's *Maestà*. In one case the costume reproduces a real textile of the period.
 
@@ -566,7 +566,7 @@ The photograph was taken in the church by Dennis Jarvis. It shows the whole wall
   <figcaption>Pietro Lorenzetti, The Deposition, fresco. Assisi, Lower Church of San Francesco, left transept, end arch. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Deposition_of_Christ_from_the_Cross_-_WGA13523.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Deposition* is painted on the end arch of the transept, together with the Entombment, the Descent into Limbo and the Resurrection. It is one of the most famous scenes of the cycle. The long, pale body of Christ is lowered from the cross. The Virgin presses her face to his. Mary Magdalene, in red, kneels at his feet.
+The Deposition is painted on the end arch of the transept, together with the Entombment, the Descent into Limbo and the Resurrection. It is one of the most famous scenes of the cycle. The long, pale body of Christ is lowered from the cross. The Virgin presses her face to his. Mary Magdalene, in red, kneels at his feet.
 
 The figures form a semicircle round the body. The arm of the cross runs across the top of the field. Joseph of Arimathea and Nicodemus support the weight. Saint John and the holy women receive the body. The black ground isolates the figures.
 
@@ -589,7 +589,7 @@ The image comes from the Web Gallery of Art. It shows the scene with part of its
   <figcaption>Pietro Lorenzetti, Madonna and Child between Saint Francis and Saint John the Evangelist, with a small crucifix, two coats of arms and a praying donor, fresco. Assisi, Lower Church of San Francesco, left transept, below the Crucifixion. Photo: <a href="https://commons.wikimedia.org/wiki/File:Transetto_sinistro_della_basilica_inferiore_di_Assisi_08.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Below the Crucifixion* Pietro painted a second fictive altarpiece. The Virgin holds the Child at half length behind a painted ledge. Saint Francis stands on the left and Saint John the Evangelist on the right. Below, a small crucifix is painted between two shields with coats of arms. On the right a man in a white cap prays.
+Below the Crucifixion Pietro painted a second fictive altarpiece. The Virgin holds the Child at half length behind a painted ledge. Saint Francis stands on the left and Saint John the Evangelist on the right. Below, a small crucifix is painted between two shields with coats of arms. On the right a man in a white cap prays.
 
 The man is probably the donor of the work. The DBI calls him the mysterious patron. The coats of arms have not been identified with certainty. Vasari read them as the arms of Walter of Brienne, Duke of Athens. This reading has found no confirmation.
 
@@ -612,7 +612,7 @@ The photograph was taken by Sailko in the transept. It shows the whole fictive a
   <figcaption>Pietro Lorenzetti, Madonna and Child (Madonna dei Tramonti), detail, fresco. Assisi, Lower Church of San Francesco, left transept. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_002.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the Virgin and Child of the painted altarpiece below the Crucifixion. The Virgin turns her head towards the Child. The Child looks up at her with intense attention. Her hand gestures towards Saint Francis at her side. The Child holds her arm and seems to ask a question.
+This detail shows the Virgin and Child of the painted altarpiece below the Crucifixion. The Virgin turns her head towards the Child. The Child looks up at her with intense attention. Her hand gestures towards Saint Francis at her side. The Child holds her arm and seems to ask a question.
 
 The exchange of glances is the subject of the image. Maginnis wrote that in Pietro's works the relations between mother and Child give the image a potentially narrative quality. Here the Child seems to wait for his mother's answer. The Virgin, in turn, considers him with gravity. The scene is a silent dialogue.
 
@@ -635,7 +635,7 @@ The image comes from The Yorck Project, a public-domain collection of reproducti
   <figcaption>Pietro Lorenzetti and workshop, The Stigmatization of Saint Francis, fresco. Assisi, Lower Church of San Francesco, left transept. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Stigmata_of_St_Francis_-_WGA13527.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Stigmatization of Saint Francis* is painted on the wall opposite the Crucifixion. The DBI notes that the two scenes speak to each other. Francis kneels on Mount La Verna and receives the wounds of Christ. A winged seraph with the crucified Christ appears in the sky. Brother Leo sits reading below.
+The Stigmatization of Saint Francis is painted on the wall opposite the Crucifixion. The DBI notes that the two scenes speak to each other. Francis kneels on Mount La Verna and receives the wounds of Christ. A winged seraph with the crucified Christ appears in the sky. Brother Leo sits reading below.
 
 The landscape is made of pale, rocky slopes. A small chapel stands on the left and a church with a tower on the right. A dark tree rises between them. The sky is dark blue. Rays from the seraph reach the hands and feet of Francis.
 
@@ -658,7 +658,7 @@ The image comes from the Web Gallery of Art. It shows the scene with part of its
   <figcaption>Pietro Lorenzetti, Polyptych of the Pieve, commissioned 17 April 1320, completed about 1323–1324, tempera and gold on panel, 315.5 × 293.6 cm. Arezzo, Pieve di Santa Maria. Image: <a href="https://commons.wikimedia.org/wiki/File:Tarlati-polyptych-Pietro_Lorenzetti_Pieve_di_santa_Maria_Arezzo.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The polyptych of the Pieve di Santa Maria* at Arezzo is Pietro's first documented work. It was commissioned on 17 April 1320 by Guido Tarlati, bishop of Arezzo, for the high altar of the church. The contract, drawn up by the notary Astoldo di Baldinuccio, survives in the State Archives of Florence. The work was nearly finished by January 1323. It still stands in the Pieve.
+The polyptych of the Pieve di Santa Maria at Arezzo is Pietro's first documented work. It was commissioned on 17 April 1320 by Guido Tarlati, bishop of Arezzo, for the high altar of the church. The contract, drawn up by the notary Astoldo di Baldinuccio, survives in the State Archives of Florence. The work was nearly finished by January 1323. It still stands in the Pieve.
 
 The contract is unusually detailed. It required the Virgin and Child in the centre and four figures at the sides, chosen by the bishop. Prophets and saints were to fill the other spaces. Gold, silver and ultramarine blue were to be used for the five main figures. Pietro received 160 Pisan lire, paid in three instalments.
 
@@ -681,7 +681,7 @@ The image is a public-domain reproduction showing the whole altarpiece against a
   <figcaption>Pietro Lorenzetti, Polyptych of the Pieve, central panel with the Virgin and Child and the signature, 1320–1324, tempera and gold on panel. Arezzo, Pieve di Santa Maria. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Madonna_and_Child_(detail_of_a_polyptych)_-_WGA13537.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The central panel* of the Arezzo polyptych shows the Virgin and Child at half length. The Virgin wears a white mantle patterned with red and blue rosettes. The Child, in a violet tunic, sits on her arm. He grasps the edge of her veil and looks into her eyes. She bends her head and looks back at him.
+The central panel of the Arezzo polyptych shows the Virgin and Child at half length. The Virgin wears a white mantle patterned with red and blue rosettes. The Child, in a violet tunic, sits on her arm. He grasps the edge of her veil and looks into her eyes. She bends her head and looks back at him.
 
 Maginnis described the panel as the climax of Pietro's early concerns. The lower part of the Virgin's body stays parallel to the picture plane. Her upper body turns, so that her left shoulder is set back to receive the Child. Her head turns still further, so that she looks into his eyes. The Child twists his upper body and turns his face towards her.
 
@@ -704,7 +704,7 @@ The image is a high-resolution public-domain reproduction. It shows the panel wi
   <figcaption>Pietro Lorenzetti, Polyptych of the Pieve, the Annunciation, 1320–1324, tempera and gold on panel. Arezzo, Pieve di Santa Maria. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_Pieve_di_santa_Maria_Arezzo_Annunciation.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Annunciation* occupies the centre of the upper tier of the Arezzo polyptych. It is set on the main axis, between the Madonna below and the Assumption above. The angel Gabriel kneels on the left. The Virgin sits on the right and turns towards him. The dove of the Holy Spirit flies in from the upper left.
+The Annunciation occupies the centre of the upper tier of the Arezzo polyptych. It is set on the main axis, between the Madonna below and the Assumption above. The angel Gabriel kneels on the left. The Virgin sits on the right and turns towards him. The dove of the Holy Spirit flies in from the upper left.
 
 Maginnis noted that the inclusion of narrative scenes on the central axis departs from Duccio's model. The scene is set in a two-room structure that stretches across the whole width of the panel. The rooms fuse with the framing elements of the altarpiece. A white pillar divides the two spaces. The angel and the Virgin each have their own room.
 
@@ -727,7 +727,7 @@ The image is a high-resolution public-domain reproduction. It shows the scene wi
   <figcaption>Pietro Lorenzetti, Virgin and Child Enthroned and a Servite Friar, with Angels, signed, about 1319–1320, tempera and tooled gold on panel, 127.6 × 70.2 cm overall. Philadelphia Museum of Art, John G. Johnson Collection, cat. 91 (spandrels EW1985-21-1, 2). Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_in_trono_con_committente_e_angeli,_1319-20_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Madonna* is in the John G. Johnson Collection of the Philadelphia Museum of Art. It is signed "Petrus Laurentii de Senis me pinxit". The museum dates it about 1319 and identifies the donor as a Servite<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>10</sup></a> friar. The panel may come from the church of Santa Maria dei Servi in Siena. Johnson acquired it around 1909 and bequeathed it to the city in 1917.
+This Madonna is in the John G. Johnson Collection of the Philadelphia Museum of Art. It is signed "Petrus Laurentii de Senis me pinxit". The museum dates it about 1319 and identifies the donor as a Servite<a href="/endnotes.html#fn-order-servants-of-mary" class="footnote"><sup>10</sup></a> friar. The panel may come from the church of Santa Maria dei Servi in Siena. Johnson acquired it around 1909 and bequeathed it to the city in 1917.
 
 The Virgin sits on a throne decorated with Cosmatesque inlay. She holds the Child on her knees. The Child turns towards a small friar kneeling at the lower left. He blesses him with his raised hand. The Virgin supports the Child but looks away from the main action.
 
@@ -750,7 +750,7 @@ The photograph was taken in the museum by Sailko. The photograph has been croppe
   <figcaption>Pietro Lorenzetti, Crucifixion with the Virgin, Saint John and Mary Magdalene, 1320s, tempera and gold on panel, 82 × 42.5 cm. Siena, Pinacoteca Nazionale, inv. 147. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_crocifissione_con_i_dolenti.JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Crucifixion* is in the Pinacoteca Nazionale of Siena. It is a tall panel with a gabled top. Christ hangs on a dark cross against the gold ground. The Virgin stands on the left and Saint John on the right. Mary Magdalene kneels at the foot of the cross.
+This Crucifixion is in the Pinacoteca Nazionale of Siena. It is a tall panel with a gabled top. Christ hangs on a dark cross against the gold ground. The Virgin stands on the left and Saint John on the right. Mary Magdalene kneels at the foot of the cross.
 
 The museum gives no date. The DBI places the panel some years after 1322 but before the Carmelite altarpiece of 1329. Volpe had placed it after the completion of the Assisi frescoes. Its tragic, monumental figures recall the Assisi Crucifixion. The panel belongs to the years between Arezzo and the Carmelite altarpiece.
 
@@ -773,7 +773,7 @@ The photograph was taken by Combusken in the Pinacoteca. The grey wall around th
   <figcaption>Pietro Lorenzetti and assistants, The Way to Calvary, detached fresco from Santa Margherita, Cortona. Cortona, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti_e_collaboratori,_andata_al_calvario,_1340-50_ca.,_da_s._margherita_a_cortona_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This fresco fragment* comes from the church of Santa Margherita at Cortona. It is now in the Museo Diocesano, together with a head of a hermit saint from the same church. The church was dedicated to <a href="/Content/Saints/Margherita-of-Cortona.html">Margaret of Cortona</a>, who died in 1297. The DBI notes that Bishop Guido Tarlati worked hard for its foundation in 1320. Vasari wrote that Ambrogio Lorenzetti worked there in 1335.
+This fresco fragment comes from the church of Santa Margherita at Cortona. It is now in the Museo Diocesano, together with a head of a hermit saint from the same church. The church was dedicated to <a href="/Content/Saints/Margherita-of-Cortona.html">Margaret of Cortona</a>, who died in 1297. The DBI notes that Bishop Guido Tarlati worked hard for its foundation in 1320. Vasari wrote that Ambrogio Lorenzetti worked there in 1335.
 
 Christ carries the cross on his shoulder on the left. He turns his face towards the viewer. Soldiers in yellow, red and white push him forward. One soldier on the right leads him with a rope. The upper part of the scene is lost.
 
@@ -796,7 +796,7 @@ The photograph was taken by Sailko in the museum. It shows the whole fragment on
   <figcaption>Pietro Lorenzetti, Carmelite altarpiece, central panel with the Virgin and Child, Saint Nicholas, the prophet Elijah and angels, signed and dated 1329, tempera and gold on panel. Siena, Pinacoteca Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:561.55_-_Pietro_Lorenzetti,_Polittico_del_Carmine,_Maest%C3%A0,1329_-FG03.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Carmelite altarpiece* was painted for the high altar of the church of the Carmine in Siena. It is signed and dated 1329: "Petrus Laurentii de Senis me pinxit A.D. MCCCXXVIIII". On 26 October 1329 the city council granted the friars fifty lire towards it. The document states that the altarpiece was said to have cost 150 gold florins. It is one of the four signed and dated works of Pietro.
+The Carmelite altarpiece was painted for the high altar of the church of the Carmine in Siena. It is signed and dated 1329: "Petrus Laurentii de Senis me pinxit A.D. MCCCXXVIIII". On 26 October 1329 the city council granted the friars fifty lire towards it. The document states that the altarpiece was said to have cost 150 gold florins. It is one of the four signed and dated works of Pietro.
 
 The central panel shows the Virgin enthroned as Queen of Heaven. She sits on a red brocade throne, crowned and surrounded by angels. Her upright, almost rigid posture gives a hieratic quality to the image. The Child turns towards the prophet Elijah on the right. Elijah wears the white Carmelite mantle and holds a scroll.
 
@@ -819,7 +819,7 @@ The photograph was taken in the Pinacoteca by Fabrizio Garrisi. It shows the cen
   <figcaption>Pietro Lorenzetti, The Prophet Elisha and Saint John the Baptist, side panels of the Carmelite altarpiece, 1329, tempera and gold on panel. Pasadena, Norton Simon Museum, F.1973.08.2.P and F.1973.08.1.P. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Prophet_Elisha_(left)_and_St._John_the_Baptist_(right),_by_Pietro_Lorenzetti,_c._1329,_tempera_and_gold_leaf_on_panel_-_Norton_Simon_Museum_-_Pasadena,_CA_-_DSC03338.jpg">Daderot</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These two panels* are side panels of the Carmelite altarpiece of 1329. They show the prophet Elisha and Saint John the Baptist at full length. They came to the Norton Simon Foundation in Pasadena in the early 1970s. Millard Meiss published them in 1973 and [Federico Zeri](/scholars.html#zeri-federico) included them in his reconstruction of 1974. Two female saints from the same altarpiece, Agnes and Catherine, are in the Pinacoteca of Siena.
+These two panels are side panels of the Carmelite altarpiece of 1329. They show the prophet Elisha and Saint John the Baptist at full length. They came to the Norton Simon Foundation in Pasadena in the early 1970s. Millard Meiss published them in 1973 and [Federico Zeri](/scholars.html#zeri-federico) included them in his reconstruction of 1974. Two female saints from the same altarpiece, Agnes and Catherine, are in the Pinacoteca of Siena.
 
 Elisha wears the white hooded mantle of the Carmelites over a dark habit. He holds a long scroll with an inscription. Like Elijah in the central panel, he represents the claimed origin of the order. His presence underlines the Carmelite message of the altarpiece. He was Elijah's successor in the Bible.
 
@@ -842,7 +842,7 @@ The photograph was taken by Daderot in the museum. It has been rotated and cropp
   <figcaption>Pietro Lorenzetti, Saints Andrew and James the Greater, and a Prophet, pinnacle of the Carmelite altarpiece, 1327–1329, tempera and gold on panel, 39.4 × 45.5 cm. New Haven, Yale University Art Gallery, 1959.15.1a–c, gift of Hannah D. and Louis M. Rabinowitz. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_The_Apostles_Saint_Andrew_and_Saint_James_the_Lesser,_with_a_Prophet_-_1959.15.1a-c_-_Yale_University_Art_Gallery.jpg">Yale University Art Gallery</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This panel* comes from the upper part of the Carmelite altarpiece. It shows two apostles under pointed arches and a prophet above. The Yale University Art Gallery identifies the apostles as Saints Andrew and James the Greater. It dates the panel to 1327–1329. [Lionello Venturi](/scholars.html#venturi-lionello) found it in New York in 1945.
+This panel comes from the upper part of the Carmelite altarpiece. It shows two apostles under pointed arches and a prophet above. The Yale University Art Gallery identifies the apostles as Saints Andrew and James the Greater. It dates the panel to 1327–1329. [Lionello Venturi](/scholars.html#venturi-lionello) found it in New York in 1945.
 
 Saint Andrew stands on the left in a green mantle. He has a grey beard and holds a book. Saint James stands on the right in a yellow mantle. He has a brown beard and holds a red book. The two turn slightly towards each other.
 
@@ -865,7 +865,7 @@ The image comes from the Yale University Art Gallery and is in the public domain
   <figcaption>Pietro Lorenzetti, Madonna and Child, left wing of a diptych, about 1340–1345, tempera and gold on poplar, 35.1 × 25.9 cm. Altenburg, Lindenau-Museum, inv. 47. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_-_Madonna_mit_Kind,_Um_1340%E2%80%931345,_47.jpg">Lindenau-Museum Altenburg</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small Madonna* is the left wing of a diptych in the Lindenau-Museum at Altenburg in Germany. The right wing shows the Man of Sorrows. The DBI describes the diptych as signed and places it in the second half of the 1330s. The museum dates it about 1340–1345. It is one of Pietro's most intimate devotional works.
+This small Madonna is the left wing of a diptych in the Lindenau-Museum at Altenburg in Germany. The right wing shows the Man of Sorrows. The DBI describes the diptych as signed and places it in the second half of the 1330s. The museum dates it about 1340–1345. It is one of Pietro's most intimate devotional works.
 
 The Virgin holds the Child close to her cheek. She wears a deep blue mantle with a gold star on her shoulder. The Child is wrapped in swaddling bands striped with red. He presses his face against hers. The two heads are almost fused.
 
@@ -888,7 +888,7 @@ The image comes from the Lindenau-Museum and is in the public domain. It shows t
   <figcaption>Pietro Lorenzetti, The Man of Sorrows, right wing of a diptych, about 1340–1345, tempera on poplar, 35 × 25.9 cm. Altenburg, Lindenau-Museum, inv. 48. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_-_Christus_als_Schmerzensmann,_Um_1340%E2%80%931345,_48.jpg">Lindenau-Museum Altenburg</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Man of Sorrows* forms the right wing of the Altenburg diptych. Christ is shown dead, from the waist up. He stands in front of a dark niche with a pointed top. His head is bowed and his eyes are closed. His arms are crossed over his body.
+The Man of Sorrows forms the right wing of the Altenburg diptych. Christ is shown dead, from the waist up. He stands in front of a dark niche with a pointed top. His head is bowed and his eyes are closed. His arms are crossed over his body.
 
 The wounds of the hands and side are clearly visible. Thin lines of blood run from them. The body is pale and thin, with the ribs marked. The long hair falls over the shoulders. The figure expresses suffering and peace at once.
 
@@ -911,7 +911,7 @@ The image comes from the Lindenau-Museum and is in the public domain. It shows t
   <figcaption>Pietro Lorenzetti, Madonna and Child, from San Bartolomeo at Castelnuovo Tancredi, 1330s–1340s, tempera and gold on panel. Buonconvento, Museo d'Arte Sacra della Val d'Arbia. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti,_Madonna_col_Bambino,_Buonconvento_2.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This Madonna* comes from the parish church of San Bartolomeo at Castelnuovo Tancredi, south of Siena. It is now in the Museo d'Arte Sacra della Val d'Arbia at Buonconvento. The church still owns it. The DBI places it in the second half of the 1330s, among works executed with assistants. The national catalogue of Italian heritage dates it 1340–1348.
+This Madonna comes from the parish church of San Bartolomeo at Castelnuovo Tancredi, south of Siena. It is now in the Museo d'Arte Sacra della Val d'Arbia at Buonconvento. The church still owns it. The DBI places it in the second half of the 1330s, among works executed with assistants. The national catalogue of Italian heritage dates it 1340–1348.
 
 The Virgin holds the Child on her left arm. She wears a dark blue mantle over a red dress. The Child presses his cheek against hers. He wears a pink tunic tied with a green band. He turns his eyes towards the viewer.
 
@@ -934,7 +934,7 @@ The image is a public-domain photograph from Wikimedia Commons. The background h
   <figcaption>Pietro Lorenzetti, Madonna and Child with the Blessing Christ, and Saints Mary Magdalene and Catherine of Alexandria with Angels, probably 1340, tempera on panel transferred to canvas; centre 99.5 × 52.3 cm, sides 92.1 × 44.1 and 92 × 44.1 cm. Washington, National Gallery of Art, 1941.5.1.a–c, gift of Frieda Schiff Warburg in memory of her husband Felix M. Warburg. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti,_Madonna_and_Child_with_the_Blessing_Christ,_and_Saints_Mary_Magdalene_and_Catherine_of_Alexandria_with_Angels_(entire_triptych),_probably_1340,_NGA_206124.jpg">National Gallery of Art</a>, public domain (CC0), via Wikimedia Commons.</figcaption>
 </figure>
 
-*This triptych* is in the National Gallery of Art in Washington. It shows the Virgin and Child in the centre, Mary Magdalene on the left and Saint Catherine of Alexandria on the right. Above the Virgin, in the gable, the blessing Christ appears. Angels fill the other gables. The museum dates the triptych probably to 1340.
+This triptych is in the National Gallery of Art in Washington. It shows the Virgin and Child in the centre, Mary Magdalene on the left and Saint Catherine of Alexandria on the right. Above the Virgin, in the gable, the blessing Christ appears. Angels fill the other gables. The museum dates the triptych probably to 1340.
 
 The triptych carries a fragmentary inscription with a date. The museum reads it as "…MCCCX…I". The DBI gives the full text "Petrus Laurentii de Senis me pinxit. Anno Domini MCCCXL". It calls the triptych the last work of the 1330s. The reading of the date is therefore uncertain.
 
@@ -957,7 +957,7 @@ The image was donated to Wikimedia Commons by the National Gallery of Art. The w
   <figcaption>Pietro Lorenzetti, Madonna and Child Enthroned with Angels, inscribed 1340, tempera and gold on panel, 145 × 122 cm. Florence, Gallerie degli Uffizi, inv. 1890 no. 445, from San Francesco at Pistoia. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino_in_trono_e_angeli,_1340_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Madonna* was painted for the Franciscan church of San Francesco at Pistoia. It entered the Uffizi in 1799, given by the senator Giovanni Battista Cellesi. Its inscription reads "Petrus Laurentii de Senis me pinxit anno Domini MCCCXL". The Uffizi notes that the inscription has been extensively restored. The DBI dates the panel to about 1343. Pier Paolo Donati compared it with the *Maestà* of the Palazzo Comunale at Pistoia, by the [Maestro del 1336](/Content/Artists/XIV-c/Maestro-del-1336-Pistoia.html).
+This Madonna was painted for the Franciscan church of San Francesco at Pistoia. It entered the Uffizi in 1799, given by the senator Giovanni Battista Cellesi. Its inscription reads "Petrus Laurentii de Senis me pinxit anno Domini MCCCXL". The Uffizi notes that the inscription has been extensively restored. The DBI dates the panel to about 1343. Pier Paolo Donati compared it with the *Maestà* of the Palazzo Comunale at Pistoia, by the [Maestro del 1336](/Content/Artists/XIV-c/Maestro-del-1336-Pistoia.html).
 
 Vasari described the panel in his life of "Pietro Laurati". He saw it with a predella of small, lively scenes, now lost. He also read the signature as "Petrus Laurati", which gave Pietro his wrong name. Maginnis noted that the mistake was corrected only in the nineteenth century. The panel has been cut at the top and the sides.
 
@@ -980,7 +980,7 @@ The photograph also appears on the page of the Master of the Loeser Madonna. The
   <figcaption>Pietro Lorenzetti, The Nativity of the Virgin, signed and dated 1342, tempera and gold on panel. Siena, Museo dell'Opera del Duomo, from the altar of Saint Savinus in Siena Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Siena_Museo_dell%27Opera_del_Duomo_Nativity_of_the_Virgin_by_Pietro_Lorenzetti.jpg">Zairon</a>, public domain (CC0), via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Nativity of the Virgin* is Pietro's last signed and dated work. Its inscription reads "Petrus Laurentii de Senis me pinxit A. MCCCXLII". It was the central panel of the altarpiece of Saint Savinus in Siena Cathedral. The first payment for it was made in November 1335. It is now in the Museo dell'Opera del Duomo in Siena.
+The Nativity of the Virgin is Pietro's last signed and dated work. Its inscription reads "Petrus Laurentii de Senis me pinxit A. MCCCXLII". It was the central panel of the altarpiece of Saint Savinus in Siena Cathedral. The first payment for it was made in November 1335. It is now in the Museo dell'Opera del Duomo in Siena.
 
 The altarpiece stood opposite Ambrogio Lorenzetti's Presentation in the Temple. Both were part of a series of altarpieces for the cathedral dedicated to the city's patron saints. Simone Martini's Annunciation was another. The side panels with Saint Savinus and Saint Bartholomew and the predella are lost. The reason for the delay of seven years is not known.
 
@@ -1003,7 +1003,7 @@ The photograph was taken by Zairon in the museum. It shows the whole panel again
   <figcaption>Pietro Lorenzetti, The Nativity of the Virgin, detail with two attendants, 1342. Siena, Museo dell'Opera del Duomo. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Naissance_de_la_Vierge.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This detail* shows two women on the right side of the Nativity of the Virgin. A young woman in a red dress carries a striped towel over her arm. An older woman in a white headdress stands beside her. Behind them a table with a checked cloth holds a glass jug. A white curtain hangs above.
+This detail shows two women on the right side of the Nativity of the Virgin. A young woman in a red dress carries a striped towel over her arm. An older woman in a white headdress stands beside her. Behind them a table with a checked cloth holds a glass jug. A white curtain hangs above.
 
 The detail shows Pietro's observation of daily life. The towel, the jug and the tablecloth belong to a Sienese household of the fourteenth century. The women bring the objects needed for the newborn. The scene of the birth becomes a domestic event. Pietro brought the sacred story close to the viewer.
 
@@ -1026,7 +1026,7 @@ The image is a scan from a book, published on Wikimedia Commons as a public-doma
   <figcaption>Pietro Lorenzetti and workshop, Saint Savinus before the Roman Governor of Tuscany (?), 1335–1342, egg tempera on wood, 37.7 × 33.2 cm. London, National Gallery, NG1113. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti_(attr.),_san_sabino_davanti_al_governatore_della_toscana_(forse),_1335-42_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* is in the National Gallery in London. It shows a bishop standing before a seated governor. [George Kaftal](/scholars.html#kaftal-george) identified the scene as an episode from the life of Saint Savinus, a patron of Siena. The panel has therefore been connected with the predella of the altarpiece of Saint Savinus. The National Gallery catalogues it as by Pietro Lorenzetti and workshop, 1335–1342.
+This small panel is in the National Gallery in London. It shows a bishop standing before a seated governor. [George Kaftal](/scholars.html#kaftal-george) identified the scene as an episode from the life of Saint Savinus, a patron of Siena. The panel has therefore been connected with the predella of the altarpiece of Saint Savinus. The National Gallery catalogues it as by Pietro Lorenzetti and workshop, 1335–1342.
 
 The panel came from Siena Cathedral and remained with the Opera del Duomo probably until at least 1854. Charles Fairfax Murray gave it to the National Gallery in 1882. DeWald gave it in 1930 to his Master of the Dijon Triptych. Maginnis placed it in Pietro's immediate circle, but not by Pietro himself. He found the link with the predella of 1342 problematic.
 
@@ -1049,7 +1049,7 @@ The photograph was taken by Sailko in the National Gallery. The photograph has b
   <figcaption>Pietro Lorenzetti, The Blessed Humility and Scenes from Her Life, about 1335–1340, tempera and gold on panel, 257 × 168 cm. Florence, Gallerie degli Uffizi, inv. 1890 nos. 6120–6126, 6129–6131, 8347. Detail cropped for this page. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti,_Pietro_-_Beata_Umilt%C3%A0_Altarpiece.jpeg">Wikimedia Commons</a>, public domain (CC0).</figcaption>
 </figure>
 
-*This altarpiece* honours the Blessed Humility, founder of the Vallombrosan nuns of Florence, who died in 1310. It was painted for her convent of San Giovanni Evangelista in Florence. Around 1529 it was moved to the convent of San Salvi. It is now in the Uffizi. Two scenes are in Berlin and a pinnacle with the blessing Christ is in a private collection.
+This altarpiece honours the Blessed Humility, founder of the Vallombrosan nuns of Florence, who died in 1310. It was painted for her convent of San Giovanni Evangelista in Florence. Around 1529 it was moved to the convent of San Salvi. It is now in the Uffizi. Two scenes are in Berlin and a pinnacle with the blessing Christ is in a private collection.
 
 Humility stands in the centre in a grey tunic, a brownish-grey mantle and a black shoulder cape edged in white. She wears a white wimple, and a lambskin on her head. She holds a palm branch and a red book. A small kneeling woman, probably the donor of the work, prays at her feet. The scenes of her life are set on either side in small compartments. The altarpiece revives the old format of the saint with her life.
 
@@ -1072,7 +1072,7 @@ The photograph was taken in the Uffizi and released into the public domain. The 
   <figcaption>Pietro Lorenzetti, The Miracle of the Ice, scene from the altarpiece of the Blessed Humility, about 1330–1335 (Berlin museums), tempera on poplar transferred to canvas, 43.5 × 33.7 cm. Berlin, Staatliche Museen, Gemäldegalerie, 1077A. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti,_Pietro_-_Eiswunder_der_heiligen_Humilitas_-_Gem%C3%A4ldegalerie_Berlin_1077A.jpeg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This scene* comes from the altarpiece of the Blessed Humility. It is one of two scenes now in the Gemäldegalerie in Berlin. The museum bought it in 1888 from the collection of Hans Stobwasser. The other scene, with Humility healing a sick nun, came to Berlin in 1821 from the collection of Edward Solly. The museum dates both about 1330–1335.
+This scene comes from the altarpiece of the Blessed Humility. It is one of two scenes now in the Gemäldegalerie in Berlin. The museum bought it in 1888 from the collection of Hans Stobwasser. The other scene, with Humility healing a sick nun, came to Berlin in 1821 from the collection of Edward Solly. The museum dates both about 1330–1335.
 
 The scene takes place in a simple convent building with a tiled roof. Humility, with a halo and a lambskin on her head, sits on a bed with a striped cover. Two nuns stand behind her, and a woman in a white veil brings her a lump of ice. On the right a woman takes ice from a bucket beside a stone well. Two nuns look on from a doorway.
 

@@ -254,7 +254,7 @@ These later paintings show that the choir remained the heart of the nuns' devoti
   <figcaption>Church of San Pietro in Vineis, twelfth century, restored by Alberto Calza Bini in 1926–1930. Anagni, Convitto Principe di Piemonte. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Pietro_in_Vineis_-_panoramio.jpg">pietro scerrato</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*San Pietro in Vineis* is seen here from the courtyard of the Convitto Principe di Piemonte. The church stands at the top of a wide staircase, behind a portico of three arches. A slender bell tower with arched windows rises on the left. The yellow buildings of the school enclose the church on both sides. The view shows the church as it was shaped by the works of 1926 to 1930.
+San Pietro in Vineis is seen here from the courtyard of the Convitto Principe di Piemonte. The church stands at the top of a wide staircase, behind a portico of three arches. A slender bell tower with arched windows rises on the left. The yellow buildings of the school enclose the church on both sides. The view shows the church as it was shaped by the works of 1926 to 1930.
 
 The church itself dates from about the middle of the twelfth century. It is first recorded in 1193. Its name, Saint Peter in the Vineyards, recalls the vineyards that once surrounded it outside the walls of Anagni. Inside, three aisles divided by piers lead to a single apse, which faces west. The nave has five bays with cross vaults.
 
@@ -277,7 +277,7 @@ The church lies within the school complex, and access to it is limited. It has b
   <figcaption>Alberto Calza Bini, Convitto Principe di Piemonte, 1926–1930, built on the site of the monastery of San Pietro in Vineis. Anagni. Photo: <a href="https://commons.wikimedia.org/wiki/File:Convitto_Piemonte_3.jpg">Carcla81</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Convitto Principe di Piemonte* occupies the site of the former monastery of San Pietro in Vineis. The photograph shows one of its buildings, with a curved façade of rough stone. Three tall arched windows open above a balcony, and three arched doorways below. Flags hang from the balcony, marking a public institution. The building belongs to the complex designed by Alberto Calza Bini.
+The Convitto Principe di Piemonte occupies the site of the former monastery of San Pietro in Vineis. The photograph shows one of its buildings, with a curved façade of rough stone. Three tall arched windows open above a balcony, and three arched doorways below. Flags hang from the balcony, marking a public institution. The building belongs to the complex designed by Alberto Calza Bini.
 
 Calza Bini began the works in September 1926. The new school was intended for orphans of public employees. It was inaugurated on 28 October 1930. The regime celebrated it as a model intervention. Its architecture mixes medieval and classical forms in a style typical of those years.
 
@@ -300,7 +300,7 @@ Within this complex, the nuns' choir survives as a hidden room. It is reached th
   <figcaption>Maestro di San Pietro in Vineis (attributed), Christ enthroned among Saints Oliva, Nicholas, Michael, Peter and John the Baptist, with donors, mid-thirteenth century, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Cattedrale_di_Santa_Maria_-_2023-09-29_19-47-44_010.JPG">Lorenzo.Antonicelli</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ enthroned among saints and donors* is a panel painted in the crypt of Anagni Cathedral. It is the best known work attributed to the Maestro di San Pietro in Vineis outside the nuns' choir. Christ sits in the centre, blessing with his right hand and holding a book in his left. Five saints stand beside him, three on the left and two on the right. The lower part of the panel is largely lost.
+Christ enthroned among saints and donors is a panel painted in the crypt of Anagni Cathedral. It is the best known work attributed to the Maestro di San Pietro in Vineis outside the nuns' choir. Christ sits in the centre, blessing with his right hand and holding a book in his left. Five saints stand beside him, three on the left and two on the right. The lower part of the panel is largely lost.
 
 The saints are identified by inscriptions along the upper border. On the left stand a female saint with a branch, Saint Nicholas in bishop's vestments and the archangel Michael holding a globe. On the right stand Saint Peter, holding a book, and Saint John the Baptist with a scroll. The inscriptions NICOLAUS, MICHAEL, the monogram of Christ, PETRUS and the name of John can still be read. The female saint is identified by scholars as Saint Oliva.
 
@@ -323,7 +323,7 @@ The panel is thus a key work for understanding the painter. It is one of the two
   <figcaption>Maestro di San Pietro in Vineis (attributed), Christ enthroned among saints and donors, detail, mid-thirteenth century, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Cattedrale_di_Santa_Maria_-_2023-09-29_19-47-44_012.JPG">Lorenzo.Antonicelli</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* of the panel shows five of the six figures close up. From the left they are Saint Oliva, Saint Nicholas, the archangel Michael, Christ and Saint Peter. Their haloes are large and yellow, outlined in red. The green ground behind them is worn in places. The detail allows the painter's manner to be seen clearly.
+This detail of the panel shows five of the six figures close up. From the left they are Saint Oliva, Saint Nicholas, the archangel Michael, Christ and Saint Peter. Their haloes are large and yellow, outlined in red. The green ground behind them is worn in places. The detail allows the painter's manner to be seen clearly.
 
 Saint Oliva wears a pale mantle over her head and holds a branch against her breast. Her face is long and oval, with small features. Saint Nicholas wears a white mitre and a red chasuble with a pallium. He holds a book in his left hand and raises his right. The archangel Michael, with wings behind him, wears a richly patterned robe and holds a globe.
 
@@ -346,7 +346,7 @@ The detail also shows the state of the panel. The plaster is cracked and worn, a
   <figcaption>Maestro di San Pietro in Vineis (attributed), Virgin and Child with Saint Secondina and a bishop, probably the Virgin enthroned among saints given to him by Bertelli, mid-thirteenth century, fresco. Anagni, Cathedral of Santa Maria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Museo_della_Cattedrale_di_Anagni_-_2024-09-26_17-27-35_004.jpg">Acquario51</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This damaged fresco* is on the wall beside the Christ enthroned. The same Virgin, the same bishop and the same strip of painted leaves can be seen at the left edge of the photograph of that panel. It is therefore probably the Virgin enthroned among saints that Bertelli gave to the painter. This identification rests on a comparison of the photographs.
+This damaged fresco is on the wall beside the Christ enthroned. The same Virgin, the same bishop and the same strip of painted leaves can be seen at the left edge of the photograph of that panel. It is therefore probably the Virgin enthroned among saints that Bertelli gave to the painter. This identification rests on a comparison of the photographs.
 
 The Virgin is in the centre, in a dark mantle that covers her head. The Child is at the left, with his face close to her cheek. The lower part of the painting is lost, and with it any trace of a throne.
 
@@ -363,7 +363,7 @@ A narrow field at the left, inside the same red frame, holds another bishop. He 
   <figcaption>First Master of Anagni (Master of the Translations), apse of the crypt of San Magno, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_57.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The crypt of San Magno* lies beneath Anagni Cathedral. The photograph shows one of its apses, with a painted half-dome above a small window. Figures fill the dome and the curved wall below. A stone altar stands in the foreground. The crypt is the setting in which the Maestro di San Pietro in Vineis was formed.
+The crypt of San Magno lies beneath Anagni Cathedral. The photograph shows one of its apses, with a painted half-dome above a small window. Figures fill the dome and the curved wall below. A stone altar stands in the foreground. The crypt is the setting in which the Maestro di San Pietro in Vineis was formed.
 
 The crypt was begun together with the cathedral in the late eleventh century. It was dedicated to Saint Magnus, bishop and martyr, whose relics it keeps. It is rectangular and divided into three aisles by two rows of columns. Its vaults form twenty-one small compartments. Almost every surface is painted.
 
@@ -386,7 +386,7 @@ The Maestro di San Pietro in Vineis learned his art in this setting. His panel o
   <figcaption>Masters of the crypt of Anagni, view of the crypt of San Magno with its painted vaults, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_60.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This view* of the crypt looks along one of its aisles. Columns carry small cross vaults, each painted with figures and ornament. The light is dim, and the colours glow in the darkness. A floor of coloured marble in geometric patterns runs between the columns. The photograph gives an idea of the space as a whole.
+This view of the crypt looks along one of its aisles. Columns carry small cross vaults, each painted with figures and ornament. The light is dim, and the colours glow in the darkness. A floor of coloured marble in geometric patterns runs between the columns. The photograph gives an idea of the space as a whole.
 
 The crypt is divided into three aisles by two rows of columns. Its vaults form twenty-one compartments. Each compartment carries its own scene or figure. The ribs and arches between them are covered with bands of ornament. The whole surface forms a continuous painted space.
 
@@ -409,7 +409,7 @@ The crypt has been restored several times. Its paintings were studied by Toesca 
   <figcaption>Second Master of Anagni (Ornamental Painter), The Ark of the Covenant on a cart, from the stories of the Ark, vault XI, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7477.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Ark of the Covenant* rides on a wooden cart in this vault of the crypt of Anagni. It is a golden chest with a gabled lid, set with coloured stones. Two cows draw the cart, which rolls on large spoked wheels. On the right rises a walled city, and the inscription beside it reads AZOTVM. This is the Latin name of Ashdod, the Philistine city where the Ark was first brought.
+The Ark of the Covenant rides on a wooden cart in this vault of the crypt of Anagni. It is a golden chest with a gabled lid, set with coloured stones. Two cows draw the cart, which rolls on large spoked wheels. On the right rises a walled city, and the inscription beside it reads AZOTVM. This is the Latin name of Ashdod, the Philistine city where the Ark was first brought.
 
 The scene belongs to a cycle of the stories of the Ark, taken from the First Book of Samuel. The Philistines defeated Israel in battle and captured the Ark. They carried it to Ashdod and placed it in the temple of their god Dagon. Plagues struck the city, and the Ark was moved from one town to another. In the end the Philistines sent it back to Israel on a new cart drawn by two cows.
 
@@ -432,7 +432,7 @@ The Maestro di San Pietro in Vineis took from this repertory his crowded towns a
   <figcaption>Second Master of Anagni (Ornamental Painter), The Philistines in their city, from the stories of the Ark, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7481.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Philistines* crowd behind the walls of their city in this detail of the stories of the Ark. Heads look out over the battlements and from the windows of the towers. Below, three men stand in the gateway. The bearded man in front holds a club on his shoulder. Golden panels decorated with squares flank the gate.
+The Philistines crowd behind the walls of their city in this detail of the stories of the Ark. Heads look out over the battlements and from the windows of the towers. Below, three men stand in the gateway. The bearded man in front holds a club on his shoulder. Golden panels decorated with squares flank the gate.
 
 The faces are many and set close together. Each has large eyes, a long nose and a small, closed mouth. Some look straight ahead, others turn toward their neighbours. The painter repeats one type with small changes of angle and expression. The effect is of a whole people watching from the walls.
 
@@ -455,7 +455,7 @@ The scene also shows the narrative gifts of the crypt painters. In a small space
   <figcaption>Second Master of Anagni (Ornamental Painter), A city of the Philistines, from the stories of the Ark, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7485.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A city of the Philistines* fills this curved section of the vault. It is a fortress with brick towers, grey battlements and a golden gate. Heads look out over the walls in a long row. In the gateway stands a man with a club, with two companions behind him. An inscription along the lower border reads MVTOZA.
+A city of the Philistines fills this curved section of the vault. It is a fortress with brick towers, grey battlements and a golden gate. Heads look out over the walls in a long row. In the gateway stands a man with a club, with two companions behind him. An inscription along the lower border reads MVTOZA.
 
 The inscription seems to be the name AZOTVM written backwards. Azotus, or Ashdod, was the first Philistine city to receive the captured Ark. The same name, written normally, appears beside the city in the scene of the Ark on its cart. Why it was reversed here is not clear. It may simply be the painter's error.
 
@@ -478,7 +478,7 @@ The paintings of the crypt are usually dated between 1231 and 1255. In 1231 the 
   <figcaption>Second Master of Anagni (Ornamental Painter), The Philistine city of Ekron, from the stories of the Ark, vault XII, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_ekron.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Philistine city of Ekron* fills a diamond-shaped section of a vault. Its name can be read on the lower border as ACCARON, the Latin form used in the Vulgate. A walled city with towers occupies the centre. Above it, a bearded man holds an unrolled scroll with an inscription. Crowds of faces fill the spaces on both sides.
+The Philistine city of Ekron fills a diamond-shaped section of a vault. Its name can be read on the lower border as ACCARON, the Latin form used in the Vulgate. A walled city with towers occupies the centre. Above it, a bearded man holds an unrolled scroll with an inscription. Crowds of faces fill the spaces on both sides.
 
 In the First Book of Samuel, the Ark came to Ekron after Ashdod and Gath. When it arrived, the people of Ekron cried out that it would kill them. A deadly panic spread through the city, and many were struck by the plague. The lords of the Philistines then agreed to send the Ark back to Israel. The crowded scene seems to show the alarm of the city.
 
@@ -501,7 +501,7 @@ This scene is the richest of the four from the stories of the Ark shown here. It
   <figcaption>First Master of Anagni (Master of the Translations), The Elders of the Apocalypse, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7183.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Elders of the Apocalypse* stand in a long row in this part of the crypt. Each raises a golden chalice above his head with the right hand. With the left hand each holds a golden vessel at the waist. They wear long robes of red, green and white, with heavy folds. Their bearded faces turn upward and to the right.
+The Elders of the Apocalypse stand in a long row in this part of the crypt. Each raises a golden chalice above his head with the right hand. With the left hand each holds a golden vessel at the waist. They wear long robes of red, green and white, with heavy folds. Their bearded faces turn upward and to the right.
 
 In the Book of Revelation, twenty-four elders surround the throne of God. They wear white garments and golden crowns. They hold harps and golden bowls full of incense, which are the prayers of the saints. They fall down before the Lamb and worship him. At Anagni they offer their chalices toward the Lamb at the centre of the vault.
 
@@ -524,7 +524,7 @@ The Maestro di San Pietro in Vineis also used rows of figures. In his Mission of
   <figcaption>First Master of Anagni (Master of the Translations), The Adoration of the Lamb, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Adoration_of_the_lamb.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Adoration of the Lamb* fills a vault of the crypt. At its centre a golden lamb with a halo stands in a circular medallion. Beside it lies an open book with an inscription. Four winged creatures surround the medallion, the symbols of the evangelists. Along the lower edge, rows of elders raise their chalices toward the Lamb.
+The Adoration of the Lamb fills a vault of the crypt. At its centre a golden lamb with a halo stands in a circular medallion. Beside it lies an open book with an inscription. Four winged creatures surround the medallion, the symbols of the evangelists. Along the lower edge, rows of elders raise their chalices toward the Lamb.
 
 In Revelation, John sees a Lamb standing as if slain before the throne of God. The Lamb takes the scroll sealed with seven seals. The four living creatures and the twenty-four elders fall down before him. They sing a new song: worthy is the Lamb who was slain. The Lamb is Christ, sacrificed and risen.
 
@@ -547,7 +547,7 @@ The Adoration of the Lamb crowns the eastern part of the crypt. It sums up the v
   <figcaption>First Master of Anagni (Master of the Translations), The Four Horsemen of the Apocalypse, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Four_Horsemen.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Four Horsemen* gallop across a section of a vault in the crypt. At the upper left, a rider with a halo draws his bow from a white horse. Beside him a rider in green raises a sword. Below, a winged rider on a dark horse and a rider in yellow on a white horse follow. A pair of scales hangs between them.
+The Four Horsemen gallop across a section of a vault in the crypt. At the upper left, a rider with a halo draws his bow from a white horse. Beside him a rider in green raises a sword. Below, a winged rider on a dark horse and a rider in yellow on a white horse follow. A pair of scales hangs between them.
 
 In the Book of Revelation, the Lamb opens the first four seals of the scroll. At each seal a rider comes forth. The first, on a white horse, has a bow and a crown and goes out conquering. The second, on a red horse, takes peace from the earth with a great sword. The third, on a black horse, holds a pair of scales, and the fourth, on a pale horse, is Death.
 
@@ -570,7 +570,7 @@ The Maestro di San Pietro in Vineis learned from such scenes how to show movemen
   <figcaption>First Master of Anagni (Master of the Translations), Christ among the seven candlesticks, vault before the apse, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Volta_dinanzi_all%27abside._Cristo_in_mezzo_alle_sette_chiese.jpg">unknown author</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ among the seven candlesticks* appears in the vault before an apse of the crypt. Christ sits on a rainbow in an almond-shaped glory. He wears a red robe, and a sword issues from his mouth. In one hand he holds a cluster of stars, in the other a key. Haloed angels and tall candlesticks stand on both sides.
+Christ among the seven candlesticks appears in the vault before an apse of the crypt. Christ sits on a rainbow in an almond-shaped glory. He wears a red robe, and a sword issues from his mouth. In one hand he holds a cluster of stars, in the other a key. Haloed angels and tall candlesticks stand on both sides.
 
 In the first chapter of Revelation, John sees one like a son of man among seven golden lampstands. In his right hand he holds seven stars. A sharp two-edged sword comes out of his mouth, and his face shines like the sun. He says that he holds the keys of death and of hell. The lampstands are the seven churches, and the stars are their angels.
 
@@ -593,7 +593,7 @@ The crypt shows Christ in many forms. He appears as the Lamb, as the lord among 
   <figcaption>First Master of Anagni (Master of the Translations), The fiery chariot of Elijah, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Cattedrale_di_Santa_Maria_-_2023-09-14_23-56-30_001.JPG">Rita batacchi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The fiery chariot of Elijah* fills a vault of the crypt. In a large white circle, the prophet rides a cart with large wheels. Four horses, red and white, gallop to the right. Elijah, bearded and dressed in green, waves his mantle with one hand. Small leaf-shaped medallions with birds and plants surround the circle.
+The fiery chariot of Elijah fills a vault of the crypt. In a large white circle, the prophet rides a cart with large wheels. Four horses, red and white, gallop to the right. Elijah, bearded and dressed in green, waves his mantle with one hand. Small leaf-shaped medallions with birds and plants surround the circle.
 
 In the Second Book of Kings, Elijah walked with his disciple Elisha by the Jordan. A chariot of fire and horses of fire separated them. Elijah went up to heaven in a whirlwind. Elisha took up the mantle that had fallen from him. The mantle meant that the spirit of Elijah passed to his disciple.
 
@@ -616,7 +616,7 @@ The scene shows the variety of subjects in the crypt. Next to the Apocalypse and
   <figcaption>First Master of Anagni (Master of the Translations), The meeting of Abraham and Melchizedek, fresco. Anagni, Cathedral of Santa Maria, crypt. Photo: <a href="https://commons.wikimedia.org/wiki/File:Anagni_-_Cattedrale_di_Santa_Maria_-_2023-09-14_23-57-15_001.JPG">Rita batacchi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The meeting of Abraham and Melchizedek* is painted in a square field at the centre of a vault. On the left, Melchizedek, with a halo and a red mantle, raises a chalice. On the right, Abraham, in mail armour, holds a bowl with bread. Between them stands an altar under a striped canopy. Inscriptions above the figures give their names.
+The meeting of Abraham and Melchizedek is painted in a square field at the centre of a vault. On the left, Melchizedek, with a halo and a red mantle, raises a chalice. On the right, Abraham, in mail armour, holds a bowl with bread. Between them stands an altar under a striped canopy. Inscriptions above the figures give their names.
 
 In the Book of Genesis, Abraham returned from a victory over the kings who had captured his nephew Lot. Melchizedek, king of Salem and priest of God Most High, came out to meet him. He brought bread and wine and blessed Abraham. Abraham gave him a tenth of everything. Christian writers read the bread and wine as a figure of the Eucharist.
 

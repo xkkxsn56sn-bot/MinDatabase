@@ -243,7 +243,7 @@ The fullest modern account is the biography by [Cristina Ranucci](/scholars.html
   <figcaption>Giovanni di Ugo da Campione and workshop, North porch of Santa Maria Maggiore (Porch of the Red Lions), signed 1351 and 1353, with later additions, marble. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Portale_Nord_Santa_Maria_Maggiore_Bergamo.jpg">kweedado2</a> (perspective corrected by Luigi Chiesa), <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The north porch of Santa Maria Maggiore* is Giovanni's largest surviving work. It stands in front of the north door of the church, facing the Piazza del Duomo of the upper town of Bergamo. In Bergamo it is often called the Porch of the Red Lions, after the beasts that carry its columns. Giovanni signed it in 1351, and he signed the statue of Saint Alexander in its loggia in 1353. Parts of the upper storeys were renewed at the end of the fourteenth century.
+The north porch of Santa Maria Maggiore is Giovanni's largest surviving work. It stands in front of the north door of the church, facing the Piazza del Duomo of the upper town of Bergamo. In Bergamo it is often called the Porch of the Red Lions, after the beasts that carry its columns. Giovanni signed it in 1351, and he signed the statue of Saint Alexander in its loggia in 1353. Parts of the upper storeys were renewed at the end of the fourteenth century.
 
 The porch rises in three storeys. At the bottom an open porch shelters the door. Above it is a loggia with three arches. At the top a small tabernacle with a pointed spire closes the composition. The whole structure stands against the plain stone wall of the Romanesque church.
 
@@ -266,7 +266,7 @@ The photograph was taken from the front, and its perspective has been corrected 
   <figcaption>Giovanni di Ugo da Campione and workshop, Lion supporting a column, north porch of Santa Maria Maggiore, 1350–1360, red Verona marble. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bergamo_Basilica_di_Santa_Maria_Maggiore_Nordportal_L%C3%B6we.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A red lion of the north porch* carries one of the two columns at the front. Such lions, called *leoni stilofori*, column-bearing lions, were a feature of Romanesque porches in northern Italy. They guarded the entrance and carried the weight of the porch. The Campionesi had used them since the twelfth century. Giovanni kept the old type and carved it in a new and vivid way.
+A red lion of the north porch carries one of the two columns at the front. Such lions, called *leoni stilofori*, column-bearing lions, were a feature of Romanesque porches in northern Italy. They guarded the entrance and carried the weight of the porch. The Campionesi had used them since the twelfth century. Giovanni kept the old type and carved it in a new and vivid way.
 
 The lion is carved from red Verona marble. The stone is mottled with pink and white, and its surface is worn by centuries of weather. The lion stands on a rectangular base of the same marble. On its back it carries a short red column with a ringed base. The column rises to the arch of the porch.
 
@@ -289,7 +289,7 @@ The photograph was taken at close range in daylight. The colours of the marble a
   <figcaption>Giovanni di Ugo da Campione and workshop, Left jamb of the north door, 1350–1360, marble. Bergamo, Santa Maria Maggiore, north porch. Photo: <a href="https://commons.wikimedia.org/wiki/File:Particolare_portale_del_protiro_settentrionale.jpg">Nazasca</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The left jamb of the north door* shows the carving of the doorway behind the porch. The door is set in a deep, splayed frame. Its sides step back in several orders, each carved in a different way. This kind of frame was common in Romanesque churches. Giovanni enriched it with colour and with many small figures.
+The left jamb of the north door shows the carving of the doorway behind the porch. The door is set in a deep, splayed frame. Its sides step back in several orders, each carved in a different way. This kind of frame was common in Romanesque churches. Giovanni enriched it with colour and with many small figures.
 
 The photograph shows the members of the jamb side by side. At the left is a plain pillar with a carved capital. Next to it rises a twisted colonnette of white marble. Then comes a flat band carved with small figures, and then a slender colonnette of red marble cut in a tight spiral. Further to the right are another twisted colonnette and more carved bands.
 
@@ -312,7 +312,7 @@ The photograph was taken from below, close to the jamb, so that the members lean
   <figcaption>Giovanni di Ugo da Campione and workshop, Arch of the north porch, 1350–1360, red Verona marble and white marble. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_campione,_protiro_di_s._maria_maggiore_a_bergamo,_1350,_04.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The arch of the north porch* frames the entrance to the church. It is a round arch, set in a wall striped with bands of pink and white marble. Two bands of carving run along it. The outer band shows a hunt, and the inner band forms a lace of white stone. Together they make the arch the richest part of the lower porch.
+The arch of the north porch frames the entrance to the church. It is a round arch, set in a wall striped with bands of pink and white marble. Two bands of carving run along it. The outer band shows a hunt, and the inner band forms a lace of white stone. Together they make the arch the richest part of the lower porch.
 
 The outer band is carved in red Verona marble. It shows a long procession of animals and hunters. Dogs chase deer, boars and other beasts, and men with weapons join the hunt. The figures run around the curve of the arch from one side to the other. The records of the region describe them simply as hunting scenes.
 
@@ -335,7 +335,7 @@ The photograph was taken from the front, slightly from below. The light is soft,
   <figcaption>Giovanni di Ugo da Campione and others, Saint Alexander on horseback between two saints, loggia of the north porch, Saint Alexander signed 1353, the other statues 1350–1360 and 1390s, white marble. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_campione,_protiro_di_s._maria_maggiore_a_bergamo,_1350,_03_s._alessandro_a_cavallo_tra_i_ss._barnaba_e_vincenzo.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The loggia with Saint Alexander* forms the second storey of the north porch. Its three arches hold three statues of white marble. In the centre the patron of Bergamo rides on horseback. At his sides stand two saints. The loggia is the most visible part of the porch from the square.
+The loggia with Saint Alexander forms the second storey of the north porch. Its three arches hold three statues of white marble. In the centre the patron of Bergamo rides on horseback. At his sides stand two saints. The loggia is the most visible part of the porch from the square.
 
 Saint Alexander was a soldier of the Theban legion who, according to legend, was martyred at Bergamo. He is the patron saint of the city and of its cathedral. Here he appears as a knight in armour on a horse. A metal banner is fixed above his head. The image presents the saint as the armed protector of Bergamo.
 
@@ -358,7 +358,7 @@ The photograph was taken from the square, slightly from below. The light falls o
   <figcaption>Andreolo de' Bianchi (attributed) or circle of Giovanni di Ugo da Campione, The Virgin and Child between Saints Esteria and Grata, tabernacle of the north porch, second half of the fourteenth century, white marble. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_campione,_protiro_di_s._maria_maggiore_a_bergamo,_1350,_02_madonna_col_bambino_tra_le_ss._esteria_e_grata_di_andreolo_dei_bianchi,_1398.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The tabernacle with the Virgin and Saints Grata and Esteria* crowns the north porch. It is a small open shrine with a flat roof on two columns. Inside, three white marble statues stand on a common base. The Virgin and Child sit in the centre, with a female saint at each side. The tabernacle is the highest part of the porch, below the stone spire.
+The tabernacle with the Virgin and Saints Grata and Esteria crowns the north porch. It is a small open shrine with a flat roof on two columns. Inside, three white marble statues stand on a common base. The Virgin and Child sit in the centre, with a female saint at each side. The tabernacle is the highest part of the porch, below the stone spire.
 
 The authorship of these statues is disputed. The *Enciclopedia dell'Arte Medievale* says that the sculptor Andreolo de' Bianchi placed new statues of the Virgin, Saint Grata and Saint Esteria here in 1398. He was repairing the damage caused by a storm. The records of the region instead give the three figures to the circle of Giovanni, in the years 1350–1360. Earlier scholars such as Baroni and Toesca considered the whole tabernacle a later addition.
 
@@ -381,7 +381,7 @@ The photograph was taken from the square, at a steep angle from below. The light
   <figcaption>Giovanni di Ugo da Campione and workshop, South porch of Santa Maria Maggiore (Porch of the White Lions), signed 1360, with a later frieze, marble. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_campione,_protiro_est_disanta_maria_maggiore_a_bergamo,_1360,_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The south porch of Santa Maria Maggiore* stands in front of the south door of the church. It is often called the Porch of the White Lions. Giovanni signed it in 1360 on a marble plaque above the arch, at the left. The porch has only one storey, unlike the north porch. Its upper parts were completed by other masters in the following decades.
+The south porch of Santa Maria Maggiore stands in front of the south door of the church. It is often called the Porch of the White Lions. Giovanni signed it in 1360 on a marble plaque above the arch, at the left. The porch has only one storey, unlike the north porch. Its upper parts were completed by other masters in the following decades.
 
 The porch has a round arch on two white columns. The arch is built of alternating bands of white and dark grey marble. These bands also continue in the vault of the porch. Behind the arch a deep doorway opens into the church. A wooden door of later date fills the opening.
 
@@ -404,7 +404,7 @@ The photograph was taken from the square, facing the porch. The light is even an
   <figcaption>Giovanni di Ugo da Campione and workshop, Lions and telamons of the south porch, 1350–1360, white marble from Musso. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_campione,_protiro_est_disanta_maria_maggiore_a_bergamo,_1360,_03_leoni_stilofori.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The white lions of the south porch* carry the two front columns. They are carved in white marble from Musso, on the Lake of Como. The records of the region note that they repeat the red lions of the north porch, except for the material. Some descriptions call them marble from Candoglia, but the records give Musso. They are among the best preserved sculptures of the porch.
+The white lions of the south porch carry the two front columns. They are carved in white marble from Musso, on the Lake of Como. The records of the region note that they repeat the red lions of the north porch, except for the material. Some descriptions call them marble from Candoglia, but the records give Musso. They are among the best preserved sculptures of the porch.
 
 The left lion stands in profile, turned towards the right. Its head is raised and its mouth is open. A thick mane of curling locks covers its head and chest. Its body is long and smooth, and its legs are straight. A small figure is half hidden under its belly.
 
@@ -427,7 +427,7 @@ The photograph was taken from the side, at the level of the square. The light is
   <figcaption>Giovanni di Ugo da Campione and workshop, with his son Nicolino, North door of the choir, 1364–1367, sandstone and marble. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Basilica_di_santa_Maria_Maggiore_-Bergamo-Porta_laterale_Nascita_di_Maria_Vergine.jpg">Nazasca</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The small north door of the choir* is the last work linked with Giovanni. It opens in the north wall of Santa Maria Maggiore, near the choir. In October 1364 his son Nicolino was paid for a journey to design a door of the church. Giovanni himself was paid for this work from June 1366 to October 1367. The date 1367 is carved on the lintel, below the lunette.
+The small north door of the choir is the last work linked with Giovanni. It opens in the north wall of Santa Maria Maggiore, near the choir. In October 1364 his son Nicolino was paid for a journey to design a door of the church. Giovanni himself was paid for this work from June 1366 to October 1367. The date 1367 is carved on the lintel, below the lunette.
 
 The door is built of grey sandstone, not marble. Only the statues and the lunette are carved in marble. This choice of material sets it apart from the porches. Sandstone is softer than marble and easier to carve in fine detail. The reason for the choice is not known.
 
@@ -450,7 +450,7 @@ The photograph was taken from the front, slightly from below. The light is soft 
   <figcaption>Workshop of Giovanni di Ugo da Campione, The birth of the Virgin, lunette of the north door of the choir, 1364–1367, marble; date 1367 on the lintel. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_campione_col_figlio,_portale_della_sagrestia_di_s._maria_maggiore_a_bergamo,_1367,_lunetta_della_nativit%C3%A0_di_maria.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The birth of the Virgin* fills the lunette of the small north door. Some descriptions have called it the Nativity of Christ. The names carved around the arch show that it is the birth of Mary. They include Saint Anne, her mother, and other holy women. The records of the region identify the subject in the same way.
+The birth of the Virgin fills the lunette of the small north door. Some descriptions have called it the Nativity of Christ. The names carved around the arch show that it is the birth of Mary. They include Saint Anne, her mother, and other holy women. The records of the region identify the subject in the same way.
 
 The names run along the edge of the lunette. The records of the region read «S. LUCI S. NASTSIA S. LISABET S. SOSANA S. ANNA». They name Lucy, Anastasia, Elizabeth, Susanna and Anne. A nineteenth-century writer also read the names of Simeon and Joachim. Many letters are now worn and hard to read.
 
@@ -473,7 +473,7 @@ The photograph was taken from the front, close to the lunette. The light is soft
   <figcaption>Giovanni di Ugo da Campione and workshop, Baptistery, begun 1340, reconstructed 1856 and 1898–1899, marble. Bergamo, Piazza Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_Bergamo.jpg">Saggittarius A</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The baptistery of Bergamo* stands today in the Piazza Duomo, beside the cathedral. It is not in its original place. It was built in 1340 inside Santa Maria Maggiore. It was taken down in 1660 and rebuilt in the nineteenth century. What we see today is a reconstruction around the original sculptures.
+The baptistery of Bergamo stands today in the Piazza Duomo, beside the cathedral. It is not in its original place. It was built in 1340 inside Santa Maria Maggiore. It was taken down in 1660 and rebuilt in the nineteenth century. What we see today is a reconstruction around the original sculptures.
 
 The building has eight sides. Its lower part is a high base of pale stone, with a round-arched doorway. This base was added in the nineteenth century by Raffaele Dalpino. The doorway comes, according to the records of the region, from the old cathedral of San Vincenzo. It is framed in red marble with a carved arch.
 
@@ -496,7 +496,7 @@ The photograph was taken from the square, at an angle. The light is bright and t
   <figcaption>Giovanni di Ugo da Campione, A Virtue, baptistery of Bergamo, about 1340, red Verona marble. Bergamo, Piazza Duomo. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_da_Campione,_Statua_di_Virt%C3%B9_,_1340_circa_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A Virtue of the baptistery* stands in a niche at one corner of the octagon. The records of the region list the eight Virtues of the baptistery without naming them corner by corner. The identity of this figure is therefore uncertain.
+A Virtue of the baptistery stands in a niche at one corner of the octagon. The records of the region list the eight Virtues of the baptistery without naming them corner by corner. The identity of this figure is therefore uncertain.
 
 The statue is carved in pink marble, in a narrow niche. The records of the region say that the Virtues are made of red Verona marble. The figure is tall and slender, with a long robe that falls straight to the feet. Its folds are few and shallow. The figure seems almost a column among the columns of the gallery.
 
@@ -519,7 +519,7 @@ The photograph was taken in bright sunlight, with strong shadows. It has been cr
   <figcaption>Giovanni di Ugo da Campione and workshop, Interior of the baptistery with Saint John the Baptist and a relief of the life of Christ, about 1340, rebuilt 1856 and 1898–1899, marble. Bergamo, Piazza Duomo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Battistero_di_Bergamo,_scorcio_dell%27interno_-FG.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The interior of the baptistery* is seen through its open door. It is a small octagonal room with walls striped in orange and grey marble. In the centre stands a font of white marble. Behind it, in a niche, stands a statue of Saint John the Baptist. Above the niche is one of the reliefs of the life of Christ.
+The interior of the baptistery is seen through its open door. It is a small octagonal room with walls striped in orange and grey marble. In the centre stands a font of white marble. Behind it, in a niche, stands a statue of Saint John the Baptist. Above the niche is one of the reliefs of the life of Christ.
 
 The statue of Saint John the Baptist once stood at the centre of the old font, under a canopy. The records of the region record this original arrangement. In the present building it stands in a niche opposite the entrance. The saint has a long beard and long hair. He wears a mantle with gilded borders over a rough garment.
 
@@ -542,7 +542,7 @@ The photograph was taken from the doorway, between the wooden leaves of the door
   <figcaption>Master of the Tomb of Mastino II (attributed), Equestrian statue of Cangrande della Scala, about 1330–1340, marble. Verona, Museo di Castelvecchio. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_dell%27arca_di_mastino_II,_statua_a_cavallo_di_cangrande_della_scala,_1340_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The equestrian statue of Cangrande della Scala* is not a work of Giovanni. It is shown because the *Enciclopedia dell'Arte Medievale* links his Saint Alexander directly with it. Cangrande was lord of Verona and died in 1329. His statue crowned his tomb beside the church of Santa Maria Antica in Verona. The original is now in the Museo di Castelvecchio, and a copy stands on the tomb.
+The equestrian statue of Cangrande della Scala is not a work of Giovanni. It is shown because the *Enciclopedia dell'Arte Medievale* links his Saint Alexander directly with it. Cangrande was lord of Verona and died in 1329. His statue crowned his tomb beside the church of Santa Maria Antica in Verona. The original is now in the Museo di Castelvecchio, and a copy stands on the tomb.
 
 The statue shows the lord in armour on horseback. He wears a mail hood and a short surcoat over his armour. His great helmet hangs on his back, crowned by a crest in the shape of a dog's head. The crest plays on his name, Cangrande, which means great dog. He sits upright, with his legs straight in the stirrups.
 
@@ -565,7 +565,7 @@ The photograph was taken in the evening, with warm light on the statue. The bric
   <figcaption>Giovanni di Balduccio and workshop, Shrine of Saint Peter Martyr, signed and dated 1339, marble. Milan, Sant'Eustorgio, Portinari Chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giovanni_di_balduccio_e_aiuti,_arca_di_san_pietro_martire,_1336-39,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The shrine of Saint Peter Martyr* is the masterpiece of Giovanni di Balduccio of Pisa. It stands in the church of Sant'Eustorgio in Milan. Giovanni di Balduccio signed it and dated it 1339, as [Gert Kreytenberg](/scholars.html#kreytenberg-gert) records. It holds the body of Peter of Verona, a Dominican friar killed in 1252 and soon made a saint. It is shown here because Baroni saw the influence of Giovanni di Balduccio in the sculpture of Giovanni da Campione.
+The shrine of Saint Peter Martyr is the masterpiece of Giovanni di Balduccio of Pisa. It stands in the church of Sant'Eustorgio in Milan. Giovanni di Balduccio signed it and dated it 1339, as [Gert Kreytenberg](/scholars.html#kreytenberg-gert) records. It holds the body of Peter of Verona, a Dominican friar killed in 1252 and soon made a saint. It is shown here because Baroni saw the influence of Giovanni di Balduccio in the sculpture of Giovanni da Campione.
 
 The shrine is a great marble sarcophagus raised on supports. The sarcophagus is carved on all sides with scenes from the life and miracles of the saint. The scenes are separated by small statues. Above it a sloping lid carries more statues and reliefs. The whole is a rich and orderly composition.
 
@@ -588,7 +588,7 @@ The photograph was taken from the front of the chapel. The light is warm and eve
   <figcaption>Campionese sculptor (traditionally Ugo da Campione), Tomb of Cardinal Guglielmo Longhi, about 1320–1330, marble. Bergamo, Santa Maria Maggiore. Photo: <a href="https://commons.wikimedia.org/wiki/File:Monumento_funebre_al_cardinale_Guglielmo_Longhi,_1320-30._Santa_Maria_Maggiore_a_Bergamo_-FG1.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The tomb of Cardinal Guglielmo Longhi* stands in Santa Maria Maggiore in Bergamo. It was long attributed to Ugo da Campione, Giovanni's father. Alfred Meyer proposed this name in 1893, and he thought Giovanni might have helped. Since the study of Previtali in 1975, the tomb has been given more cautiously to the Campionesi in general. It is shown here as a work of the milieu in which Giovanni was trained.
+The tomb of Cardinal Guglielmo Longhi stands in Santa Maria Maggiore in Bergamo. It was long attributed to Ugo da Campione, Giovanni's father. Alfred Meyer proposed this name in 1893, and he thought Giovanni might have helped. Since the study of Previtali in 1975, the tomb has been given more cautiously to the Campionesi in general. It is shown here as a work of the milieu in which Giovanni was trained.
 
 Guglielmo Longhi was a cardinal from Bergamo who died at Avignon in 1319. His tomb was first placed in the church of San Francesco in Bergamo. In 1839 it was moved to Santa Maria Maggiore and rebuilt, with alterations. The present arrangement is therefore not original. The *Enciclopedia dell'Arte Medievale* places it in a Veronese milieu, with Romanesque accents.
 
@@ -611,7 +611,7 @@ The photograph was taken from the front in even light. The wall around the tomb 
   <figcaption>Giovanni di Ugo da Campione, Antonio di Giacomo and Comolo di Goffredo (documented), Façade of the church of Saints Nazarius and Celsus, about 1347–1348, with later additions, stone and glazed terracotta. Bellano, Lake of Como. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bellano_Chiesa_dei_Santi_Nazaro_e_Celso_2.jpg">Torsade de Pointes</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The church of Saints Nazarius and Celsus at Bellano* is the only documented work of Giovanni outside Bergamo. Bellano lies on the eastern shore of the Lake of Como. In 1341 a flood of the river Pioverna damaged the church. Giovanni and two other masters worked on it in 1347 and 1348. The final payment was made on 18 July 1348.
+The church of Saints Nazarius and Celsus at Bellano is the only documented work of Giovanni outside Bergamo. Bellano lies on the eastern shore of the Lake of Como. In 1341 a flood of the river Pioverna damaged the church. Giovanni and two other masters worked on it in 1347 and 1348. The final payment was made on 18 July 1348.
 
 The façade is built of alternating bands of white and grey stone. These bands run across the whole front, from the ground to the roof. They recall the striped walls of the porches of Bergamo. The records of the region compare the façade with the lost façade of Santa Maria di Brera in Milan. That façade was the work of Giovanni di Balduccio, in 1347.
 

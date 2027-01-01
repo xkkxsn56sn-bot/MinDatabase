@@ -243,7 +243,7 @@ The master nevertheless has a clear place in the history of Umbrian painting. Th
   <figcaption>Maestro di San Felice di Giano, Dossal from the abbey of San Felice at Giano dell'Umbria, 1250–1280, tempera and gold on poplar panel, 105 × 176 cm. Perugia, Galleria Nazionale dell'Umbria, inv. 979 (deposited by the Comune di Giano dell'Umbria). Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The dossal of San Felice di Giano* is the work that gives the master his name. It comes from the abbey church of San Felice at Giano dell'Umbria. The town of Giano, which owns it, deposited it in the Galleria Nazionale dell'Umbria in 1922. The national catalogue records its original place as the altar of the Sacrament. It is one of the most complete Umbrian altarpieces of the thirteenth century.
+The dossal of San Felice di Giano is the work that gives the master his name. It comes from the abbey church of San Felice at Giano dell'Umbria. The town of Giano, which owns it, deposited it in the Galleria Nazionale dell'Umbria in 1922. The national catalogue records its original place as the altar of the Sacrament. It is one of the most complete Umbrian altarpieces of the thirteenth century.
 
 The panel is 105 cm high and 176 cm wide. It is made of three horizontal planks of poplar, held together by two vertical crossbars at the back. The frame is also of poplar. Its inner edge was decorated with tin leaf, now largely lost. The whole panel weighs 87.5 kg.
 
@@ -266,7 +266,7 @@ The photograph shows the whole panel with its frame, in the Galleria Nazionale. 
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with Christ in glory between the archangels, the Virgin and John the Baptist, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._06_cristo_in_gloria.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ in glory* occupies the centre of the dossal. He sits on a broad throne inside a mandorla, an almond-shaped frame of light. The ground of the mandorla is dark blue, and its border is red with a pale inner line. The letters IHS and XC, for Jesus Christ, are written in white beside his head. The figure is much larger than any other in the panel.
+Christ in glory occupies the centre of the dossal. He sits on a broad throne inside a mandorla, an almond-shaped frame of light. The ground of the mandorla is dark blue, and its border is red with a pale inner line. The letters IHS and XC, for Jesus Christ, are written in white beside his head. The figure is much larger than any other in the panel.
 
 Christ wears a yellow tunic and a red mantle. Both are covered with fine lines of gold and dark red that mark the folds. The mantle passes over his left shoulder and falls across his knees. His feet rest on a footstool, now partly lost. The throne is covered with a white cloth with red and black stripes and a red cushion.
 
@@ -289,7 +289,7 @@ The photograph was taken from the front, close to the panel. It shows the upper 
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with Saints Andrew, Simon and Paul, the Virgin and the Archangel Michael, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._03_santi_e_apostoli.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Virgin and three apostles* fill the left half of the upper register. Their names are written on the red band below: Andrew, Simon, Paul, Mary and Michael. The Virgin leads the apostles towards Christ, with the archangel Michael between her and the mandorla. The figures walk in procession from left to right. Their heads and gestures all turn towards the centre.
+The Virgin and three apostles fill the left half of the upper register. Their names are written on the red band below: Andrew, Simon, Paul, Mary and Michael. The Virgin leads the apostles towards Christ, with the archangel Michael between her and the mandorla. The figures walk in procession from left to right. Their heads and gestures all turn towards the centre.
 
 At the far left stands Saint Andrew. He has white hair and a white beard and wears a yellow mantle over an orange tunic. He holds a small rolled scroll. His mantle falls in long, regular folds. He is the oldest-looking of the group.
 
@@ -312,7 +312,7 @@ The photograph shows the upper left part of the panel, including part of the fra
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the Archangel Gabriel, John the Baptist and Saints Peter, James and Philip, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._08_apostoli_e_santi.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*John the Baptist and three apostles* fill the right half of the upper register. The names on the red band read Gabriel, John the Baptist, Peter, James and Philip. This group mirrors the one on the left. The Baptist leads three apostles towards Christ, with the archangel Gabriel beside the mandorla. The two groups together form the court of heaven.
+John the Baptist and three apostles fill the right half of the upper register. The names on the red band read Gabriel, John the Baptist, Peter, James and Philip. This group mirrors the one on the left. The Baptist leads three apostles towards Christ, with the archangel Gabriel beside the mandorla. The two groups together form the court of heaven.
 
 The archangel Gabriel wears a long robe of pale green, marked with a fine lattice of darker lines. He holds the cords of a censer that swings towards Christ. His wings are painted in pink, red and white. He turns his head towards the centre. His pose answers that of Michael on the other side.
 
@@ -335,7 +335,7 @@ The photograph shows the upper right part of the panel with part of the frame. T
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the prophets Isaiah, Jeremiah, Habakkuk, Daniel and David, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._04_profeti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Five prophets on the left* fill the left half of the middle register. The national catalogue names them as Isaiah, Jeremiah, Habakkuk, Daniel and David. Their names are written on the red band below, though the last is only partly legible. Each prophet holds a long scroll with a verse about the coming of Christ. They turn towards the mandorla in the centre.
+Five prophets on the left fill the left half of the middle register. The national catalogue names them as Isaiah, Jeremiah, Habakkuk, Daniel and David. Their names are written on the red band below, though the last is only partly legible. Each prophet holds a long scroll with a verse about the coming of Christ. They turn towards the mandorla in the centre.
 
 At the left stands Isaiah, with dark hair and a beard. He wears a pink mantle over a blue tunic. His scroll rises above his head. Its text is thought to begin with his prophecy of the virgin who will conceive. The letters are small and partly worn.
 
@@ -358,7 +358,7 @@ The photograph shows the middle left part of the panel. The light is even and th
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the prophets Solomon, Nahum, Ezekiel, Haggai and Zechariah, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._09_profeti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Five prophets on the right* fill the right half of the middle register. The national catalogue names them as Solomon, Nahum, Ezekiel, Haggai and Zechariah. The names of Solomon, Ezekiel, Haggai and Zechariah can be read on the red band. The second name is partly lost and has been read in different ways. Like their companions on the left, the prophets turn towards the centre.
+Five prophets on the right fill the right half of the middle register. The national catalogue names them as Solomon, Nahum, Ezekiel, Haggai and Zechariah. The names of Solomon, Ezekiel, Haggai and Zechariah can be read on the red band. The second name is partly lost and has been read in different ways. Like their companions on the left, the prophets turn towards the centre.
 
 At the left stands Solomon, a crowned king. He wears a blue robe and a red mantle that billows behind him. He raises his right hand in a broad gesture and holds a scroll in his left. His pose is the most animated of the register. As son of David, he answers the crowned David on the other side of the mandorla.
 
@@ -381,7 +381,7 @@ The photograph shows the middle right part of the panel. The light is even, with
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the Lamb of God, the symbols of the Evangelists and a kneeling monk, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._07_agnus_edei_e_simboli_evangelisti.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Lamb of God and the symbols of the Evangelists* fill the centre of the lower register. They stand directly below the throne of Christ. The Lamb is painted in a large red medallion. Four smaller medallions surround it, linked by curling bands. The group forms a cross-shaped pattern under the mandorla.
+The Lamb of God and the symbols of the Evangelists fill the centre of the lower register. They stand directly below the throne of Christ. The Lamb is painted in a large red medallion. Four smaller medallions surround it, linked by curling bands. The group forms a cross-shaped pattern under the mandorla.
 
 The Lamb is white and stands in profile, turned to the left. A small cross on a thin staff rises behind it. The Lamb is a symbol of Christ, sacrificed for the salvation of mankind. Its fleece is painted in thick, curling strokes. Part of the medallion above and around the Lamb is lost.
 
@@ -404,7 +404,7 @@ The photograph shows the centre of the lower register. The light is even, and th
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the interrogation and the tortures of Saint Felix, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._05_martirio_di_s._felice.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The martyrdom of Saint Felix* begins in the lower left part of the dossal. Felix, the patron of the abbey, was believed to have been bishop of Martana and to have died as a martyr. His legend tells how he was questioned by a Roman prefect and then tortured. The national catalogue lists the episodes as the interrogation, the flagellation, the cauldron, the gridiron and the beheading. The first scenes are shown here, on the left of the medallions.
+The martyrdom of Saint Felix begins in the lower left part of the dossal. Felix, the patron of the abbey, was believed to have been bishop of Martana and to have died as a martyr. His legend tells how he was questioned by a Roman prefect and then tortured. The national catalogue lists the episodes as the interrogation, the flagellation, the cauldron, the gridiron and the beheading. The first scenes are shown here, on the left of the medallions.
 
 At the far left the prefect sits on a throne in front of a city. He wears a red robe and a dark cloak and holds a sceptre. The legend calls him Tarquinius. Behind him rise the pink walls and towers of the city. He raises his hand as he speaks to the saint.
 
@@ -427,7 +427,7 @@ The photograph shows the lower left part of the panel. At the top the red band w
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with Saint Felix on the gridiron and his beheading, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._10_martirio_di_s._felice_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The martyrdom of Saint Felix on the gridiron* fills the lower right part of the dossal. The story continues from the left side of the panel, past the medallions. Here the saint is stretched on a gridiron over a fire. At the right the story ends with his death by the sword. This part of the panel is better preserved than the left.
+The martyrdom of Saint Felix on the gridiron fills the lower right part of the dossal. The story continues from the left side of the panel, past the medallions. Here the saint is stretched on a gridiron over a fire. At the right the story ends with his death by the sword. This part of the panel is better preserved than the left.
 
 In the centre Saint Felix lies on a black gridiron. He is naked except for a pink cloth around his waist. His body is stretched out stiffly, his head to the right. Tall flames of red and orange rise from below. The flames are painted in long, pointed strokes.
 
@@ -450,7 +450,7 @@ The photograph shows the lower right part of the panel. The light is even, and t
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail with the beheading of Saint Felix and angels, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._10_martirio_di_s._felice_3_scalpo.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The beheading of Saint Felix* closes the story in the lower right corner of the dossal. The saint kneels in a red cloak with his hands bound before him. A sword, held by a hand that comes from the left, strikes the top of his head. Blood falls from the wound to the ground. A gold halo surrounds his head even at the moment of death.
+The beheading of Saint Felix closes the story in the lower right corner of the dossal. The saint kneels in a red cloak with his hands bound before him. A sword, held by a hand that comes from the left, strikes the top of his head. Blood falls from the wound to the ground. A gold halo surrounds his head even at the moment of death.
 
 The saint is an old man with grey hair and a grey beard. His face is calm, with closed or lowered eyes. He kneels on one knee, with his body bent forward. His red cloak spreads around him on the ground. Under it a dark robe is visible.
 
@@ -473,7 +473,7 @@ The photograph is a vertical detail of the lower right corner. It was taken clos
   <figcaption>Maestro di San Felice di Giano, Dossal from San Felice at Giano, detail of the left side of the frame with a monk saint, 1250–1280, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_felice_di_giano,_dossale_da_abb._di_s._felice_a_giano_dell%27umbria,_1250_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A monk saint on the frame* is painted on the left upright of the dossal's frame. He is one of six saints who once stood on the sides of the frame, three on each side. Most of them are now badly worn. This figure is among the best preserved. He shows that the frame was part of the painted programme.
+A monk saint on the frame is painted on the left upright of the dossal's frame. He is one of six saints who once stood on the sides of the frame, three on each side. Most of them are now badly worn. This figure is among the best preserved. He shows that the frame was part of the painted programme.
 
 The saint wears a black habit with a hood. He has a tonsure, a white beard and a gold halo. He holds a red book with gold studs against his body. His face is lined and serious. He looks out towards the viewer.
 
@@ -496,7 +496,7 @@ The photograph has been cropped to the upper part of the left upright. It was ta
   <figcaption>Maestro di San Felice di Giano (attributed), Painted cross from the monastery of the Stella, about 1270–1280, tempera and gold on panel, 138 × 98 cm. Spoleto, Museo Nazionale del Ducato (Rocca Albornoz). Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Crocifisso._Di_anonimo._Spoleto._XIII_secolo.jpg">Manuelarosi</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The painted cross of the Stella* comes from the monastery of the Stella in Spoleto, a house of Augustinian nuns. It is now in the Museo Nazionale del Ducato, in the Rocca Albornoz. Todini gave it to the Master of San Felice in 1989. Delpriori, Zappasodi and the exhibition of 2018 accepted the attribution. The museum label still describes its painter as an anonymous Umbrian master of the third quarter of the thirteenth century.
+The painted cross of the Stella comes from the monastery of the Stella in Spoleto, a house of Augustinian nuns. It is now in the Museo Nazionale del Ducato, in the Rocca Albornoz. Todini gave it to the Master of San Felice in 1989. Delpriori, Zappasodi and the exhibition of 2018 accepted the attribution. The museum label still describes its painter as an anonymous Umbrian master of the third quarter of the thirteenth century.
 
 The cross is 138 cm high and 98 cm wide. It is a *Christus patiens*, showing Christ dead on the cross. His body bends to the side and his head falls on his shoulder. This type of crucifix was spread in central Italy by Giunta Pisano. Bologna saw the influence of Giunta in this cross.
 
@@ -519,7 +519,7 @@ The photograph was taken in the museum with a phone, slightly from the side. A v
   <figcaption>Abbey church of San Felice, late eleventh or early twelfth century, façade. Giano dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Abbazia_san_felice.jpg">Cantalamessa</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The abbey of San Felice at Giano* is the place for which the dossal was painted. It stands on a hill near Giano dell'Umbria, between Foligno and Spoleto. The church is dedicated to Saint Felix, bishop of Martana. It belonged to a community of Benedictine monks. The dossal stood in the church until 1922.
+The abbey of San Felice at Giano is the place for which the dossal was painted. It stands on a hill near Giano dell'Umbria, between Foligno and Spoleto. The church is dedicated to Saint Felix, bishop of Martana. It belonged to a community of Benedictine monks. The dossal stood in the church until 1922.
 
 The façade is built of regular blocks of pale stone. It has a gabled roof and a simple, flat surface. In the centre opens a round-arched portal, reached by a few steps. Above it a triple window with small columns lights the nave. Higher up are a small round window and a single arched window.
 
@@ -542,7 +542,7 @@ The photograph was taken in daylight, from the square in front of the church. Th
   <figcaption>Alberto Sozio, Painted cross, inscribed with the name Alberto and the year 1187, tempera on parchment laid on panel. Spoleto, Cathedral. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of Alberto Sozio* is one of the oldest dated painted crosses in Italy. It is inscribed «Alberto So[...]», with the year 1187. It hangs in the cathedral of Spoleto. Delpriori places Alberto at the start of the Spoletine line that leads to the Master of San Felice. Benazzi also named this cross among the sources of the master.
+The cross of Alberto Sozio is one of the oldest dated painted crosses in Italy. It is inscribed «Alberto So[...]», with the year 1187. It hangs in the cathedral of Spoleto. Delpriori places Alberto at the start of the Spoletine line that leads to the Master of San Felice. Benazzi also named this cross among the sources of the master.
 
 The cross shows a living Christ, upright and calm. His eyes are open, and his arms are stretched straight along the arms of the cross. This type is called *Christus triumphans*, Christ triumphant over death. It was the usual type in Italy until the middle of the thirteenth century. The Master of San Felice painted instead the dead Christ of the later type.
 
@@ -565,7 +565,7 @@ The photograph shows the whole cross against a white wall. The light is even and
   <figcaption>Simeone and Machilone, Painted cross, signed and dated 1257–1258, tempera and gold on panel. Rome, Gallerie Nazionali di Arte Antica, Palazzo Barberini. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Simeone_e_machilone,_croce_dipinta,_1258_(spoleto)_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of Simeone and Machilone* is signed by two Spoletine painters. It is dated 1257 in the *Dizionario Biografico* and 1258 in other sources. It is now in the Galleria Nazionale di Arte Antica in Palazzo Barberini, Rome. It was formerly in the Bastianelli collection. A woman named Maria is recorded as its patron.
+The cross of Simeone and Machilone is signed by two Spoletine painters. It is dated 1257 in the *Dizionario Biografico* and 1258 in other sources. It is now in the Galleria Nazionale di Arte Antica in Palazzo Barberini, Rome. It was formerly in the Bastianelli collection. A woman named Maria is recorded as its patron.
 
 The cross shows the dead Christ, the *Christus patiens*. His head is bowed and his body curves to the side. His eyes are closed. He wears a pink loincloth with stripes. This type reflects the influence of Giunta Pisano in central Italy.
 
@@ -588,7 +588,7 @@ The photograph shows the whole cross hanging against a grey wall. The wires that
   <figcaption>Rainaldetto di Ranuccio, Painted cross, signed and dated 1265, tempera and gold on panel, 224 × 141.5 cm. Bologna, Pinacoteca Nazionale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Rinaldo_di_ranuccio,_crocifisso,_1265,_01_(spoleto).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of Rainaldetto di Ranuccio* is signed and dated April 1265. It is now in the Pinacoteca Nazionale of Bologna. Its inscription calls the painter «magister Rainaldo Ranucai». He also signed a cross at Fabriano, where he calls himself Rainaldictus of Spoleto. Delpriori places him at the end of the Spoletine line that includes the Master of San Felice.
+The cross of Rainaldetto di Ranuccio is signed and dated April 1265. It is now in the Pinacoteca Nazionale of Bologna. Its inscription calls the painter «magister Rainaldo Ranucai». He also signed a cross at Fabriano, where he calls himself Rainaldictus of Spoleto. Delpriori places him at the end of the Spoletine line that includes the Master of San Felice.
 
 The cross shows the dead Christ, bent strongly to the side. His head falls on his shoulder and his legs are crossed. His body is greenish, with dark shadows. He wears a pink loincloth. The type follows the model of Giunta Pisano closely.
 
@@ -611,7 +611,7 @@ The photograph shows the whole cross against a white wall. The light is even and
   <figcaption>Maestro di San Francesco, Painted cross from San Francesco al Prato, dated 1272, tempera and gold on panel. Perugia, Galleria Nazionale dell'Umbria. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_san_francesco,_crocifisso_di_san_francesco_al_prato,_1272,_da_s._francesco_a_pg,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of the Maestro di San Francesco* is dated 1272. It comes from the church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria, the same museum as the dossal of Giano. The Maestro di San Francesco takes his name from a panel of Saint Francis in the Museo della Porziuncola. The name was coined by Henry Thode in 1885.
+The cross of the Maestro di San Francesco is dated 1272. It comes from the church of San Francesco al Prato in Perugia. It is now in the Galleria Nazionale dell'Umbria, the same museum as the dossal of Giano. The Maestro di San Francesco takes his name from a panel of Saint Francis in the Museo della Porziuncola. The name was coined by Henry Thode in 1885.
 
 The cross shows the dead Christ, bent to the side. His head falls on his shoulder, and his body is long and thin. The panel behind him is dark blue, with a patterned border. At the ends of the arms are full-length figures of the Virgin and Saint John. At the top a medallion shows Christ, above a panel with angels.
 

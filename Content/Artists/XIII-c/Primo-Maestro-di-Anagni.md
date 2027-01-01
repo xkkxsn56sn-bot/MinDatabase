@@ -246,7 +246,7 @@ The First Master remains a painter between two centuries. His style looks back t
   <figcaption>Crypt of San Magno, Anagni Cathedral, view along the middle aisle with vaults XII and XIII and the Cosmatesque floor. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_60.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Crypt of San Magno* is seen here along its middle aisle. Stone columns with carved capitals carry small cross vaults. The vaults and arches are covered with paintings. The floor is a pavement of inlaid marble, with large discs and interlacing bands. At the far end an altar stands against a bare wall.
+The Crypt of San Magno is seen here along its middle aisle. Stone columns with carved capitals carry small cross vaults. The vaults and arches are covered with paintings. The floor is a pavement of inlaid marble, with large discs and interlacing bands. At the far end an altar stands against a bare wall.
 
 The crypt lies beneath the presbytery of the cathedral of Anagni. It has three apses and three transverse aisles. Twenty-one vaults cover the space, and each is numbered by modern scholars. Vaults I and II stand near the entrance, while vaults XVIII to XXI are close to the main altar. The First Master painted at both ends of the crypt.
 
@@ -269,7 +269,7 @@ The photograph was taken by Diego Baglieri. The light is low, and the lower part
   <figcaption>Primo Maestro di Anagni, Central apse of the crypt, with the Lamb among the Elders in the conch and the stories of Saint Magnus below, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_57.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Central Apse* of the crypt is the heart of the First Master's work. The half-dome shows the vision of the Lamb from the Book of Revelation. The wall below holds the stories of Saint Magnus. A narrow window opens in the middle of the apse. In front stands the altar that contains the saint's relics.
+The Central Apse of the crypt is the heart of the First Master's work. The half-dome shows the vision of the Lamb from the Book of Revelation. The wall below holds the stories of Saint Magnus. A narrow window opens in the middle of the apse. In front stands the altar that contains the saint's relics.
 
 The conch is divided into two zones. At the top is a medallion with the Lamb, between the symbols of the Evangelists. Below, the twenty-four Elders rush upwards in two crowded groups. They raise golden cups towards the Lamb. A broad band with an inscription closes the conch at the bottom.
 
@@ -292,7 +292,7 @@ The apse is small and close to the viewer. The figures of the narrative band are
   <figcaption>Primo Maestro di Anagni, The Lamb among the symbols of the Evangelists and the twenty-four Elders, conch of the central apse, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7487.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Lamb and the Twenty-Four Elders* fill the conch of the central apse. The Lamb stands in a circular medallion at the top. It has a cross in its halo and stands over an open book. Around it fly the winged symbols of the Evangelists. The Elders crowd the lower part of the conch, on both sides of the window.
+The Lamb and the Twenty-Four Elders fill the conch of the central apse. The Lamb stands in a circular medallion at the top. It has a cross in its halo and stands over an open book. Around it fly the winged symbols of the Evangelists. The Elders crowd the lower part of the conch, on both sides of the window.
 
 The subject comes from the fifth chapter of Revelation. A Lamb that had been slain takes the sealed book and opens it. The four beasts and the twenty-four Elders fall down before it. Each Elder holds a harp and a golden vial full of odours. These odours are the prayers of the saints.
 
@@ -315,7 +315,7 @@ The photograph is an old view from the Atlante dell'arte italiana. It shows the 
   <figcaption>Primo Maestro di Anagni, The bishop, clergy and citizens of Anagni await the relics of Saint Magnus, central apse, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7482.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Relics of Saint Magnus at the Gates of Anagni* is the sixth scene of the cycle. The citizens of Anagni wait for the relics before their city. Above them the word ANAGNIA is written over the towers. In the centre stands the bishop with his clergy. To the right stand lay men and women in rich clothes.
+The Relics of Saint Magnus at the Gates of Anagni is the sixth scene of the cycle. The citizens of Anagni wait for the relics before their city. Above them the word ANAGNIA is written over the towers. In the centre stands the bishop with his clergy. To the right stand lay men and women in rich clothes.
 
 The bishop is the tallest figure. He wears a white mitre and a dark chasuble with a pattern. He holds a crozier in his left hand and raises his right hand. Toesca saw swans in the pattern of his chasuble. Two clerics beside him carry tall golden crosses.
 
@@ -338,7 +338,7 @@ The photograph shows the scene in close-up. It comes from the Atlante dell'arte 
   <figcaption>Primo Maestro di Anagni, The bishop, clergy and citizens of Anagni await the relics of Saint Magnus, detail of the clergy, central apse, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7483.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Clergy of Anagni* is a detail of the procession at the gates of the city. It shows the clerics who stand beside the bishop. Their heads are packed in tiers, one above the other. In front an older man looks upwards. Behind them rise the golden staffs of the crosses.
+The Clergy of Anagni is a detail of the procession at the gates of the city. It shows the clerics who stand beside the bishop. Their heads are packed in tiers, one above the other. In front an older man looks upwards. Behind them rise the golden staffs of the crosses.
 
 The older man is bald, with a fringe of white hair. He holds a golden sprinkler for holy water. At the left edge a golden censer hangs from its chains. Toesca described an old man with a censer and a deacon with a sprinkler in this group. The objects are those of the liturgy for the reception of relics.
 
@@ -361,7 +361,7 @@ The photograph comes from the Atlante dell'arte italiana. It was taken close to 
   <figcaption>Primo Maestro di Anagni, Hippocrates and Galen, wall of bay II, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7479.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Hippocrates and Galen* is the best known painting of the crypt. It shows the two great physicians of antiquity, seated at their desks. On the left sits Galen, named GALIENUS. On the right sits Hippocrates, named IPOCRAS. Each has an open book with a Latin text.
+Hippocrates and Galen is the best known painting of the crypt. It shows the two great physicians of antiquity, seated at their desks. On the left sits Galen, named GALIENUS. On the right sits Hippocrates, named IPOCRAS. Each has an open book with a Latin text.
 
 The scene is on the wall of bay II, near the entrance of the crypt. Above it is the vault of the Microcosm. To its left is a pilaster with a diagram of the four elements. Smith stressed that the three paintings form a single group. He regretted that the scene was usually published alone, out of context.
 
@@ -384,7 +384,7 @@ The scene has been studied by Marius Hauknes and by recent Italian scholars. The
   <figcaption>Primo Maestro di Anagni, Man as a Microcosm, vault II, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_-_Anagni_56.jpg">Diego Baglieri</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Man as a Microcosm* is painted on vault II, near the entrance of the crypt. The vault holds a great diagram of concentric circles. At the centre stands a small naked man. Around him the rings relate his body to the order of the world. Latin inscriptions run along every ring.
+Man as a Microcosm is painted on vault II, near the entrance of the crypt. The vault holds a great diagram of concentric circles. At the centre stands a small naked man. Around him the rings relate his body to the order of the world. Latin inscriptions run along every ring.
 
 Smith counted seven concentric zones, divided into quadrants. Around the central figure an inscription reads MIKROCOSMUS ID EST MINOR MUNDUS, the microcosm or lesser world. The next zone shows the Four Ages of Man, each with its humour. Further out the Ages are linked with the seasons. The outermost zone links them with the four elements.
 
@@ -407,7 +407,7 @@ The photograph was taken by Diego Baglieri. It shows the vault from directly bel
   <figcaption>Primo Maestro di Anagni, The Vision of the Almighty among the seven candlesticks, vault XVIII, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Volta_dinanzi_all'abside._Cristo_in_mezzo_alle_sette_chiese.jpg">anonymous</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Vision of the Almighty* fills vault XVIII, directly in front of the main apse. Christ sits in a pointed oval frame, or mandorla. His hair is white and his robe is red. A sword comes from his mouth. He holds stars in his right hand and keys in his left.
+The Vision of the Almighty fills vault XVIII, directly in front of the main apse. Christ sits in a pointed oval frame, or mandorla. His hair is white and his robe is red. A sword comes from his mouth. He holds stars in his right hand and keys in his left.
 
 The subject comes from the first chapter of Revelation. Saint John saw seven golden candlesticks, and in their midst one like the Son of Man. His hair was white as wool and his eyes like a flame of fire. In his right hand he held seven stars, and out of his mouth went a two-edged sword. He also held the keys of hell and of death.
 
@@ -430,7 +430,7 @@ The photograph shows one section of the vault from below. It comes from an old s
   <figcaption>Primo Maestro di Anagni, Four cherubim around the monogram of Christ, vault XVII, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7490.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Four Cherubim around the Monogram of Christ* fill vault XVII. Smith placed the vault to the left of the Vision of the Almighty. Two broad blue bands cross at the centre and divide the vault into four fields. At the crossing is a medallion with the monogram of Christ and the letters alpha and omega. Four smaller medallions stand at the ends of the bands.
+Four Cherubim around the Monogram of Christ fill vault XVII. Smith placed the vault to the left of the Vision of the Almighty. Two broad blue bands cross at the centre and divide the vault into four fields. At the crossing is a medallion with the monogram of Christ and the letters alpha and omega. Four smaller medallions stand at the ends of the bands.
 
 Each field has a white ground sprinkled with red stars. A cherub lies across it, with the head towards the centre and the feet in the corner of the vault. The face is framed by a golden halo. Long dark wings cover the body, and small pale marks are scattered over the feathers. Two open hands appear beside the wings.
 
@@ -447,7 +447,7 @@ The photograph comes from the Atlante dell'arte italiana. It shows the whole vau
   <figcaption>Primo Maestro di Anagni, The Ascension of Elijah, vault XX, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7488.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Ascension of Elijah* is the central subject of vault XX. The prophet sits in a chariot drawn by four horses. The horses rear and gallop towards the right. Elijah throws his mantle behind him. His name, ELIAS, is written beside his head.
+The Ascension of Elijah is the central subject of vault XX. The prophet sits in a chariot drawn by four horses. The horses rear and gallop towards the right. Elijah throws his mantle behind him. His name, ELIAS, is written beside his head.
 
 The story comes from the Second Book of Kings. Elijah was taken up to heaven in a chariot of fire, while his disciple Elisha watched. As he rose, his mantle fell to Elisha. Elisha cried out, "My father, my father, the chariot of Israel and the horsemen thereof". Smith read part of this cry in the inscription of the vault.
 
@@ -470,7 +470,7 @@ The photograph comes from the Atlante dell'arte italiana. It shows the central c
   <figcaption>Primo Maestro di Anagni, Abraham and Melchizedek, vault XXI, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_4211OP7184.jpg">Atlante dell'arte italiana</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Abraham and Melchizedek* fill the central field of vault XXI. Melchizedek stands on the left, in priestly robes. Abraham stands on the right, in armour, with a shield. Between them is an altar under a small domed canopy. Their names are written above their heads.
+Abraham and Melchizedek fill the central field of vault XXI. Melchizedek stands on the left, in priestly robes. Abraham stands on the right, in armour, with a shield. Between them is an altar under a small domed canopy. Their names are written above their heads.
 
 The subject comes from the Book of Genesis. Melchizedek, king of Salem and priest of the most high God, brought bread and wine to Abraham. He blessed Abraham after his victory over the kings. Saint Paul, in the Letter to the Hebrews, saw in Melchizedek a figure of Christ the priest. The meeting thus became a type of the Eucharist.
 
@@ -493,7 +493,7 @@ The photograph comes from the Atlante dell'arte italiana. It shows the whole vau
   <figcaption>Primo Maestro di Anagni, The Defeat of the Rebel Angels, vault XIX, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_Una_volta_della_cripta_-_gli_angeli_che_trattengono_i_quattro_demoni_o_venti_di_distruzione.jpg">anonymous</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Defeat of the Rebel Angels* is painted on vault XIX. A small medallion with a jewelled cross stands at the centre. In each section of the vault an angel overpowers a demon. The angels have haloes, brown wings and pale garments. The demons are small, dark and winged.
+The Defeat of the Rebel Angels is painted on vault XIX. A small medallion with a jewelled cross stands at the centre. In each section of the vault an angel overpowers a demon. The angels have haloes, brown wings and pale garments. The demons are small, dark and winged.
 
 The subject has been read in more than one way. Smith called it the Defeat of the Rebel Angels. Toesca wrote that the angels strangle the demons, and that one of them shows the enemies their eternal condemnation. The title of the photograph speaks of angels who hold back the four demons, or winds, of destruction. This reading recalls the seventh chapter of Revelation, and Müller also sees here angels who hold the four winds.
 
@@ -516,7 +516,7 @@ The photograph comes from an old series of views of the crypt. It shows the cent
   <figcaption>Primo Maestro di Anagni, The Souls of the Martyrs under the altar, wall to the left of the central apse, crypt of San Magno, Anagni Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cattedrale_di_Anagni_-_5th_seal_and_white_robes.jpg">anonymous</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Souls of the Martyrs* is painted on the wall to the left of the central apse. A half-length Christ rises behind an altar. A small Lamb stands on the altar. On both sides crowds of naked souls raise their hands. At the upper right an angel descends.
+The Souls of the Martyrs is painted on the wall to the left of the central apse. A half-length Christ rises behind an altar. A small Lamb stands on the altar. On both sides crowds of naked souls raise their hands. At the upper right an angel descends.
 
 The subject comes from the sixth chapter of Revelation. When the Lamb opened the fifth seal, Saint John saw under the altar the souls of the martyrs. They cried with a loud voice and asked God to avenge their blood. White robes were then given to each of them. Toesca saw Christ clothing them in white stoles.
 
@@ -539,7 +539,7 @@ The photograph is small and comes from an old series of views. It shows the scen
   <figcaption>Middle register of the apse with the Virgin and Child among prophets, attributed to the Primo Maestro di Anagni, and scenes from the legend of Saint Sylvester below, San Silvestro, Tivoli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Tivoli_-_s_Silvestro_abside3_affreschi_1160160.JPG">Lalupa</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Virgin and Child among Prophets* belongs to the apse of San Silvestro at Tivoli. The Virgin sits on a throne with the Child on her lap. She wears a dark blue mantle. On either side stand prophets and saints. Several hold long scrolls with inscriptions.
+The Virgin and Child among Prophets belongs to the apse of San Silvestro at Tivoli. The Virgin sits on a throne with the Child on her lap. She wears a dark blue mantle. On either side stand prophets and saints. Several hold long scrolls with inscriptions.
 
 The apse of San Silvestro is painted in several registers. In the conch Christ gives scrolls to Peter and Paul. Below are twelve lambs before the Lamb of God. The middle register, seen here, holds the Virgin and the prophets. The lowest register holds scenes from the legend of Saint Sylvester.
 

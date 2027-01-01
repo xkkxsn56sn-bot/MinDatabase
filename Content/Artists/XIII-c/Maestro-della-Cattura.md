@@ -246,7 +246,7 @@ The Maestro della Cattura thus has two histories. In the history of Florentine p
   <figcaption>Upper Church of San Francesco, Assisi, the nave seen from the high altar towards the entrance, with the frescoes of the 1280s and 1290s. Photo: <a href="https://commons.wikimedia.org/wiki/File:San_Francesco_(Assisi)_06_05_2026_29.jpg">Effems</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Nave of the Upper Church* is seen here from the high altar, looking towards the entrance. The nave has four bays, each covered by a ribbed vault. The vaults are painted blue with gold stars, except for two with figures. At the far end, the rose window of the façade opens above the entrance. Below it, the counterfaçade is painted with scenes and figures.
+The Nave of the Upper Church is seen here from the high altar, looking towards the entrance. The nave has four bays, each covered by a ribbed vault. The vaults are painted blue with gold stars, except for two with figures. At the far end, the rose window of the façade opens above the entrance. Below it, the counterfaçade is painted with scenes and figures.
 
 The side walls are divided into three registers. The two upper registers hold the scenes of the Old and New Testaments, between the windows. The lowest register holds the Life of Saint Francis, in large rectangular fields. Below them runs a dado painted with imitation hangings. The whole wall is framed by painted columns and cornices.
 
@@ -269,7 +269,7 @@ The light in the nave comes from tall windows in the side walls. The stained gla
   <figcaption>Maestro della Cattura, The Arrest of Christ, about 1290, fresco. Assisi, Upper Church of San Francesco, nave, left wall, second bay from the transept, middle register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Unknown_painter_-_The_Arrest_of_Christ_-_WGA23881.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Arrest of Christ* gives the painter his name. It shows the moment when Judas betrays Christ with a kiss, in the garden beyond the Kidron valley. The scene is crowded with figures, yet the centre is clear. Christ stands still, facing the viewer. Judas presses against him from the left.
+The Arrest of Christ gives the painter his name. It shows the moment when Judas betrays Christ with a kiss, in the garden beyond the Kidron valley. The scene is crowded with figures, yet the centre is clear. Christ stands still, facing the viewer. Judas presses against him from the left.
 
 Judas wears a large yellow mantle over a green tunic. He steps forward with his left leg and puts his right arm around Christ's shoulders. His face is close to Christ's, turned in profile. The yellow of his mantle makes him the brightest figure in the scene. The colour was traditional for the traitor in Italian painting.
 
@@ -292,7 +292,7 @@ Delpriori finds in the scene the traits of a "more modest" painter. The flesh is
   <figcaption>Maestro della Cattura, The Nativity, about 1290, fresco. Assisi, Upper Church of San Francesco, nave, left wall, second bay from the transept, upper register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Unknown_painter_-_Nativity_-_WGA23882.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Nativity* stands in the upper register of the same bay as the Arrest. Its field is curved at the top, where it follows the arch of the vault. An ornamental band of rosettes runs along the curve. The scene follows the Byzantine type of the Nativity, set before a cave. The Virgin lies on a mattress in the foreground.
+The Nativity stands in the upper register of the same bay as the Arrest. Its field is curved at the top, where it follows the arch of the vault. An ornamental band of rosettes runs along the curve. The scene follows the Byzantine type of the Nativity, set before a cave. The Virgin lies on a mattress in the foreground.
 
 The Virgin wears a blue-green mantle over a red dress. She reclines on a long white mattress that curves around her body. Her head is raised, and she looks out towards the viewer. Her hands rest on her lap. Her large figure dominates the lower half of the scene.
 
@@ -315,7 +315,7 @@ The colours of the Nativity are better preserved than those of the Arrest. The b
   <figcaption>Jacopo Torriti and workshop, The Marriage at Cana, about 1288–1290, fresco. Assisi, Upper Church of San Francesco, nave, left wall, first bay from the transept, middle register. Photo: <a href="https://commons.wikimedia.org/wiki/File:Jacopo_torriti,_le_nozze_di_cana,_basilica_superiore_di_San_francesco.jpg">Sailko</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Marriage at Cana* is not by the Maestro della Cattura. It stands in the bay nearest the transept, painted by Torriti's workshop before the Cattura master began. Tomei records that Toesca, Matthiae and Boskovits saw in it the more direct hand of Torriti. It is shown here for comparison. It shows the manner that the Maestro della Cattura followed.
+The Marriage at Cana is not by the Maestro della Cattura. It stands in the bay nearest the transept, painted by Torriti's workshop before the Cattura master began. Tomei records that Toesca, Matthiae and Boskovits saw in it the more direct hand of Torriti. It is shown here for comparison. It shows the manner that the Maestro della Cattura followed.
 
 The scene shows the wedding feast at which Christ changed water into wine. Behind a long table sit the guests under a canopy with curtains. On the left, now damaged, is the Virgin. At the centre sits a bride with a crown, beside a young man. Christ himself was on the left, where the plaster is lost.
 
@@ -338,7 +338,7 @@ Delpriori notes that Torriti's Roman manner left almost no trace on local painte
   <figcaption>Roman painter (Maestro della Cattura according to Boskovits in 1981, later probably Torriti; Cimabue according to Bellosi), The Expulsion from Paradise, about 1290, fresco. Assisi, Upper Church of San Francesco, nave, right wall, third bay from the transept, upper register. Historical photograph (Bencini and Sansoni). Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_romano,_cacciata_dal_paradiso_terrestre_00.jpg">Fondazione Zeri, via Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The Expulsion from Paradise* stands on the opposite wall, in the upper register of the third bay. It is the last scene of the story of Adam and Eve. An angel with large wings drives the first parents out of Paradise. Adam and Eve walk to the right, naked. Trees fill the background behind them.
+The Expulsion from Paradise stands on the opposite wall, in the upper register of the third bay. It is the last scene of the story of Adam and Eve. An angel with large wings drives the first parents out of Paradise. Adam and Eve walk to the right, naked. Trees fill the background behind them.
 
 The angel stands on the left, with a gold halo. He places one hand on Adam's back and pushes him forward. Adam turns his head back towards the angel. Eve walks ahead of him, her body turned away. Their bodies are long and slender.
 
@@ -361,7 +361,7 @@ The Expulsion is shown here because of its place in the debate. It may be by the
   <figcaption>Giotto and workshop (Maestro della Cattura for Saint Augustine, according to Boskovits), The Vault of the Doctors of the Church, 1290s, fresco. Assisi, Upper Church of San Francesco, nave, fourth bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_063.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Vault of the Doctors of the Church* covers the bay nearest the façade, the fourth from the transept. Its four triangular fields show the four Latin Doctors of the Church. Each sits in a study framed by Gothic architecture, at a desk or lectern. A smaller figure, a scribe or a monk, sits beside each Doctor. The vault answers the vault of the four Evangelists over the crossing, painted by Cimabue.
+The Vault of the Doctors of the Church covers the bay nearest the façade, the fourth from the transept. Its four triangular fields show the four Latin Doctors of the Church. Each sits in a study framed by Gothic architecture, at a desk or lectern. A smaller figure, a scribe or a monk, sits beside each Doctor. The vault answers the vault of the four Evangelists over the crossing, painted by Cimabue.
 
 The four Doctors are Gregory the Great<a href="/endnotes.html#fn-gregory-the-great" class="footnote"><sup>6</sup></a>, Jerome<a href="/endnotes.html#fn-jerome" class="footnote"><sup>7</sup></a>, Ambrose<a href="/endnotes.html#fn-ambrose-of-milan" class="footnote"><sup>8</sup></a> and Augustine. Gregory, in the upper field of the photograph, wears the papal tiara. Jerome, in the lower field, wears the red of a cardinal. Ambrose and Augustine, in the side fields, are dressed as bishops. Inscriptions once named each figure.
 
@@ -384,7 +384,7 @@ The vault was damaged in the earthquake of 26 September 1997. Part of it collaps
   <figcaption>Giotto or Maestro della Cattura (Boskovits), Saint Paul, 1290s, fresco. Assisi, Upper Church of San Francesco, counterfaçade. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_St_Paul_1_-_WGA09158.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Paul* appears in a roundel on the counterfaçade, the inner wall of the entrance. A matching roundel shows Saint Peter. The two apostles, founders of the Church of Rome, frame the entrance of the basilica. Their roundels stand above the doorway, near the scenes of the Pentecost and the Ascension. They are among the most prominent images in the nave.
+Saint Paul appears in a roundel on the counterfaçade, the inner wall of the entrance. A matching roundel shows Saint Peter. The two apostles, founders of the Church of Rome, frame the entrance of the basilica. Their roundels stand above the doorway, near the scenes of the Pentecost and the Ascension. They are among the most prominent images in the nave.
 
 Paul is shown as a bust, facing the viewer. His head is bald, with a tuft of hair at the top. His beard is long and dark, divided into strands. His eyes are large and wide open. He looks straight out, with a grave expression.
 
@@ -407,7 +407,7 @@ The roundel is well preserved. The blue of the ground and the gold of the halo r
   <figcaption>Giotto and workshop (Maestro della Cattura for Saint Clare, according to some scholars), Saints Francis and Clare, 1290s, fresco. Assisi, Upper Church of San Francesco, entrance arch. Historical photograph (Bencini and Sansoni). Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto,_San_Francesco_d'Assisi_e_santa_Chiara,_78026.jpg">Fondazione Zeri, via Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Saints Francis and Clare* stand side by side in painted niches on the entrance arch. The arch separates the nave from the counterfaçade. On its inner surface, pairs of saints stand in tall niches, one above the other. Each niche has a pointed arch and a decorated frame. A twisted column separates the two figures.
+Saints Francis and Clare stand side by side in painted niches on the entrance arch. The arch separates the nave from the counterfaçade. On its inner surface, pairs of saints stand in tall niches, one above the other. Each niche has a pointed arch and a decorated frame. A twisted column separates the two figures.
 
 Saint Francis stands on the left. He is tonsured and bearded, with a halo. He wears the habit of his order, tied with a knotted cord. He holds a book against his chest. His bare feet are visible below the hem.
 
@@ -430,7 +430,7 @@ The photograph is an old black-and-white print. It shows the figures more clearl
   <figcaption>Giotto and workshop (Maestro della Cattura for Saint Benedict, according to some scholars), Saints Anthony of Padua and Benedict, 1290s, fresco. Assisi, Upper Church of San Francesco, entrance arch. Historical photograph (Bencini and Sansoni). Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto,_Sant'Antonio_da_Padova_e_san_Benedetto,_78019.jpg">Fondazione Zeri, via Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Saints Anthony of Padua and Benedict* stand in another pair of niches on the entrance arch. Their niches are of the same design as those of Francis and Clare. A twisted column separates them. Ornamental panels with rosettes fill the spandrels above the arches. The arrangement is regular and calm.
+Saints Anthony of Padua and Benedict stand in another pair of niches on the entrance arch. Their niches are of the same design as those of Francis and Clare. A twisted column separates them. Ornamental panels with rosettes fill the spandrels above the arches. The arrangement is regular and calm.
 
 Saint Anthony of Padua stands on the left. He is young and beardless, with a tonsure. He wears the Franciscan habit with a knotted cord. He holds a closed book in both hands. His face is gentle and youthful.
 
@@ -453,7 +453,7 @@ Like the image of Francis and Clare, this photograph is an old print. It shows t
   <figcaption>Cimabue and workshop, Bust of an angel, about 1280, fresco. Assisi, Upper Church of San Francesco, left transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue,_busti_angelici_03.jpg">Ismoon</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*An Angel in the Left Transept* belongs to the decoration painted by Cimabue and his workshop around 1280. Rows of angels in half figure appear in the upper parts of the transept walls. They stand above the galleries that run along the walls. Their busts were painted in fresco, like the large scenes below. Many have suffered from the deterioration of Cimabue's colours.
+An Angel in the Left Transept belongs to the decoration painted by Cimabue and his workshop around 1280. Rows of angels in half figure appear in the upper parts of the transept walls. They stand above the galleries that run along the walls. Their busts were painted in fresco, like the large scenes below. Many have suffered from the deterioration of Cimabue's colours.
 
 The angel shown here has reddish hair bound by a blue band. His eyes are large, with dark pupils, and his mouth is small. A gold halo surrounds his head, and brown wings rise behind his shoulders. He wears a white robe and a collar decorated with brown and gold checks, dotted with white. He raises one hand to his chest.
 
@@ -476,7 +476,7 @@ The angels of the transept form a heavenly court around the scenes below. They r
   <figcaption>Giotto and workshop (some figures by the Maestro della Cattura, according to some scholars), Saint Francis before the Sultan (The Trial by Fire), 1290s, fresco. Assisi, Upper Church of San Francesco, nave, Life of Saint Francis, scene XI. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_071.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Francis before the Sultan* is one of the scenes of the Life of Saint Francis in the lowest register of the nave. It tells of Francis's journey to Egypt in 1219, during the Fifth Crusade. At Damietta he crossed the lines and was brought before the Sultan al-Kamil. According to Bonaventure's<a href="/endnotes.html#fn-bonaventure" class="footnote"><sup>10</sup></a> Life of Francis, he offered to walk through fire with the Sultan's priests. The priests refused and withdrew.
+Saint Francis before the Sultan is one of the scenes of the Life of Saint Francis in the lowest register of the nave. It tells of Francis's journey to Egypt in 1219, during the Fifth Crusade. At Damietta he crossed the lines and was brought before the Sultan al-Kamil. According to Bonaventure's<a href="/endnotes.html#fn-bonaventure" class="footnote"><sup>10</sup></a> Life of Francis, he offered to walk through fire with the Sultan's priests. The priests refused and withdrew.
 
 Francis stands at the centre, in a brown habit, beside a companion. He points towards the fire that burns on the ground before him. On the right the Sultan sits on a raised throne under a Gothic canopy. He is bearded and wears a turban. He stretches out his arm towards Francis.
 

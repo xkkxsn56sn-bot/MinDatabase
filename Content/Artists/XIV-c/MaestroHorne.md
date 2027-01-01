@@ -259,7 +259,7 @@ The frames were an important part of the work. The Horne triptych keeps its orig
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), Madonna and Child between Two Female Saints (the Horne Triptych), second decade of the fourteenth century, tempera and gold on panel, 120 × 160 cm. Florence, Museo Horne, inv. 19. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Trittico_Horne,_Trittico_Horne,_1310-1320_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Horne Triptych* is formed of three gabled panels of equal height, joined on a moulded base. The central panel is a little wider than the side panels. Each panel has its own gilded frame, with a plain moulding that follows the gable. The gold grounds fill the whole field behind the figures. All three figures are shown at half length, close to the picture plane.
+The Horne Triptych is formed of three gabled panels of equal height, joined on a moulded base. The central panel is a little wider than the side panels. Each panel has its own gilded frame, with a plain moulding that follows the gable. The gold grounds fill the whole field behind the figures. All three figures are shown at half length, close to the picture plane.
 
 At the centre the Virgin holds the Child across her body. She wears a dark green-blue mantle over a red dress, with a red lining that shows at her neck. The Child lies almost horizontally in her arms, in a pale pink robe. He raises one arm towards her veil and turns his head towards the viewer. A red sash winds around him and falls in loose ends at the sides.
 
@@ -282,7 +282,7 @@ The construction of the triptych is old-fashioned. Chiodo observes that its plan
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), the Horne Triptych, second decade of the fourteenth century, shown above a predella with five roundels by the Master of the Panzano Triptych, about 1385–1395, tempera and gold on panel, 19.5 × 165 cm. Florence, Museo Horne, inv. 19 and 37. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Trittico_Horne,_Trittico_Horne,_1310-1320_circa_01_con_predella_del_maestro_di_panzano_(1370-80_ca.).jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Triptych with a Later Predella* shows how the Museo Horne displays the work. Below the three panels hangs a long, narrow predella. It has five round medallions set in a field of green and red ornament. The predella is about as wide as the triptych. It was not made for it.
+The Triptych with a Later Predella shows how the Museo Horne displays the work. Below the three panels hangs a long, narrow predella. It has five round medallions set in a field of green and red ornament. The predella is about as wide as the triptych. It was not made for it.
 
 The national catalogue gives the predella to the [Master of the Panzano Triptych](/Content/Artists/XIV-c/Maestro-di-Panzano.html), an anonymous Sienese painter. Berenson reconstructed this painter, who was close to Niccolò Tegliacci and [Luca di Tommè](/Content/Artists/XIV-c/Luca-di-Tomme.html). The predella is dated about 1385 to 1395. It is therefore about seventy years later than the triptych. It measures 19.5 by 165 centimetres and bears the Horne inventory number 37.
 
@@ -305,7 +305,7 @@ The photograph thus records the triptych in its museum setting. It shows the sca
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), the Horne Triptych: the Virgin and Child, second decade of the fourteenth century, tempera and gold on panel. Florence, Museo Horne, inv. 19. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Trittico_Horne,_Trittico_Horne,_1310-1320_circa_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Virgin and Child* fill the central panel of the triptych. The Virgin is seen at half length, turned slightly to the left. Her head is inclined, and her eyes look out towards the viewer. She wears a dark mantle that covers her head and shoulders. A red lining shows at her neck and around her face.
+The Virgin and Child fill the central panel of the triptych. The Virgin is seen at half length, turned slightly to the left. Her head is inclined, and her eyes look out towards the viewer. She wears a dark mantle that covers her head and shoulders. A red lining shows at her neck and around her face.
 
 The Child lies across his mother's arms in an unusual pose. His body is almost horizontal, with his legs to the left and his head to the right. He raises his right arm and touches the edge of her veil. His head, with short curly hair, turns towards the viewer. The pose combines the play of an infant with the gravity of an icon.
 
@@ -328,7 +328,7 @@ Compared with the Saint Cecilia altarpiece, the late works of the group are soft
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), the Horne Triptych: a female saint with a book (left panel), second decade of the fourteenth century, tempera and gold on panel. Florence, Museo Horne, inv. 19. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Trittico_Horne,_Trittico_Horne,_1310-1320_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-*The Saint with a Book* occupies the left panel of the Horne Triptych. She is shown at half length, turned slightly towards the centre. Her head is covered by a veil that falls over her shoulders. She looks down and to the right, towards the Virgin. Her expression is calm and withdrawn.
+The Saint with a Book occupies the left panel of the Horne Triptych. She is shown at half length, turned slightly towards the centre. Her head is covered by a veil that falls over her shoulders. She looks down and to the right, towards the Virgin. Her expression is calm and withdrawn.
 
 She wears a red mantle over a grey dress. A faint pattern is drawn over the mantle in fine lines, perhaps the remains of a brocade design. A dark lining shows at the edge of the mantle, where it falls from her left arm. The mantle is wrapped around her body and gathered at the waist. Its folds are broad and simple.
 
@@ -351,7 +351,7 @@ Chiodo compares the saints of the Horne triptych with those of the dismembered A
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), the Horne Triptych: a female martyr with a palm (right panel), second decade of the fourteenth century, tempera and gold on panel. Florence, Museo Horne, inv. 19. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_del_Trittico_Horne,_Trittico_Horne,_1310-1320_circa_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons; detail.</figcaption>
 </figure>
 
-*The Saint with a Palm* occupies the right panel of the Horne Triptych. She is a martyr, as the green palm in her hand shows. She is seen at half length, turned slightly towards the centre. Her head is covered by a red veil. Her gaze is directed outwards, past the viewer.
+The Saint with a Palm occupies the right panel of the Horne Triptych. She is a martyr, as the green palm in her hand shows. She is seen at half length, turned slightly towards the centre. Her head is covered by a red veil. Her gaze is directed outwards, past the viewer.
 
 Her mantle is covered with a pattern of small circles, drawn in lighter lines over the red. The pattern suggests a rich fabric, perhaps silk. It is now faint, but it covers the whole mantle. Such patterns imitate precious woven textiles. They are a mark of honour for the saint.
 
@@ -374,7 +374,7 @@ The figure shows the late manner of the group. The forms are soft, and the outli
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), Madonna and Child Enthroned with Saint Francis (the Finaly Madonna), about 1300–1315 (Fondazione Zeri) or about 1315 (museum), tempera and gold on panel, 126 × 68 cm. Pasadena, Norton Simon Museum, M.1994.2.P. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna_and_Child_Enthroned,_with_St._Francis,_by_the_Master_of_Saint_Cecilia,_c._1315,_tempera_and_gold_leaf_on_panel,_with_pointed_top_-_Norton_Simon_Museum_-_Pasadena,_CA_-_DSC03311.jpg">Daderot</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Finaly Madonna* takes its name from the Landau-Finaly collection in Florence, where it once hung. It is a tall gabled panel, 126 by 68 centimetres. The Virgin sits on a high throne, with the Child on her knee. Saint Francis kneels at the lower right, much smaller than the holy figures. The panel is now in the Norton Simon Museum at Pasadena.
+The Finaly Madonna takes its name from the Landau-Finaly collection in Florence, where it once hung. It is a tall gabled panel, 126 by 68 centimetres. The Virgin sits on a high throne, with the Child on her knee. Saint Francis kneels at the lower right, much smaller than the holy figures. The panel is now in the Norton Simon Museum at Pasadena.
 
 The throne is the most striking element of the picture. It is built of bands of red, white and green, arranged in geometric patterns. Two red cushions flare at the sides of the seat. Slender pilasters rise at the back and carry small red vases. The whole structure imitates the inlaid marble of Roman and Tuscan church furniture.
 
@@ -397,7 +397,7 @@ The panel is shown in the entry on the Master of Saint Cecilia as well. There it
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), Madonna and Child Enthroned, about 1320–1329, tempera and gold on panel, 86 × 66 cm. San Casciano in Val di Pesa, Museo Giuliano Ghelli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Madonna-bambino,_maestro_horne.jpg">Vignaccia76</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Madonna of San Casciano* shows the Virgin enthroned with the Child on her knee. The panel is gabled and measures 86 by 66 centimetres. The Virgin fills almost the whole field. Her throne is visible only at the sides and behind her shoulders. The Child, in a bright red tunic, blesses with his raised right hand.
+The Madonna of San Casciano shows the Virgin enthroned with the Child on her knee. The panel is gabled and measures 86 by 66 centimetres. The Virgin fills almost the whole field. Her throne is visible only at the sides and behind her shoulders. The Child, in a bright red tunic, blesses with his raised right hand.
 
 The Virgin wears a dark green mantle edged with gold over a rose dress. A gold border runs around the neck of the dress. A small cross-shaped star marks her mantle at the shoulder. Her head is slightly turned, and she looks out towards the viewer. Her right hand rests near the Child's knee.
 
@@ -420,7 +420,7 @@ The panel shows the late group at its most devout and simple. The Virgin is a br
   <figcaption>Master of Saint Cecilia (formerly Maestro del Trittico Horne), Virgin and Child (the Griggs Madonna), about 1330, tempera and gold on panel, 79.1 × 52.5 cm. New Haven, Yale University Art Gallery, Bequest of Maitland F. Griggs, B.A. 1896, 1943.204. Photo: <a href="https://artgallery.yale.edu/collections/objects/45055">Yale University Art Gallery</a>, public domain.</figcaption>
 </figure>
 
-*The Griggs Madonna* shows the Virgin at half length, turned in three-quarter view. She holds the Child in the crook of her left arm. She wears a red dress under a blue mantle with a green lining. The Child is wrapped in a heavy blue robe over a transparent tunic. He rests his right arm on his mother's shoulder.
+The Griggs Madonna shows the Virgin at half length, turned in three-quarter view. She holds the Child in the crook of her left arm. She wears a red dress under a blue mantle with a green lining. The Child is wrapped in a heavy blue robe over a transparent tunic. He rests his right arm on his mother's shoulder.
 
 Kanter's catalogue entry describes the condition in detail. The panel has been cut across the top and thinned. The surface has been shaved along all the edges, leaving a wide border of bare gesso, linen and wood. The gold survives only where the gold leaf overlapped. The hands and the Child's feet are reduced to outlines.
 
@@ -443,7 +443,7 @@ If Gaddo Gaddi painted all the works of the Master of Saint Cecilia and the Horn
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), Saint Nicholas of Tolentino and a deacon saint, before 1325 (Chiodo), tempera and gold on panel, 77.5 × 44 and 78 × 43.3 cm. Livorno, from the chapter house of San Jacopo in Acquaviva. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_giottesca,_santo_martire_agostiniano_e_santo_diacono,_1310_ca,_da_s._jacopo_in_acquaviva_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Two Saints from Livorno* are the side panels of a lost polyptych. Each shows a single saint at half length against a gold ground. On the left is an Augustinian friar in a black habit, with lilies, a palm and a book. On the right is a young deacon in a patterned dalmatic, with a palm and a red book. Both panels are gabled, and their original frames are lost.
+The Two Saints from Livorno are the side panels of a lost polyptych. Each shows a single saint at half length against a gold ground. On the left is an Augustinian friar in a black habit, with lilies, a palm and a book. On the right is a young deacon in a patterned dalmatic, with a palm and a red book. Both panels are gabled, and their original frames are lost.
 
 Offner found the panels in the chapter house of the Augustinian church of San Jacopo in Acquaviva at Livorno. He published them as works of the Master of the Horne Triptych. Boskovits accepted the attribution and dated them to the second decade of the fourteenth century. More recently they were shown in an exhibition at Pisa as works of Giotto's workshop. Chiodo gives them to "Gaddo Gaddi".
 
@@ -466,7 +466,7 @@ The crackle of the paint is mainly horizontal and quite marked. Chiodo finds the
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), Saint Nicholas of Tolentino, before 1325 (Chiodo), tempera and gold on panel, about 77.5 × 44 cm. Livorno, from San Jacopo in Acquaviva. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_giottesca,_santo_martire_agostiniano_e_santo_diacono,_1310_ca,_da_s._jacopo_in_acquaviva_04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Nicholas of Tolentino* is shown at half length, facing the viewer. He wears the black habit of the Augustinian friars, with a cowl around his neck. His head is tonsured, and a short beard covers his chin. In his right hand he holds a branch of white lilies and a green palm. In his left hand he holds a dark book with a gilded cover.
+Saint Nicholas of Tolentino is shown at half length, facing the viewer. He wears the black habit of the Augustinian friars, with a cowl around his neck. His head is tonsured, and a short beard covers his chin. In his right hand he holds a branch of white lilies and a green palm. In his left hand he holds a dark book with a gilded cover.
 
 Nicholas was born at Sant'Angelo in Pontano, in the Marche, and joined the Augustinian friars as a young man. He spent most of his life at Tolentino, where he died in 1305. He was famous for his penances, his preaching and his care for the souls in purgatory. A process of canonization was held in 1325. He was canonized only in 1446.
 
@@ -489,7 +489,7 @@ The panel records an early moment in the cult of a new saint. It was painted, on
   <figcaption>Maestro del Trittico Horne (Master of Saint Cecilia), a deacon saint (Stephen or Lawrence), before 1325 (Chiodo), tempera and gold on panel, about 78 × 43.3 cm. Livorno, from San Jacopo in Acquaviva. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_giottesca,_santo_martire_agostiniano_e_santo_diacono,_1310_ca,_da_s._jacopo_in_acquaviva_06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*A Deacon Saint* is shown at half length, turning his head to the left. He is young and beardless, with a tonsure. He wears a dark dalmatic, the vestment of a deacon, over a red tunic. In his right hand he holds a green palm, which rests against his shoulder. With both hands he holds a large red book.
+A Deacon Saint is shown at half length, turning his head to the left. He is young and beardless, with a tonsure. He wears a dark dalmatic, the vestment of a deacon, over a red tunic. In his right hand he holds a green palm, which rests against his shoulder. With both hands he holds a large red book.
 
 The dalmatic is decorated with bands of gold embroidery along its edges. Round ornaments, like small medallions, are set on the bands and at the neck. The pattern is partly worn but still legible. Such vestments were worn by deacons at solemn masses. The painter rendered the embroidery with care.
 

@@ -227,7 +227,7 @@ The lost works are perhaps the greatest gap. The Maestà of 1295 in the Palazzo 
   <figcaption>Guido di Graziano (attributed), Dossal of Saint Peter, last quarter of the thirteenth century, tempera and gold on panel, 100.5 × 141 cm. Siena, Pinacoteca Nazionale, inv. 15. Photo: <a href="https://commons.wikimedia.org/wiki/File:0250_-_Guido_di_Graziano,_Paliotto_di_S._Pietro_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Dossal of Saint Peter* is the work that gave the anonymous Master of the Saint Peter Dossal his name. It is a wide rectangular panel, 100.5 cm high and 141 cm wide. Such panels stood on or behind an altar. The panel came from the church of San Pietro in Banchi in Siena. It is now in the Pinacoteca Nazionale, inventory number 15.
+The Dossal of Saint Peter is the work that gave the anonymous Master of the Saint Peter Dossal his name. It is a wide rectangular panel, 100.5 cm high and 141 cm wide. Such panels stood on or behind an altar. The panel came from the church of San Pietro in Banchi in Siena. It is now in the Pinacoteca Nazionale, inventory number 15.
 
 The centre is filled by Saint Peter enthroned. He sits under a round arch, and the letters «S PE TRUS» are written on either side of his head. Two half-length angels lean out from the spandrels above the arch. They turn towards the saint with gestures of reverence. The figure of Peter is much larger than the figures in the scenes.
 
@@ -250,7 +250,7 @@ The photograph shows the panel in its plain wooden frame. The light is even, and
   <figcaption>Guido di Graziano (attributed), Dossal of Saint Peter, the Annunciation, last quarter of the thirteenth century, tempera and gold on panel, 100.5 × 141 cm. Siena, Pinacoteca Nazionale, inv. 15. Photo: <a href="https://commons.wikimedia.org/wiki/File:0250_-_Guido_di_Graziano,_Paliotto_di_S._Pietro_-FG02.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Annunciation* is the upper scene at the left of the Dossal of Saint Peter. It opens the story of Christ that precedes the story of Peter. The angel Gabriel comes from the left. The Virgin stands at the right. The scene is set before a low wall and a building.
+The Annunciation is the upper scene at the left of the Dossal of Saint Peter. It opens the story of Christ that precedes the story of Peter. The angel Gabriel comes from the left. The Virgin stands at the right. The scene is set before a low wall and a building.
 
 The angel strides forward with his wings spread behind him. He wears a blue tunic and a pink mantle that flutters as he moves. He raises his right hand towards the Virgin. His face is turned towards her, as if he were speaking. His movement fills the left half of the scene.
 
@@ -273,7 +273,7 @@ The photograph shows the scene in detail. Fine cracks run through the paint and 
   <figcaption>Guido di Graziano (attributed), Dossal of Saint Peter, the Nativity, last quarter of the thirteenth century, tempera and gold on panel, 100.5 × 141 cm. Siena, Pinacoteca Nazionale, inv. 15. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:0250_-_Guido_di_Graziano,_Paliotto_di_S._Pietro_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Nativity* is the upper scene at the right of the Dossal of Saint Peter. It faces the Annunciation across the central figure. The scene combines several moments of the story of Christ's birth. The Virgin lies in a cave, and the Child lies in the manger behind her. Below, two women bathe the Child.
+The Nativity is the upper scene at the right of the Dossal of Saint Peter. It faces the Annunciation across the central figure. The scene combines several moments of the story of Christ's birth. The Virgin lies in a cave, and the Child lies in the manger behind her. Below, two women bathe the Child.
 
 The Virgin lies on a large red mattress. She wears a dark mantle with a gold border. Her gaze turns towards the viewer rather than towards the Child. This type of reclining Virgin comes from Byzantine images of the Nativity. It was common in Italian painting of the thirteenth century.
 
@@ -296,7 +296,7 @@ The image is a detail cropped for this page from the photograph of the whole pan
   <figcaption>Guido di Graziano (attributed), Dossal of Saint Peter, Christ calling Peter and Andrew, last quarter of the thirteenth century, tempera and gold on panel, 100.5 × 141 cm. Siena, Pinacoteca Nazionale, inv. 15. Photo: <a href="https://commons.wikimedia.org/wiki/File:0250_-_Guido_di_Graziano,_Paliotto_di_S._Pietro_-FG03.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Christ calls Peter and Andrew* is the middle scene at the left of the dossal. It shows the beginning of Peter's life as an apostle. According to the Gospel of Matthew, Christ saw the two brothers casting a net into the sea of Galilee. He told them to follow him and become fishers of men. They left their nets and followed him.
+Christ calls Peter and Andrew is the middle scene at the left of the dossal. It shows the beginning of Peter's life as an apostle. According to the Gospel of Matthew, Christ saw the two brothers casting a net into the sea of Galilee. He told them to follow him and become fishers of men. They left their nets and followed him.
 
 Christ stands at the left on a brown rock. He wears a pink tunic and a blue mantle. He stretches out his hands towards the boat. His feet are bare on the rock. His figure is tall and slender against the gold.
 
@@ -319,7 +319,7 @@ The photograph shows the scene in detail. Fine cracks cover the gold and the pai
   <figcaption>Guido di Graziano (attributed), Dossal of Saint Peter, Saint Peter freed from prison, last quarter of the thirteenth century, tempera and gold on panel, 100.5 × 141 cm. Siena, Pinacoteca Nazionale, inv. 15. Photo: <a href="https://commons.wikimedia.org/wiki/File:0250_-_Guido_di_Graziano,_Paliotto_di_S._Pietro_-FG04.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Peter freed from prison* is the middle scene at the right of the dossal. It tells a story from the Acts of the Apostles. King Herod had imprisoned Peter in Jerusalem. An angel came to him at night, woke him and led him out. The doors opened by themselves.
+Saint Peter freed from prison is the middle scene at the right of the dossal. It tells a story from the Acts of the Apostles. King Herod had imprisoned Peter in Jerusalem. An angel came to him at night, woke him and led him out. The doors opened by themselves.
 
 The scene is divided into two parts. At the left is the prison, a pink building with a pointed gable. A large window is closed by a grid of bars. Behind the bars, the angel bends over the sleeping Peter. A guard lies at the bottom with a round shield.
 
@@ -342,7 +342,7 @@ The photograph shows the scene with part of the frame. The colours are clear and
   <figcaption>Guido di Graziano (attributed), Dossal of Saint Peter, the fall of Simon Magus, last quarter of the thirteenth century, tempera and gold on panel, 100.5 × 141 cm. Siena, Pinacoteca Nazionale, inv. 15. Photo: <a href="https://commons.wikimedia.org/wiki/File:0250_-_Guido_di_Graziano,_Paliotto_di_S._Pietro_-FG05.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The fall of Simon Magus* is the lower scene at the left of the dossal. It tells a story from the apocryphal Acts of Peter. Simon Magus was a magician who challenged the apostles in Rome. He claimed that he could fly. When Peter and Paul prayed, the demons who held him in the air let him fall.
+The fall of Simon Magus is the lower scene at the left of the dossal. It tells a story from the apocryphal Acts of Peter. Simon Magus was a magician who challenged the apostles in Rome. He claimed that he could fly. When Peter and Paul prayed, the demons who held him in the air let him fall.
 
 Simon falls head downwards in the upper centre of the scene. He wears a pale violet robe. Black winged demons surround him. One holds him by the legs, another flies away. The fall is shown at the moment of the miracle.
 
@@ -365,7 +365,7 @@ The photograph shows the scene in detail. Cracks cover the whole surface. The lo
   <figcaption>Guido di Graziano (attributed), Dossal of Saint Peter, the crucifixion of Saint Peter, last quarter of the thirteenth century, tempera and gold on panel, 100.5 × 141 cm. Siena, Pinacoteca Nazionale, inv. 15. Photo: <a href="https://commons.wikimedia.org/wiki/File:0250_-_Guido_di_Graziano,_Paliotto_di_S._Pietro_-FG06.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The crucifixion of Saint Peter* is the lower scene at the right of the dossal. It shows the death of the apostle in Rome. According to tradition, Peter asked to be crucified head downwards. He did not think himself worthy to die in the same way as Christ. The scene ends the story of Peter on the dossal.
+The crucifixion of Saint Peter is the lower scene at the right of the dossal. It shows the death of the apostle in Rome. According to tradition, Peter asked to be crucified head downwards. He did not think himself worthy to die in the same way as Christ. The scene ends the story of Peter on the dossal.
 
 The cross stands upside down in the centre. Its top rests on a small blue hill. Peter hangs head downwards, almost naked, with a red cloth at his waist. His arms are stretched along the crossbar. Ropes bind his wrists.
 
@@ -388,7 +388,7 @@ The photograph shows the scene with part of the frame. Cracks run across the gol
   <figcaption>Guido di Graziano (attributed), Saint Francis and stories from his life, last quarter of the thirteenth century, tempera and gold on panel, 237 × 113 cm. Siena, Pinacoteca Nazionale, inv. 313. Photo: <a href="https://commons.wikimedia.org/wiki/File:Guido_di_graziano,_san_francesco_e_storie_della_sua_vita,_1278-1302_ca..JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Saint Francis and stories from his life* is the largest panel given to Guido di Graziano. It is 237 cm high and 113 cm wide. It came from the church of San Francesco at Colle di Val d'Elsa, a town in the territory of Siena. It is now in the Pinacoteca Nazionale of Siena, inventory number 313. The Fondazione Zeri dates it to the last quarter of the thirteenth century, with other proposals between 1290 and 1300.
+Saint Francis and stories from his life is the largest panel given to Guido di Graziano. It is 237 cm high and 113 cm wide. It came from the church of San Francesco at Colle di Val d'Elsa, a town in the territory of Siena. It is now in the Pinacoteca Nazionale of Siena, inventory number 313. The Fondazione Zeri dates it to the last quarter of the thirteenth century, with other proposals between 1290 and 1300.
 
 The saint stands full length at the centre. He wears the grey-brown habit of his order, tied with a knotted cord. He raises his right hand before his breast and holds a closed red book in his left. The wounds of the stigmata are visible on his feet. Below his feet runs the inscription «S FRANCISCUS».
 
@@ -411,7 +411,7 @@ The photograph was taken in the museum, slightly from the side. The frame and a 
   <figcaption>Guido di Graziano (attributed), Saint Francis and stories from his life, the sermon to the birds, last quarter of the thirteenth century, tempera and gold on panel, 237 × 113 cm. Siena, Pinacoteca Nazionale, inv. 313. Photo: <a href="https://commons.wikimedia.org/wiki/File:0258-_Guido_di_Graziano,_S._Francesco_e_storie_della_sua_vita_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The sermon to the birds* is the upper scene at the left of the Saint Francis panel. It is one of the best known episodes of the saint's life. Francis spoke to a crowd of birds and told them to praise their Creator. The birds listened without flying away. The story appears in the early lives of the saint.
+The sermon to the birds is the upper scene at the left of the Saint Francis panel. It is one of the best known episodes of the saint's life. Francis spoke to a crowd of birds and told them to praise their Creator. The birds listened without flying away. The story appears in the early lives of the saint.
 
 Francis stands at the left. He wears his grey-brown habit and bends slightly forward. He stretches out his hand towards the birds. His face is turned towards them. His figure is small within the tall scene.
 
@@ -434,7 +434,7 @@ The photograph shows the scene with part of the frame. The light is even. A part
   <figcaption>Guido di Graziano (attributed), Saint Francis and stories from his life, the crucifix of San Damiano, last quarter of the thirteenth century, tempera and gold on panel, 237 × 113 cm. Siena, Pinacoteca Nazionale, inv. 313. Photo: <a href="https://commons.wikimedia.org/wiki/File:0258-_Guido_di_Graziano,_S._Francesco_e_storie_della_sua_vita_-FG03.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The crucifix of San Damiano* is the third scene at the left of the Saint Francis panel. It shows the beginning of the saint's conversion. Francis was praying in the ruined church of San Damiano near Assisi. The crucifix spoke to him and told him to repair the church. He took the words literally and began to restore it.
+The crucifix of San Damiano is the third scene at the left of the Saint Francis panel. It shows the beginning of the saint's conversion. Francis was praying in the ruined church of San Damiano near Assisi. The crucifix spoke to him and told him to repair the church. He took the words literally and began to restore it.
 
 Francis kneels at the lower left. He raises both arms towards the crucifix. His back is turned to the viewer. His habit spreads on the ground around him. His halo is partly worn.
 
@@ -457,7 +457,7 @@ The photograph shows the scene with part of the frame. A strip of the central pa
   <figcaption>Guido di Graziano (attributed), Saint Francis and stories from his life, Francis renounces his father's goods, last quarter of the thirteenth century, tempera and gold on panel, 237 × 113 cm. Siena, Pinacoteca Nazionale, inv. 313. Photo: <a href="https://commons.wikimedia.org/wiki/File:0258-_Guido_di_Graziano,_S._Francesco_e_storie_della_sua_vita_-FG02.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Francis renounces his father's goods* is the lowest scene at the left of the Saint Francis panel. It shows the break between Francis and his father, the merchant Pietro di Bernardone. His father had brought him before the bishop of Assisi. Francis gave back his clothes and money and declared that he had only one father in heaven. The bishop covered him with his mantle.
+Francis renounces his father's goods is the lowest scene at the left of the Saint Francis panel. It shows the break between Francis and his father, the merchant Pietro di Bernardone. His father had brought him before the bishop of Assisi. Francis gave back his clothes and money and declared that he had only one father in heaven. The bishop covered him with his mantle.
 
 The bishop sits at the right on a throne. He wears a red mantle and a white mitre. He wraps his mantle around the young Francis. Francis is naked under the mantle and has a halo. The bishop embraces him in a gesture of protection.
 
@@ -480,7 +480,7 @@ The photograph shows the scene with part of the frame. A strip of the central pa
   <figcaption>Guido di Graziano (attributed), Saint Francis and stories from his life, the crib at Greccio, last quarter of the thirteenth century, tempera and gold on panel, 237 × 113 cm. Siena, Pinacoteca Nazionale, inv. 313. Photo: <a href="https://commons.wikimedia.org/wiki/File:0258-_Guido_di_Graziano,_S._Francesco_e_storie_della_sua_vita_-FG04.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The crib at Greccio* is the third scene at the right of the Saint Francis panel. It shows an event of Christmas 1223. At Greccio, in the Rieti valley, Francis had a manger prepared with an ox and an ass. Mass was celebrated before it. According to Saint Bonaventure<a href="/endnotes.html#fn-bonaventure" class="footnote"><sup>6</sup></a>, a witness saw Francis take a sleeping child in his arms.
+The crib at Greccio is the third scene at the right of the Saint Francis panel. It shows an event of Christmas 1223. At Greccio, in the Rieti valley, Francis had a manger prepared with an ox and an ass. Mass was celebrated before it. According to Saint Bonaventure<a href="/endnotes.html#fn-bonaventure" class="footnote"><sup>6</sup></a>, a witness saw Francis take a sleeping child in his arms.
 
 The scene takes place in a church. A building with a blue scaled roof and two round arches covers the upper part. Under the arches a priest in red vestments stands behind an altar. A chalice stands on the altar. Two clerics stand beside him.
 
@@ -503,7 +503,7 @@ The photograph shows the scene with part of the frame. A strip of the central pa
   <figcaption>Guido di Graziano, Biccherna cover with Don Guido, monk of San Galgano, chamberlain, January–June 1280, tempera on panel. Siena, Archivio di Stato. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_06,_guido_di_graziano,_don_guido_monaco_di_san_galgano_camarlingo,_gen-giu_1280,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Biccherna cover of 1280* is the only work linked with Guido di Graziano by a document. It is a small painted board that once covered a register of the Biccherna. It is kept in the Archivio di Stato in Siena. The *Enciclopedia dell'Arte Medievale* relates a payment to Guido of 1280 to this cover. The cover is the starting point of Bellosi's reconstruction.
+The Biccherna cover of 1280 is the only work linked with Guido di Graziano by a document. It is a small painted board that once covered a register of the Biccherna. It is kept in the Archivio di Stato in Siena. The *Enciclopedia dell'Arte Medievale* relates a payment to Guido of 1280 to this cover. The cover is the starting point of Bellosi's reconstruction.
 
 The upper part shows the chamberlain of the commune. He is a monk in a white habit and hood. He sits in a dark arched niche behind a long table. Coins lie on the dark table. He holds a bag in his right hand and stretches out his left.
 
@@ -526,7 +526,7 @@ The photograph shows the cover in a glass case. The metal clips that hold it are
   <figcaption>Guido di Graziano (attributed), Madonna and Child enthroned with Saint Michael and angels, about 1285–1295, tempera and gold on panel, 168 × 81 cm. Montaione, pieve di San Regolo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Guido_di_Graziano,_Madonna_del_Buonconsiglio_01.JPG">Mongolo1984</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Madonna of Montaione* is a panel in the pieve of San Regolo at Montaione, a village in the Valdelsa. It is 168 cm high and 81 cm wide. It shows the Madonna and Child enthroned with Saint Michael and angels. Garrison named its painter the Master of Montaione in 1949. Bellosi gave it to Guido di Graziano in 1991.
+The Madonna of Montaione is a panel in the pieve of San Regolo at Montaione, a village in the Valdelsa. It is 168 cm high and 81 cm wide. It shows the Madonna and Child enthroned with Saint Michael and angels. Garrison named its painter the Master of Montaione in 1949. Bellosi gave it to Guido di Graziano in 1991.
 
 The Virgin sits on a wide throne. She wears a dark blue mantle over a red dress. The throne is hung with a red cloth and has round cushions. She holds the Child on her left arm. She raises her right hand towards him.
 
@@ -572,7 +572,7 @@ The image comes from the digital copy published by the World Digital Library. It
   <figcaption>Guido di Graziano (attributed) or a pupil, Tractatus de creatione mundi, fol. 86r, the sixth day: the creation of the animals and of man, about 1290, ink, watercolour, tempera and gold on parchment, 207 × 147 mm. Siena, Biblioteca Comunale degli Intronati, H.VI.31. Photo: <a href="https://commons.wikimedia.org/w/index.php?title=File:Treatise_of_the_World%27s_Creation_WDL10602.pdf&page=11">World Digital Library</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The sixth day* is the subject of the picture on folio 86r. The rubric reads: «On the work of the sixth day, that is, how God made the beasts and made man from the clay of the earth». It opens with a decorated initial D in red and blue. The picture below is framed in red and blue. It fills the upper half of the page.
+The sixth day is the subject of the picture on folio 86r. The rubric reads: «On the work of the sixth day, that is, how God made the beasts and made man from the clay of the earth». It opens with a decorated initial D in red and blue. The picture below is framed in red and blue. It fills the upper half of the page.
 
 The Creator sits in a blue almond-shaped glory at the upper left. He rests on a coloured band like a rainbow. He stretches out his hands towards the mountain. His halo is gold. The glory is sprinkled with small white circles like stars.
 
@@ -595,7 +595,7 @@ The image comes from the digital copy published by the World Digital Library. Th
   <figcaption>Guido di Graziano (attributed) or a pupil, Tractatus de creatione mundi, fol. 90v, the creation of Eve, about 1290, ink, watercolour, tempera and gold on parchment, 207 × 147 mm. Siena, Biblioteca Comunale degli Intronati, H.VI.31. Photo: <a href="https://commons.wikimedia.org/w/index.php?title=File:Treatise_of_the_World%27s_Creation_WDL10602.pdf&page=20">World Digital Library</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The creation of Eve* is the subject of the picture on folio 90v. The rubric reads: «On the forming of the woman from the rib of the man». It opens with a large initial D. The stem of the initial runs down the left side and along the bottom of the picture. It forms part of the frame.
+The creation of Eve is the subject of the picture on folio 90v. The rubric reads: «On the forming of the woman from the rib of the man». It opens with a large initial D. The stem of the initial runs down the left side and along the bottom of the picture. It forms part of the frame.
 
 The Creator stands at the left in a blue almond-shaped glory. He wears a red mantle over a blue robe. He looks towards the figures at the right. A strip of dark blue sky with stars runs along the top of the picture. It marks the heavens above the scene.
 
@@ -618,7 +618,7 @@ The image comes from the digital copy published by the World Digital Library. Th
   <figcaption>Guido di Graziano (attributed) or a pupil, Tractatus de creatione mundi, fol. 92r, the temptation, about 1290, ink, watercolour, tempera and gold on parchment, 207 × 147 mm. Siena, Biblioteca Comunale degli Intronati, H.VI.31. Photo: <a href="https://commons.wikimedia.org/w/index.php?title=File:Treatise_of_the_World%27s_Creation_WDL10602.pdf&page=23">World Digital Library</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The temptation* is the subject of the picture on folio 92r. The rubric reads: «How the serpent deceived the woman, and she ate of the fruit and gave to her husband». It opens with a decorated initial Q. The picture fills the middle of the page. It is framed in red and blue.
+The temptation is the subject of the picture on folio 92r. The rubric reads: «How the serpent deceived the woman, and she ate of the fruit and gave to her husband». It opens with a decorated initial Q. The picture fills the middle of the page. It is framed in red and blue.
 
 A tree stands at the centre. It has red fruit and blue leaves. A dark serpent coils around its trunk. The serpent's head stretches towards Eve. Its head is drawn like that of a small beast.
 
@@ -641,7 +641,7 @@ The image comes from the digital copy published by the World Digital Library. Th
   <figcaption>Guido di Graziano (attributed) or a pupil, Tractatus de creatione mundi, fol. 97r, the expulsion from Paradise, about 1290, ink, watercolour, tempera and gold on parchment, 207 × 147 mm. Siena, Biblioteca Comunale degli Intronati, H.VI.31. Photo: <a href="https://commons.wikimedia.org/w/index.php?title=File:Treatise_of_the_World%27s_Creation_WDL10602.pdf&page=33">World Digital Library</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The expulsion from Paradise* is the subject of the picture on folio 97r. The rubric reads: «How God sent Adam and Eve out of Paradise». It opens with a decorated initial Q. The picture is framed in red and blue. It is the fifteenth picture of the treatise.
+The expulsion from Paradise is the subject of the picture on folio 97r. The rubric reads: «How God sent Adam and Eve out of Paradise». It opens with a decorated initial Q. The picture is framed in red and blue. It is the fifteenth picture of the treatise.
 
 An angel strides in from the left. He has spread wings and a gold halo. He wears a red mantle over a blue tunic. He pushes Adam and Eve to the right. His arm reaches across their backs.
 
@@ -664,7 +664,7 @@ The image comes from the digital copy published by the World Digital Library. Th
   <figcaption>Guido di Graziano (attributed) or a pupil, Tractatus de creatione mundi, fol. 98r, Adam and Eve at work, about 1290, ink, watercolour, tempera and gold on parchment, 207 × 147 mm. Siena, Biblioteca Comunale degli Intronati, H.VI.31. Photo: <a href="https://commons.wikimedia.org/w/index.php?title=File:Treatise_of_the_World%27s_Creation_WDL10602.pdf&page=35">World Digital Library</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Adam and Eve at work* is the subject of the last picture of the treatise, on folio 98r. It has no rubric. The picture stands at the top of the page, framed in red and blue. The rest of the page is blank. The back of the leaf is also blank.
+Adam and Eve at work is the subject of the last picture of the treatise, on folio 98r. It has no rubric. The picture stands at the top of the page, framed in red and blue. The rest of the page is blank. The back of the leaf is also blank.
 
 Adam stands at the right in a short grey tunic. He lifts a hoe over the brown earth. He works the soil to grow food. The Bible says that he must eat bread in the sweat of his face. The picture shows this punishment.
 

@@ -160,7 +160,7 @@ This page follows Ambrogio's career through his signed and documented works. It 
 
 ## Early Works and Florence
 
-*The earliest* dated work by Ambrogio is a Madonna and Child of 1319. Giacomo De Nicola published it in 1922–1923, from the church of Sant'Angelo at Vico l'Abate. According to the EAM, it came originally from Tolano, near Greve in Chianti. The inscription asks for the salvation of the soul of a man called Burnacio and names the people who had the panel made. The panel is now in the Museo Giuliano Ghelli, the museum of sacred art at San Casciano in Val di Pesa.
+The earliest dated work by Ambrogio is a Madonna and Child of 1319. Giacomo De Nicola published it in 1922–1923, from the church of Sant'Angelo at Vico l'Abate. According to the EAM, it came originally from Tolano, near Greve in Chianti. The inscription asks for the salvation of the soul of a man called Burnacio and names the people who had the panel made. The panel is now in the Museo Giuliano Ghelli, the museum of sacred art at San Casciano in Val di Pesa.
 
 The Virgin sits frontally and is massive and still. The DBI compares her with the sculpture of [Arnolfo di Cambio](/Content/Artists/XIII-c/Arnolfo-di-Cambio.html) and sees in the panel a reflection on [Giotto](/Content/Artists/XIII-c/Giotto-di-Bondone.html). Rowley wrote that, although the panel is unsigned, the Child is "a veritable signature" of Ambrogio. He also noted that in 1319 Ambrogio still drew in the manner of [Duccio](/Content/Artists/XIII-c/Duccio-di-Buoninsegna.html). It is the only dated work of his first decade.
 
@@ -174,7 +174,7 @@ Ambrogio enrolled in the Florentine guild of physicians and apothecaries, the Ar
 
 ## San Francesco and San Procolo
 
-*The Franciscan* church of San Francesco in Siena held two of Ambrogio's fresco cycles. Ghiberti described a huge story painted along a whole wall of the cloister. It showed a young man becoming a friar, and friars who went to Asia to preach to the Saracens and were martyred there. He praised a storm in the same story as "a marvellous thing". The cloister frescoes were whitewashed in the eighteenth century, and only fragments came back to light in 1978.
+The Franciscan church of San Francesco in Siena held two of Ambrogio's fresco cycles. Ghiberti described a huge story painted along a whole wall of the cloister. It showed a young man becoming a friar, and friars who went to Asia to preach to the Saracens and were martyred there. He praised a storm in the same story as "a marvellous thing". The cloister frescoes were whitewashed in the eighteenth century, and only fragments came back to light in 1978.
 
 Max Seidel reconstructed the cloister cycle in 1979. He identified seven scenes with the martyrdom of four Franciscans in India in 1321. The friars were Thomas of Tolentino, James of Padua, Peter of Siena and Demetrius. For the DBI the cycle cannot be earlier than 1336. The EAM, by contrast, dates the frescoes of San Francesco before 1327.
 
@@ -188,7 +188,7 @@ Four scenes from the life of Saint Nicholas, also in the Uffizi, came from the s
 
 ## Siena in the 1330s
 
-*After* the Florentine years Ambrogio lived more permanently in Siena. The 1330s are the best-documented decade of his life. In August 1334 he was a witness at the abbey of San Galgano. In 1335 he was paid for retouching the face, the hands and the book of an image of the Virgin in the cathedral. In the same year he and Pietro painted Stories of the Virgin on the façade of the Spedale.
+After the Florentine years Ambrogio lived more permanently in Siena. The 1330s are the best-documented decade of his life. In August 1334 he was a witness at the abbey of San Galgano. In 1335 he was paid for retouching the face, the hands and the book of an image of the Virgin in the cathedral. In the same year he and Pietro painted Stories of the Virgin on the façade of the Spedale.
 
 The frescoes of the Spedale were destroyed in 1720. Ghiberti wrote that Ambrogio painted two scenes, the Birth of the Virgin and her Presentation in the Temple. He called them the first scenes on the façade and praised them as very finely made. He gave the two other scenes, the Marriage of the Virgin and the Visitation, to Simone Martini. The inscription, however, named Pietro and Ambrogio.
 
@@ -202,7 +202,7 @@ Ambrogio's links with San Galgano continued in the chapel of Montesiepi, on the 
 
 ## The Sala dei Nove
 
-*Between* 1338 and 1339 Ambrogio painted the room of the Nine in the Palazzo Pubblico. The Nine were the magistrates who governed Siena, and they met and gave audience in this room. It is now also called the Sala della Pace, from the figure of Peace. The paintings cover three walls. Their subject is not religious but political.
+Between 1338 and 1339 Ambrogio painted the room of the Nine in the Palazzo Pubblico. The Nine were the magistrates who governed Siena, and they met and gave audience in this room. It is now also called the Sala della Pace, from the figure of Peace. The paintings cover three walls. Their subject is not religious but political.
 
 The payments are recorded in the books of the Biccherna<a href="/endnotes.html#fn-biccherna" class="footnote"><sup>7</sup></a>, the treasury of Siena. The first was made at the end of April 1338. Milanesi and Romagnoli placed it in 1337, but Meyenburg read the year as 1338. The balance of 55 florins was paid on 29 May 1339. Meyenburg calculated that the cycle cost 103 florins in all.
 
@@ -216,7 +216,7 @@ Nicolai Rubinstein connected the programme in 1958 with Aristotelian and Thomist
 
 ## Altarpieces for the Cathedral and the Gabella
 
-*In the 1330s* the Opera del Duomo planned four altars in the cathedral of Siena for the relics of the city's patron saints. Each altarpiece was to show a scene from the life of the Virgin. Pietro received the altarpiece of Saint Savinus in 1335. Ambrogio was given the altarpiece of Saint Crescentius, for which wood was bought in 1337. He was paid from June 1337 to January 1340, according to the EAM.
+In the 1330s the Opera del Duomo planned four altars in the cathedral of Siena for the relics of the city's patron saints. Each altarpiece was to show a scene from the life of the Virgin. Pietro received the altarpiece of Saint Savinus in 1335. Ambrogio was given the altarpiece of Saint Crescentius, for which wood was bought in 1337. He was paid from June 1337 to January 1340, according to the EAM.
 
 The altarpiece was finished only in 1342. Its central panel, the Presentation of Christ in the Temple, is signed and dated "Ambrosius Laurentii de Senis fecit hoc opus anno Domini MCCCXLII". The side panels with Saint Crescentius and Saint Michael are lost. In 1620 the panel was moved to the hospital of Monna Agnese, and it has been in the Uffizi since 1913. [Luciano Bellosi](/scholars.html#bellosi-luciano) saw in it the highest point of perspective in Trecento painting.
 
@@ -230,7 +230,7 @@ The Annunciation is Ambrogio's last dated work. The tiled floor is drawn towards
 
 ## The Mappamondo and the Last Years
 
-*The most famous* lost work of Ambrogio was a revolving map in the Palazzo Pubblico. Ghiberti described it as a cosmography showing "all the habitable earth". Sigismondo Tizio, writing in the early sixteenth century, recorded it under the year 1344. The DBI gives 1345 instead. The great hall of the palace is still called the Sala del Mappamondo.
+The most famous lost work of Ambrogio was a revolving map in the Palazzo Pubblico. Ghiberti described it as a cosmography showing "all the habitable earth". Sigismondo Tizio, writing in the early sixteenth century, recorded it under the year 1344. The DBI gives 1345 instead. The great hall of the palace is still called the Sala del Mappamondo.
 
 The map was painted on canvas or parchment and mounted in a circular frame. It turned on a pivot fixed to the wall below Simone Martini's Guidoriccio. An iron pivot and circles scratched in the plaster were later found there. On 11 December 1393 Bartolo di Fredi and two other painters were paid for repainting and repairing it. A torn fragment was still to be seen in the eighteenth century, but it is now lost.
 
@@ -244,7 +244,7 @@ Vasari said that Ambrogio died at the age of eighty-three. Milanesi pointed out 
 
 ## Reputation
 
-*Ghiberti* opened with Ambrogio the first known history of Sienese art, as his editor Julius von Schlosser observed. He also recorded that Ambrogio made a drawing of an ancient statue of Venus signed by Lysippus, found in Siena. The statue was later broken and buried in Florentine territory. Ghiberti saw only the drawing, kept by a very old Carthusian friar. The story shows Ambrogio's interest in ancient art.
+Ghiberti opened with Ambrogio the first known history of Sienese art, as his editor Julius von Schlosser observed. He also recorded that Ambrogio made a drawing of an ancient statue of Venus signed by Lysippus, found in Siena. The statue was later broken and buried in Florentine territory. Ghiberti saw only the drawing, kept by a very old Carthusian friar. The story shows Ambrogio's interest in ancient art.
 
 Vasari praised Ambrogio's invention in composing stories and his skill in drawing. He owned some of Ambrogio's drawings in his own collection. He described the frescoes of the Sala dei Nove under the name of Peace. Vasari did not know that Ambrogio was Pietro's brother. He wrote separate lives of the two painters.
 
@@ -265,7 +265,7 @@ Most of Ambrogio's surviving panels are in Siena and Florence, with a few in mus
   <figcaption>Ambrogio Lorenzetti, Madonna and Child Enthroned, 1319, tempera and gold on panel. San Casciano in Val di Pesa, Museo Giuliano Ghelli, from Sant'Angelo at Vico l'Abate. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_di_vico_l'abate,_1319,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Madonna* is the earliest dated work of Ambrogio. The inscription at the bottom of the panel gives the year 1319. Giacomo De Nicola published the panel in 1922–1923, from the church of Sant'Angelo at Vico l'Abate, near San Casciano in Val di Pesa. According to the EAM it came originally from Tolano, near Greve in Chianti. It is now in the Museo Giuliano Ghelli at San Casciano, the local museum of sacred art.
+This Madonna is the earliest dated work of Ambrogio. The inscription at the bottom of the panel gives the year 1319. Giacomo De Nicola published the panel in 1922–1923, from the church of Sant'Angelo at Vico l'Abate, near San Casciano in Val di Pesa. According to the EAM it came originally from Tolano, near Greve in Chianti. It is now in the Museo Giuliano Ghelli at San Casciano, the local museum of sacred art.
 
 The Virgin sits frontally on a wide throne. She wears a dark blue mantle over a grey dress decorated with a pattern. She holds the Child on her right arm. The Child is wrapped in a red cloth and turns towards his mother. He looks up, while the Virgin looks out at the viewer.
 
@@ -288,7 +288,7 @@ The photograph was taken in the museum and shows the whole panel with its frame.
   <figcaption>Ambrogio Lorenzetti, Madonna and Child Enthroned, detail of the Child, 1319, tempera and gold on panel. San Casciano in Val di Pesa, Museo Giuliano Ghelli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_di_vico_l'abate,_1319,_05_bambino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Child* of the Vico l'Abate Madonna is shown here in close-up. He has a round face, full cheeks and curly reddish hair. His large brown eyes look upwards. His mouth is slightly open. He seems to be looking at his mother's face.
+The Child of the Vico l'Abate Madonna is shown here in close-up. He has a round face, full cheeks and curly reddish hair. His large brown eyes look upwards. His mouth is slightly open. He seems to be looking at his mother's face.
 
 Rowley called the Child "a veritable signature" of Ambrogio. He meant that the type of the Child is so personal that it identifies the painter. The Child is a real infant, heavy and lively. His body is soft and rounded. Ambrogio painted children in this way throughout his career.
 
@@ -311,7 +311,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Madonna and Child Enthroned, detail of the inscription dated 1319, tempera and gold on panel. San Casciano in Val di Pesa, Museo Giuliano Ghelli. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_di_vico_l'abate,_1319,_08_firma_e_data.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The inscription* runs in two lines along the bottom of the panel. It is written in black Gothic letters on a gold band. It begins with the date: "A.D. M.CCCXVIIII", that is, in the year of the Lord 1319. Rowley printed the same date in his appendix of inscriptions. The date can be read clearly in the photograph.
+The inscription runs in two lines along the bottom of the panel. It is written in black Gothic letters on a gold band. It begins with the date: "A.D. M.CCCXVIIII", that is, in the year of the Lord 1319. Rowley printed the same date in his appendix of inscriptions. The date can be read clearly in the photograph.
 
 The rest of the inscription is in Italian. It says that the panel was made "per rimedio de l'anima di Burnacio", for the salvation of the soul of Burnacio. The second line names Ducio da Tolano and "Bernardo figluolo Burna...", Bernardo, son of Burnacio. Part of the text is lost at the end of each line. The national catalogue names Bernardo di Burnacio as the patron.
 
@@ -334,7 +334,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The lette
   <figcaption>Ambrogio Lorenzetti, Madonna and Child, about 1320–1323, tempera and gold on panel. Milan, Pinacoteca di Brera, inv. 2331. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_col_bambino,_1320-1330_circa,_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Madonna* is in the Pinacoteca di Brera in Milan. It was formerly in the Cagnola collection. The museum dates it to 1320–1323 and gives its size as 85 by 57 centimetres. The DBI places it slightly before 1319, about 1315, following most scholars. The EAM dates it later, between 1324 and 1327.
+This Madonna is in the Pinacoteca di Brera in Milan. It was formerly in the Cagnola collection. The museum dates it to 1320–1323 and gives its size as 85 by 57 centimetres. The DBI places it slightly before 1319, about 1315, following most scholars. The EAM dates it later, between 1324 and 1327.
 
 The Virgin is shown at half length under a round arch. She wears a red dress and a mantle decorated with golden leaves. A transparent red veil covers her head. She bends her head towards the Child. Her expression is serious and thoughtful.
 
@@ -357,7 +357,7 @@ The photograph was taken in the museum and shows the panel without a frame. It i
   <figcaption>Ambrogio Lorenzetti, Madonna and Child, detail of the Virgin, about 1320–1323, tempera and gold on panel. Milan, Pinacoteca di Brera. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_col_bambino,_1320-1330_circa,_02.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The face* of the Brera Virgin is shown here in close-up. She bends her head to one side. Her eyes are long and narrow and look down. Her mouth is small and closed. Her expression is calm and serious.
+The face of the Brera Virgin is shown here in close-up. She bends her head to one side. Her eyes are long and narrow and look down. Her mouth is small and closed. Her expression is calm and serious.
 
 The head is framed by two veils. A white veil covers her hair. Over it falls a transparent red veil. The red veil is painted so thinly that the white shows through. The effect is delicate and refined.
 
@@ -380,7 +380,7 @@ The photograph is large enough for a zoom. The colours are warm. The cracks are 
   <figcaption>Ambrogio Lorenzetti (attributed), Painted Cross, about 1328–1330, tempera and gold on poplar panel. Siena, Pinacoteca Nazionale, inv. 598, from the Carmine. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_Crocifisso_del_Carmine_di_Siena,_Post-restoration.jpg">Gleb Simonov</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This painted cross* comes from the Carmelite church of Siena, the Carmine. It is now in the Pinacoteca Nazionale, inv. 598. The museum gives it to Ambrogio and dates it about 1328–1330. The national catalogue gives its size as 266 by 211 centimetres. The cross was painted in tempera and gold on poplar wood.
+This painted cross comes from the Carmelite church of Siena, the Carmine. It is now in the Pinacoteca Nazionale, inv. 598. The museum gives it to Ambrogio and dates it about 1328–1330. The national catalogue gives its size as 266 by 211 centimetres. The cross was painted in tempera and gold on poplar wood.
 
 Christ hangs with his arms stretched out almost horizontally. His head is bowed to the right. His body is pale and thin. He wears a white transparent loincloth. Blood runs from the wound in his side and from his feet.
 
@@ -403,7 +403,7 @@ The photograph shows the cross after its restoration. It was released into the p
   <figcaption>Ambrogio Lorenzetti, Madonna del Latte (Nursing Madonna), about 1330, tempera and gold on panel. Siena, Museo Diocesano (Oratorio di San Bernardino), from San Salvatore at Lecceto. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_allattante_da_san_salvatore_a_lecceto,_1325_ca._(siena,_museo_diocesano)_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Madonna del Latte* shows the Virgin nursing the Child. It comes from the Augustinian hermitage of San Salvatore at Lecceto, near Siena, according to the DBI. For a long time it was kept in the Archbishop's Palace in Siena. It is now in the Museo Diocesano, in the Oratorio di San Bernardino. The Opera della Metropolitana, which runs the museum, calls it "tender and very sweet" and attributes it to Ambrogio.
+The Madonna del Latte shows the Virgin nursing the Child. It comes from the Augustinian hermitage of San Salvatore at Lecceto, near Siena, according to the DBI. For a long time it was kept in the Archbishop's Palace in Siena. It is now in the Museo Diocesano, in the Oratorio di San Bernardino. The Opera della Metropolitana, which runs the museum, calls it "tender and very sweet" and attributes it to Ambrogio.
 
 The Virgin is shown at half length in a gabled panel. She wears a dark blue mantle over a red dress and a white veil. She bends her head over the Child. Her face is long and gentle. She holds the Child with both hands.
 
@@ -426,7 +426,7 @@ The photograph was taken in the museum. The background has been darkened for thi
   <figcaption>Ambrogio Lorenzetti, Madonna del Latte, detail of the Child, about 1330, tempera and gold on panel. Siena, Museo Diocesano. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_allattante_da_san_salvatore_a_lecceto,_1325_ca._(siena,_museo_diocesano)_05_bambino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Child* of the Madonna del Latte is shown here in close-up. He sucks at his mother's breast, holding it with both hands. His large brown eye glances sideways at the viewer. His hair is golden red and curly. His cheeks are full.
+The Child of the Madonna del Latte is shown here in close-up. He sucks at his mother's breast, holding it with both hands. His large brown eye glances sideways at the viewer. His hair is golden red and curly. His cheeks are full.
 
 The Virgin's hand holds the Child from behind. Her fingers are long and thin. They press into the pink cloth that wraps the Child. The cloth is painted with soft folds. The red lining of the cloth shows at the edge.
 
@@ -449,7 +449,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, A Group of Four Poor Clares, 1320s, fresco with parts in secco, detached. London, National Gallery, NG1147, from the chapter house of San Francesco, Siena. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_gruppo_di_clarisse,_dal_capitolo_di_s._francesco_a_siena,_1320-25_ca.,_(londra,_ng)_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This fragment* of fresco shows four Poor Clares, nuns of the Franciscan order of Saint Clare. It is in the National Gallery in London, NG1147. The museum gives it to Ambrogio and dates it to the 1320s. It was discovered shortly before 1855 in the chapter house of San Francesco in Siena. The National Gallery bought it in 1878.
+This fragment of fresco shows four Poor Clares, nuns of the Franciscan order of Saint Clare. It is in the National Gallery in London, NG1147. The museum gives it to Ambrogio and dates it to the 1320s. It was discovered shortly before 1855 in the chapter house of San Francesco in Siena. The National Gallery bought it in 1878.
 
 The nuns are crowded together. They wear black veils and white wimples. The foremost has a long face with a pointed nose. She looks to the left. Another nun, lower down, looks up.
 
@@ -472,7 +472,7 @@ The photograph shows the fragment in its wooden frame. The frame is modern. It i
   <figcaption>Ambrogio Lorenzetti, Saint Louis of Toulouse before Pope Boniface VIII, 1320s or early 1330s, detached fresco. Siena, San Francesco, from the chapter house. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_San_Ludovico_di_Tolosa_si_congeda_da_papa_Bonifacio_VIII,_1336-37_circa,_dalla_sala_capitolare,_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This fresco* comes from the chapter house of the Franciscan convent in Siena. It was found in 1855 and detached in 1857, together with the Martyrdom of Franciscans. The two frescoes are now in the church of San Francesco. The EAM says that they were moved to the Bandini Piccolomini chapel. The Zeri photo archive places them in the third chapel of the left transept.
+This fresco comes from the chapter house of the Franciscan convent in Siena. It was found in 1855 and detached in 1857, together with the Martyrdom of Franciscans. The two frescoes are now in the church of San Francesco. The EAM says that they were moved to the Bandini Piccolomini chapel. The Zeri photo archive places them in the third chapel of the left transept.
 
 The subject is Saint Louis of Toulouse before Pope Boniface VIII. Louis was a prince of the house of Anjou who became a Franciscan friar. He was made bishop of Toulouse in 1296 and died in 1297. He was canonised in 1317. The Zeri photo archive describes the scene as his consecration as bishop by Boniface.
 
@@ -495,7 +495,7 @@ The photograph was taken in the church. It shows the fresco in its present setti
   <figcaption>Ambrogio Lorenzetti, Saint Louis of Toulouse before Pope Boniface VIII, detail of the pope and the saint, detached fresco. Siena, San Francesco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_San_Ludovico_di_Tolosa_si_congeda_da_papa_Bonifacio_VIII,_1336-37_circa,_dalla_sala_capitolare,_03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The pope* and Saint Louis are shown here in close-up. The pope is an old man with a tall white tiara. He wears white robes and a white cape. He holds the hands of Louis between his own. His face is grave and attentive.
+The pope and Saint Louis are shown here in close-up. The pope is an old man with a tall white tiara. He wears white robes and a white cape. He holds the hands of Louis between his own. His face is grave and attentive.
 
 Louis kneels before the pope and bows his head. He is young and tonsured, with a halo. He wears the grey-brown habit of the Franciscans. His hands are joined and held by the pope. The gesture is one of obedience.
 
@@ -518,7 +518,7 @@ The photograph was taken in the church. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, The Martyrdom of Franciscan Friars, 1320s or early 1330s, detached fresco. Siena, San Francesco, from the chapter house. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_Martirio_di_cinque_frati_francescani,_1336-37_circa,_dalla_sala_capitolare,_00,0.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This fresco* shows the martyrdom of Franciscan friars. It comes from the chapter house of San Francesco and was detached in 1857. It is the companion of the scene with Saint Louis of Toulouse. Both are now in the church. They are the most complete survivors of Ambrogio's work for the Franciscans of Siena.
+This fresco shows the martyrdom of Franciscan friars. It comes from the chapter house of San Francesco and was detached in 1857. It is the companion of the scene with Saint Louis of Toulouse. Both are now in the church. They are the most complete survivors of Ambrogio's work for the Franciscans of Siena.
 
 A ruler sits enthroned under a Gothic canopy with three gables. He wears a blue and white robe and a hat. Around him stand soldiers and onlookers in exotic costumes. Some wear turbans and pointed hats. They watch the execution with different reactions.
 
@@ -541,7 +541,7 @@ The photograph was taken in the church. It shows the whole fresco with its borde
   <figcaption>Ambrogio Lorenzetti, The Martyrdom of Franciscan Friars, detail of soldiers and prisoners, detached fresco. Siena, San Francesco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_Martirio_di_cinque_frati_francescani,_1336-37_circa,_dalla_sala_capitolare,_07.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the group of men at the right of the throne. A soldier in armour and a broad red hat with a feather looks down. Next to him stands a young man in blue with his hands bound. He looks anxious. Behind them stand men in turbans and helmets.
+This detail shows the group of men at the right of the throne. A soldier in armour and a broad red hat with a feather looks down. Next to him stands a young man in blue with his hands bound. He looks anxious. Behind them stand men in turbans and helmets.
 
 The young man in blue is a prisoner. He is waiting for his execution. His face expresses fear. The soldiers around him are calm. The contrast between the prisoner and the guards gives the scene its tension.
 
@@ -564,7 +564,7 @@ The photograph was taken in the church. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, The Martyrdom of Franciscan Friars, detail of the severed heads, detached fresco. Siena, San Francesco. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_Martirio_di_cinque_frati_francescani,_1336-37_circa,_dalla_sala_capitolare,_12_teste_mozzate.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*At the bottom* of the fresco lie the heads of the martyred friars. Two heads are shown in this detail. One is seen in profile, the other from above. Both have closed eyes. The tonsure marks them as friars.
+At the bottom of the fresco lie the heads of the martyred friars. Two heads are shown in this detail. One is seen in profile, the other from above. Both have closed eyes. The tonsure marks them as friars.
 
 Beside the heads lies a curved object. It may be part of a sword or a scabbard. The heads lie on the ground in front of the bodies. Above them the pale robes of a fallen body can be seen. The scene shows the result of the execution.
 
@@ -587,7 +587,7 @@ The photograph was taken in the church. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Stories of Saint Nicholas, two panels with four scenes, about 1330–1335, tempera and gold on panel. Florence, Uffizi, inv. 8348 and 8349, from San Procolo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_storie_di_san_nicola,_da_s._procolo_a_firenze,_1330-35_ca._(uffizi)_00.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*These two panels* show four stories of Saint Nicholas of Myra. They are in the Uffizi in Florence, inv. 8348 and 8349. Each panel measures about 96 by 52 centimetres. The Uffizi dates them about 1330–1335. The Zeri photo archive dates them 1327.
+These two panels show four stories of Saint Nicholas of Myra. They are in the Uffizi in Florence, inv. 8348 and 8349. Each panel measures about 96 by 52 centimetres. The Uffizi dates them about 1330–1335. The Zeri photo archive dates them 1327.
 
 The panels came originally from the church of San Procolo in Florence. They reached the Uffizi early in the nineteenth century from the Badia of Florence. The Uffizi restored them in 2017. They are displayed in room A6. The museum's website describes them in two entries.
 
@@ -610,7 +610,7 @@ The photograph was taken in the museum. It shows both panels on the wall. The ba
   <figcaption>Ambrogio Lorenzetti, Stories of Saint Nicholas: the dowry for three poor girls, about 1330–1335, tempera and gold on panel. Florence, Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_storie_di_san_nicola,_da_s._procolo_a_firenze,_1332-34_ca._(uffizi)_02_elemosina_della_dote_per_tre_fanciulle_povere_00.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*In this scene* Saint Nicholas helps a poor man and his three daughters. According to the legend, the father had no money for their dowries. Without a dowry the girls could not marry. Nicholas secretly threw gold into the house at night. The girls were saved from poverty.
+In this scene Saint Nicholas helps a poor man and his three daughters. According to the legend, the father had no money for their dowries. Without a dowry the girls could not marry. Nicholas secretly threw gold into the house at night. The girls were saved from poverty.
 
 Nicholas stands outside the house at the left. He wears a pink cloak and has a halo. He stands on tiptoe and throws a ball of gold through a high window. He acts in secret, unseen by the family. His figure is tall and slender.
 
@@ -633,7 +633,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Stories of Saint Nicholas: the consecration as bishop, about 1330–1335, tempera and gold on panel. Florence, Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_storie_di_san_nicola,_1327-32_circa,_da_san_procolo_a_firenze,_elezione_vescovile_01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This scene* shows Nicholas becoming bishop of Myra. According to the legend, the bishops of the region were looking for a new bishop. They decided to choose the first man named Nicholas who entered the church. Nicholas entered and was chosen. He was then consecrated bishop.
+This scene shows Nicholas becoming bishop of Myra. According to the legend, the bishops of the region were looking for a new bishop. They decided to choose the first man named Nicholas who entered the church. Nicholas entered and was chosen. He was then consecrated bishop.
 
 The scene takes place inside a Gothic church. The church has ribbed vaults and slender columns. At the back stands a gilded altar. Before it, bishops in mitres consecrate a kneeling figure with a halo. The figure wears blue.
 
@@ -656,7 +656,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Stories of Saint Nicholas: the child killed by the devil and raised to life, about 1330–1335, tempera and gold on panel. Florence, Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_storie_di_san_nicola,_da_s._procolo_a_firenze,_1332-34_ca._(uffizi)_05_fanciullo_ucciso_dal_demonio_e_resuscitato_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This scene* tells a miracle of Saint Nicholas in three moments. A boy is serving at a family meal. The devil, disguised as a pilgrim, calls him outside. The devil strangles the boy. Nicholas then brings the boy back to life.
+This scene tells a miracle of Saint Nicholas in three moments. A boy is serving at a family meal. The devil, disguised as a pilgrim, calls him outside. The devil strangles the boy. Nicholas then brings the boy back to life.
 
 At the top of the house, on a loggia, the family sits at a table. A boy serves them. The figures are small but lively. The loggia has a balustrade and slender columns. The scene is calm.
 
@@ -679,7 +679,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Stories of Saint Nicholas: the miracle of the grain ships, about 1330–1335, tempera and gold on panel. Florence, Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_storie_di_san_nicola,_da_s._procolo_a_firenze,_1332-34_ca._(uffizi)_06_miracolo_delle_navi_granarie_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This scene* shows a miracle of Saint Nicholas during a famine in Myra. Ships loaded with grain stopped in the harbour. Nicholas asked the sailors to give part of their cargo to the city. They feared that they would be punished for the missing grain. Yet when they reached their destination, their cargo was complete.
+This scene shows a miracle of Saint Nicholas during a famine in Myra. Ships loaded with grain stopped in the harbour. Nicholas asked the sailors to give part of their cargo to the city. They feared that they would be punished for the missing grain. Yet when they reached their destination, their cargo was complete.
 
 Nicholas stands on the shore at the left. He wears a pink cloak and has a halo. A group of men in bright clothes stands beside him. They are probably the citizens of Myra. Nicholas speaks to the sailors.
 
@@ -702,7 +702,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Maestà with the Theological Virtues, Saints, Prophets and Angels, about 1335, tempera and gold on panel. Massa Marittima, Museo di San Pietro all'Orto, from San Pietro all'Orto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_maest%C3%A0_con_virt%C3%B9_teologali,_santi,_profeti_e_angeli,_da_s._pietro_all'orto_a_massa_m.ma,_1335_ca._(massa_m.ma,_museo_a_s)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This Maestà* was painted for the Augustinians of Massa Marittima. In 1335 Massa came under Sienese rule. According to Ghiberti and Vasari, the Augustinians asked Ambrogio to paint a chapel and an altarpiece. The chapel is lost, and the altarpiece is identified with this panel. It is now in the Museo di San Pietro all'Orto at Massa.
+This Maestà was painted for the Augustinians of Massa Marittima. In 1335 Massa came under Sienese rule. According to Ghiberti and Vasari, the Augustinians asked Ambrogio to paint a chapel and an altarpiece. The chapel is lost, and the altarpiece is identified with this panel. It is now in the Museo di San Pietro all'Orto at Massa.
 
 The Virgin sits at the centre in a dark blue mantle. She embraces the Child, who kisses her cheek. Their faces touch. The gesture is tender and intimate. It recalls the Byzantine type of the Virgin of Tenderness.
 
@@ -725,7 +725,7 @@ The photograph was taken in the museum. It shows the whole panel against a blue 
   <figcaption>Ambrogio Lorenzetti, Maestà of Massa Marittima, detail of Faith, Hope and Charity on the steps of the throne, about 1335, tempera and gold on panel. Massa Marittima, Museo di San Pietro all'Orto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_Maest%C3%A0_di_Massa_Marittima,_1335_ca.,_14_virt%C3%B9.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Three virtues* sit on the steps of the Virgin's throne. They are the theological virtues: Faith, Hope and Charity. Their names are written on the steps in Latin. Each step has a different colour. The colours match the virtues.
+Three virtues sit on the steps of the Virgin's throne. They are the theological virtues: Faith, Hope and Charity. Their names are written on the steps in Latin. Each step has a different colour. The colours match the virtues.
 
 Faith sits on the lowest step, painted white. She is dressed in white. She holds a mirror or a disc with an image. Her step is inscribed "FIDES". Her white colour stands for purity.
 
@@ -748,7 +748,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Maestà of Massa Marittima, detail of Charity, about 1335, tempera and gold on panel. Massa Marittima, Museo di San Pietro all'Orto. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_Maest%C3%A0_di_Massa_Marittima,_1335_ca.,_16_carit%C3%A0_1.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Charity* is shown here in close-up. She is a crowned winged woman with long golden hair. She wears a transparent pink robe. Her body shows through the thin fabric. She looks to the side.
+Charity is shown here in close-up. She is a crowned winged woman with long golden hair. She wears a transparent pink robe. Her body shows through the thin fabric. She looks to the side.
 
 In her raised right hand she holds an arrow. The arrow is a symbol of divine love. It pierces the heart of the believer. Charity is the love of God and of one's neighbour. The arrow expresses its force.
 
@@ -771,7 +771,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Altarpiece with Saint Michael Slaying the Dragon, about 1337, tempera and gold on panel. Asciano, Museo Civico Archeologico e d'Arte Sacra (Palazzo Corboli), from Badia a Rofeno. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_polittico_con_san_michele_che_sconfigge_il_drago,_1337_ca.,_da_badia_di_rofeno_(asciano,_museo_civico)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This altarpiece* comes from the abbey of Badia a Rofeno, near Asciano. It is now in the Museo di Palazzo Corboli at Asciano. The DBI dates it between 1333 and 1337. It may have been painted for Monte Oliveto Maggiore, where Vasari recorded a panel by Ambrogio. The present frame dates from the sixteenth century.
+This altarpiece comes from the abbey of Badia a Rofeno, near Asciano. It is now in the Museo di Palazzo Corboli at Asciano. The DBI dates it between 1333 and 1337. It may have been painted for Monte Oliveto Maggiore, where Vasari recorded a panel by Ambrogio. The present frame dates from the sixteenth century.
 
 In the centre Saint Michael slays the dragon. He wears armour and has large wings. A red and white cloak flies behind him. He thrusts a lance into a many-headed golden dragon. The dragon writhes under his feet.
 
@@ -794,7 +794,7 @@ The photograph was taken in the museum. The background has been darkened for thi
   <figcaption>Ambrogio Lorenzetti, Altarpiece of Badia a Rofeno, detail of the Madonna and Child in the central gable, about 1337, tempera and gold on panel. Asciano, Museo di Palazzo Corboli. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_polittico_con_san_michele_che_sconfigge_il_drago,_1337_ca.,_da_badia_di_rofeno_(asciano,_museo_civico)_04_madonna_col_bambino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Madonna and Child* fill the central gable of the Rofeno altarpiece. The Virgin wears a dark blue mantle with a star on the shoulder. She bends her head towards the Child. The Child stands on her arm. He reaches up to touch her veil.
+The Madonna and Child fill the central gable of the Rofeno altarpiece. The Virgin wears a dark blue mantle with a star on the shoulder. She bends her head towards the Child. The Child stands on her arm. He reaches up to touch her veil.
 
 The EAM counts this Madonna among the parts of the altarpiece painted by Ambrogio himself. The tender relation between the figures is typical of his work. The Child is lively and natural. The Virgin's face is gentle. The composition fits the triangular shape of the gable.
 
@@ -817,7 +817,7 @@ The photograph was taken in the museum. The background has been darkened for thi
   <figcaption>Attributed to Ambrogio Lorenzetti, Maestà with Saints, about 1335–1340 (later according to Rowley), fresco. Siena, Sant'Agostino, Piccolomini chapel. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_in_trono_col_bambino_e_santi,_1335-38,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This fresco* is in the church of Sant'Agostino in Siena. It fills a lunette in the Piccolomini chapel, in the area of the old chapter house. It was found in 1943 or 1944, when Sodoma's Epiphany was moved from the altar. The national catalogue gives 1943, while the DBI and the EAM give 1944. Rowley writes that the fresco had been sealed behind Sodoma's painting since 1596.
+This fresco is in the church of Sant'Agostino in Siena. It fills a lunette in the Piccolomini chapel, in the area of the old chapter house. It was found in 1943 or 1944, when Sodoma's Epiphany was moved from the altar. The national catalogue gives 1943, while the DBI and the EAM give 1944. Rowley writes that the fresco had been sealed behind Sodoma's painting since 1596.
 
 The Virgin is raised in the air by red seraphim. She holds the Child in her lap. In her hand she holds a small bird, a goldfinch. The Child draws back from the bird in fear. Around her kneel and stand eight saints.
 
@@ -840,7 +840,7 @@ The photograph was taken in the church. It is large enough for a zoom. The colou
   <figcaption>Attributed to Ambrogio Lorenzetti, Maestà with Saints, detail of the saints at the left, fresco. Siena, Sant'Agostino. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_in_trono_col_bambino_e_santi,_1335-38,_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the saints at the left of the Virgin. Two female saints in long white dresses kneel in the foreground. Both hold dishes. On the dish of the nearer saint lies a severed head with a halo. Behind them stand other saints.
+This detail shows the saints at the left of the Virgin. Two female saints in long white dresses kneel in the foreground. Both hold dishes. On the dish of the nearer saint lies a severed head with a halo. Behind them stand other saints.
 
 Rowley identified Saint Catherine with the severed head. Saint Agatha offers her severed breasts on a dish. These gruesome attributes replace the usual palm of martyrdom. Rowley saw in them a sign of the religious mood after the plague. The DBI describes the saints as holding the symbols of their martyrdom.
 
@@ -863,7 +863,7 @@ The photograph was taken in the church. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, the Sala dei Nove with the Allegory of Good Government (centre), the Effects of Good Government (right) and the Allegory of Bad Government (left), 1338–1339, fresco. Siena, Palazzo Pubblico. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Sala_amb_frescos_d'Ambrogio_Lorenzetti,_Palazzo_Pubblico_de_Siena.JPG">Joanbanjo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Sala dei Nove* is a room in the Palazzo Pubblico of Siena. Here the Nine, the magistrates who governed the city, met and carried out their work. The Museo Civico of Siena, which now looks after the room, calls it the Sala della Pace. Ambrogio painted three of its walls between 1338 and 1339. The fourth wall, with the windows, is not painted.
+The Sala dei Nove is a room in the Palazzo Pubblico of Siena. Here the Nine, the magistrates who governed the city, met and carried out their work. The Museo Civico of Siena, which now looks after the room, calls it the Sala della Pace. Ambrogio painted three of its walls between 1338 and 1339. The fourth wall, with the windows, is not painted.
 
 The photograph shows the room as a visitor sees it on entering. The Allegory of Good Government fills the north wall, in the centre. The Effects of Good Government in the city and the countryside run along the east wall, on the right. The Allegory and Effects of Bad Government occupy the west wall, on the left. The museum describes the order of reading in this way, from the allegory of good government to the effects and then to the opposite wall.
 
@@ -886,7 +886,7 @@ The photograph was taken in the room under the present lighting. The colours are
   <figcaption>Ambrogio Lorenzetti, Allegory of Good Government, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove, north wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_002.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The north wall* of the Sala dei Nove holds the Allegory of Good Government. It is read from left to right. At the left, Justice sits enthroned, guided by Wisdom above her. At the right, a large old man sits enthroned among the Virtues. Between them, Peace reclines on a cushion.
+The north wall of the Sala dei Nove holds the Allegory of Good Government. It is read from left to right. At the left, Justice sits enthroned, guided by Wisdom above her. At the right, a large old man sits enthroned among the Virtues. Between them, Peace reclines on a cushion.
 
 Below Justice sits Concord, with a board on her lap. She takes two cords from the scales of Justice and passes them to a procession of citizens. The citizens carry the cords towards the old man at the right. In this way the image shows how justice produces concord among citizens, and concord supports the common government. The citizens wear robes and hats of different colours.
 
@@ -909,7 +909,7 @@ The image is a public-domain reproduction from the Yorck Project. It shows the w
   <figcaption>Ambrogio Lorenzetti, Allegory of Good Government: the Common Good with the Virtues, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_amb._good_government169_det.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*At the centre* of this detail sits the old man who stands for the Commune and the common good. He is the largest figure on the wall. He wears a crown and a robe of black and white. In his right hand he holds a sceptre. With his left hand he holds a round shield with an image of the Virgin and Child, the patron of Siena.
+At the centre of this detail sits the old man who stands for the Commune and the common good. He is the largest figure on the wall. He wears a crown and a robe of black and white. In his right hand he holds a sceptre. With his left hand he holds a round shield with an image of the Virgin and Child, the patron of Siena.
 
 Three winged figures fly above his head. At the left, Faith holds a cross. In the centre, Charity is dressed in red. At the right, Hope is dressed in pink and looks upwards. Their names are written in Latin beside them.
 
@@ -932,7 +932,7 @@ The image is a public-domain reproduction with a weak declared source. It is too
   <figcaption>Ambrogio Lorenzetti, Allegory of Good Government: Justice with Wisdom and Concord, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_Amb._good_government_det..jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Justice* sits enthroned at the left end of the north wall. She is dressed in red and wears a crown. Her eyes are turned upwards, towards Wisdom. Wisdom, named "SAPIENTIA", is a winged figure who holds a book. From her hands hangs the beam of a large balance.
+Justice sits enthroned at the left end of the north wall. She is dressed in red and wears a crown. Her eyes are turned upwards, towards Wisdom. Wisdom, named "SAPIENTIA", is a winged figure who holds a book. From her hands hangs the beam of a large balance.
 
 The two pans of the balance rest at the sides of Justice. In each pan sits an angel. The museum identifies them as the angels of distributive and commutative justice. Distributive justice rewards and punishes according to merit. Commutative justice regulates exchanges between people.
 
@@ -955,7 +955,7 @@ The image is a public-domain reproduction with a weak declared source. It is too
   <figcaption>Ambrogio Lorenzetti, Allegory of Good Government: Peace, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_006.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Peace* reclines at the end of the bench of the Virtues, near the centre of the north wall. Her name, "PAX", is written above her. She wears a long gown of pale grey, so thin that the body shows through it. In her hair is a wreath of olive leaves. In her left hand she holds an olive branch.
+Peace reclines at the end of the bench of the Virtues, near the centre of the north wall. Her name, "PAX", is written above her. She wears a long gown of pale grey, so thin that the body shows through it. In her hair is a wreath of olive leaves. In her left hand she holds an olive branch.
 
 She rests her head on her right hand, in a relaxed pose. Her eyes look to the side, towards the left. Her bare feet rest on a dark object, which is a shield. Under her white cushion lies a heap of armour. Peace has laid aside the weapons of war and rests upon them.
 
@@ -978,7 +978,7 @@ The image is a public-domain reproduction from the Yorck Project. It is large en
   <figcaption>Ambrogio Lorenzetti, Effects of Good Government in the City, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove, east wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_015.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The city* fills the left half of the east wall. It is Siena under good government, although not an exact view. In the upper left corner the museum identifies the bell tower and the dome of the cathedral. Houses, towers and palaces rise one behind another. Their walls are pink, grey and white, and many have balconies and loggias.
+The city fills the left half of the east wall. It is Siena under good government, although not an exact view. In the upper left corner the museum identifies the bell tower and the dome of the cathedral. Houses, towers and palaces rise one behind another. Their walls are pink, grey and white, and many have balconies and loggias.
 
 In the foreground, a group of young women dance in a ring. One of them plays a tambourine and sings. The dancers hold hands and pass under each other's arms. They are the largest figures in the city. They show the joy and security of life under good government.
 
@@ -1001,7 +1001,7 @@ The image is a public-domain reproduction from the Yorck Project. It shows the c
   <figcaption>Ambrogio Lorenzetti, Effects of Good Government in the City, with the dancers and the inscription below, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove, east wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti,_Ambrogio_-_Effects_of_good_government_in_the_city_-_Palazzo_public_Siena.jpg">Joanbanjo</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This photograph* shows the city scene as it appears in the room. It includes the painted frieze above and the band of verses below. The colours are brighter than in the previous image, especially the blue of the sky. The figures stand out clearly against the light street. The photograph helps to understand the scale of the fresco.
+This photograph shows the city scene as it appears in the room. It includes the painted frieze above and the band of verses below. The colours are brighter than in the previous image, especially the blue of the sky. The figures stand out clearly against the light street. The photograph helps to understand the scale of the fresco.
 
 The dancers are at the centre. One of them plays a tambourine. They wear long dresses with patterns of different colours. Some have their hair loose, and some wear small caps. They move in a chain, linking hands and passing under raised arms.
 
@@ -1024,7 +1024,7 @@ The photograph was taken in the room with the present lighting. It is large enou
   <figcaption>Ambrogio Lorenzetti, Effects of Good Government in the City: builders at work, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_017.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*At the top* of the city scene, a group of workmen build a new house. They stand on a wooden scaffold of poles and planks. One of them carries a basket of materials on his back. Another lifts a heavy load over his head. Two others lay bricks with trowels.
+At the top of the city scene, a group of workmen build a new house. They stand on a wooden scaffold of poles and planks. One of them carries a basket of materials on his back. Another lifts a heavy load over his head. Two others lay bricks with trowels.
 
 The scene shows a city that is still growing. The building is a sign of wealth and security. It also shows the importance of building work in medieval Siena. The workmen are dressed in short tunics and caps. Their movements are clear and natural.
 
@@ -1047,7 +1047,7 @@ The image is a public-domain reproduction from the Yorck Project. It is large en
   <figcaption>Ambrogio Lorenzetti, Effects of Good Government in the Countryside, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove, east wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_011.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The countryside* fills the right half of the east wall. It begins beyond the city gate, at the left. Hills, fields and farms stretch into the distance. At the far right the land reaches a stretch of water. Distant mountains close the view at the top.
+The countryside fills the right half of the east wall. It begins beyond the city gate, at the left. Hills, fields and farms stretch into the distance. At the far right the land reaches a stretch of water. Distant mountains close the view at the top.
 
 Near the gate, a group of riders comes out of the city. A young woman and a young man ride elegant horses. Travellers walk down the road with loaded animals. A man drives a pig towards the city. The road links the city with the countryside.
 
@@ -1070,7 +1070,7 @@ The image is a public-domain reproduction from the Yorck Project. It is large en
   <figcaption>Ambrogio Lorenzetti, Effects of Good Government in the Countryside: Security above the city gate, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Effets_du_bon_gouvernement_1.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Security* flies over the countryside, just outside the city gate. Her name, "SECURITAS", is written above her. She is a winged woman, almost naked, with a thin veil around her body. Her long hair is braided. She looks out at the viewer.
+Security flies over the countryside, just outside the city gate. Her name, "SECURITAS", is written above her. She is a winged woman, almost naked, with a thin veil around her body. Her long hair is braided. She looks out at the viewer.
 
 In her right hand she holds a scroll with five lines of verse. In her left hand she holds a small gallows, from which a man hangs. The gallows shows the punishment of criminals. Piccinni explains it as a sign of the city's control, also by police, over the roads. Security guarantees safety through justice.
 
@@ -1093,7 +1093,7 @@ The image is a public-domain reproduction from a scan of a printed book. It is l
   <figcaption>Ambrogio Lorenzetti, Effects of Good Government in the Countryside: ploughing and sowing, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_012.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*In the lower part* of the countryside, peasants work in a field. A man guides a plough pulled by two oxen. In front of him, another man scatters seed from a bag. A third bends over a hoe. Birds peck at the ground behind them.
+In the lower part of the countryside, peasants work in a field. A man guides a plough pulled by two oxen. In front of him, another man scatters seed from a bag. A third bends over a hoe. Birds peck at the ground behind them.
 
 The scene illustrates the verses on Security's scroll. They say that every man may work and sow without fear. The peasants work calmly in the open field. There are no walls or guards to protect them. Their safety comes from good government.
 
@@ -1116,7 +1116,7 @@ The image is a public-domain reproduction from the Yorck Project. It is large en
   <figcaption>Ambrogio Lorenzetti, Allegory of Bad Government, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove, west wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Allegory_of_the_Bad_Government_-_Palazzo_Pubblico_-_Siena_2016.jpg">José Luiz</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The west wall* shows the Allegory and Effects of Bad Government. It is the opposite of the north and east walls. At the centre sits Tyranny, a horned figure. Around Tyranny sit the Vices. Below, Justice lies bound on the ground.
+The west wall shows the Allegory and Effects of Bad Government. It is the opposite of the north and east walls. At the centre sits Tyranny, a horned figure. Around Tyranny sit the Vices. Below, Justice lies bound on the ground.
 
 Tyranny's name is written behind the figure. Three winged Vices fly above: Avarice, Pride and Vainglory. Their names are written beside them in Latin. On the bench, at the left, sit Cruelty, Treason and Fraud. At the right sit Fury, Division and War.
 
@@ -1139,7 +1139,7 @@ The photograph was taken in the room in 2016. It shows the central part of the w
   <figcaption>Ambrogio Lorenzetti, Allegory of Bad Government: Tyranny with the Vices and Justice bound, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_Amb._bad_govern._det..jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*Tyranny* sits enthroned in the centre of the west wall. The figure has horns and fangs. It wears dark armour and a mantle with gold borders. In one hand it holds a golden cup. In the other it holds a dagger.
+Tyranny sits enthroned in the centre of the west wall. The figure has horns and fangs. It wears dark armour and a mantle with gold borders. In one hand it holds a golden cup. In the other it holds a dagger.
 
 A black goat lies at the feet of Tyranny. The goat is a traditional symbol of lust and of the devil. Behind the throne, the word "Tyrannides" is written in large letters, according to Piccinni. The figure is the opposite of the old man who represents the Commune on the north wall. Where he is calm and dignified, Tyranny is monstrous.
 
@@ -1162,7 +1162,7 @@ The image is a public-domain reproduction with a weak declared source. It is too
   <figcaption>Ambrogio Lorenzetti, Allegory of Bad Government: the face of Tyranny, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_008.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*The face* of Tyranny is shown here in close-up. Two long curved horns rise from the dark curly hair. The eyes glance sideways. The brows are knitted in a frown. Two fangs protrude from the lower lip.
+The face of Tyranny is shown here in close-up. Two long curved horns rise from the dark curly hair. The eyes glance sideways. The brows are knitted in a frown. Two fangs protrude from the lower lip.
 
 The face is human but distorted. The cheeks are lined and the mouth is twisted. The nose is long and straight. The expression is cold and threatening. Ambrogio made Tyranny a monster without losing the features of a person.
 
@@ -1185,7 +1185,7 @@ The image is a public-domain reproduction from the Yorck Project. It is large en
   <figcaption>Ambrogio Lorenzetti, Effects of Bad Government in the City: soldiers seizing a woman, 1338–1339, fresco. Siena, Palazzo Pubblico, Sala dei Nove, west wall. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_020.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This detail* comes from the city under bad government, on the west wall. Two armed men seize a woman. One holds her by the arm, with a dagger at his side. The other presses against her with a large round shield. They pull her along against her will.
+This detail comes from the city under bad government, on the west wall. Two armed men seize a woman. One holds her by the arm, with a dagger at his side. The other presses against her with a large round shield. They pull her along against her will.
 
 The woman wears a long red dress and a small crown or wreath on her head. Her face is turned away from the men. Her arms hang limply. She does not resist. The scene shows the violence that bad government brings.
 
@@ -1208,7 +1208,7 @@ The image is a public-domain reproduction from the Yorck Project. It is large en
   <figcaption>Ambrogio Lorenzetti, Maestà with Saints and Eve, about 1340–1342, detached fresco. Chiusdino, chapel of Montesiepi (San Galgano). Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_affreschi_della_rotonda_di_montesiepi,_1334-36,_maest%C3%A0_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The chapel* of Montesiepi stands on the hill above the abbey of San Galgano. It was built over the place where Saint Galgano had lived as a hermit. In 1340 Vanni di Forgia de' Salimbeni left money in his will for a chapel "well painted" there, according to the DBI. The DBI therefore dates the frescoes about 1342. The EAM also places the building of the chapel after 1340.
+The chapel of Montesiepi stands on the hill above the abbey of San Galgano. It was built over the place where Saint Galgano had lived as a hermit. In 1340 Vanni di Forgia de' Salimbeni left money in his will for a chapel "well painted" there, according to the DBI. The DBI therefore dates the frescoes about 1342. The EAM also places the building of the chapel after 1340.
 
 The Zeri photo archive dates the frescoes more broadly, between 1334 and 1345. Ambrogio is documented at San Galgano in August 1334, as a witness to a deed. This document shows his links with the abbey. It does not date the frescoes.
 
@@ -1231,7 +1231,7 @@ The photograph shows the detached lunette displayed against a grey wall. It is l
   <figcaption>Ambrogio Lorenzetti, Annunciation, about 1340–1342, fresco. Chiusdino, chapel of Montesiepi (San Galgano). Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_affreschi_della_rotonda_di_montesiepi,_1334-36,_annunciazione_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Annunciation* of Montesiepi is painted on either side of a window. The angel Gabriel kneels at the left. The Virgin is at the right. Each figure is placed in a painted room with a tiled floor. The window between them separates the two halves of the scene.
+The Annunciation of Montesiepi is painted on either side of a window. The angel Gabriel kneels at the left. The Virgin is at the right. Each figure is placed in a painted room with a tiled floor. The window between them separates the two halves of the scene.
 
 Gabriel wears a yellow robe and has large wings. He kneels and raises his hand towards the Virgin. The room behind him is built in perspective. Its ceiling has beams painted in depth. The floor is tiled in red and white.
 
@@ -1254,7 +1254,7 @@ The photograph shows the fresco with the window in the middle. It is large enoug
   <figcaption>Ambrogio Lorenzetti (attributed), Allegory of the Redemption, about 1330–1338, tempera on panel. Siena, Pinacoteca Nazionale, inv. 92. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_allegoria_della_redenzione,_1338_ca._(si,_pinacoteca_nazionale)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This panel* shows an allegory of sin and redemption. It is in the Pinacoteca Nazionale of Siena, inv. 92. The national catalogue gives its size as 58 by 119 centimetres and dates it about 1330. It lists the painting as "attributed" to Ambrogio.
+This panel shows an allegory of sin and redemption. It is in the Pinacoteca Nazionale of Siena, inv. 92. The national catalogue gives its size as 58 by 119 centimetres and dates it about 1330. It lists the painting as "attributed" to Ambrogio.
 
 The scene is set in a hilly landscape under a dark blue sky. At the left are Adam and Eve and devils, which refer to the Fall. At the centre stands Christ on the cross. In the foreground bodies lie on the ground, and white scrolls unfold. At the right Christ appears in a mandorla surrounded by red seraphim, with the Virgin nearby.
 
@@ -1277,7 +1277,7 @@ The photograph shows the panel in its frame. The background has been darkened fo
   <figcaption>Ambrogio Lorenzetti (attributed), Allegory of the Redemption, detail, tempera on panel. Siena, Pinacoteca Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_allegoria_della_redenzione,_1338_ca._(si,_pinacoteca_nazionale)_05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the group of figures at the right of the Crucifixion. They stand on a grassy hill. They wear long robes of red, blue, brown and white. Among them is a crowned king. A young man in red stands at the right.
+This detail shows the group of figures at the right of the Crucifixion. They stand on a grassy hill. They wear long robes of red, blue, brown and white. Among them is a crowned king. A young man in red stands at the right.
 
 At the feet of the figures, bodies lie on the ground. Their meaning is not certain. They may be the dead awaiting the resurrection. They may also be victims of sin. The panel does not explain its own allegory.
 
@@ -1300,7 +1300,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Madonna and Child between Saints Peter and Paul (triptych of Roccalbegna), about 1340, tempera and gold on panel. Roccalbegna, Santi Pietro e Paolo. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_col_bambino_tra_i_ss._pietro_e_paolo,_1342_ca._(roccalbegna,_ss._pietro_e_paolo)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This triptych* belongs to the parish church of Santi Pietro e Paolo at Roccalbegna, in the south of the Sienese state. The EAM and the DBI give it to Ambrogio. The Zeri photo archive also records it under his name, without reservations. No documents for its commission are known.
+This triptych belongs to the parish church of Santi Pietro e Paolo at Roccalbegna, in the south of the Sienese state. The EAM and the DBI give it to Ambrogio. The Zeri photo archive also records it under his name, without reservations. No documents for its commission are known.
 
 In the centre is the Madonna holding the Child. At the left sits Saint Peter, with keys and a book. At the right sits Saint Paul, with a sword and a book. The two apostles are the patrons of the church. They are much larger than the Madonna.
 
@@ -1323,7 +1323,7 @@ The photograph shows the three panels in the church. The background has been dar
   <figcaption>Ambrogio Lorenzetti, triptych of Roccalbegna, detail of the Madonna and the Child with cherries, about 1340, tempera and gold on panel. Roccalbegna, Santi Pietro e Paolo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_trittico_di_roccalbegna,_1340_ca._06_bambino_con_ciliegie.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Madonna* of Roccalbegna is shown here in close-up. She wears a dark blue mantle over a red dress. A gold brooch fastens the mantle at her breast. She looks out at the viewer with a serious expression. Her face is long and her eyes narrow.
+The Madonna of Roccalbegna is shown here in close-up. She wears a dark blue mantle over a red dress. A gold brooch fastens the mantle at her breast. She looks out at the viewer with a serious expression. Her face is long and her eyes narrow.
 
 The Child sits on her lap. He wears a pink tunic with a gold collar and a cord at the waist. His feet are bare. In his left hand he holds a small red fruit.
 
@@ -1346,7 +1346,7 @@ The photograph was taken in the church. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Presentation of Christ in the Temple, 1342, tempera and gold on panel. Florence, Uffizi, inv. 1890 no. 8346, from the altar of Saint Crescentius in Siena Cathedral. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_Presentaci%C3%B3n_01.JPG">Miguel Hermoso Cuesta</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Presentation* in the Temple was the central panel of the altarpiece of Saint Crescentius in the cathedral of Siena. It is signed and dated on the frame: "AMBROSIUS LAURENTII DE SENIS FECIT HOC OPUS ANNO DOMINI MCCCXLII". The Uffizi gives its size as 257 by 168 centimetres. Ambrogio was paid for the altarpiece from June 1337 to January 1340, according to the EAM. The date on the panel shows that it was finished only in 1342.
+The Presentation in the Temple was the central panel of the altarpiece of Saint Crescentius in the cathedral of Siena. It is signed and dated on the frame: "AMBROSIUS LAURENTII DE SENIS FECIT HOC OPUS ANNO DOMINI MCCCXLII". The Uffizi gives its size as 257 by 168 centimetres. Ambrogio was paid for the altarpiece from June 1337 to January 1340, according to the EAM. The date on the panel shows that it was finished only in 1342.
 
 The altarpiece was one of four planned for the cathedral. Each was dedicated to a patron saint of Siena and showed a scene from the life of the Virgin. Pietro painted the Nativity of the Virgin for the altar of Saint Savinus. Ambrogio received the altar of Saint Crescentius. The side panels of Ambrogio's altarpiece, with Saint Crescentius and Saint Michael, are lost.
 
@@ -1369,7 +1369,7 @@ The photograph was taken in the museum and shows the whole panel in its frame. T
   <figcaption>Ambrogio Lorenzetti, Presentation of Christ in the Temple, detail of the doves and the knife, 1342, tempera and gold on panel. Florence, Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_presentazione_di_ges%C3%B9_al_tempio,_1342,_08_sacerdote.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This detail* shows the offering at the altar of the temple. A hand holds two doves, one grey and one brown. A white wing is spread. Another hand holds a knife. The objects belong to the priest behind the altar.
+This detail shows the offering at the altar of the temple. A hand holds two doves, one grey and one brown. A white wing is spread. Another hand holds a knife. The objects belong to the priest behind the altar.
 
 According to the law of Moses, a mother had to offer a lamb and a dove after the birth of a child. Poor families could offer two doves or two pigeons instead. The Gospel of Luke says that Mary and Joseph offered two doves or pigeons. The doves therefore show the humility of the Holy Family. The knife refers to the sacrifice.
 
@@ -1392,7 +1392,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Presentation of Christ in the Temple, detail of two women behind the Virgin, 1342, tempera and gold on panel. Florence, Uffizi. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_presentazione_di_ges%C3%B9_al_tempio,_1342,_08,1_volti.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*Two women* stand behind the Virgin at the left of the Presentation. They are shown here in close-up. Their faces are in profile, one in front of the other. Both look to the right, towards the Child. Their expressions are calm and attentive.
+Two women stand behind the Virgin at the left of the Presentation. They are shown here in close-up. Their faces are in profile, one in front of the other. Both look to the right, towards the Child. Their expressions are calm and attentive.
 
 The nearer woman wears an orange headdress with a blue band decorated with gold. A small earring hangs from her ear. Her face is young and smooth. Her nose is long and straight. Her lips are slightly parted.
 
@@ -1415,7 +1415,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Madonna and Child Enthroned with Angels and Saints (the Small Maestà), about 1340–1344, tempera and gold on panel. Siena, Pinacoteca Nazionale, inv. 65. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_col_bambino_e_santi,_1342-44_ca._(siena,_pinacoteca_nazionale)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* shows the Virgin enthroned among angels and saints. It is in the Pinacoteca Nazionale of Siena, inv. 65. The national catalogue gives its size as 50.5 by 35 centimetres and dates it about 1340. The Yale University Art Gallery dates it about 1342–1344. The panel is often called the Small Maestà.
+This small panel shows the Virgin enthroned among angels and saints. It is in the Pinacoteca Nazionale of Siena, inv. 65. The national catalogue gives its size as 50.5 by 35 centimetres and dates it about 1340. The Yale University Art Gallery dates it about 1342–1344. The panel is often called the Small Maestà.
 
 The Virgin wears a deep blue mantle and sits on a throne. She holds the Child, who holds a scroll. Angels crowd around her. At the sides stand two female saints. One holds a basket of flowers, and the other a wheel, the sign of Saint Catherine of Alexandria.
 
@@ -1438,7 +1438,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, the Small Maestà, detail of the carpet and the vase of flowers, about 1340–1344, tempera and gold on panel. Siena, Pinacoteca Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_madonna_col_bambino_e_santi,_1342-44_ca._(siena,_pinacoteca_nazionale)_05_tappeto_e_vaso_di_fiori.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*At the foot* of the throne of the Small Maestà lies a carpet. It is shown here in close-up. Its pattern is made of bright stripes of orange, yellow, blue and red. Geometric motifs are scattered across the stripes. The carpet is spread over a floor of coloured tiles.
+At the foot of the throne of the Small Maestà lies a carpet. It is shown here in close-up. Its pattern is made of bright stripes of orange, yellow, blue and red. Geometric motifs are scattered across the stripes. The carpet is spread over a floor of coloured tiles.
 
 On the carpet stands a tall gold vase with two handles. It holds a bunch of white and red flowers. The vase is decorated with fine patterns. It catches the light. The flowers are painted one by one.
 
@@ -1461,7 +1461,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti and workshop, polyptych from Santa Petronilla, about 1340–1350, tempera and gold on panel. Siena, Pinacoteca Nazionale, inv. 77 and related panels. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_polittico_dal_convento_di_s.m._maddalena_fuori_porta_a_tufi,_1342-44_ca._01_(si,_pinacoteca_nazionale).jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This polyptych* comes from the former convent of the Umiliati of Santa Petronilla in Siena, according to the national catalogue. It is now in the Pinacoteca Nazionale, inv. 77. The national catalogue dates it about 1340–1350. The DBI places it in the early 1340s.
+This polyptych comes from the former convent of the Umiliati of Santa Petronilla in Siena, according to the national catalogue. It is now in the Pinacoteca Nazionale, inv. 77. The national catalogue dates it about 1340–1350. The DBI places it in the early 1340s.
 
 In the centre the Madonna embraces the Child. On either side stand Mary Magdalene, with a jar of ointment, and a female saint holding flowers. The national catalogue and the DBI call her Saint Dorothy. At the far left stands Saint John the Evangelist, writing. At the far right stands Saint John the Baptist with a scroll.
 
@@ -1484,7 +1484,7 @@ The photograph shows the panels mounted on a dark red wall. The background has b
   <figcaption>Ambrogio Lorenzetti, polyptych from Santa Petronilla, central panel with the Madonna and Child, about 1340–1350, tempera and gold on panel. Siena, Pinacoteca Nazionale, inv. 77. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_polittico_dal_convento_di_s.m._maddalena_fuori_porta_a_tufi,_1342-44_ca._04_madonna_col_bammbino.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The central panel* of the Santa Petronilla polyptych shows the Madonna and Child. The Virgin presses her cheek against the Child. The Child embraces her. Their faces touch. The gesture is tender.
+The central panel of the Santa Petronilla polyptych shows the Madonna and Child. The Virgin presses her cheek against the Child. The Child embraces her. Their faces touch. The gesture is tender.
 
 The Virgin wears a dark blue mantle over an orange dress. Her face is long and gentle. Her eyes look down. She holds the Child with both hands. Her fingers are long.
 
@@ -1507,7 +1507,7 @@ The photograph shows the panel against a dark red wall. The background has been 
   <figcaption>Ambrogio Lorenzetti, polyptych from Santa Petronilla, predella with the Lamentation over the dead Christ, about 1340–1350, tempera and gold on panel. Siena, Pinacoteca Nazionale, inv. 77a. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_Compianto_su_Cristo_morto_-FG01.jpg">Fabrizio Garrisi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The predella* of the Santa Petronilla polyptych shows the Lamentation over the dead Christ. It measures 52 by 140.5 centimetres, according to the national catalogue. The catalogue lists it as inv. 77a and dates it about 1340–1350. It describes the state of the panel as mediocre. The DBI cites Piero Torriti's study of the polyptych.
+The predella of the Santa Petronilla polyptych shows the Lamentation over the dead Christ. It measures 52 by 140.5 centimetres, according to the national catalogue. The catalogue lists it as inv. 77a and dates it about 1340–1350. It describes the state of the panel as mediocre. The DBI cites Piero Torriti's study of the polyptych.
 
 The dead Christ lies on a white shroud in the foreground. The Virgin, in black, holds his head. Mourners with haloes gather around him. One kisses his feet. Another holds his hand.
 
@@ -1530,7 +1530,7 @@ The photograph was taken in the museum and released under a free licence. It is 
   <figcaption>Ambrogio Lorenzetti, Annunciation, 17 December 1344, tempera and gold on panel. Siena, Pinacoteca Nazionale, inv. 88, from the office of the Gabella in the Palazzo Pubblico. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_Annunciation.jpg">Gleb Simonov</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Annunciation* was painted in 1344 for the office of the Gabella, the tax office of the Commune of Siena. It is now in the Pinacoteca Nazionale, inv. 88. The museum gives its size as 130 by 152 centimetres. The panel was later kept in the Palazzo Pubblico and moved to the gallery in 1839, according to Milanesi. It is Ambrogio's last dated work.
+The Annunciation was painted in 1344 for the office of the Gabella, the tax office of the Commune of Siena. It is now in the Pinacoteca Nazionale, inv. 88. The museum gives its size as 130 by 152 centimetres. The panel was later kept in the Palazzo Pubblico and moved to the gallery in 1839, according to Milanesi. It is Ambrogio's last dated work.
 
 The inscription on the base of the frame gives the date and the names of the officials. Rowley read it as "[A DI] XVII DI DICEMBRE M.CCC.XLIIII FECE AMBROGIO LORENÇI QUESTA TAVOLA". It continues with the names of the chamberlain, Francesco, a monk of San Galgano, and of the other officials. The DBI and the EAM read the day as [X]XVII, that is 27, and Della Valle as 16. The national catalogue gives the year as 1343, but the museum, the DBI, the EAM and the Zeri photo archive all give 1344.
 
@@ -1553,7 +1553,7 @@ The photograph was released into the public domain by its author. It shows the w
   <figcaption>Ambrogio Lorenzetti, Annunciation, detail of the angel, 1344, tempera and gold on panel. Siena, Pinacoteca Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_annunciazione,_dal_palazzo_pubblico,_1344_(si,_pinacoteca_nazionale)_02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The angel* Gabriel is shown here in close-up. He kneels in profile, facing right. He wears a wreath of dark olive leaves. His wings are large and golden. His robe is pink, with a stole patterned in black and gold.
+The angel Gabriel is shown here in close-up. He kneels in profile, facing right. He wears a wreath of dark olive leaves. His wings are large and golden. His robe is pink, with a stole patterned in black and gold.
 
 In his left hand he holds a palm branch. His right hand is raised. The thumb points back over his shoulder. Rowley explained this gesture as a reference to someone not present. The angel seems to say, "Not I, but the One who sent me".
 
@@ -1576,7 +1576,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, Annunciation, detail of the Virgin, 1344, tempera and gold on panel. Siena, Pinacoteca Nazionale. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_annunciazione,_dal_palazzo_pubblico,_1344_(si,_pinacoteca_nazionale)_05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The Virgin* of the Annunciation is shown here in close-up. She is seen in profile, facing left. She raises her eyes upwards. Her hands are crossed on her breast. Her expression is one of calm acceptance.
+The Virgin of the Annunciation is shown here in close-up. She is seen in profile, facing left. She raises her eyes upwards. Her hands are crossed on her breast. Her expression is one of calm acceptance.
 
 She wears a deep blue mantle with a gold border. A gold star is painted on her shoulder. Under the mantle she wears a red dress. A small earring hangs from her ear. Her hair is golden.
 
@@ -1599,7 +1599,7 @@ The photograph was taken in the museum. It is large enough for a zoom. The colou
   <figcaption>Ambrogio Lorenzetti, The Charity of Saint Nicholas, about 1342–1344, tempera and gold on panel. Paris, Musée du Louvre, RF 2096. Photo: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_lorenzetti,_san_nicola_dota_tre_fanciulle_povere,_1342-44_ca._(louvre)_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This small panel* shows Saint Nicholas giving a dowry to three poor girls. It is in the Musée du Louvre in Paris, inv. RF 2096. The Yale catalogue gives its size as 30 by 20.5 centimetres and dates it about 1342–1344. The EAM gives the older inventory number 1562A.
+This small panel shows Saint Nicholas giving a dowry to three poor girls. It is in the Musée du Louvre in Paris, inv. RF 2096. The Yale catalogue gives its size as 30 by 20.5 centimetres and dates it about 1342–1344. The EAM gives the older inventory number 1562A.
 
 Nicholas stands outside the house at the left. He wears a pink robe and has a halo. He stands on tiptoe and reaches up to a high window, through which he throws the gold. Inside, the three girls sleep in a bed. Their father sleeps leaning on a chest at the foot of the bed.
 
@@ -1622,7 +1622,7 @@ The photograph shows the panel close up. It is large enough for a zoom. The colo
   <figcaption>Ambrogio Lorenzetti, The Charity of Saint Martin, about 1342–1344, tempera and gold on panel. New Haven, Yale University Art Gallery, inv. 1871.11. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Saint_Martin_of_Tours_Dividing_His_Cloak_with_a_Beggar_-_1871.11_-_Yale_University_Art_Gallery.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This small panel* shows Saint Martin dividing his cloak with a beggar. It is in the Yale University Art Gallery in New Haven, inv. 1871.11. The Yale catalogue gives its size as 29.9 by 20.9 centimetres and dates it about 1342–1344. It was in the church of San Benedetto fuori Porta Tufi in Siena by 1734. It later belonged to James Jackson Jarves<a href="/endnotes.html#fn-james-jackson-jarves" class="footnote"><sup>10</sup></a>, whose collection was bought by Yale University.
+This small panel shows Saint Martin dividing his cloak with a beggar. It is in the Yale University Art Gallery in New Haven, inv. 1871.11. The Yale catalogue gives its size as 29.9 by 20.9 centimetres and dates it about 1342–1344. It was in the church of San Benedetto fuori Porta Tufi in Siena by 1734. It later belonged to James Jackson Jarves<a href="/endnotes.html#fn-james-jackson-jarves" class="footnote"><sup>10</sup></a>, whose collection was bought by Yale University.
 
 According to the legend, Martin was a soldier who met a poor man in the cold. He cut his cloak in two with his sword and gave half to the beggar. The following night Christ appeared to him wearing the half of the cloak. Martin later became bishop of Tours. The Yale catalogue quotes the legend at length.
 
@@ -1645,7 +1645,7 @@ The image is a public-domain reproduction from the museum. The background has be
   <figcaption>Ambrogio Lorenzetti, Saint John the Baptist, pinnacle from the altarpiece of Saint Crescentius, about 1337–1342, tempera on poplar panel. Copenhagen, Statens Museum for Kunst, KMS8314. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti,_Johannes_D%C3%B8beren,_,_KMS8314,_Statens_Museum_for_Kunst.jpg">Statens Museum for Kunst</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This panel* shows Saint John the Baptist. It is in the Statens Museum for Kunst in Copenhagen, inv. KMS8314. The museum dates it about 1337–1342 and gives its size as 52.3 by 47 centimetres. It is painted in tempera on poplar. The museum acquired it in 2003.
+This panel shows Saint John the Baptist. It is in the Statens Museum for Kunst in Copenhagen, inv. KMS8314. The museum dates it about 1337–1342 and gives its size as 52.3 by 47 centimetres. It is painted in tempera on poplar. The museum acquired it in 2003.
 
 The museum connects the panel with the altarpiece of Saint Crescentius in Siena Cathedral. The central panel of that altarpiece is the Presentation in the Temple, now in the Uffizi. According to the museum, only the pinnacle with John the Baptist can be securely assigned to Ambrogio's altarpiece. The panel therefore preserves part of one of Ambrogio's most important commissions. The other parts of the altarpiece, apart from the Presentation, are lost.
 
@@ -1668,7 +1668,7 @@ The image was released into the public domain by the museum. The background has 
   <figcaption>Ambrogio Lorenzetti, Saint Elizabeth of Hungary, about 1335–1340, tempera and gold on panel. Boston, Isabella Stewart Gardner Museum, P15n10. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Ambrogio_Lorenzetti_-_Saint_Elizabeth_of_Hungary_-_P15n10_-_Isabella_Stewart_Gardner_Museum.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
-*This pinnacle* shows Saint Elizabeth of Hungary. It is in the Isabella Stewart Gardner Museum in Boston, P15n10. The museum gives its size as 36.5 by 25 centimetres. Its online record dates it broadly 1319–1347. The guide to the room where it hangs dates it about 1335–1340.
+This pinnacle shows Saint Elizabeth of Hungary. It is in the Isabella Stewart Gardner Museum in Boston, P15n10. The museum gives its size as 36.5 by 25 centimetres. Its online record dates it broadly 1319–1347. The guide to the room where it hangs dates it about 1335–1340.
 
 Elizabeth was the daughter of the king of Hungary. She lived from 1207 to 1231 and gave up the world to care for the sick and the poor. She became a Franciscan tertiary and was canonised in 1235. In art she is often shown with roses. According to a legend, the bread she carried to the poor turned into roses.
 
@@ -1691,7 +1691,7 @@ The image is a public-domain reproduction from the museum. The background has be
   <figcaption>Ambrogio Lorenzetti, The Crucifixion, about 1345, tempera and gold on panel. Cambridge (Massachusetts), Harvard Art Museums, Fogg Museum, inv. 1939.113. Detail cropped and background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:The_Crucifixion,_Ambrogio_Lorenzetti,_Italy,_c._1345,_tempera_and_gold_on_panel_-_Fogg_Art_Museum,_Harvard_University_-_DSC01080.jpg">Daderot</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This panel* shows the Crucifixion. It is in the Fogg Museum of the Harvard Art Museums, inv. 1939.113. The museum dates it about 1345. It was given by Paul J. Sachs in honour of the thirtieth year of Edward W. Forbes as director of the Fogg Museum. The museum records that the panel was previously attributed to [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html).
+This panel shows the Crucifixion. It is in the Fogg Museum of the Harvard Art Museums, inv. 1939.113. The museum dates it about 1345. It was given by Paul J. Sachs in honour of the thirtieth year of Edward W. Forbes as director of the Fogg Museum. The museum records that the panel was previously attributed to [Pietro Cavallini](/Content/Artists/XIII-c/Pietro-Cavallini.html).
 
 Christ hangs on the cross at the top of the panel. Four blue angels fly around him and collect his blood. Below, a crowd of soldiers on horseback and on foot fills the scene. They carry red banners and lances. The crowd is dense and agitated.
 
