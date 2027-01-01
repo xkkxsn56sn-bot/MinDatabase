@@ -21003,6 +21003,34 @@
       "sha256": "8279d815a50d8bdbf47003633412902a176e9bc1e86ff0767da44cf3fcf239e2"
     },
     {
+      "path": "Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-23-zoom.jpg",
+      "width": 1700,
+      "height": 1340,
+      "bytes": 640790,
+      "sha256": "02ffe0d6925ce5dd8e17eea042331be2a424e5e13935451153c74bc0fe3b7ac9"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-25-zoom.jpg",
+      "width": 1780,
+      "height": 1100,
+      "bytes": 601487,
+      "sha256": "496bdce0f7c83ced7097709ab44e4e17ca321ab67c9e83e57b2d408813c7ff5e"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-26-zoom.jpg",
+      "width": 1640,
+      "height": 1100,
+      "bytes": 565862,
+      "sha256": "5fb1cdc53d9fb484c523dc6097ec5a9b8a3ddb91d12a325527e8eff14ab81290"
+    },
+    {
+      "path": "Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-27-zoom.jpg",
+      "width": 3000,
+      "height": 2167,
+      "bytes": 1354218,
+      "sha256": "dffa01cec6ac3cd6f5edd5b7935db6ce6a3fbdc3d06f159cba0d87b5d5439ffe"
+    },
+    {
       "path": "Images/Maestro-della-Croce-di-Castelfiorentino/maestro-della-croce-di-castelfiorentino-06-zoom.jpg",
       "width": 1467,
       "height": 1922,

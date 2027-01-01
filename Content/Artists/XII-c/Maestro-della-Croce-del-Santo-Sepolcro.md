@@ -1,84 +1,75 @@
 ---
 layout: entry
 title: "Maestro della Croce del Santo Sepolcro"
-subtitle: "Conventional name for the painter of Cross no. 15 in the Museo Nazionale di San Matteo in Pisa, a narrative cross with the living Christ from the Hospitaller church of the Santo Sepolcro"
-dates: "The cross dated from the second half of the twelfth century to the middle of the thirteenth in the literature; 1150–1199 in the national catalogue"
+subtitle: "The unnamed painter of a cross with the living Christ and ten scenes, made for Pisa and now in the Museo Nazionale di San Matteo"
+dates: "Known from one cross, dated in the literature from the eleventh century to the thirteenth; 1150–1199 in the national catalogue"
 century: "XII"
 
 meta:
   - title: "CORE DATA"
     pairs:
       - label: "Name"
-        value: "Maestro della Croce del Santo Sepolcro, a descriptive name from the church the cross came from; the national catalogue gives it to the Pisan milieu (ambito pisano), the Fondazione Zeri to an anonymous Pisan painter of the twelfth century"
-      - label: "Name-piece"
-        value: "Painted cross with Christ triumphant and ten scenes from the Last Supper to the Pentecost, tempera and gold on panel, 282 × 236 cm (284 × 240 in Garrison). Pisa, Museo Nazionale di San Matteo, inv. 1578, formerly no. 15 of the civic museum"
-      - label: "Other works"
-        value: "None attributed with confidence; Sirén grouped the cross with those of San Frediano, Rosano and the Accademia in Florence as the work of one workshop"
-      - label: "Documents"
-        value: "None: no document, signature or medieval source names the painter or the patron"
+        value: "Conventional, taken from the church of the Santo Sepolcro in Pisa"
+      - label: "Work"
+        value: "Painted cross, Pisa, Museo Nazionale di San Matteo, inv. 1578, formerly no. 15 of the civic museum"
+      - label: "Technique"
+        value: "Tempera and gilding on panel"
+      - label: "Size"
+        value: "282 × 236 cm (national catalogue, Fondazione Zeri); 284 × 240 cm (Garrison)"
 
   - title: "IDENTITY AND LIMITS"
     list:
-      - "A name drawn from the provenance of one cross, not from a reconstructed body of work"
-      - "Date disputed by more than a century, from the time of the Santa Marta cross (Crowe and Cavalcaselle) to the middle of the thirteenth century (Sirén)"
-      - "The early history of the cross is uncertain: the cross seen by Da Morrona and Rosini in the Ospedale di Santa Chiara does not match it"
-      - "The original place of the cross in the church is unknown"
+      - "No signature, no document and no early mention of a painter"
+      - "One work; no other painting is securely given to the same hand"
+      - "The original place of the cross inside the church is not recorded"
 
   - title: "CHRONOLOGY"
     pairs:
       - label: "1113"
-        value: "A Hospitaller house with church and hostel at the Santo Sepolcro is first documented (Enciclopedia dell'Arte Medievale)"
+        value: "A Hospitaller house with church and hostel is already documented on the site (Ascani)"
       - label: "Third quarter of the 12th c."
-        value: "The present church built by Diotisalvi, according to the Enciclopedia dell'Arte Medievale"
-      - label: "1150–1199"
-        value: "Date of the cross in the national catalogue; second half of the twelfth century also in the exhibition catalogue of 2005"
+        value: "Building of the present church (Ascani)"
       - label: "1863"
-        value: "The cross leaves the church, according to the national catalogue; Crowe and Cavalcaselle call it recently discovered there"
-      - label: "Late nineteenth century"
-        value: "Shown in the Duecento room of the new civic museum of Pisa as no. 15"
+        value: "The cross leaves the church (national catalogue)"
+      - label: "Late 19th c."
+        value: "In the new civic museum of Pisa"
       - label: "1937"
         value: "Shown at the Mostra giottesca in Florence"
       - label: "1984–1985"
-        value: "Restoration by Giannitrapani (national catalogue)"
+        value: "Restoration (national catalogue)"
 
   - title: "KEY WORKS"
     list:
-      - "Painted cross with Christ triumphant and scenes from the Last Supper to the Pentecost, Pisa, Museo Nazionale di San Matteo, inv. 1578"
+      - "The cross from the Santo Sepolcro, with the Last Supper, the Washing of the Feet, the Mocking, the Crucifixion, the women at the tomb, Emmaus, two appearances of Christ, the Ascension and the Pentecost"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
     list:
-      - "Date: same period as the Santa Marta cross, which they put in the eleventh century (Crowe and Cavalcaselle, 1886); end of the twelfth century (van Marle, 1923; Garrison, 1949); c. 1220 (Sandberg-Vavalà, 1929); middle of the thirteenth century (Sirén, 1922); 1150–1199 (national catalogue)"
-      - "Workshop: one atelier with San Frediano, Rosano and the Accademia cross, the 'Maestro Tedice' (Sirén); a later and different manner (Sandberg-Vavalà)"
-      - "The first scene: the Mocking (Sandberg-Vavalà, Garrison, national catalogue) or the Capture (Crowe and Cavalcaselle, Sirén)"
-      - "The top panel: an Ascension (Sirén, van Marle, Sandberg-Vavalà, Garrison, national catalogue); the Saviour in glory with the Virgin, an angel and apostles (Crowe and Cavalcaselle); an Assumption in one photograph caption of the national catalogue"
-      - "The cross in the men's hall of the Ospedale di Santa Chiara: identified with this cross by the national catalogue; described with features this cross does not have by Da Morrona (1792)"
+      - "Maestro Tedice: a workshop proposed by Sirén for this cross and those of San Frediano, Rosano and Uffizi 432; rejected by Sandberg-Vavalà"
+      - "Marturi Psalter, Florence, Biblioteca Medicea Laurenziana, Plut. 17.3: its Crucifixion was once given to the painter of this cross, as Tartuferi reports"
+      - "The cross seen by Da Morrona in the hospital of Santa Chiara: identified with this one in the national catalogue, but described differently"
 
   - title: "STYLE AND FORMATION"
     list:
-      - "A living Christ, frontal and rigid, with open eyes, a raised halo set with stones and the feet nailed side by side"
-      - "Ten small scenes in bright colours on gold, seven of them under arcaded loggias"
-      - "Byzantine compositions with Western details: the square table of the Last Supper, the conical cap of the Mocking, the blind Longinus"
-      - "Linked by its readers to book painting: Byzantine miniatures (Sirén), Umbro-Roman Bibles (Burresi and Caleca), the first phase of Pisan illumination (Carli)"
+      - "Strong outlines and flat colour, compared with book painting by several scholars"
+      - "Byzantine and western types side by side in the small scenes"
+      - "Conical cap, blind Longinus and vessel for the blood: rare motifs, studied by Sandberg-Vavalà"
 
   - title: "PATRONAGE AND SETTING"
     list:
-      - "The Hospitaller church of the Santo Sepolcro, an octagon by Diotisalvi on the bank of the Arno, modelled on buildings in Jerusalem"
-      - "A tradition, without documents, that gave the house to the Templars (Grassi, 1838)"
-      - "A programme of the Passion, the appearances and the Pentecost, read by the national catalogue as Eucharistic"
+      - "Church of the Hospitallers, a double octagon on the Arno built by Diotisalvi"
+      - "Patron unknown"
+      - "Perhaps placed above a screen between nave and sanctuary (national catalogue)"
 
   - title: "RECEPTION AND LEGACY"
     list:
-      - "For Sandberg-Vavalà the last cross of the early Pisan group and the first sign of the new Byzantine manner in Pisa"
-      - "Close to the cross from Santa Cristina, now in Siena, for Sandberg-Vavalà and Caleca"
-      - "Hung beside Cross no. 20 in the museum since the nineteenth century; for Sandberg-Vavalà the two show the worst and the best of one moment"
+      - "Cross no. 20: its types and its double Emmaus derive from this cross for Sandberg-Vavalà"
+      - "Enrico di Tedice: took from it the shape, the side scenes and the upright Christ, according to Ascani"
 
 scholars:
-  - title: "Arslan, Wart"
-    url: "/scholars.html#arslan-wart"
   - title: "Ascani, Valerio"
     url: "/scholars.html#ascani-valerio"
-  - title: "Boskovits, Miklós"
-    url: "/scholars.html#boskovits-miklos"
+  - title: "Bianchi, Fabrizio"
+    url: "/scholars.html#bianchi-fabrizio"
   - title: "Burresi, Mariagiulia"
     url: "/scholars.html#burresi-mariagiulia"
   - title: "Caleca, Antonino"
@@ -93,6 +84,8 @@ scholars:
     url: "/scholars.html#da-morrona-alessandro"
   - title: "Garrison, Edward B."
     url: "/scholars.html#garrison-edward"
+  - title: "Monciatti, Alessio"
+    url: "/scholars.html#monciatti-alessio"
   - title: "Rosini, Giovanni"
     url: "/scholars.html#rosini-giovanni"
   - title: "Sandberg-Vavalà, Evelyn"
@@ -113,321 +106,32 @@ scholars:
 
 ## Introduction
 
-The *Maestro della Croce del Santo Sepolcro* is the conventional name of the painter of a large painted cross in the Museo Nazionale di San Matteo in Pisa. The cross came from the church of the Santo Sepolcro, a Hospitaller church on the bank of the Arno. In the literature it is usually called Cross no. 15, from its number in the old civic museum of Pisa, and its present inventory number is 1578. It measures 282 by 236 centimetres according to the national catalogue and the Fondazione Zeri, and 284 by 240 according to [Edward Garrison](/scholars.html#garrison-edward). It is painted in tempera and gold on panel.
-
-The cross shows Christ alive, standing upright before the cross with his eyes open. Around him are ten small scenes, from the Last Supper to the Pentecost. The Last Supper and the Washing of the Feet fill the ends of the arms, and six scenes stand in two columns beside his body. An Ascension fills the top panel, and the Pentecost fills the panel at the foot. Sirén found the scenes unusually large and rich in figures.
-
-No document, signature or early source names the painter. The national catalogue assigns the cross to the Pisan milieu, and the Fondazione Zeri to an anonymous Pisan painter of the twelfth century. The name used on this page comes from the provenance of the cross and does not rest on any group of works. [Osvald Sirén](/scholars.html#siren-osvald) gave the cross, with others, to a single workshop, but later writers did not accept the group. The painter is therefore known from this one cross.
-
-The cross has been dated over more than a century. The national catalogue gives the second half of the twelfth century, between 1150 and 1199. Garrison wrote the late twelfth century, and [Raimond van Marle](/scholars.html#van-marle-raimond) the end of the twelfth. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn) proposed about 1220, and Sirén the middle of the thirteenth century. Each of these dates places the cross differently in the history of Pisan painting.
-
-The early history of the cross is also less certain than the catalogue suggests. The national catalogue identifies it with a cross that writers of 1792 and 1839 saw in the Ospedale di Santa Chiara in Pisa. Their descriptions, however, do not fit this cross. In 1886 Crowe and Cavalcaselle described it as recently discovered in the church of the Santo Sepolcro. This entry sets out the evidence on each point and does not choose where the sources disagree.
-
-The entry first considers the name and the literature, then the church of the Santo Sepolcro. Two sections follow the history of the cross from the church to the museum and describe its programme. The last two discuss its style and its date, with the related crosses of San Frediano, Rosano, Santa Cristina and Cross no. 20. The catalogue presents the cross and its details, the church, the cross from Santa Cristina and the room of the museum.
-
-## The Name and the Literature
-
-*The* name Maestro della Croce del Santo Sepolcro is not found in the printed studies of the cross. It belongs to recent popular writing on the museum, where it serves as a caption. The national catalogue, the Fondazione Zeri, the *Enciclopedia dell'Arte Medievale*, the *Dizionario Biografico degli Italiani* and Garrison give no name to the painter. Most writers call the work simply Cross no. 15, or the cross from the Santo Sepolcro. The page keeps the name because it is the one under which the painter is known on this site.
-
-The number 15 goes back to the civic museum of Pisa. According to the national catalogue, the cross was registered as no. 15 in the museum catalogues of [Igino Benvenuto Supino](/scholars.html#supino-igino-benvenuto), of 1894, and of Augusto Bellini Pietri, of 1906. Sirén recorded it in 1922 as number 15 in the second room, and Garrison in 1949 as no. 15 in room II. The national catalogue still uses the number to identify the work. The Fondazione Zeri files its photographs under the Galleria di Pisa, Crocifisso n. 15.
-
-The first writers on the cross are disputed. [Alessandro Da Morrona](/scholars.html#da-morrona-alessandro), in 1792, and [Giovanni Rosini](/scholars.html#rosini-giovanni), in 1839, described a cross in the Ospedale di Santa Chiara, and the national catalogue identifies it with this one. Rosini also mentioned a Christ in the church of San Sepolcro, which seemed to him Greek and of which, he wrote, only the head remained. [Joseph Archer Crowe](/scholars.html#crowe-joseph-archer) and [Giovanni Battista Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista) gave the first full description of the cross in 1886. They placed it in the same period as the cross of Santa Marta in Pisa, which they dated to the eleventh century.
-
-The twentieth century placed the cross in the Pisan school. [Adolfo Venturi](/scholars.html#venturi-adolfo), in 1907, dated it between the end of the twelfth and the beginning of the thirteenth century, according to the national catalogue. Sirén, in 1922, gave it to the workshop that he called Maestro Tedice and dated it to the middle of the thirteenth century. Van Marle, in 1923, gave it to the Tuscan school of the end of the twelfth century. Sandberg-Vavalà, in 1929, described it at length and dated it about 1220.
-
-Later studies are summarised mainly in the national catalogue. [Giorgio Vigni](/scholars.html#vigni-giorgio), in 1950, saw in its firm drawing a technique close to the illumination of the time, with Lucchese accents. [Enzo Carli](/scholars.html#carli-enzo), in 1974, related it to the first phase of Pisan illumination, linked to Florentine book painting of the middle of the twelfth century. [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) and [Antonino Caleca](/scholars.html#caleca-antonino), in 1993, placed it in the current of the Umbro-Roman Bibles. Caleca, in 1994, assigned it to the period of the upper painting of the San Frediano cross, which cannot be later than the end of the twelfth century.
-
-Some judgements have been severe. Crowe and Cavalcaselle found the execution very crude and the colouring tiresomely reddish. Sirén thought the figure of Christ one of the most abstract and ornamental crosses of the thirteenth century that he knew. Sandberg-Vavalà called the painter a mediocre follower, more suited to miniatures than to large figures. All of them, however, found the small scenes the most interesting part of the work.
-
-## The Church of the Santo Sepolcro
-
-*The* church of the Santo Sepolcro stands on the south bank of the Arno in Pisa. It belonged to the Hospitallers, the military order of Saint John of Jerusalem. According to the *Enciclopedia dell'Arte Medievale*, a house of the order, with a church and a hostel, is documented there as early as 1113. The present building renewed that earlier house. The national catalogue records an earlier dedication of the church to the Holy Trinity.
-
-The present church was built by the architect Diotisalvi. Two inscriptions preserve his name, one on the Baptistery of Pisa and one on the Santo Sepolcro. According to [Valerio Ascani](/scholars.html#ascani-valerio), in the *Enciclopedia dell'Arte Medievale*, the likeness between the two buildings leaves no doubt that the architect was the same. The Baptistery was founded in 1152 or 1153, depending on the calendar used. Ascani dates the Santo Sepolcro a little later, to the third quarter of the twelfth century, because of the carved decoration of its north portal.
-
-The church is a double octagon with a tall pyramidal roof. Eight piers carry pointed arches around the central space. Ascani relates the plan to buildings in Jerusalem, the Dome of the Rock and the small octagons of the Dome of the Chain and of the Ascension on the Mount of Olives. These references suggest that the architect knew the buildings of the Holy Land at first hand. The dedication to the Holy Sepulchre makes the link with Jerusalem explicit.
-
-Older writers also linked the church to the Templars. Da Morrona described the palace beside it as one of the oldest convents of the Templars, while recording the hospital of the Hospitallers. Ranieri Grassi, in 1838, reported that some held that the Templars had owned it, but added that no one knew on what documents. He was certain only that it had been a commandery of the Knights of Malta. No document is known that supports the Templar tradition.
-
-The cross probably belonged to this church. The national catalogue gives the church of San Sepolcro as its original place, and Garrison gives the priory of San Sepolcro as its provenance. Crowe and Cavalcaselle described it in 1886 as recently discovered in the church. No source says where it stood inside the building. The national catalogue suggests that it may have stood above a screen between the nave and the sanctuary, close to the place of the liturgy.
-
-The dates of the church and of the cross may overlap. If the church was built in the third quarter of the twelfth century, a cross of the second half of the century could have been made for it. No document of 1138 is known for the church. The documented date is 1113. A date of 1138 does appear in van Marle a few lines after the Santo Sepolcro cross, but it belongs to the cross of Sarzana.
-
-## From the Church to the Museum
-
-*The* national catalogue gives the cross an early history in the Ospedale di Santa Chiara. It states that Rosini saw it in the men's hall of the hospital and read an inscription with the name of Giunta. Da Morrona had seen the panel there before him and had read only the letters VS at the start of the second line. On this reading, the cross left the church of the Santo Sepolcro before 1792. The sources quoted, however, describe a different cross.
-
-Da Morrona's description is precise. In 1792 he saw a cross above the door of the men's hospital, painted in the manner of [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html). It had two half-length figures at the ends of the arms and a small half-length figure in a roundel at the top. The feet of Christ were fixed with a single nail, and the inscription below them was burnt by a lamp, except for the letters VS. Cross no. 15 has scenes at the ends of the arms, an Ascension at the top and two nails in the feet.
-
-Rosini also kept the two crosses apart. In 1839 he described the cross of the hospital as a Christ by Giunta, much damaged, which had always hung on the entrance wall of the great men's hall. In another passage he mentioned the Christ of San Sepolcro, which seemed to him Greek. He did not connect the two. The identification therefore appears to be a later step, taken by the national catalogue.
-
-Other sources keep the cross in its church until the middle of the century. The national catalogue gives 1863 as the year when it left the church. Crowe and Cavalcaselle wrote in 1886 that it had been recently discovered in the church of San Sepolcro. Garrison gives the priory of San Sepolcro as its provenance. None of these sources mentions the hospital.
-
-Toward the end of the nineteenth century the cross entered the new civic museum of Pisa. According to the national catalogue, it was shown in the room of the Duecento. Sirén saw it in the second room in 1922, and Sandberg-Vavalà in the room of the thirteenth century, beside Cross no. 20. It was shown at the Mostra giottesca in Florence in 1937. The collections later passed to the Museo Nazionale di San Matteo, where the national catalogue recorded the cross in the first room.
-
-The cross was restored in 1984–1985 by Giannitrapani, according to the national catalogue. No report of the restoration has been found. Sirén had noted in 1922 that another Pisan cross, that of Santa Marta, had been repainted with dark colours in recent times. He said nothing of the kind about Cross no. 15.
-
-## The Programme of the Cross
-
-*Christ* stands upright before the cross, alive, with his eyes open. His body is frontal and rigid, and his head is only slightly inclined. His hands are small, with the fingers pressed together, and his feet rest side by side on an octagonal support, each fixed with a nail. His halo is raised and was once set with three stones, whose holes remain. Above it, the inscription is painted in white on a red panel.
-
-The cross is decorated with several borders. Sandberg-Vavalà described a blue tree with a shell border in blue and white, a scarlet strip, a dark brown band with red threads and knots, and a blue strip between red lines. The national catalogue describes the outer border as red and the inner one as decorated with half palmettes. The cross has lost its outer frame and the top of its upper panel. The back keeps a stucco ground with traces of scroll decoration.
-
-The ten scenes begin at the ends of the arms. On the left is the Last Supper, at a rectangular table, and on the right the Washing of the Feet. Six scenes follow in the two columns beside the body: the Mocking and the Crucifixion, the holy women at the tomb and the double scene of Emmaus, and two appearances of Christ to the apostles. The Ascension fills the top panel and the Pentecost the panel at the foot. The story therefore runs from the evening before the Passion to the coming of the Spirit.
-
-The readings of the scenes differ. Crowe and Cavalcaselle and Sirén read the first scene as the Capture, while Sandberg-Vavalà, Garrison and the national catalogue read it as the Mocking. In the lowest pair, Sandberg-Vavalà, Garrison and van Marle see an appearance at table on the left and an appearance behind closed doors on the right. The national catalogue reverses the two, and Sirén read the first as Christ distributing communion. The photographs confirm the order of Sandberg-Vavalà and Garrison.
-
-The top panel has also been read in more than one way. Sirén, van Marle, Sandberg-Vavalà, Garrison and the national catalogue call it an Ascension. The disc with Christ is lost, and only the lower part of the scene remains, with the Virgin praying between two angels, the apostles and angels in flight above. Crowe and Cavalcaselle described a Saviour in glory with the Virgin, an angel and six apostles. One photograph in the archive of the national catalogue is labelled as an Assumption.
-
-The national catalogue reads the programme as Eucharistic. The cycle includes the Last Supper and the rare Washing of the Feet, and it ends with the Pentecost. The living Christ expresses victory over death, in the words of the catalogue. Sandberg-Vavalà observed that the Crucifixion scene is rare on painted crosses and appears only on certain Pisan crosses. No source links the programme to the dedication of the church.
-
-## Byzantium and the Romanesque
-
-*Most* writers have found a mixture of Byzantine and Western elements in the cross. Sirén found the scenes fairly purely Byzantine in iconography, with thin architectural settings and figures with large staring eyes and curved noses. Sandberg-Vavalà, on the other hand, found the strongest tendency of the scenes to be Western. She counted three scenes as clearly Byzantine, the Ascension, the Crucifixion and the Washing of the Feet. The Last Supper and the Pentecost seemed to her Western.
-
-Van Marle listed the features that he thought foreign to Byzantine art. Instead of domes the buildings have flat roofs on arcades. The table of the Last Supper is square, and the Emmaus scene shows the pilgrims entering the house and seated with Christ at table. There are also, in his view, too many appearances after the death of Christ for so short a series. The Mocking, too, was rare in that period.
-
-Sandberg-Vavalà stressed the drama of certain scenes. In the Mocking, Christ stands among his persecutors, who place a conical cap on his head, while two men point at him and a kneeling man seems to snatch his sceptre. She compared its violence with Romanesque works from north of the Alps. In the Crucifixion she noted the blind Longinus, who points to his half-closed eyes, a legend that she traced to the *Golden Legend*. She also noted a man who collects the blood of Christ in a cup, a detail she knew from no other work.
-
-The architecture of the scenes is unusual. According to Sandberg-Vavalà, seven of the ten scenes take place under arcaded loggias, with thin columns and light structures above them. She saw them as a free reworking of the architecture of the San Frediano and Rosano crosses. In their symmetry and in the space they give to the figures she found the signs of a growing Byzantine influence. The Western and Romanesque character of the scenes, which all critics had noted, remained.
-
-The style of the scenes has been related to book painting. Sirén thought that the manner of the painter came from miniature painting and asked whether the scenes reflected the illustrated Exultet rolls hung from pulpits. Sandberg-Vavalà wrote that the painter was more suited to miniature than to large-scale painting. Burresi and Caleca related the cross to the Umbro-Roman Bibles, unlike the illuminators of the Calci Bible, who followed Byzantine models. Carli related it to the first phase of Pisan illumination.
-
-Two recent reference works put the cross in different places. In the *Dizionario Biografico degli Italiani*, [Angelo Tartuferi](/scholars.html#tartuferi-angelo) names the masters of the crosses of the Santo Sepolcro and of San Matteo together. He describes their art as refined and of almost exclusively Byzantine reference. In the *Enciclopedia dell'Arte Medievale*, Ascani dates the cross to the beginning of the thirteenth century. He describes its small scenes as lively and popular in character, and places it in the local tradition rather than among the new Byzantine works.
-
-## The Date and the Kin Crosses
-
-*The* national catalogue dates the cross between 1150 and 1199, on the grounds of the literature and of style. The Fondazione Zeri gives 1175–1199, but calls this the third quarter of the century, and it also records a date of 1240–1260. The exhibition catalogue of 2005 places the crosses of San Frediano, of the Santo Sepolcro and of Santa Cristina in the second half of the twelfth century. Garrison wrote the late twelfth century, and van Marle the end of the twelfth. Ascani dates the cross to the beginning of the thirteenth century.
-
-Later dates were proposed in the early twentieth century. Sirén dated the cross to the middle of the thirteenth century, in a workshop active at the same time as Giunta Pisano. The national catalogue attributes to him a date in the twelfth century, but his text places the cross in the thirteenth. Sandberg-Vavalà placed the cross about 1220, in the generation before [Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html). Crowe and Cavalcaselle, on the other hand, placed it in the same period as the Santa Marta cross, which they dated to the eleventh century.
-
-Sirén grouped the cross with three others. He thought that the crosses of [San Frediano](/Content/Artists/XII-c/Maestro-della-Croce-di-San-Frediano.html) in Pisa and of [Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html) came from the same workshop, perhaps from the same hand, and added a cross then in the Accademia in Florence. He proposed the name Maestro Tedice for this workshop, after the father of Enrico di Tedice. Sandberg-Vavalà rejected the group, because she dated San Frediano and Rosano to the twelfth century and found the manner of Cross no. 15 entirely different. She allowed that Sirén's name might suit this cross alone, in the generation of Enrico's father.
-
-The closest relative of the cross may be the cross from Santa Cristina in Pisa, now in Siena. According to Sandberg-Vavalà, it remained in Pisa until 1563 and then passed to Siena, where it is kept as the cross before which Saint Catherine received the stigmata. She found its Christ close to that of Cross no. 15 and its loincloth knotted in the same way. Caleca, according to the national catalogue, assigned both crosses to the period and area of the upper painting of the San Frediano cross. The cross from Santa Cristina is discussed in the catalogue below.
-
-Cross no. 20 has hung beside Cross no. 15 since the nineteenth century. Sandberg-Vavalà considered the two crosses contemporary, the second by a more advanced painter who achieved a masterpiece with much the same materials. She also derived the double scene of Emmaus in [Cross no. 20](/Content/Artists/XIII-c/Maestro-della-Croce-n-20.html) from Cross no. 15. The national catalogue dates Cross no. 20 between 1200 and 1210. If Cross no. 15 belongs to the second half of the twelfth century, it would precede Cross no. 20 rather than accompany it.
-
-Several questions remain open. The place of the cross in the church, its path to the museum and the restoration of 1984–1985 are not documented in any published source found. The date ranges from the twelfth to the thirteenth century, and no other work has been securely given to the painter. The views of Burresi and Caleca 1993, Caleca 1994, Carli 1958, 1974 and 1994, Vigni 1950, [Miklós Boskovits](/scholars.html#boskovits-miklos) in 1993, [Wart Arslan](/scholars.html#arslan-wart) in 1936 and the museum catalogues of 1894 and 1906 are given here as reported by the national catalogue, where it reports them.
-
-## Catalogue
-
-### The Cross No. 15
+The *Maestro della Croce del Santo Sepolcro* is the conventional name of a painter known from one work. This is a large painted cross in the Museo Nazionale di San Matteo in Pisa. It came from the church of the Santo Sepolcro, which belonged to the Hospitallers. No signature, document or early writer names the painter.
 
 <figure>
   <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-02.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-02-zoom.jpg" alt="A large painted cross on a black ground. A living Christ with open eyes and a gold halo stands upright, his pale arms stretched along a blue band and his feet resting on an octagonal support. Small gold-ground scenes fill the ends of the arms, two columns beside the body, a top panel with figures and a panel at the foot.">
   <figcaption>Maestro della Croce del Santo Sepolcro, Painted Cross with Christ Triumphant and Scenes from the Last Supper to the Pentecost, 1150–1199 according to the national catalogue, tempera and gold on panel, 282 × 236 cm. Pisa, Museo Nazionale di San Matteo, inv. 1578 (formerly no. 15), from the church of the Santo Sepolcro. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* cross is the only work of the painter and the source of his name. It hangs in the Museo Nazionale di San Matteo in Pisa, among the early painted crosses of the city. It is a large shaped cross in tempera and gold on panel. The national catalogue and the Fondazione Zeri give its size as 282 by 236 centimetres, and Garrison as 284 by 240. Its inventory number is 1578, and it was formerly no. 15 of the civic museum.
+Christ is shown alive, upright and with open eyes. Ten small scenes surround him, from the Last Supper to the Pentecost. [Evelyn Sandberg-Vavalà](/scholars.html#sandberg-vavala-evelyn), in her book of 1929 on the painted cross in Italy, found that no other cross carries more.
 
-The shape follows a common type of the twelfth century. A long upright and a crossbar carry the body of Christ, and the upright widens beside the body into two side panels. The ends of the crossbar form two square panels, and a panel at the top and another at the foot complete the cross. Every panel holds a scene, so that the cross carries ten scenes around the figure of Christ. Sirén noted that the scenes take an unusually large space, at the expense of the main figure.
+Scholars agree that the cross is Tuscan, and nearly all call it Pisan. They do not agree on its date. Proposals run from the eleventh century to the thirteenth, and the national catalogue gives 1150–1199.
 
-Christ dominates the centre all the same. He stands upright before the cross, with his arms stretched almost horizontally and his eyes open. His body is pale and flat, drawn with lines rather than modelled with shadow. His halo is raised and gilded. His feet rest side by side on an octagonal support.
+## The Cross and Its Name
 
-The colours are bright. Sandberg-Vavalà described clear and lively tones in which scarlet and blue prevail, with carmine, red, brown and light blue. Sirén noted blue, red, green and violet heightened with white against the gold ground. Crowe and Cavalcaselle, on the other hand, found the colouring tiresomely reddish. They saw the cross a century before the restoration of 1984–1985.
+The painter's name comes from the church, not from a group of works. The national catalogue places the cross in the Pisan milieu, and the Fondazione Zeri lists it under an anonymous Pisan painter of the twelfth century. [Edward Garrison](/scholars.html#garrison-edward) also gave no name in 1949. In most studies the work is simply Cross no. 15.
 
-The cross has suffered some losses. It has lost its outer frame and the top of its upper panel, with the disc that held the figure of Christ in the Ascension. Paint has fallen on the left side of the top panel, along the edges and at the sides of the central panel, according to the national catalogue. Sandberg-Vavalà nevertheless found it magnificently preserved, apart from these damages. Garrison noted scattered damage but good general condition.
+That number comes from the old civic museum of Pisa. According to the national catalogue, it appears in the museum catalogues of [Igino Benvenuto Supino](/scholars.html#supino-igino-benvenuto) in 1894 and Augusto Bellini Pietri in 1906. The present inventory number is 1578. The cross measures 282 by 236 centimetres in the national catalogue and 284 by 240 in Garrison.
 
-The back of the cross is also painted. According to the national catalogue, it keeps a stucco ground with traces of scroll decoration. There is a split in the footrest at the lower right. No photograph of the back has been found. No source discusses the purpose of this decoration.
+## From the Church to the Museum
 
-The cross was restored in 1984–1985 by Giannitrapani, according to the national catalogue. No published account of this restoration has been found. Before it, Sirén and Sandberg-Vavalà described the cross in the civic museum, and Garrison in 1949. The surface seen today is therefore the result of that campaign. The photographs of the cross used on this page were taken in 2014.
+The national catalogue says that the cross stood first in the church of San Sepolcro and left it in 1863. [Joseph Archer Crowe](/scholars.html#crowe-joseph-archer) and [Giovanni Battista Cavalcaselle](/scholars.html#cavalcaselle-giovanni-battista), in the Italian edition of 1886, wrote that it had recently been discovered there. Garrison gives the same provenance.
 
-The photograph of the whole cross is by Sailko on Wikimedia Commons, and its background has been darkened for this page. It replaces an older reproduction, which had no credit. The cross is seen slightly from below, so the proportions of the upper part are a little reduced. The details below come from the same series of photographs. They allow each part of the programme to be seen at a large scale.
+An older mention is less certain. In 1839 [Giovanni Rosini](/scholars.html#rosini-giovanni) spoke of a cross of San Sepolcro that seemed to him Greek, and of which nothing remained but the head. This does not fit the work in the museum, where the whole figure survives.
 
-### Christ, the Halo and the Top Panel
+The national catalogue also identifies the cross with one in the hospital of Santa Chiara in Pisa. Here the sources speak against it. [Alessandro Da Morrona](/scholars.html#da-morrona-alessandro) saw the hospital cross over the door of the men's hospital. It had half-length figures at the ends of the arms, another in a roundel at the top, and feet fixed by a single nail. The cross from the Santo Sepolcro has scenes at the ends of the arms and a separate wound in each foot. Rosini, too, kept the two works apart, and gave the one in the hospital to [Giunta Pisano](/Content/Artists/XIII-c/Giunta-Pisano.html).
 
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-03.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-03-zoom.jpg" alt="The top of a painted cross: a panel cut off along its upper edge, with angels flying among clouds above a row of standing figures, the Virgin with raised hands in the centre between two angels and apostles on both sides. Below, a red panel with white letters, and under it the top of a gold halo with a hole and the face of Christ.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the top panel with the lower part of the Ascension and the inscription above the halo. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-04.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-04-zoom.jpg" alt="Detail of the head and chest of a painted Christ: a long face with large dark open eyes and long brown hair, a raised gold halo with holes, pale arms stretched out along a blue band and a chest drawn with curved lines; small scenes at both sides.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the head and body of Christ. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-05.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-05-zoom.jpg" alt="Detail of a long loincloth of pale cloth with many vertical folds shaded in blue and brown, tied at the waist with a gold band in a looped knot; the tops of the legs below it and the edges of small scenes at the sides.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the loincloth of Christ. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._04.jpg">Wikimedia Commons</a>, public domain.</figcaption>
-</figure>
-
-*The* face of Christ is long and calm. Sandberg-Vavalà described the long oval, the very low forehead, the rounded eyebrows and the large dark eyes. The eyes are wide open and look straight ahead. The head is only slightly inclined. Sirén found the whole figure stiff and motionless.
-
-The body is drawn with a few strong lines. Sirén noted the almost parallel outlines of the sides, a wave below the chest and a pear-shaped line on the belly. Sandberg-Vavalà noted triple folds above the abdomen, a detail that recurs in later Pisan paintings. The flesh is a dull golden yellow, outlined in brown or reddish brown, without modelling. Sandberg-Vavalà found the figure too weak for its great size.
-
-The hands are small and nailed flat to the cross. Their fingers are pressed together, a habit that Sandberg-Vavalà traced to older Pisan crosses. Blood falls from the wounds in drops on the blue band. Sirén found the arms rather slack. The shoulders are poorly joined to the body.
-
-The loincloth is long and pale. Sandberg-Vavalà described a light cloth of uncertain colour, with strong streaks of blue and yellow-brown, which gives almost the effect of a shot fabric. A gold band ties it at the waist, and the two hanging ends of earlier crosses are missing. The folds are many, vertical and stiff, with an angular outline. Sandberg-Vavalà compared the knot with that of the cross from Santa Cristina.
-
-The halo is raised from the surface and gilded. According to Sandberg-Vavalà, its cross is finely incised and drawn in slight perspective. The national catalogue describes its decoration with plant and meander motifs. Three holes in the halo once held stones, as the national catalogue records. The photographs show them clearly.
-
-Above the halo is the inscription, in white on a red panel. Only some letters can be read in the photographs, those of the name of Jesus, of Nazareth and of the Jews. The national catalogue completes them as the Gospel title, Jesus of Nazareth, King of the Jews. The inscription is painted with a brush in Latin capitals. It stands below the top panel, on the upright.
-
-The top panel shows the lower part of an Ascension. The Virgin stands in the centre with raised hands, between two angels, and the apostles stand on both sides. Angels fly above them among clouds. The disc with Christ, which crowned the scene, is lost. Sandberg-Vavalà observed that the scene follows the lower zone of the Byzantine Ascension, with four angels in flight beneath the lost disc.
-
-The photographs of the top panel and of the head are by Sailko on Wikimedia Commons. The photograph of the loincloth is published there in the public domain. The top panel shows its cut upper edge and the loss of paint on its left side. The head and halo appear at a scale that the whole cross does not allow. The loincloth shows the fine work of the folds.
-
-### The Passion Scenes
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-06.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-06-zoom.jpg" alt="The left end of the crossbar of a painted cross: the hand of Christ, nailed and bleeding, on a blue band, and beside it a scene on gold of Christ and the apostles seated behind a long rectangular table under arches, with one figure crouching in front.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the left arm with the Last Supper. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-07.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-07-zoom.jpg" alt="The right end of the crossbar of a painted cross: the nailed and bleeding hand of Christ on a blue band, and a scene on gold under a row of columns in which Christ, at the left, bends with a basin towards the apostles seated on a bench covered with a patterned cloth.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the right arm with the Washing of the Feet. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._07.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-08.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-08-zoom.jpg" alt="A small scene on gold: Christ in a red and dark robe stands in the centre among a dense crowd of armed men; one kneels before him and points, others raise their fists, and a tall conical cap is held above his head.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the Mocking of Christ, upper scene on the left side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._08.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-09.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-09-zoom.jpg" alt="A small scene on gold: Christ hangs on a dark cross with his head bowed, between angels in the sky; the Virgin and women stand at the left, soldiers with a lance and a sponge and other figures at the right, one raising a hand to his eye.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the Crucifixion, upper scene on the right side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._11.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The* scenes of the Passion fill the ends of the arms and the top of the side panels. On the left arm is the Last Supper and on the right arm the Washing of the Feet. On the upright, the Mocking stands at the top of the left column and the Crucifixion at the top of the right. The four scenes cover the night before the Passion and the day of the death of Christ. The rest of the programme follows the Resurrection.
-
-In the Last Supper Christ and the apostles sit behind a long table. Sandberg-Vavalà noted that the rectangular table points to an early phase of Western influence, before Christ was placed in the centre as in later Northern works. Van Marle found the square table contrary to Byzantine usage. A small figure crouches in front of the table, as in many images of Judas. The scene takes place under a row of arches.
-
-In the Washing of the Feet Christ bends with a basin towards the apostles. They sit on a bench covered with a patterned cloth, which Sandberg-Vavalà took for an imitation carpet. She found the scene Byzantine in every respect and compared it with the mosaics of San Marco in Venice. The national catalogue calls the Washing of the Feet rare. Sirén read the two scenes at the ends of the arms together.
-
-The Mocking is the most violent scene of the cross. Christ stands in the middle of a crowd, and a tall conical cap is held over his head. Two men point at him, and a kneeling man seems to snatch his sceptre, according to Sandberg-Vavalà. She compared the violence with Romanesque works from north of the Alps, and the national catalogue with German illumination of the twelfth century. Crowe and Cavalcaselle and Sirén read the scene as the Capture, but no kiss of Judas appears in it.
-
-The Crucifixion repeats the subject of the whole cross in a different form. Here Christ is bent, with his head falling, in contrast with the upright figure of the cross, as Sandberg-Vavalà noted. Around him stand the women, the Virgin and Saint John, the centurion and the bearers of the lance and the sponge. One figure points to his eyes, the blind Longinus of the legend, healed by the blood of Christ. Angels fly in the sky above.
-
-Sandberg-Vavalà also described a man collecting the blood in a cup. She called this detail entirely unknown elsewhere. In the photograph a figure at the right holds a small object near his chest, but the detail is not clear. The blind Longinus, according to her, came from the *Golden Legend* and from a tradition north of the Alps. The national catalogue also notes the gesture of Longinus.
-
-These scenes show the painter's taste for vivid action. Sandberg-Vavalà wrote that he rendered the cruel episodes better than the dignified ones. She found his figures repeated from a few types, the young man with a cap of black hair, the man with a short beard, the old man with a goat's beard. His groups, she said, are ruled by symmetry, ten figures on each side. Van Marle also found the drawing cruder than in comparable crosses.
-
-The photographs are by Sailko on Wikimedia Commons. The two arms show the hands of Christ with the drops of blood. The Mocking and the Crucifixion come from the top of the central panel. Their gold ground is cracked but largely intact. The colours are clearer than in the whole view of the cross.
-
-### The Scenes after the Resurrection
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-10.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-10-zoom.jpg" alt="A small scene on gold under arches before a red wall and towers: three women in dark and red mantles approach from the left towards a winged angel seated on a block, beside a sarcophagus seen from above.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the holy women at the tomb, middle scene on the left side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._09.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-11.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-11-zoom.jpg" alt="A small scene on gold with two episodes under a beam and arches: at the left two disciples speak with Christ dressed as a pilgrim with a staff; at the right Christ sits at a table with the two disciples, before a patterned cloth.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, Christ and the disciples on the road to Emmaus and at supper, middle scene on the right side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._12.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-12.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-12-zoom.jpg" alt="A small scene on gold: Christ sits in the centre behind a long table set with bread and cups, among the apostles, under a row of arches with a small dome above.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, Christ appearing to the apostles at table, lower scene on the left side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._10.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-13.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-13-zoom.jpg" alt="A small scene on gold under arches: Christ stands in the centre in a red and dark robe, raising his hand, while the apostles sit in two groups on either side of him.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, Christ appearing to the apostles behind closed doors, lower scene on the right side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._13.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The* lower scenes of the side panels follow the Resurrection. On the left are the holy women at the tomb and Christ appearing to the apostles at table. On the right are the double scene of Emmaus and Christ appearing to the apostles behind closed doors. The Ascension at the top and the Pentecost at the foot complete the series. The Resurrection itself is not shown.
-
-In the first scene three women approach the tomb from the left. An angel sits on a stone beside the sarcophagus, which is seen from above. Sandberg-Vavalà found the setting unusual, with a kind of arcade instead of the usual canopy. She thought the iconography of this scene perhaps Italian. Behind the figures rise a red wall and towers.
-
-The scene of Emmaus shows two moments. On the left Christ, as a pilgrim with a staff, meets the two disciples, and on the right he sits with them at table. Sandberg-Vavalà read the scene as the journey and the supper. Van Marle saw the pilgrims entering the house and seated with Christ, a version less common in Byzantine art but found in the mosaics of Monreale. Crowe and Cavalcaselle called it the meeting at Emmaus.
-
-The two lowest scenes show appearances of Christ. In the left one Christ sits behind a table with bread and cups, among the apostles, under a row of arches with a small dome. In the right one he stands among the apostles, who sit on both sides of him. Sandberg-Vavalà and Garrison read them as the appearance at a meal and the appearance behind closed doors. Van Marle gave the same reading.
-
-Other writers read these scenes differently. Sirén saw in the first Christ distributing the Eucharist after his death, and in the second Christ speaking to the disciples before the Ascension. Crowe and Cavalcaselle also spoke of a Communion of the apostles. The national catalogue calls them the appearance to the apostles and the supper with the apostles, in reverse order. The photographs show the meal on the left and the standing Christ on the right.
-
-Van Marle found too many appearances for so short a series. Sandberg-Vavalà, on the other hand, thought the two appearances entirely traditional compositions. She counted the three appearances among the scenes of little value for classifying the cross. The series of appearances gives the programme its particular weight. No source explains why the painter gave them so much space.
-
-The architecture of these scenes is light and fanciful. Sandberg-Vavalà described thin columns, not always aligned, carrying light structures on a horizontal beam or on arches. She saw in them a free reworking of the buildings of the San Frediano and Rosano crosses. Van Marle noted the flat roofs on arcades instead of domes. The figures stand at ease under these airy buildings.
-
-The photographs are by Sailko on Wikimedia Commons. The meal and the standing Christ are framed by the edges of the side panels and the folds of the loincloth. The gold ground of the lower scenes shows more wear than the upper ones. The holy women and Emmaus are among the best preserved scenes. Their colours are bright in the photographs.
-
-### The Feet and the Pentecost
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-14.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-14-zoom.jpg" alt="The foot of a painted cross: two bare feet side by side, each pierced by a nail, on an octagonal support with a red net pattern; below, under an arcade, the apostles seated in a row with a semicircle above them.">
-  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the feet of Christ and the Pentecost at the foot of the cross. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The* feet of Christ rest side by side on an octagonal support. Each foot is fixed with its own nail, and drops of blood fall from the wounds. The support is decorated with a red net pattern on a light ground. The national catalogue describes it as a footrest covered with a cushion. Sandberg-Vavalà noted that a polygonal footrest had first appeared on the cross from Santa Cristina.
-
-The two nails in the feet matter for the history of the cross. Da Morrona described the cross in the Ospedale di Santa Chiara with the feet fixed by a single nail. Cross no. 15 has two nails, as the photograph shows. It also has no inscription below the feet, where Da Morrona read the letters VS. These differences suggest that the cross of the hospital was another work.
-
-Below the feet is the Pentecost. The apostles sit in a row under an arcade, with rays descending on them from a semicircle above. Sandberg-Vavalà found the scene purely Western in treatment. Sirén and van Marle called it the Descent of the Holy Spirit. Crowe and Cavalcaselle noted that it takes the place of Saint Peter and the servant, which appears at the foot of the Santa Marta cross.
-
-The Pentecost closes the programme. It follows the Ascension at the top of the cross, so that the two ends of the upright show the last events of the story. Sandberg-Vavalà called the Pentecost the conclusion of the Ascension scene. The order of reading thus runs from the arms to the sides and from the top to the foot. The viewer ends at the coming of the Spirit.
-
-The national catalogue relates the whole programme to the Eucharist. The Last Supper and the Washing of the Feet open the series, and the appearance at table recalls the meal. The Pentecost, at the foot, completes the story of the Church. The catalogue suggests that the cross stood close to the altar, perhaps above a screen. No document records its place in the church.
-
-The panel at the foot has suffered little. Its gold ground is cracked, and the paint is worn along the lower edge. The apostles keep their bright robes in red, blue and green. The split in the footrest, mentioned by the national catalogue, lies at the lower right. The photograph shows the panel from slightly below.
-
-The feet themselves are drawn simply. The toes are long and parallel, and the nails are marked by dark points. Drops of blood mark each wound. The feet stand on the octagon without overlapping. Their position matches the frontal pose of the whole figure.
-
-The photograph is by Sailko on Wikimedia Commons. It shows the feet, the octagonal support and the Pentecost together. The panel is the lowest part of the cross. The scene is nevertheless painted with the same care as the scenes beside the body. The painter treated every panel as a picture to be read.
-
-### The Church of the Santo Sepolcro
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-15.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-15-zoom.jpg" alt="A church of pale stone with an octagonal body and a tall pyramidal roof, a brick bell tower behind it and a portal with a bust in the lunette; parked cars stand in front.">
-  <figcaption>Pisa, church of the Santo Sepolcro, the exterior. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa,_santo_sepolcro,_ext._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-16.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-16-zoom.jpg" alt="The interior of a stone church seen from below: tall piers with pointed arches rise towards a high octagonal space lit by small windows.">
-  <figcaption>Pisa, church of the Santo Sepolcro, the interior with the central piers. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santo_Sepolcro_(Pisa)1.JPG">Chris06</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-17.jpg" alt="A long slab of white marble set in a wall, carved with two lines of Latin capital letters; a small plant grows from the joint above it.">
-  <figcaption>Pisa, church of the Santo Sepolcro, the inscription naming Diotisalvi as the builder. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santo_sepolcro,_pisa,_iscrizione_diotisalvi.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*The* church of the Santo Sepolcro stands on the south bank of the Arno in Pisa. It belonged to the Hospitallers, the military order of Saint John of Jerusalem. According to the *Enciclopedia dell'Arte Medievale*, a house of the order with a church and a hostel is documented there from 1113. The present church renewed that house. Garrison gives the priory of San Sepolcro as the provenance of the cross.
-
-The building is an octagon with a tall pyramidal roof. Its outer walls are of pale stone, and a brick bell tower rises behind it. Inside, eight piers carry pointed arches around a high central space. Ascani compared the plan with the Dome of the Rock and with the small octagons of the Dome of the Chain and of the Ascension in Jerusalem. The pointed arches were an early feature in Pisa.
-
-The architect was Diotisalvi. An inscription on the church names him as its builder, as does another on the Baptistery of Pisa. The words on the church read *Huius operis fabricator Deus te salvet nominatur*, "The builder of this work is named Deustesalvet", the Latin form of Diotisalvi, "God save you". The English translation was made for this page. Ascani found the two buildings so alike that the identity of the architect is beyond doubt. He dated the Santo Sepolcro to the third quarter of the twelfth century, a little after the Baptistery. The carvings of the north portal support this date.
-
-The church was perhaps first dedicated to the Holy Trinity, according to the national catalogue. Later writers linked it to the Templars, but Grassi already doubted this in 1838. He was sure only that it had been a commandery of the Knights of Malta. Da Morrona described the palace beside it and recorded the hospital of the Hospitallers. The church was restored in 1849 and again in 1974.
-
-The cross probably hung in this church. The national catalogue gives the church as its original place. Crowe and Cavalcaselle wrote in 1886 that the cross had been recently discovered there. The national catalogue gives 1863 as the year it left the church. Where it stood inside is unknown.
-
-The date of the church and the date of the cross may be close. If the church was built in the third quarter of the twelfth century, the cross could belong to its first furnishing. If the cross dates from about 1220, as Sandberg-Vavalà thought, it was a later addition.
-
-The octagonal plan would have given the cross a special setting. A cross above a screen or an altar would have been seen against the central space. No source describes the arrangement of the interior in the twelfth century. The present interior shows the bare stone piers and arches. Its medieval furnishings are unknown.
-
-The photographs are by Sailko and Chris06 on Wikimedia Commons. The exterior shows the octagon, the pyramidal roof and the bell tower. The interior shows the piers and pointed arches. The inscription naming Diotisalvi is shown in a small photograph. It is carved in two lines of Latin capitals.
-
-### The Cross from Santa Cristina
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-18.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-18-zoom.jpg" alt="A painted cross against red damask: a living Christ with open eyes stands with his arms outstretched; two standing figures appear on each side of his body and two at each end of the crossbar, and his feet rest on a polygonal support.">
-  <figcaption>Pisan painter, Painted Cross with Christ Triumphant, second half of the twelfth century according to the exhibition catalogue of 2005, tempera and gold on panel. Siena, Santuario di Santa Caterina, from the church of Santa Cristina in Pisa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_pisana,_crocifisso_delle_stimmate_di_santa_caterina,_da_santa_cristina_a_pisa,_1150-1200_ca._04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-<figure>
-  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-19.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-19-zoom.jpg" alt="The same painted cross on red damask inside a dark gilded altar frame, between two open painted shutters with standing figures.">
-  <figcaption>The cross from Santa Cristina in its altar, between later painted shutters. Siena, Santuario di Santa Caterina. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_pisana,_crocifisso_delle_stimmate_di_santa_caterina,_da_santa_cristina_a_pisa,_1150-1200_ca._01_tra_sportelli_di_bartolomeo_neroni.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
-*This* cross is the closest relative of Cross no. 15 in the literature. It came from the church of Santa Cristina in Pisa and is now in Siena, in the sanctuary of Saint Catherine. According to tradition, Saint Catherine of Siena received the stigmata before it in Pisa. Sandberg-Vavalà wrote that it remained in Pisa until 1563 and then passed to Siena. There it is kept among the most precious relics of the saint.
-
-The cross follows a different scheme from Cross no. 15. It has no scenes of the Passion beside the body. Instead, according to Sandberg-Vavalà, the two thieves occupy the central panel, and two standing angels are painted in the side rectangles. The photographs show standing figures beside the body and at the ends of the arms. According to Sandberg-Vavalà, it has lost its top panel and the board with the inscription.
-
-Christ is close to that of Cross no. 15. Sandberg-Vavalà found him nearest in type to the Christ of Cross no. 15, and the knot of the loincloth alike in both. She also noted the polygonal footrest, which appears here for the first time. The tree of the cross is covered with a pattern of rosettes in red and gold. She knew no other painted cross with this decoration.
-
-Sandberg-Vavalà placed the cross in the new century. She found its style later than that of San Frediano, though its scheme was in some ways older. The richer decoration did not, in her view, make up for a loss of artistic quality. She thought that its painter probably came from the workshop of the San Frediano and Rosano crosses. Cross no. 15, in her account, took the decline a step further.
-
-Caleca related the two crosses closely. According to the national catalogue, he assigned both to the period and area of the upper painting of the San Frediano cross. That painting, in his view, cannot be later than the end of the twelfth century. The exhibition catalogue of 2005 also places the crosses of San Frediano, of the Santo Sepolcro and of Santa Cristina in the second half of the twelfth century. It notes the same taste for narrative in all three.
-
-The measurements and inventory number of the cross are not known. Caleca discusses it in his study of 1994.
-
-The second photograph shows the cross in its altar. It hangs in a gilded frame on red damask, between two painted shutters. The shutters are later than the cross. The setting reflects its later use as a relic of Saint Catherine. It also hides the original function of the work.
-
-The photographs are by Sailko on Wikimedia Commons. They show the cross from the front and in its altar. No free photographs of the details have been found. The comparison with Cross no. 15 can be made only from the whole view. The likeness of the two figures of Christ is nevertheless clear.
-
-### The Room of the Painted Crosses and the Kin Crosses
+In the late nineteenth century the cross was shown in the room of the Duecento in the new civic museum. In 1937 it went to the Mostra giottesca in Florence. [Alessio Monciatti](/scholars.html#monciatti-alessio) notes that in this exhibition it marked the beginning of the Pisan school. Today it hangs in the Museo Nazionale di San Matteo.
 
 <figure>
   <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-20.jpg" alt="A dark museum room with blue walls: a large painted cross on a pole in the foreground at the left, and two painted crosses hanging on the far wall.">
@@ -439,6 +143,333 @@ The photographs are by Sailko on Wikimedia Commons. They show the cross from the
   <figcaption>Pisa, Museo Nazionale di San Matteo, the room of the painted crosses. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa,_museo_di_san_matteo,_sala_dei_crocifissi.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
+## The Church of the Santo Sepolcro
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-15.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-15-zoom.jpg" alt="A church of pale stone with an octagonal body and a tall pyramidal roof, a brick bell tower behind it and a portal with a bust in the lunette; parked cars stand in front.">
+  <figcaption>Pisa, church of the Santo Sepolcro, the exterior. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa,_santo_sepolcro,_ext._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-27.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-27-zoom.jpg" alt="A stone church with an octagonal body and a tall pointed roof, between an orange palace with a brick bell tower and a yellow house, seen across a river wall.">
+  <figcaption>Pisa, church of the Santo Sepolcro and its bell tower, seen from the Arno. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pisa_Riva_dell%27Arno_Chiesa_del_Santo_Sepolcro.jpg">Zairon</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The church stands on the south bank of the Arno. According to [Valerio Ascani](/scholars.html#ascani-valerio), in the *Enciclopedia dell'Arte Medievale*, a house of the Hospitallers with a church and a hostel is already documented here in 1113. The present building renewed it. Ascani dates it to the third quarter of the twelfth century, a little later than the Baptistery of Pisa, because of the more advanced carving of its north portal.
+
+The plan is a double octagon. Eight piers carry pointed arches, and a tall pyramid rises over the centre. Ascani compared it with the Dome of the Rock in Jerusalem and with the small octagons of the Dome of the Chain and of the Ascension on the Mount of Olives. He thought that the architect may well have seen the buildings of the Holy Land himself.
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-16.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-16-zoom.jpg" alt="The interior of a stone church seen from below: tall piers with pointed arches rise towards a high octagonal space lit by small windows.">
+  <figcaption>Pisa, church of the Santo Sepolcro, the interior with the central piers. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santo_Sepolcro_(Pisa)1.JPG">Chris06</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-29.jpg" alt="View straight up into a tall eight-sided vault of brick, lit by small round-arched windows, above a ring of stone arches.">
+  <figcaption>Pisa, church of the Santo Sepolcro, the vault above the central octagon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pise_coupole_de_l%27%C3%A9glise_du_Saint-S%C3%A9pulcre.jpg">Elisabeth Naldera de Cassar</a>, <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-28.jpg" alt="A doorway in a wall of pale stone. Two carved capitals carry the lintel, a round arch with a carved moulding frames the lunette, and a marble bust stands in the lunette. A small carved frieze is set in the wall at the left.">
+  <figcaption>Pisa, church of the Santo Sepolcro, the central portal. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santo_sepolcro,_pisa,_portale_centrale.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The architect was Diotisalvi, whose name is also on the Baptistery. At the Santo Sepolcro it can be read on a marble slab at the base of the bell tower. Da Morrona, in the edition of 1812, and Ranieri Grassi, in 1838, both noticed that the words are cut twice. A fainter copy can still be seen above the two deep lines.
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-17.jpg" alt="A long slab of white marble set in a wall, carved with two lines of Latin capital letters; a small plant grows from the joint above it.">
+  <figcaption>Pisa, church of the Santo Sepolcro, the inscription naming Diotisalvi as the builder. Photo: <a href="https://commons.wikimedia.org/wiki/File:Santo_sepolcro,_pisa,_iscrizione_diotisalvi.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The text, as Grassi printed it, is:
+
+> HUIUS OPERIS FABRICATOR DEUSTESALVET NOMINATUR
+{: .quote-latin}
+
+> The maker of this work is called Deustesalvet
+{: .quote-translation}
+
+Deustesalvet, "God save you", is the Latin form of Diotisalvi. On the stone the word *Deus* is shortened to D and S. The place of the slab raises a doubt, because "this work" could be the tower alone. Ascani calls the bell tower later than the church. Da Morrona already answered that the name concerned the church too, since both were built of the same stone. Ascani relies on the building itself. The piers, openings and mouldings are so close to those of the Baptistery that he had no doubt about the architect.
+
+The national catalogue records an older name for the church, the Santissima Trinità. San Sepolcro in Milan offers a parallel. Renata Salvarani has shown that it was founded in 1030 as the Santissima Trinità. It was dedicated anew in 1100, and the change of name was gradual. She sets it among the western buildings that imitate the Holy Sepulchre, some older than the First Crusade. Her study does not deal with Pisa, and how the change came about there is not known.
+
+Older writers also linked the church with the Templars. Grassi doubted this in 1838, because no one could say on what documents it rested. He accepted only that it had been a commandery of the Knights of Malta, the later name of the Hospitallers.
+
+## The Panel and Its State
+
+The cross is painted in tempera and gilded on panel. Besides the two columns of scenes beside the body, it has a scene at each end of the arms, one at the top and one at the foot. Large figures of the Virgin and John are missing, and Sandberg-Vavalà linked this to the small Crucifixion, where both appear.
+
+She described the painted borders with care. Christ stands before a blue cross with a shell-like edge. Round it run a scarlet strip, a dark brown band with red threads and knots, and a blue strip. She thought the colours clear and lively, above all the scarlet and the blue. Crowe and Cavalcaselle had found them tiresomely reddish.
+
+The national catalogue calls the state of the cross fair. The outer frame and the upper part of the top panel are lost. Paint has fallen on the left of the top panel, along the edges and at the sides of the central panel. Three holes in the halo are thought to have held stones. The back has a layer of stucco with traces of painted scrolls, and there is a split in the footrest at the lower right. The back is not reproduced here; no free reproduction is available.
+
+The same record notes a restoration by Giannitrapani in 1984–1985. No published report of it has been found.
+
+## Christ
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-04.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-04-zoom.jpg" alt="Detail of the head and chest of a painted Christ: a long face with large dark open eyes and long brown hair, a raised gold halo with holes, pale arms stretched out along a blue band and a chest drawn with curved lines; small scenes at both sides.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the head and body of Christ. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._03.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-05.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-05-zoom.jpg" alt="Detail of a long loincloth of pale cloth with many vertical folds shaded in blue and brown, tied at the waist with a gold band in a looped knot; the tops of the legs below it and the edges of small scenes at the sides.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the loincloth of Christ. Pisa, Museo Nazionale di San Matteo. Image: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._04.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+</figure>
+
+Christ stands rather than hangs. His arms are almost level, and his head leans slightly to one side. His large dark eyes are wide open. The hair falls in thin locks on the shoulders. Lines, not shadows, build the body: two curves for the breast, a long arch below it, and a rounded belly.
+
+There are no nails to be seen. Each hand and each foot has a round hole with a red edge, and a thin line of blood runs from it and ends in a heavy drop. The feet stand side by side on an octagon with a red net pattern and a dark border. The national catalogue calls it a footrest covered by a cushion.
+
+The loincloth reaches almost to the knees. It falls in close, narrow folds of blue, brown and white, with a sharp zigzag edge. A gold band holds it and is tied in front in a loop. The raised halo has a cross filled with scrolls and a border of meanders.
+
+Scholars have judged the figure severely. [Osvald Sirén](/scholars.html#siren-osvald), in 1922, saw a stiff body with weak arms and small hands, and counted it among the most abstract and ornamental crucifixes he knew from the thirteenth century. [Adolfo Venturi](/scholars.html#venturi-adolfo) had written in 1907 that the painter was still a calligrapher. He disliked the strong red outlines, the owl-like eyes and the enormous hands. For Sandberg-Vavalà the shoulders are badly joined and the figure lacks the solidity that its size demands. She preferred the small scenes.
+
+The national catalogue reads the living Christ as an image of victory over death.
+
+## The Titulus
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-21.jpg" alt="A red panel with two lines of slender pale capitals. The first line reads IHS, ZA and N, with wide gaps between them. The second reads IV and O, with darker traces of other letters and two dots at the end.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the titulus. Pisa, Museo Nazionale di San Matteo. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Above the halo is the title that Pilate placed on the cross. It is written with a brush in pale capitals on red. The letters that can be read today are:
+
+> IHS · ZA · N<br>
+> IV · O
+{: .quote-latin}
+
+The national catalogue completes the gaps in this way:
+
+> I[E]H[SU]S [NA]ZA[RE]N[US] [REX] IU[DE]O[RUM]
+{: .quote-latin}
+
+> Jesus of Nazareth, the King of the Jews
+{: .quote-translation}
+
+The English words follow John 19:19 in the Douay-Rheims Bible. A mark of abbreviation stands over the first word and another over the N. In the second line there are also dark traces: a D and the upright of another letter before the O, and what may be an R after it. Nothing can be read in the place of *rex*.
+
+[Fabrizio Bianchi](/scholars.html#bianchi-fabrizio) studied these letters in 2017, in an article on the cross of San Frediano. He found the Z, with its wavy strokes, practically identical to the one on the cross of [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html) in Spoleto, dated 1187. Other letters are different. He placed the titulus of the Santo Sepolcro in the third quarter of the twelfth century.
+
+## The Ten Scenes
+
+The story begins at the ends of the arms, with the Last Supper on the left and the Washing of the Feet on the right. It continues in the two columns beside the body. The Ascension is at the top and the Pentecost at the foot. The Resurrection itself is not shown.
+
+In the whole material that Sandberg-Vavalà gathered, the Last Supper and the Pentecost occurred on no other painted cross, and the Washing of the Feet on only one. She did not know that the top panel of San Frediano shows a Pentecost. Before its restoration she took that scene for an Ascension.
+
+The national catalogue thinks the cycle well suited to a Eucharistic meaning. It adds that the cross probably stood near the place of the liturgy, perhaps above a screen between nave and sanctuary.
+
+### The Last Supper
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-06.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-06-zoom.jpg" alt="The left end of the crossbar of a painted cross. On a blue band is the open hand of Christ, with a round hole edged in red and a drop of blood. Beside it, on gold under a row of columns, Christ is at the left end of a long table while John leans on him, a man crouches in front of the table, and ten apostles sit in a row behind it.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the left arm with the Last Supper. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-22.jpg" alt="Christ is at the left end of a white table, with John asleep or resting against his chest. In front of the table a young man crouches. He raises one hand to his mouth and stretches the other towards the hand of Christ.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the Last Supper: Christ, John and Judas. Pisa, Museo Nazionale di San Matteo. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._06.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ is at the left end of a long table, not in the middle. John leans against his chest. Ten apostles sit in a row behind the white cloth, and their feet show below it. The twelfth, Judas, crouches alone in front of the table. He raises one hand to his mouth, and the other meets the hand of Christ.
+
+Sandberg-Vavalà called this the first Romanesque type of the Last Supper. The long rectangular table is already western, but Christ has not yet moved to the centre. [Raimond van Marle](/scholars.html#van-marle-raimond), in 1923, also found the shape of the table foreign to Byzantine art.
+
+### The Washing of the Feet
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-07.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-07-zoom.jpg" alt="The right end of the crossbar of a painted cross. On a blue band is the open hand of Christ, with a round hole edged in red and a drop of blood. Beside it, on gold under a row of columns, Christ with a white towel bends at the left towards the foot of Peter, and the apostles sit on a bench covered with a patterned cloth.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the right arm with the Washing of the Feet. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._07.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ wears a white towel and bends a little towards Peter, whose foot he holds above a basin. Peter lifts a hand to his head. Behind him the apostles sit close together on a bench with a cloth of red, white and blue. Ten of them can be counted. The head of the last is cut by the loss at the edge.
+
+For Sandberg-Vavalà everything here is Byzantine, and she compared the scene with the mosaics of San Marco in Venice. The other cross with this subject is [Cross 432 in the Uffizi](/Content/Artists/XII-c/Maestro-della-Croce-432.html), which she placed earlier. There she saw a western type, with Christ on his knees and the apostles standing.
+
+### The Mocking
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-08.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-08-zoom.jpg" alt="A small scene on gold. Christ in a red robe and dark mantle stands in the centre of a dense crowd and holds a long staff. A tall red conical cap is held above his head. A man kneels before him, grasps the staff and points at him, and others raise their hands and spears.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the Mocking of Christ, upper scene on the left side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._08.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-23.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-23-zoom.jpg" alt="Christ stands among a crowd of men with spears and raised hands. Several hands hold or reach for a tall red conical cap just above his halo.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the Mocking: the conical cap. Pisa, Museo Nazionale di San Matteo. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._08.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Christ stands in a thick crowd and holds a long staff. A tall red cap in the form of a cone is held over his halo. A man in a crown-like hat kneels before him, grasps the staff and points at him. Others raise their hands or carry spears.
+
+The scene has had three titles. Crowe and Cavalcaselle, and later Sirén, called it the Capture. Venturi called it the *Ecce Homo*. Sandberg-Vavalà, Garrison and the national catalogue call it the Mocking, which explains both the cap and the kneeling man.
+
+Sandberg-Vavalà treated the conical cap as a new detail. She found the scene coarse but full of life, and its violence made her think of Romanesque art north of the Alps. The national catalogue compares it with German illumination of the twelfth century.
+
+### The Crucifixion
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-09.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-09-zoom.jpg" alt="A small scene on gold. Christ hangs on a dark cross with his eyes closed, under four half-length angels. At the left stand the Virgin and two women, then a bearded man with closed eyes and a lance, and behind him a man who raises a pale vessel to the wound and points to the eye of the lance-bearer. At the right stand a man with a sponge and a bucket, two other men, and John with a hand to his cheek.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the Crucifixion, upper scene on the right side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._11.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-24.jpg" alt="A bearded man with closed eyes holds a lance against the side of Christ. A younger man behind him lays a finger on his eye and with the other hand lifts a pale, pointed vessel to the wound.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the Crucifixion: the lance-bearer and the man with the vessel. Pisa, Museo Nazionale di San Matteo. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._11.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In this small scene Christ is dead. His eyes are closed, his head has fallen to the side, and his body bends. Four angels in half-length mourn above. At the left are the Virgin and two women, and at the right John, with his hand to his cheek in grief. Next to John a man with a green beard holds the sponge and a bucket.
+
+The most unusual group stands to the left of the cross. A bearded man with closed eyes drives the lance into the side of Christ. This is Longinus, the blind soldier of the legend. Behind him stands a second man. With one hand he lifts a pale vessel to the wound, and with the other he touches the eye of Longinus.
+
+Sandberg-Vavalà and the national catalogue describe this gesture differently, as that of Longinus pointing to his own eyes. In the painting the arm has the grey sleeve of the man behind, and the hand of Longinus that can be seen holds the lance. In both readings the subject is the same: the blood of Christ heals the blind man.
+
+Sandberg-Vavalà thought the blind lance-bearer perhaps unique in Italian art in this form. The motif is found later in French ivories and in English and French manuscripts. In one place she named the *Legenda aurea* as its source, a book later than the cross on most of the proposed dates. Elsewhere she spoke more broadly of a western motif brought to Pisa.
+
+The man who collects the blood was for her without parallel in Italy. She knew two related images, on a cross in the treasury of San Francesco at Assisi and on the one at San Giovanni d'Asso, but there a woman holds the cup. As for the whole composition, she placed it in a rare type that she called Cappadocian.
+
+### The Holy Women at the Tomb
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-10.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-10-zoom.jpg" alt="A small scene on gold under an arcade of several colours, with towers and small houses above it. Three women, one with a censer, stand at the left. A winged angel sits on a speckled block and points to a sarcophagus seen from above, with the folded cloths lying in it.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the holy women at the tomb, middle scene on the left side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._09.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Three women come from the left, one with a censer and another with a vessel. An angel sits on a speckled block and points to the open tomb, which is drawn as if seen from above. The cloths lie in it, and there is no body. Over the figures runs an arcade in red, green and brown, with towers and small houses on top.
+
+Sandberg-Vavalà found the arcade unusual, because a canopy normally covers the tomb. She thought that this version of the scene might be Italian.
+
+### Emmaus
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-11.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-11-zoom.jpg" alt="A small scene on gold with two episodes under a red beam. At the left two disciples speak with Christ, who is dressed as a pilgrim with a staff and a white bag marked with a cross. At the right Christ holds a round loaf at a table with the two disciples.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, Christ and the disciples on the road to Emmaus and at supper, middle scene on the right side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._12.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Two moments share one panel. At the left Christ meets the two disciples before a doorway. He is dressed as a pilgrim, with a long staff and a white bag marked with a cross. At the right he sits with them at table and holds a round loaf.
+
+Van Marle read the first moment as the arrival at the house, and compared the mosaics of Monreale. Sandberg-Vavalà spoke of the journey and the supper. She also pointed to the double scene on [Cross no. 20](/Content/Artists/XIII-c/Maestro-della-Croce-n-20.html), discussed below.
+
+### Christ at Table with the Apostles
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-12.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-12-zoom.jpg" alt="A small scene on gold. Christ sits in the centre behind a long table with raised arms, between two groups of apostles. On the table stand bowls with fish and round loaves marked with a cross. Above is a beam with a blue dome, red roofs and small towers.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, Christ appearing to the apostles at table, lower scene on the left side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._10.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-25.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-25-zoom.jpg" alt="Christ with raised arms sits behind a table between two groups of apostles. The nearest apostle on each side holds out a dish to him. Three of the five bowls on the table contain a fish, and two a pale food marked with dots.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the appearance at table: the fish and the dishes. Pisa, Museo Nazionale di San Matteo. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._10.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+This is the lower scene on the left. Christ sits in the centre with raised arms, and eleven apostles surround him in two groups. The nearest on each side holds out a dish to him. Bowls and round loaves marked with a cross stand on the table. Three of the bowls contain a fish, and two a pale food marked with dots.
+
+Sandberg-Vavalà recognised the meal of Luke's Gospel, in which the risen Christ eats roast fish and honeycomb. She observed that the painter used here the western plan of the Last Supper, with Christ in the middle, which he had not used for the Last Supper itself. Crowe and Cavalcaselle called the scene the Communion of the apostles, and Sirén saw Christ giving them communion.
+
+### Christ Standing among the Apostles
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-13.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-13-zoom.jpg" alt="A small scene on gold under arches. Christ stands in the centre under a red dome, with one hand raised and a scroll in the other. Eleven apostles kneel or bend towards him in two groups and stretch out their hands.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, Christ standing among the apostles, lower scene on the right side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._13.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+In the lower scene on the right Christ stands under a red dome, blesses and holds a scroll. Eleven apostles kneel or bend at his sides, six on the left and five on the right, and stretch out their hands.
+
+Sandberg-Vavalà, van Marle and Garrison read the appearance behind closed doors. Sandberg-Vavalà admitted that the scene is ambiguous and matches none of the Gospel texts exactly. Sirén thought of Christ's last words before the Ascension. The national catalogue describes the two lowest scenes in the opposite order.
+
+### The Ascension
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-03.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-03-zoom.jpg" alt="The top of a painted cross: a panel cut off along its upper edge, with angels flying among clouds above a row of standing figures, the Virgin with raised hands in the centre between two angels and apostles on both sides. Below, a red panel with white letters, and under it the top of a gold halo with a hole and the face of Christ.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the top panel with the lower part of the Ascension and the inscription above the halo. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._02.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The Virgin stands in the centre, facing forward, with her hands open before her chest. An angel stands on each side of her. Six apostles can be seen on the right, but only two on the left, where the paint is lost. Four angels fly above among small blue clouds, the first of them partly destroyed.
+
+The figure of Christ is missing. Sandberg-Vavalà thought that he appeared as a bust in a disc above the panel, as on the cross of San Martino in Pisa. Crowe and Cavalcaselle still listed a Saviour in glory, with the Virgin, one angel and six apostles. Garrison recorded the loss in 1949. Sandberg-Vavalà counted the Ascension among the Byzantine scenes of the cross.
+
+### The Pentecost
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-14.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-14-zoom.jpg" alt="The foot of a painted cross. Two bare feet stand side by side, each with a round hole edged in red and a drop of blood, on an octagonal support with a red net pattern. Below, eleven apostles sit in a row under a light structure of columns, with red rays falling from a blue half-disc.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the feet of Christ and the Pentecost at the foot of the cross. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-26.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-26-zoom.jpg" alt="Seated apostles on a gold ground. The one in the centre has dark hair and a dark beard and faces forward. The one to the left of him has white hair and a white beard and holds an object with a rounded end.">
+  <figcaption>Maestro della Croce del Santo Sepolcro, painted cross from the Santo Sepolcro, the Pentecost: the apostles in the centre. Pisa, Museo Nazionale di San Matteo. Detail. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_tosco-romano,_croce_della_chiesa_del_s._sepolcro,_1150-1200_ca._05.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Eleven apostles sit in a row under a light roof carried by thin columns. Red rays fall on them from a blue half-disc. The apostle in the centre faces forward. He has dark hair and a dark beard, and holds a scroll. To the left of him sits an old man with white hair and beard. From his mantle comes a hand with an object that ends in an oval, perhaps the handle of a key.
+
+Sandberg-Vavalà described an Ottonian type, with Peter in the centre. The possible key would point instead to the white-haired apostle beside him. Crowe and Cavalcaselle noticed that the Pentecost takes the place where the cross of Santa Marta in Pisa has Peter and the servant.
+
+## Byzantium and the West
+
+Most writers have seen two traditions in the small scenes, but they weigh them differently. For Sirén the iconography was fairly purely Byzantine. He thought that the style came from miniature painting. He also asked whether the rows of scenes beside Christ owed something to the illustrated Exultet rolls, which were hung down from the pulpit.
+
+Van Marle looked for what is not Byzantine. He listed the flat roofs on arcades, the table of the Last Supper, the rare Mocking and the many appearances after the Resurrection. Sandberg-Vavalà, too, found the western side stronger. She called only the Ascension, the Washing of the Feet and most of the Crucifixion clearly Byzantine. Seven of the ten scenes take place under arcades on thin columns, a free reworking, for her, of the buildings on the crosses of San Frediano and Rosano. The wide, airy settings and the strict symmetry were signs of a new Byzantine influence in Pisa.
+
+She did not rank the painter high. He was better at violent episodes than at quiet ones, she wrote, and his faces and gestures repeat themselves. She praised the clear and fresh way in which he tells a story.
+
+The link with books returns in later studies. They are given here as summarised in the national catalogue. [Giorgio Vigni](/scholars.html#vigni-giorgio), in 1950, saw a firm drawing close to illumination, with accents from Lucca. [Enzo Carli](/scholars.html#carli-enzo), in 1974, connected the cross with the first phase of Pisan illumination. [Mariagiulia Burresi](/scholars.html#burresi-mariagiulia) and [Antonino Caleca](/scholars.html#caleca-antonino), in 1993, looked to the Umbro-Roman Bibles and not to the Bible of Calci, which followed Byzantine models.
+
+Two reference works by Italian scholars show how open the question remains. In the *Dizionario Biografico degli Italiani* of 2001, [Angelo Tartuferi](/scholars.html#tartuferi-angelo) placed the painter in a refined art of almost only Byzantine reference. Ascani, in 1998, described lively little stories of popular character within the local tradition.
+
+## The Date
+
+No inscription or document dates the cross. The table gives the opinions in order of publication. Those marked with an asterisk are given as summarised in the ICCD record, the national catalogue.
+
+| Scholar or source | Year | Attribution | Date proposed |
+|---|---|---|---|
+| Crowe and Cavalcaselle | 1886 | Early Pisan painting | Same period as the cross of Santa Marta, which they put in the eleventh century |
+| Bellini Pietri* | 1906 | Pisan school | Twelfth century |
+| Venturi | 1907 | No name | Among the crosses of the twelfth and early thirteenth centuries |
+| Sirén | 1922 | Workshop called Maestro Tedice | About contemporary with Giunta Pisano, thirteenth century |
+| Van Marle | 1923 | Tuscan school | End of the twelfth century |
+| Sandberg-Vavalà | 1929 | Pisan follower of an older tradition | About 1220 (p. 597); about 1230 or rather later (pp. 80–81) |
+| Garrison | 1949 | Pisan | Late twelfth century |
+| Carli* | 1974 | Pisan, near the first phase of local illumination | Linked with Florentine illumination of the mid-twelfth century |
+| Caleca* | 1994 | In the area of the upper painting of San Frediano | Not later than the end of the twelfth century |
+| Tartuferi | 1995 | Pisan | Second half of the twelfth century |
+| Ascani | 1998 | Pisan tradition | Beginning of the thirteenth century |
+| Exhibition catalogue *Cimabue a Pisa* | 2005 | Pisan | Second half of the twelfth century |
+| ICCD record | 1996–2007 | Pisan milieu | 1150–1199 |
+| Bianchi | 2017 | No name | Third quarter of the twelfth century |
+| Fondazione Zeri | undated | Anonymous Pisan painter of the twelfth century | 1175–1199, though called "third quarter"; also records 1240–1260 |
+
+The ICCD record reports two of these opinions inexactly. It says that Crowe and Cavalcaselle chose the second half of the thirteenth century, and Sirén the twelfth. Their own texts give the dates in the table.
+
+Sandberg-Vavalà's later date rested on the type of the image. The small Crucifixion already shows the dead Christ, a form that she thought well advanced. The large figure keeps the old type, and she set it almost beside the crosses of Giunta. This contrast was for her proof that painted crosses changed more slowly than other images.
+
+## The Cross from Santa Cristina
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-18.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-18-zoom.jpg" alt="A painted cross against red damask. A living Christ with open eyes stands with his arms outstretched. One angel stands at each end of the crossbar. Beside the body are the Virgin with a woman on the left and John with a man on the right, and below them the two small crucified thieves, each with a man beside him.">
+  <figcaption>Pisan painter, Painted Cross with Christ Triumphant, second half of the twelfth century according to the exhibition catalogue of 2005, tempera and gold on panel. Siena, Santuario di Santa Caterina, from the church of Santa Cristina in Pisa. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_pisana,_crocifisso_delle_stimmate_di_santa_caterina,_da_santa_cristina_a_pisa,_1150-1200_ca._04.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+<figure>
+  <img src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-19.jpg" data-zoom-src="/Images/Maestro-della-Croce-del-Santo-Sepolcro/maestro-della-croce-del-santo-sepolcro-19-zoom.jpg" alt="The same painted cross on red damask inside a dark gilded altar frame, between two open painted shutters with standing figures.">
+  <figcaption>The cross from Santa Cristina in its altar, between later painted shutters. Siena, Santuario di Santa Caterina. Photo: <a href="https://commons.wikimedia.org/wiki/File:Scuola_pisana,_crocifisso_delle_stimmate_di_santa_caterina,_da_santa_cristina_a_pisa,_1150-1200_ca._01_tra_sportelli_di_bartolomeo_neroni.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+The nearest relative of the cross is often sought in another work from Pisa. It was in the church of Santa Cristina until 1563 and is now in the sanctuary of Saint Catherine in Siena. By tradition the saint received the stigmata before it.
+
+This cross has no cycle of stories. An angel stands at each end of the arms, though the head of the one on the right is lost. Beside the body are the Virgin with another woman, and John with a man whom Sandberg-Vavalà identified as the centurion. Below them are the two thieves on small crosses. The top panel is missing, and the foot is badly damaged.
+
+Sandberg-Vavalà compared the two figures of Christ and the knots of their loincloths. She placed the Siena cross first and dated it already to the new century. In her order, it is the first cross with a polygonal footrest. Caleca, as summarised in the national catalogue, gave both works to the period and area of the upper painting of San Frediano. The catalogue *Cimabue a Pisa* puts both in the second half of the twelfth century.
+
+## Comparisons
+
+<figure>
+  <img src="/Images/Maestro-Croce-432/maestro-croce-432-02.jpg" data-zoom-src="/Images/Maestro-Croce-432/maestro-croce-432-02-zoom.jpg" alt="A large painted wooden cross on a gold ground, hanging against a grey wall. Christ stands upright with open eyes and outstretched arms, his head in a raised gold halo pierced by three holes, wearing a deep blue loincloth tied with a gold knot. Above, a titulus in gold letters on blue bands. On the left arm the Virgin and Saint John, on the right a single holy woman. Beside the body, three small scenes on each side, and below the feet a damaged scene with a group of figures.">
+  <figcaption>Maestro della Croce 432, painted cross with Christ triumphant, the mourners and stories of the Passion and the Redemption, second half of the twelfth century, tempera and gold on panel, 276 × 231 cm. Florence, Gallerie degli Uffizi, inv. 1890 no. 432. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_della_croce_432,_cocifisso_triumphans_e_storie_di_ges%C3%B9,_1180-1200_ca._01.jpg">Francesco Bini</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
+Cross 432 is the other important link. Sirén thought it a later and riper work of the same workshop. In his study of Florentine painting of 1990 and again in 1995, Tartuferi compared it with the crosses from the Santo Sepolcro and Santa Cristina. This was one of his reasons for giving Cross 432 a Pisan culture.
+
+He also recalled that the Crucifixion in a psalter made for the monastery of Marturi, now in the Biblioteca Medicea Laurenziana in Florence (Plut. 17.3, folio 165v), had once been attributed to the painter of the Pisan cross. The work is not reproduced here; no free reproduction is available.
+
 <figure>
   <img src="/Images/Maestro-di-Rosano/maestro-di-rosano-01.jpg" data-zoom-src="/Images/Maestro-di-Rosano/maestro-di-rosano-01-zoom.jpg" alt="Twelfth-century painted cross from the monastery of Santa Maria a Rosano: a living, open-eyed Christ in a blue loincloth stands against a gold ground, arms outstretched along a blue crossbar, flanked by six small Passion and Resurrection scenes in two columns, with mourning figures in the arm terminals and the Denial of Peter on the lower shaft, the whole cross displayed on a moulded stone corbel against a black background">
   <figcaption>Maestro di Rosano, painted cross with Christ triumphant and scenes of the Passion and the Resurrection, c. 1129–1134, tempera and gold on chestnut panel, 253 × 230 cm (Fondazione Zeri). Rignano sull'Arno (Florence), monastery of Santa Maria a Rosano. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Maestro_di_Rosano,_crocifisso_con_christus_triumphans_e_storie_della_passione,_xii_secolo_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
@@ -446,21 +477,74 @@ The photographs are by Sailko on Wikimedia Commons. They show the cross from the
 
 <figure>
   <img src="/Images/Maestro-della-Croce-di-San-Frediano/maestro-della-croce-di-san-frediano-01.jpg" alt="Large Romanesque painted cross on a black background. A living Christ with open eyes and a gold halo stands upright with his arms stretched along a blue band, in a long translucent blue-grey loincloth. Three small scenes stand on each side of his body. At the top a rounded panel shows the apostles seated in a row, above two inscriptions one over the other. A standing figure fills each end of the crossbar.">
-  <figcaption>Master of the San Frediano Cross (first painting) and Master of Rosano (attributed, second painting), Painted Cross with Christ Triumphant, Scenes of the Passion and of the Appearances, the Pentecost and the Prophets David and Isaiah, first painting c. 1100–1120, second painting c. 1130–1140, tempera and gold on panel, 319 × 227 cm according to the national catalogue. Pisa, church of San Frediano. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Croce_di_San_Frediano,_1150_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Master of the San Frediano Cross (first painting) and Master of Rosano (attributed, second painting), Painted Cross with Christ Triumphant, Scenes of the Passion and of the Appearances, the Pentecost and the Prophets David and Isaiah, first painting c. 1100–1120 (Bianchi) or about 1138 (Monciatti), second painting c. 1130–1140 (Bianchi) or the later second half of the twelfth century (Monciatti), tempera and gold on panel, 319 × 227 cm according to the national catalogue. Pisa, church of San Frediano. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Croce_di_San_Frediano,_1150_ca._01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The* Museo Nazionale di San Matteo keeps the early painted crosses of Pisa. Cross no. 15 hangs there beside Cross no. 20 and other crosses of the twelfth and thirteenth centuries. The two crosses have been neighbours since the nineteenth century. Sandberg-Vavalà already saw them in the same room. She found in them the worst and the best of one moment of Pisan painting.
+Sirén's workshop also included the crosses of [Rosano](/Content/Artists/XII-c/Maestro-di-Rosano.html) and [San Frediano](/Content/Artists/XII-c/Maestro-della-Croce-di-San-Frediano.html). He called it Maestro Tedice, after the father of Enrico di Tedice. Sandberg-Vavalà refused the group. She dated those two crosses to the twelfth century and found the manner here completely changed. If the name had any use, she wrote, it would suit this cross alone. For Carli, in the summary of the national catalogue, it takes the narrative and teaching purpose of San Frediano to its furthest point.
 
-The comparison with Cross no. 20 is striking. Cross no. 20 shows Christ dead, with closed eyes and the head on the shoulder, while Cross no. 15 shows him alive. Its scenes begin after the death of Christ, while those of Cross no. 15 begin with the Last Supper. Both crosses show the double scene of Emmaus. Sandberg-Vavalà thought that Cross no. 20 took this scene from Cross no. 15.
+<figure>
+  <img src="/Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-12.jpg" data-zoom-src="/Images/Maestro-della-Croce-n-20/maestro-della-croce-n-20-12-zoom.jpg" alt="A small scene on a gold ground with two episodes: at the left two disciples walk with Christ before a building; at the right Christ sits at a table with two disciples, breaking bread, before a towered city.">
+  <figcaption>Maestro della Croce n. 20, painted cross from San Matteo, Christ and the disciples on the road to Emmaus and at supper, middle scene on the right side. Pisa, Museo Nazionale di San Matteo. Photo: <a href="https://commons.wikimedia.org/wiki/File:Artista_pisano-bizantino,_crocifisso_di_san_matteo,_1200-1220_ca._10.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-The cross of Rosano is one of the crosses that Sirén grouped with Cross no. 15. He found its flat figures with heavy round heads undeniably like those of the Santo Sepolcro cross, though more hastily painted. Sandberg-Vavalà rejected the link, because she dated Rosano much earlier. Its Christ, like that of Cross no. 15, is alive and stands before the cross. Its six scenes stand in two columns beside the body.
+Cross no. 20 hangs in the same museum and shows the dead Christ. Sandberg-Vavalà thought its painter a more gifted contemporary who took his types, and the double scene of Emmaus, from the cross of the Santo Sepolcro. She used the two works to measure the distance between the worst and the best of one moment. The model she called a pedestrian and talkative illustrator.
 
-The cross of San Frediano is the other key comparison. Sirén placed it in the same period and style group as Cross no. 15, but left the question of the painter open. Sandberg-Vavalà found the type of the two crosses identical and the manner completely changed. According to the national catalogue, Carli saw in Cross no. 15 the full development of the narrative tendency of San Frediano. Caleca, as reported there, placed it in the period of the upper painting of San Frediano.
+<figure>
+  <img src="/Images/Enrico-di-Tedice/enrico-di-tedice-02.jpg" data-zoom-src="/Images/Enrico-di-Tedice/enrico-di-tedice-02-zoom.jpg" alt="A large painted cross against a black background: the long body of Christ hangs straight in the centre, with small Passion scenes in rows on both sides of the body and a group of figures in the panel at the top.">
+  <figcaption>Enrico di Tedice, painted cross, formerly signed. Pisa, San Martino. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Enrico_di_tedice,_crocifisso_di_san_martino,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
-Van Marle compared Cross no. 15 with another work. He saw a connection with a crucifix at Arezzo in the rigidity and proportions, the anatomy and the folds of the loincloth. He found the strong contrast of light and shade in the small figures reminiscent of the same work. He did not name the Arezzo crucifix. Its identity is unknown.
+[Enrico di Tedice](/Content/Artists/XIII-c/Enrico-di-Tedice.html) also looked back to this work. According to Ascani, in 1993, his cross in San Martino takes from it the outline, the scenes at the sides and the upright Christ. Ascani also stressed that Enrico's father was imagined as a painter without any proof.
 
-Sirén added a fourth cross to the group. This was a cross then in the Accademia in Florence, which he thought a later and more mature work of the same workshop. He named the workshop Maestro Tedice, after the presumed father of Enrico di Tedice. Van Marle, on the other hand, thought that Sirén had wrongly given the Accademia cross to Tedice. The group was not accepted in later studies.
+Van Marle added a comparison with a crucifix at Arezzo that he had treated earlier in his book. He saw the same rigid body, and the same contrasts in the small figures.
 
-Van Marle also recalled a painter documented in Pisa in 1169, Ugone di Giordano Scudario. He took the name from Supino's *Arte pisana* of 1904. Rosini had already mentioned Ugone Scudario as a Pisan painter of the time before Giunta. No source connects him with Cross no. 15. His name shows only that painters were at work in Pisa in these years.
+## Conclusion
 
-The photographs of the rooms are by Sailko on Wikimedia Commons. The first, an older view, shows Cross no. 15 in the centre and Cross no. 20 on the right. The second shows the present room of the crosses. The crosses of Rosano and San Frediano are shown from their own pages on this site. Together these images allow the kin crosses to be compared.
+One cross is all that is known of this painter. His Christ follows an old type, while the scenes around him combine Byzantine and western models and include motifs that are rare in Italy. The cross is at home in Pisa, but its date remains open.
+
+## Sources
+
+**Inscriptions**
+
+- Titulus of the cross, read from the photographs and compared with the transcription in the ICCD record.
+- Slab with the name of Diotisalvi, Pisa, bell tower of the Santo Sepolcro, text from Grassi 1838, compared with Da Morrona 1812 and with the photograph. The English translation is the editor's own; no published one was found.
+- *The Holy Bible, Douay-Rheims Version*, <a href="https://www.drbo.org/chapter/50019.htm">drbo.org</a>, John 19:19, consulted 1 January 2027.
+
+**Museums and catalogues**
+
+- Catalogo generale dei beni culturali, Italian national catalogue (ICCD): record 09/00405623, painted cross, compiled in 1996 and revised in 2001, 2002 and 2007.
+- Catalogo generale dei beni culturali, Italian national catalogue (ICCD): record 09/00104171, church of the Santo Sepolcro, Pisa.
+- *Cimabue a Pisa. La pittura pisana del Duecento da Giunta a Giotto*, exhibition catalogue, Pacini, 2005, no. 7, pp. 109–111 (entry on Cross no. 20).
+- Fondazione Federico Zeri, Bologna, Fototeca, record 523, painted cross, Pisa.
+
+**Older writers**
+
+- Da Morrona, Alessandro, *Pisa illustrata nelle arti del disegno*, second edition, Livorno, 1812, II, pp. 137–138, and III, pp. 265–269.
+- Grassi, Ranieri, *Descrizione storica e artistica di Pisa e de' suoi contorni*, III, Pisa, 1838, pp. 161–163.
+- Rosini, Giovanni, *Storia della pittura italiana*, I, 1839, pp. 84–88.
+
+**Studies**
+
+- Ascani, Valerio, "Diotisalvi", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana.
+- Ascani, Valerio, "Enrico di Tedice", in *Dizionario Biografico degli Italiani*, 1993.
+- Ascani, Valerio, "Pisa", in *Enciclopedia dell'Arte Medievale*, 1998.
+- Bianchi, Fabrizio, "Due tituli della croce dipinta di San Frediano a Pisa", *Contesti d'Arte*, 1, 2017, pp. 18–20.
+- Cavalcaselle, Giovanni Battista, and Crowe, Joseph Archer, *Storia della pittura in Italia*, I, Florence, Le Monnier, 1886, pp. 247–249.
+- Garrison, Edward B., *Italian Romanesque Panel Painting. An Illustrated Index*, Florence, 1949, p. 201, no. 520.
+- Monciatti, Alessio, "La pittura celata e la pittura perduta. Per la Croce di San Frediano a Pisa", in *Art fugitiu*, 2014, p. 257.
+- Salvarani, Renata, "San Sepolcro a Milano nella storia delle Crociate", in *«Deus non voluit». I Lombardi alla prima crociata (1100–1101)*, ed. Giancarlo Andenna and Renata Salvarani, Milan, Vita e Pensiero, 2003.
+- Sandberg-Vavalà, Evelyn, *La croce dipinta italiana e l'iconografia della Passione*, Verona, 1929, especially pp. 80–82, 130–132, 152–155, 191, 198–200, 211, 218–222, 251, 355–357, 368, 375–378, 590–597 and 679–680.
+- Sirén, Osvald, *Toskanische Maler im XIII. Jahrhundert*, Berlin, 1922, pp. 181–187.
+- Tartuferi, Angelo, *La pittura a Firenze nel Duecento*, Florence, 1990, pp. 9–10.
+- Tartuferi, Angelo, "Firenze. Pittura", in *Enciclopedia dell'Arte Medievale*, 1995.
+- Tartuferi, Angelo, "Giunta Pisano", in *Dizionario Biografico degli Italiani*, 57, 2001, consulted 8 December 2026.
+- Van Marle, Raimond, *The Development of the Italian Schools of Painting*, I, The Hague, 1923, pp. 208–212.
+- Venturi, Adolfo, *Storia dell'arte italiana*, V, Milan, 1907, p. 11, figs 11 and 12.
+
+**Not consulted directly**
+
+- Bellini Pietri, Augusto, *Catalogo del museo civico di Pisa*, Pisa, 1906, p. 63, no. 15 (cited in the ICCD record and in Monciatti).
+- Boskovits, Miklós, *The Origins of Florentine Painting, 1100–1270*, A Critical and Historical Corpus of Florentine Painting, I/I, Florence, 1993, pp. 35–39 (cited in the ICCD record and in Monciatti).
+- Burresi, Mariagiulia, and Caleca, Antonino, 1993, pp. 13–19 (cited in the ICCD record and in Monciatti).
+- Caleca, Antonino, 1994, p. 171; Carli, Enzo, 1958, p. 19, 1974, pp. 33–34, and 1994, p. 10; Supino, Igino Benvenuto, 1894; Vigni, Giorgio, 1950, pp. 33–34 (cited in the ICCD record).
+- *Mostra giottesca*, Florence, 1937, pp. 38–41 (cited in Garrison).
