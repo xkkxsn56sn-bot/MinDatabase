@@ -61,7 +61,7 @@ meta:
       - "Porta dei Principi, life of Saint Geminianus, c. 1106–1110 - south side"
       - "Porta della Pescheria, Arthurian archivolt, Labours of the Months, early twelfth century - north side"
       - "Anselmo da Campione and workshop, pontile with Passion scenes, c. 1160–1184; ambo c. 1208–1225 - interior"
-      - "Relatio de innovatione ecclesie sancti Geminiani, illustrated copy c. 1200–1210 - Archivio Capitolare, O.II.11"
+      - "Relatio de innovatione ecclesie sancti Geminiani, illustrated copy, early thirteenth century or second quarter of the twelfth - Archivio Capitolare, O.II.11"
       - "Diploma of Charlemagne for the church of Modena, 782 - Archivio Capitolare"
 
   - title: "DISPUTED AND REJECTED ATTRIBUTIONS"
@@ -94,6 +94,8 @@ meta:
       - "Exhibition 'Lanfranco e Wiligelmo. Il Duomo di Modena' (1984); UNESCO World Heritage Site (1997)"
 
 scholars:
+  - title: "Calderoni Masetti, Anna Rosa"
+    url: "/scholars.html#masetti-anna-rosa-calderoni"
   - title: "Castelnuovo, Enrico"
     url: "/scholars.html#castelnuovo-enrico"
   - title: "Frugoni, Chiara"
@@ -125,8 +127,10 @@ bibliography:
     - "Peroni, Adriano (ed.), *Il Duomo di Modena. Atlante grafico*, Modena: Panini, 1988."
     - "*Wiligelmo e Lanfranco nell'Europa romanica. Atti del convegno (Modena, 24–27 ottobre 1985)*, Modena: Franco Cosimo Panini, 1989."
     - "Gandolfo, Francesco, «Il cantiere dell'architetto Lanfranco e la cattedrale del vescovo Eriberto», *Arte Medievale*, 2nd series, 3, 1989, pp. 29–46."
+    - "Rossi, Paola, «Modena», in *Enciclopedia dell'Arte Medievale*, Rome: Istituto della Enciclopedia Italiana, 1997."
     - "Frugoni, Chiara (ed.), *Il Duomo di Modena*, Mirabilia Italiae 9, 3 vols, Modena: Franco Cosimo Panini, 1999."
     - "Lorenzoni, Giovanni, and Giovanna Valenzano, *Il duomo di Modena e la basilica di San Zeno*, Verona and Modena, 2000."
+    - "Fachechi, Maria Grazia, «Lanfranco», in *Dizionario Biografico degli Italiani*, 63, Rome: Istituto della Enciclopedia Italiana, 2004."
     - "Glass, Dorothy F., *The Sculpture of Reform in North Italy, ca 1095–1130. History and Patronage of Romanesque Façades*, Farnham: Ashgate, 2010."
     - "Silvestri, Elena, «Una rilettura delle fasi costruttive del Duomo di Modena», *Atti e Memorie della Deputazione di Storia Patria per le Antiche Provincie Modenesi*, 11th series, 35, 2013, pp. 117–149."
 ---
@@ -209,7 +213,7 @@ The slab is set into the wall of the façade, to the left of the main portal, at
 
 The two prophets are named on the base: ENOC at the left, ELIA at the right. Both are bearded and wear long mantles wrapped round their bodies, falling in heavy folds to their bare feet. Enoch, with short curly hair, turns towards the tablet and raises one hand to it; Elijah, with long hair and a long pointed beard, holds the edge of the tablet with one hand and points to it with the other.
 
-The tablet carries twelve lines of large Roman capitals, carved deep and evenly spaced. The letters are tightly packed, with ligatures and small letters set inside larger ones to save space, and the words run on without breaks. The final lines contain the couplet in praise of Wiligelmo, cut in the same hand as the rest of the text.
+The tablet carries twelve lines of large Roman capitals, carved deep and evenly spaced. The letters are tightly packed, with ligatures and small letters set inside larger ones to save space, and the words run on without breaks. The last three lines contain the couplet in praise of Wiligelmo, in clearly smaller letters. [Arthur Kingsley Porter](/scholars.html#porter-arthur-kingsley) thought that the couplet was added some time after the rest. Recent criticism, as Paola Rossi reports, gives the whole inscription to Wiligelmo, with a slight interval between the two parts.
 
 The figures show the essential features of Wiligelmo's style on a small scale: large heads, deep-set drilled eyes, strong hands and heavy draperies. The folds of the mantles are rendered by sharp ridges and deep grooves, and the hems curl at the edges as if the cloth were thick and stiff. The relief is high, and the figures seem to step forward from the background.
 
@@ -217,7 +221,7 @@ The choice of Enoch and Elijah is significant. The two prophets were taken up to
 
 Work advanced quickly. By 1106 the eastern part of the church, with the crypt, was ready to receive the body of the saint. The translation was the most delicate moment of the enterprise: the citizens feared that the relics might be taken from them, and they would not allow the tomb to be opened without guarantees. The *Relatio* tells how Matilda of Canossa, the great countess who controlled much of the Po valley and supported the reform papacy, came to Modena, gathered the bishops and arbitrated between clergy and people. On 30 April 1106 the tomb was opened in the presence of Matilda, the bishops and an armed guard, and the body was carried into the new crypt. In October of the same year Pope Paschal II, on his way to a council at Guastalla, consecrated the altar of the saint, with Bishop Dodo, elected under Matilda's protection, at his side.
 
-The *Relatio* survives in an illustrated copy of the early thirteenth century, preserved in the chapter archive. Its miniatures show the building site with Lanfranco directing the workmen, Matilda receiving the bishops, and the opening of the tomb with Lanfranco among the prelates. They are the earliest images of an Italian architect at work, and with the inscriptions they make the beginning of Modena Cathedral one of the most fully recorded building histories of the Middle Ages.
+The *Relatio* survives in an illustrated copy, preserved in the chapter archive. Its miniatures were long dated to the early thirteenth century; [Anna Rosa Calderoni Masetti](/scholars.html#masetti-anna-rosa-calderoni), cited by Maria Grazia Fachechi, gives them to a workshop of Lucca in the second quarter of the twelfth. They show the building site with Lanfranco directing the workmen, Matilda receiving the bishops, and the opening of the tomb with Lanfranco among the prelates. They are the earliest images of an Italian architect at work, and with the inscriptions they make the beginning of Modena Cathedral one of the most fully recorded building histories of the Middle Ages.
 
 ## Lanfranco and the Building
 
@@ -291,7 +295,7 @@ The text opens with a cross and the date, *Anno Domini MCLXXXIIII, IIII idus iul
 
 In the lower part, the lines record the blessing pronounced by the pope as he left the city by the gate of Cittanova, with the hope that the city would grow and multiply. They then tell of the more than two thousand people who went before and after him with lighted candles. The text ends with his blessing of the people, their heirs and their land, and closes with the words *in perpetuum*.
 
-The Latin is given here with the abbreviations written out. The English translation is by <a href="/scholars.html#porter-arthur-kingsley">Arthur Kingsley Porter</a> (*Lombard Architecture*, III, pp. 17–18):
+The Latin is given here with the abbreviations written out. The English translation is by Arthur Kingsley Porter (*Lombard Architecture*, III, pp. 17–18):
 
 > Anno Domini MCLXXXIIII, indictione II, IIII idus Iulii. Cum sanctus papa Lucius III Mutinam veniret, et cum eo X cardinales, Thodinus Portuensis, Tebaldus Hostiensis episcopi; Iohannes Sancti Marci, Laborans Sancte Marie Transtiberim, Pandulfus Sanctorum Apostolorum, Ubertus Sancti Laurentii in Damaso presbiteri cardinales; Ardicio Sancti Theodori, Gratianus Sanctorum Cosme et Damiani, Sofredus Sancte Marie in Via Lata, Albinus Sancte Marie Nove diaconi cardinales; et alii, dominus scilicet Girardus Ravennas archiepiscopus, dominus Lugdunensis archiepiscopus, Albericus Reginus, Iohannes Bononiensis et Ioseph Acriensis episcopi; precibus domini Girardi Ravennatis archiepiscopi, domini Ardicionis Mutinensis episcopi, domini Bonifacii prepositi et canonicorum, et consulum Alberti de Savignano, Bonacursii, Iacobi de Gorzano, Rolandi Boiamontis, et rectorum Lombardie, Marchie et Romanie, dictus dominus papa ecclesiam beati Geminiani, ipsius sacro corpore ostenso, consecravit; et XL dierum penam de criminalibus, de quibus confessi fuerint, et quartam partem venialium singulis annis in perpetuum omnibus qui ei in festo ipsius honorem exhibuerint remisit.
 >
@@ -326,13 +330,13 @@ The exhibition and catalogue of 1984, and the volumes that followed, brought tog
 Wiligelmo's Genesis is carved on four slabs, set into the façade at the height of the porch. The cycle runs from left to right across the front of the church: the first slab is now above the left side door, the second and third flank the main portal, and the fourth is above the right side door. Each slab is crowned by a cornice and divided by small arches on columns, under which the figures stand as on the front of a Roman sarcophagus. Inscriptions, now partly worn, identify scenes and figures.
 
 <figure>
-  <img src="/Images/Modena-Cathedral/modena-cathedral-28.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-28-zoom.jpg" alt="A long stone relief under a cornice and a row of small arches. At the left the bearded Creator, with an open book, sits in an almond-shaped glory held up by two kneeling angels. Next the Creator with a halo touches the head of the naked Adam. In the centre the Creator draws Eve from the side of Adam, who lies asleep with his legs drawn up. At the right Adam and Eve stand naked beside a tree, Eve holding a fruit, Adam raising his hand to his throat.">
+  <img src="/Images/Modena-Cathedral/modena-cathedral-28.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-28-zoom.jpg" alt="A long stone relief under a cornice and a row of small arches. At the left the bearded Creator, shown to the waist with an open book, appears in an almond-shaped glory held up by two kneeling angels. Next the Creator with a halo touches the head of the naked Adam. In the centre the Creator draws Eve from the side of Adam, who lies asleep with his legs drawn up. At the right Adam and Eve stand naked beside a tree, Eve holding a fruit, Adam raising his hand to his throat.">
   <figcaption>Wiligelmo, the first slab of Genesis: the Creator in glory, the Creation of Adam, the Creation of Eve and the Fall, c. 1099–1110. Modena Cathedral, west façade, above the left side door. Photo: <a href="https://commons.wikimedia.org/wiki/File:IT-MO-Modena085.jpg">Szeder László</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The first slab is set above the left side door of the façade. It is crowned by a cornice carved with a dense band of foliage and divided into compartments by small round arches on slender columns with leafy capitals. The figures stand under the arches as under the arcades of a Roman sarcophagus.
 
-At the left the Creator sits in a large almond-shaped glory, holding an open book and blessing. The glory is carried by two kneeling angels with spread wings, crouched at its base. The Creator's face is bearded and severe, and the book, held up towards the viewer, bears the inscription that opens the cycle.
+At the left the Creator, shown only to the waist, appears in a large almond-shaped glory, holding an open book and blessing. The glory is carried by two kneeling angels with spread wings, crouched at its base. The Creator's face is bearded and severe, and the book, held up towards the viewer, bears the inscription that opens the cycle.
 
 In the second scene the Creator, standing and with a cross-nimbus, lays his hand on the head of Adam, who stands naked beside him, his body still stiff, as if newly formed. The gesture of the hand on the head is the moment in which life is given to the first man.
 
@@ -770,11 +774,11 @@ The text records that the pope, "having shown the holy body" of Geminianus, cons
 
 ### The Relatio (Modena, Archivio Capitolare, O.II.11)
 
-The *Relatio de innovatione ecclesie sancti Geminiani ac de translatione eius beatissimi corporis* survives in a copy of the early thirteenth century, made around 1200–1210 and illustrated with coloured drawings framed by borders of lattice ornament. Short captions identify the figures. The manuscript is kept in the chapter archive, and its pages are shown in facsimile in the Musei del Duomo.
+The *Relatio de innovatione ecclesie sancti Geminiani ac de translatione eius beatissimi corporis* survives in a copy illustrated with coloured drawings framed by borders of lattice ornament. The drawings are dated either to the early thirteenth century or to the second quarter of the twelfth. Short captions identify the figures. The manuscript is kept in the chapter archive, and its pages are shown in facsimile in the Musei del Duomo.
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-36.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-36-zoom.jpg" alt="A manuscript page with a coloured drawing in a frame of orange lattice and blue bands. At the left bishops in mitres with crosiers and tonsured clergy stand in a group. At the right a woman in a green mantle with a staff, labelled Matildis comitissa, gestures towards them, accompanied by two women in white veils and a group of men. A line of red text runs above the frame and another line of text below.">
-  <figcaption>The Relatio, Matilda of Canossa receives the bishops for the translation of Saint Geminianus, c. 1200–1210 (facsimile). The original is in Modena, Archivio Capitolare, O.II.11. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_relatio_de_innovatione_ecclesie_sancti_geminiani...,_1200-10_ca.,_(facsimile)_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Relatio, Matilda of Canossa receives the bishops for the translation of Saint Geminianus, early thirteenth century or second quarter of the twelfth (facsimile). The original is in Modena, Archivio Capitolare, O.II.11. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_relatio_de_innovatione_ecclesie_sancti_geminiani...,_1200-10_ca.,_(facsimile)_01.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The page is shown in facsimile, with the drawing framed by a broad border of orange lattice between blue bands. Above the frame a line of script gives the date of the translation of the body of Saint Geminianus, 30 April 1106.
@@ -785,13 +789,13 @@ At the right Matilda of Canossa, labelled *Matildis comitissa*, stands in a gree
 
 Behind her stand two ladies in white veils and tall head-dresses, and a group of men with pointed caps and expressive faces, who talk among themselves. They represent the countess's court and the citizens who took part in the event.
 
-Below the frame a second line of script, belonging to the next part of the text, records the dedication of the altar in October of the same year. The drawing, with its strong outlines and flat colours, is the work of an illuminator of the early thirteenth century, who gave the event the form of a solemn meeting.
+Below the frame a second line of script, belonging to the next part of the text, records the dedication of the altar in October of the same year. The drawing, with its strong outlines and flat colours, is the work of an illuminator who gave the event the form of a solemn meeting.
 
 Above the scene with Matilda a rubric gives the date of the translation: *Anno dominice incarnationis MCVI pridie kal. mai. facta est translatio patroni nostri beatissimi Geminiani*, "In the year of the Lord's incarnation 1106, on the day before the Kalends of May, the translation of our most blessed patron Geminianus took place". Below it, Matilda, labelled *Matildis comitissa*, stands with her ladies and her men before a group of bishops and clergy with mitres and crosiers. Her gesture shows her as mediator, the guarantor of an agreement between the clergy and the citizens.
 
 <figure>
   <img src="/Images/Modena-Cathedral/modena-cathedral-37.jpg" data-zoom-src="/Images/Modena-Cathedral/modena-cathedral-37-zoom.jpg" alt="A manuscript drawing in two registers in a frame of orange lattice and blue bands. In the upper register Matilda, Lanfranco in a cap and a bishop in a mitre lift a long green slab diagonally, while another bishop holds a chalice and figures watch at the sides; labels name them. In the lower register armed men in mail with swords and spears stand on either side, guarding the tomb.">
-  <figcaption>The Relatio, the opening of the tomb of Saint Geminianus, with Matilda, Lanfranco and the bishops above and the armed guards of the tomb below, c. 1200–1210 (facsimile). The original is in Modena, Archivio Capitolare, O.II.11. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_relatio_de_innovatione_ecclesie_sancti_geminiani...,_1200-10_ca.,_(facsimile)_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>The Relatio, the opening of the tomb of Saint Geminianus, with Matilda, Lanfranco and the bishops above and the armed guards of the tomb below, early thirteenth century or second quarter of the twelfth (facsimile). The original is in Modena, Archivio Capitolare, O.II.11. Photo: <a href="https://commons.wikimedia.org/wiki/File:Modena,_relatio_de_innovatione_ecclesie_sancti_geminiani...,_1200-10_ca.,_(facsimile)_02.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The drawing is divided into two registers within a frame of orange lattice and blue bands. Above it a line of script records the dedication of the altar and the consecration in October 1106.

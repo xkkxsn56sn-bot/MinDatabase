@@ -662,4 +662,4 @@ As the work went on, according to the same source, Nicholaus probably took charg
 
 The comparison is also a key to the question of Nicholaus's training. If he worked beside sculptors of Wiligelmo's tradition at Piacenza, he certainly knew their work; whether he had been trained among them remains a hypothesis.
 
-The north lintel is included here only for comparison. It is not the work of Nicholaus, and its caption gives it to the workshop of Wiligelmo, following the attribution of the Dizionario Biografico.
+The north lintel is included here only for comparison. Its caption gives it to the workshop of Wiligelmo, following the Dizionario Biografico. Other scholars have judged differently: Quintavalle gives the lintel to Wiligelmo himself, and Porter gave the portal to Nicholaus.
