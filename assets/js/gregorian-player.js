@@ -89,7 +89,7 @@
       licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
     },
     {
-      title: "Kyrie eleison (Vespers)",
+      title: "Kyrie eleison, Vespers",
       src: "/assets/audio/gregoriano/Kyrie-eleison-Vespers.mp3",
       artist: "Schola Gregoriana",
       source: "https://commons.wikimedia.org/wiki/File:Schola_Gregoriana-Kyrie_eleison.ogg",
@@ -273,7 +273,11 @@
       a.textContent = text;
       return a;
     }
-    box.textContent = track.title + ". Recording: ";
+    box.textContent = "";
+    var title = document.createElement("em");
+    title.textContent = "(" + track.title + ")";
+    box.appendChild(title);
+    box.appendChild(document.createTextNode(" Recording: "));
     box.appendChild(link(track.artist, track.source));
     box.appendChild(document.createTextNode(", "));
     box.appendChild(
