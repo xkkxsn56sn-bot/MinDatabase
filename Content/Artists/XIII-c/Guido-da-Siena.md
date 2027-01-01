@@ -32,6 +32,8 @@ meta:
         value: "Shutters no. 4, Siena: his earliest work for Stubblebine; not in Bellosi's list"
       - label: "1262"
         value: "Madonna of San Bernardino, no. 16, Siena; the attribution is discussed"
+      - label: "About 1267"
+        value: "Twelve panels from Badia Ardenga and the Coronation of the Virgin, in the dating of Ichikawa (2015)"
       - label: "1270–1279"
         value: "Dossal no. 7, Siena; the last numeral may be missing"
       - label: "Early 1270s"
@@ -80,7 +82,7 @@ meta:
       - "No commission is documented"
       - "The Maestà was in all probability made for the Dominicans of San Domenico in Siena (Angelelli)"
       - "The dossal no. 7 comes from San Francesco at Colle di Val d'Elsa"
-      - "The twelve narrative panels were in the church of Badia Ardenga from 1575; their first place is unknown"
+      - "An altarpiece with the Passion, probably with the twelve narrative panels, was seen at Badia Ardenga in 1575; no document names their first place, and Ichikawa (2015) argues for the high altar of Siena Cathedral"
 
   - title: "RECEPTION AND LEGACY"
     list:
@@ -93,6 +95,8 @@ scholars:
     url: "/scholars.html#angelelli-walter"
   - title: "Bellosi, Luciano"
     url: "/scholars.html#bellosi-luciano"
+  - title: "Blume, Dieter"
+    url: "/scholars.html#blume-dieter"
   - title: "Boskovits, Miklós"
     url: "/scholars.html#boskovits-miklos"
   - title: "Brandi, Cesare"
@@ -323,9 +327,9 @@ Weigelt found the painting closely related to Guido in 1911. He dated it between
 
 ### III. The panels from Badia Ardenga
 
-Twelve small panels with the childhood and the Passion of Christ come from the church of Badia Ardenga. Stubblebine places the abbey near Murlo, and Weigelt near Montalcino. A visitor described an altarpiece with the Passion there in 1575. The panels were still in the abbey in 1834. They were sawn into separate pieces in the 1840s, and Johann Anton Ramboux drew them (Angelelli). Five were in the gallery in Siena by 1843, and three in Altenburg by 1850 (Stubblebine).
+Twelve small panels with the childhood and the Passion of Christ come from the church of Badia Ardenga. Stubblebine places the abbey near Murlo, and Weigelt near Montalcino. A visitor described an altarpiece with the Passion there in 1575. The panels were still in the abbey in 1834. They were sawn into separate pieces in the 1840s, and Johann Anton Ramboux drew them (Angelelli). Five were in the gallery in Siena by 1843, and three in Altenburg by 1850 (Stubblebine). Ramboux numbered his copies one after another in an album in the Städel in Frankfurt, as Hans-Joachim Ziemke noticed in 1969. He also bought three of the panels: the Nativity, the Presentation and Christ mounting the cross (reported by Kayoko Ichikawa in her doctoral thesis, 2015).
 
-The panels are painted in the same format but not by one hand. Angelelli sees at least two painters, Guido and the Master of the Madonna del Voto, and does not think that Guido was the better one. Bellosi gives Guido seven scenes: the Annunciation, the Nativity, the Presentation, the Adoration, the Flight into Egypt, the Flagellation and Christ mounting the cross. Stubblebine thought that Guido designed the whole series. In his view Guido painted six scenes, with some help in the rocks of the Flight. He painted parts of the Betrayal, of Christ mounting the cross and of the Crucifixion. Assistants painted the Massacre, the Deposition and the Entombment.
+The panels are painted in the same format but not by one hand. Angelelli sees at least two painters, Guido and the Master of the Madonna del Voto, and does not think that Guido was the better one. Bellosi gives Guido seven scenes: the Annunciation, the Nativity, the Presentation, the Adoration, the Flight into Egypt, the Flagellation and Christ mounting the cross. Stubblebine thought that Guido designed the whole series. In his view Guido painted six scenes, with some help in the rocks of the Flight. He painted parts of the Betrayal, of Christ mounting the cross and of the Crucifixion. Assistants painted the Massacre, the Deposition and the Entombment. Ichikawa considers the cycle a collaboration between Guido and Dietisalvi di Speme. She keeps the name of Guido for all the panels to avoid confusion.
 
 The measurements below are those published by Muller, height before width; for the Utrecht panel they are those of the museum. Stubblebine's figures differ by a few centimetres.
 
@@ -407,7 +411,7 @@ The Betrayal is also in Siena and measures 34.1 × 32.5 cm. It is almost square,
 
 The Flagellation is in Altenburg (no. 8) and measures 33.9 × 45.8 cm. Christ stands behind a dark column with crossed hands, and drops of blood cover his body. The man at the left, in a blue tunic, raises a whip with several cords. The man at the right, wrapped in green cloth, swings a rod with both arms. A pink wall runs behind them between two buildings.
 
-The faces of both tormentors have been damaged. The upper right corner is cut at an angle, like the corner of the Annunciation. Stubblebine and Bellosi both give the panel to Guido. The museum calls it a workshop piece of about 1270–1280.
+The faces of both tormentors have been damaged. The upper right corner is cut at an angle, like the corner of the Annunciation. Ichikawa thinks that this corner too was changed later. The red borders of the scenes follow lines scratched into the ground, and she would expect such a line here as well if the slope were original. Boskovits considered the red line on the slope original (reported by Ichikawa). Stubblebine and Bellosi both give the panel to Guido. The museum calls it a workshop piece of about 1270–1280.
 
 #### Christ mounting the cross
 
@@ -419,6 +423,8 @@ The faces of both tormentors have been damaged. The upper right corner is cut at
 The scene is in the Museum Catharijneconvent in Utrecht (ABM s5) and measures 34.5 × 46.0 cm. Christ climbs a ladder of his own will. A man in red lies across the top of the cross and pulls him up by the wrist. The Virgin puts an arm around her son to hold him back and pushes a young man away with the other. One helper holds up a hammer and nails. A naked, blindfolded man sits at the lower right; he is one of the two thieves (museum catalogue). The lower left part of the painting is lost.
 
 The museum names the Master of the Madonna del Voto and Guido da Siena together, and dates the panel 1265–1274. The subject is rare, according to Stubblebine. He gave the Virgin and Christ to Guido.
+
+The four Gospels do not describe this moment. Anne Derbes (1996) argued that the image came from the East and reached Italy through the Franciscans, and that the gesture of the Virgin was a Sienese adaptation. Ichikawa finds the oldest examples in Armenian Gospel books. She doubts that the subject always points to a Franciscan commission. For her the gesture shows the Virgin as intercessor and protector, and this would suit a work made for the city and its cathedral.
 
 #### The Crucifixion
 
@@ -453,9 +459,13 @@ Nobody knows with certainty what the twelve panels belonged to. No document desc
 
 The first idea joins them to the Maestà of San Domenico. Tizio wrote that two other paintings, which "once closed the Virgin on both sides", hung on the walls of that church. Weigelt (1931) proposed two wings with twenty-eight scenes, as reported by Muller. Stubblebine proposed twenty-four scenes, twelve of them lost, set beside the Maestà under one large gable. [Pietro Toesca](/scholars.html#toesca-pietro) had already denied in 1933 that the panels were ever wings of that picture.
 
-The second idea joins them to the *Madonna del Voto* in Siena Cathedral. Oertel recognised in 1961 that the scenes came from a gabled dossal, but could not identify its centre. The exhibition *Claritas* in Altenburg (2001) placed the scenes around the Madonna, with the Coronation of the Virgin now in London at the top. Muller supports this solution. His evidence is technical. The planks of the scenes, of the *Madonna del Voto* and of the Coronation run horizontally and lean slightly to the right, and traces of red lead remain on the backs of several of them. The Maestà of San Domenico, on the other hand, is painted on wood with a vertical grain.
+The second idea joins them to the *Madonna del Voto* in Siena Cathedral. Oertel recognised in 1961 that the scenes came from a gabled dossal, but could not identify its centre. Bellosi (1991) connected them with the *Madonna del Voto* and placed them on its back. The exhibition *Claritas* in Altenburg (2001) presented another solution, by Barbara John and the restorer Holger Manzke. The scenes stood on both sides of the Madonna, with the Coronation of the Virgin now in London at the top. Manzke estimated the whole at about 310 cm wide and 175 cm high. Muller supports this solution. His evidence is technical. The planks of the scenes, of the *Madonna del Voto* and of the Coronation run horizontally and lean slightly to the right, and traces of red lead remain on the backs of several of them. The Maestà of San Domenico, on the other hand, is painted on wood with a vertical grain.
 
-[Victor Schmidt](/scholars.html#schmidt-victor-michael) and Monika Butzek raised objections in 2001: no document connects the panels with the high altar of the cathedral. Schmidt also wrote that no technical argument proves that the Coronation was the gable (both reported by Muller). Angelelli notes that this theory has gained support. He adds that scenes from the life of Christ around a half-length Virgin would be very rare at this time.
+Ichikawa examined the evidence again in her thesis. Manzke measured two planks of the *Madonna del Voto* at 28.7 and 39.8 cm, and calculated 27.6–29.0 and 38.8–40.2 cm for the two middle planks of the scenes. The Madonna and the Coronation also show the trace of a vertical batten about 10 cm wide, with nail holes at similar distances. Their haloes have the same punch mark with five petals. Ichikawa calls the reconstruction highly probable, but she corrects its shape. In her view all the scenes were rectangular, and the sides of the gable were steeper.
+
+[Victor Schmidt](/scholars.html#schmidt-victor-michael) and Monika Butzek raised objections in 2001: no document connects the panels with the high altar of the cathedral. Schmidt also wrote that no technical argument proves that the Coronation was the gable (both reported by Muller). Butzek thought that the *Madonna del Voto* was made for a side altar, that of Saint Boniface, with half-length saints beside it. Boskovits (2008) kept the scenes and the Coronation together but left out the Madonna. [Dieter Blume](/scholars.html#blume-dieter) (2011) accepted the Altenburg reconstruction, but placed the altarpiece in the nave, as Butzek had proposed (all reported by Ichikawa). Angelelli notes that the link with the *Madonna del Voto* has gained support. He adds that scenes from the life of Christ around a half-length Virgin would be very rare at this time.
+
+Ichikawa argues for the high altar. In her view a work of this size is more likely there than on a side altar, and the nave was still being built in the 1260s. She places the commission between 1262 and 1267, after the victory of Siena at Montaperti<a href="/endnotes.html#fn-montaperti" class="footnote"><sup>4</sup></a> in 1260. In the chapter on the documents she calls the high altar a possibility that remains open; in her conclusion she calls it highly probable. No document proves it. The page on Dietisalvi di Speme follows the history of the *Madonna del Voto* in the documents.
 
 ### V. The Coronation of the Virgin
 
@@ -466,9 +476,11 @@ The second idea joins them to the *Madonna del Voto* in Siena Cathedral. Oertel 
 
 This low triangular panel is in the Courtauld Gallery in London (P.1947.LF.186) and measures 34.3 × 166.7 cm. In the central field Christ and the Virgin sit on one wide throne with a red backrest. Christ sets the crown on her head and holds an open book. She raises both hands in front of her breast. A kneeling or half-length angel fills each of the outer corners. A large shield with four leaves and a diagonal band stands on either side of the central field.
 
-The shields carry the arms of the Tuti family of Siena, owners of Badia Ardenga until the early seventeenth century. They were added later. Muller reports Prussian blue in the paint, a colour not available before 1704. The connection with the abbey rests on the arms alone, and Angelelli calls this evidence weak.
+The shields carry the arms of the Tuti family of Siena, owners of Badia Ardenga until the early seventeenth century. They were added later. Muller reports Prussian blue in the paint, a colour not available before 1704. The connection with the abbey rests on the arms alone, and Angelelli calls this evidence weak. Ramboux also drew the Coronation. Ichikawa supports the idea that he saw it at the abbey together with the twelve scenes. John thought that he saw the whole altarpiece (reported by Ichikawa).
 
 Angelelli describes the panel as the oldest example of the subject known in Italy. Bellosi gives it to Guido, and Stubblebine to the assistants of the 1280s. Angelelli thinks of a third hand, different from the two painters of the narrative scenes. The gallery dates it about 1260, under the name of Guido.
+
+The panel has been cut. Caroline Villers and Astrid Lehner (2002) concluded that it was about 30 cm wider at the base, with steeper sides (reported by Ichikawa). Ichikawa assumes that the two angels carried a mandorla around the throne. She dates the panel about 1267 and calls it the earliest surviving image in Italy in which Christ places the crown on the Virgin's head. In her view the left hand of Christ, with the book and its words, was lost and then remade in a modern restoration.
 
 ### VI. The Crucifixion gable
 
@@ -541,7 +553,7 @@ Stubblebine gave the shutters to the Master of Saint Peter, among Guido's assist
   <figcaption>Attributed to Guido da Siena by Stubblebine, shutters with stories of saints, 121.5 × 71 cm, Siena, Pinacoteca Nazionale, no. 4. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dietisalvi_di_speme,_dittico_di_s._chiara,_1280_ca.JPG">Combusken</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-These shutters have the same shape and size as no. 5. They measure 121.5 × 71 cm and are also in Siena. The four scenes show Saint Francis receiving the stigmata, the martyrdom of Saint Bartholomew, Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>4</sup></a> driving away the Saracens and the martyrdom of Saint Catherine of Alexandria. Bartholomew is flayed on a table by several men. In the scene of Clare, the attackers fall head first from the walls, and the nuns stand together in a doorway. Catherine lies above a large wheel.
+These shutters have the same shape and size as no. 5. They measure 121.5 × 71 cm and are also in Siena. The four scenes show Saint Francis receiving the stigmata, the martyrdom of Saint Bartholomew, Saint Clare<a href="/endnotes.html#fn-chiara-assisi" class="footnote"><sup>5</sup></a> driving away the Saracens and the martyrdom of Saint Catherine of Alexandria. Bartholomew is flayed on a table by several men. In the scene of Clare, the attackers fall head first from the walls, and the nuns stand together in a doorway. Catherine lies above a large wheel.
 
 Stubblebine considered the shutters Guido's earliest surviving work, from about 1260. They cannot be older than 1255, when Clare was made a saint. He saw the influence of Bonaventura Berlinghieri in the buildings, the landscape and the short, lively figures. He also noticed that the two shutters have been exchanged: the martyrdoms were first on the left. Bellosi's list of Guido's works, as given by Angelelli and De Marchi, does not include them.
 
@@ -623,7 +635,7 @@ Weigelt reported an old attribution to [Margarito d'Arezzo](/Content/Artists/XII
   <figcaption>Attributed to Guido da Siena, don Bartolomeo, monk of San Galgano, cover of the Biccherna register for January to June 1276, Siena, Archivio di Stato. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Biccherna_06,_guido_da_siena,_don_bartolomeo_monaco_di_san_galgano_camarlingo,_gen-giu_1276,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-The Biccherna was the finance office of the Commune of Siena. Its account books had painted wooden covers. This one belongs to the register of January to June 1276 and is now in the Archivio di Stato of Siena. It shows don Bartolomeo, a Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>5</sup></a> monk of San Galgano. He leans out of a dark niche in a pale hooded habit and moves small heaps of coins across a long table. The painter received ten *soldi* (Angelelli).
+The Biccherna was the finance office of the Commune of Siena. Its account books had painted wooden covers. This one belongs to the register of January to June 1276 and is now in the Archivio di Stato of Siena. It shows don Bartolomeo, a Cistercian<a href="/endnotes.html#fn-cistercian-order" class="footnote"><sup>6</sup></a> monk of San Galgano. He leans out of a dark niche in a pale hooded habit and moves small heaps of coins across a long table. The painter received ten *soldi* (Angelelli).
 
 Bellosi gives the cover to Guido. It had been attributed before to Guido di Graziano. The page on the [Biccherna covers of Siena](/Content/Papers/The-Tavolette-di-Biccherna-of-Siena.html), which gives the inscription, lists the painter as anonymous.
 
@@ -672,6 +684,10 @@ Angelelli, Walter, "Guido da Siena", in *Dizionario Biografico degli Italiani*, 
 
 Bellosi, Luciano, "Per un contesto cimabuesco senese: a) Guido da Siena e il probabile Dietisalvi di Speme", *Prospettiva*, 61, 1991, pp. 6–20; "b) Rinaldo da Siena e Guido di Graziano", *Prospettiva*, 62, 1991, pp. 15–28 (cited by Angelelli and De Marchi).
 
+Blume, Dieter, "Bilder am Ort der Eucharistie. Die vielen Rollen des Altarretabels", in *Die Erfindung des Bildes. Frühe italienische Meister bis Botticelli*, exhibition catalogue, Hamburg, 2011, pp. 34–45 (cited by Ichikawa).
+
+Boskovits, Miklós, "Guido da Siena", in *Maestri senesi e toscani nel Lindenau-Museum di Altenburg*, exhibition catalogue, Siena, 2008, pp. 13–25 (cited by Ichikawa).
+
 Brandi, Cesare, *Duccio*, Florence, 1951, pp. 94–124 (cited by Angelelli).
 
 Brandi, Cesare, and Carli, Enzo, "Relazione sul restauro della Madonna di Guido da Siena del 1221", *Bollettino d'arte*, 36, 1951, pp. 248–259 (cited by Angelelli; De Marchi gives pp. 248–260).
@@ -688,6 +704,8 @@ Crowe, Joseph Archer, and Cavalcaselle, Giovanni Battista, *A New History of Pai
 
 De Marchi, "Guido da Siena", in *Enciclopedia dell'Arte Medievale*, Rome, Istituto della Enciclopedia Italiana, 1996.
 
+Derbes, Anne, *Picturing the Passion in Late Medieval Italy*, Cambridge, 1996 (cited by Ichikawa).
+
 *Enciclopedia dell'Arte Medievale*, "Siena", section on painting and miniature, Rome, Istituto della Enciclopedia Italiana (online edition).
 
 Gardner, Julian, "Guido da Siena, 1221, and Tommaso da Modena", *The Burlington Magazine*, 121, 1979, pp. 107–108 (cited by Angelelli and De Marchi).
@@ -696,9 +714,15 @@ Garrison, Edward B., *Italian Romanesque Panel Painting. An Illustrated Index*, 
 
 Gomez-Moreno, Carmen, Jones, Elizabeth H., Wheelock, Arthur K., and Meiss, Millard, "A Sienese St. Dominic Modernized Twice in the Thirteenth Century", *The Art Bulletin*, 51, 1969, pp. 363–366 (cited by the Harvard Art Museums).
 
+Ichikawa, Kayoko, *Guido da Siena's Narrative Panels and the Madonna del Voto: The Formation of the Marian Civic Identity in Sienese Art c. 1260*, doctoral thesis, University of Warwick, 2015.
+
+John, Barbara, "Die Geschichte des Sieneser Hauptaltarbildes nach 1260 und seiner Rekonstruktion", in *Claritas*, Altenburg, 2001, pp. 89–119 (cited by Ichikawa).
+
 Longhi, Roberto, "Giudizio sul Duecento" (1948), in *Edizione delle opere complete*, VII, Florence, 1974, pp. 2, 30–32 (cited by Angelelli).
 
 Maginnis, Hayden B. J., "Everything in a Name? Or the Classification of Sienese Duecento Painting", in *Italian Panel Painting in the Duecento and Trecento*, edited by Schmidt, Washington, 2002, pp. 471–485 (cited by Angelelli).
+
+Manzke, Holger, "Die Rekonstruktion der ursprünglichen Gestalt des Altarretabels mit der Madonna del Voto, der Marienkrönung und zwölf Szenen aus dem Leben Christi", in *Claritas*, Altenburg, 2001, pp. 11–88 (cited by Ichikawa).
 
 Milanesi, Gaetano, "Della vera età di Guido pittore senese e della celebre sua tavola in San Domenico di Siena", *Giornale storico degli archivi toscani*, 3, 1859, pp. 3–15 (cited by De Marchi and Angelelli).
 
@@ -723,6 +747,8 @@ Villers, Caroline, and Lehner, Astrid, "Observations on the *Coronation of the V
 Weigelt, Curt H., *Duccio di Buoninsegna*, Leipzig, 1911, pp. 211–229.
 
 Weigelt, Curt H., "Guido da Siena's Great Ancona: A Reconstruction", *The Burlington Magazine*, 59, 1931, pp. 15–22 (cited by Angelelli).
+
+Ziemke, Hans-Joachim, "Ramboux und die sienesische Kunst", *Städel-Jahrbuch*, 2, 1969, pp. 255–300 (cited by Ichikawa).
 
 **Museum records**
 
