@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Roger of Helmarshausen"
+title: "Roger von Helmarshausen"
+english_title: "Roger of Helmarshausen"
 subtitle: "Monk and goldsmith from the Meuse region, active at St Pantaleon in Cologne and at Helmarshausen, probably identical with Theophilus, the author of the De diversis artibus"
 dates: "c. 1070 – after 1125"
 meta:

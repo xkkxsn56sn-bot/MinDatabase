@@ -1,7 +1,8 @@
 ---
 
 layout: entry
-title: "Master of the Loeser Madonna"
+title: "Maestro della Madonna Loeser"
+english_title: "Master of the Loeser Madonna"
 subtitle: "Anonymous Sienese painter close to Pietro Lorenzetti, named by Hayden Maginnis after the Madonna and Child of the Loeser bequest in Palazzo Vecchio, Florence; a personality disputed by much of the Italian literature"
 dates: "Active c. 1330s–1350s (Maginnis); no documents"
 
@@ -214,7 +215,7 @@ The Saint Clare shows the limits of the master's catalogue. Its surface is very 
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-01.jpg" alt="A half-length Virgin under a painted round arch on a gold ground holds the Child on her left arm; she wears a dark blue-black mantle with fine striations over a red dress and bends her head to the side; the blond Child, in a pale blue-grey tunic tied with a pink sash, sits upright and looks out at the viewer; tooled halos.">
-  <figcaption>Master of the Loeser Madonna, Madonna and Child, central panel of the Loeser polyptych, tempera and gold on panel, 86 × 59 cm (Metropolitan Museum catalogue, 1980; 79 × 56 cm according to the Fondazione Zeri). Florence, Palazzo Vecchio, Loeser bequest, inv. MCF-LOE 1933-22. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Collezione_loeser,_pietro_lorenzetti,_madonna_col_bambino.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser, Madonna and Child, central panel of the Loeser polyptych, tempera and gold on panel, 86 × 59 cm (Metropolitan Museum catalogue, 1980; 79 × 56 cm according to the Fondazione Zeri). Florence, Palazzo Vecchio, Loeser bequest, inv. MCF-LOE 1933-22. Detail cropped for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Collezione_loeser,_pietro_lorenzetti,_madonna_col_bambino.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Loeser Madonna* is the panel that gives the master his name. It belonged to the collector Charles Alexander Loeser and came with his bequest to Palazzo Vecchio in Florence. It is the central panel of a polyptych whose side panels are now in New York, Assisi, La Spezia and France. The Fondazione Zeri records a photograph of it at the exhibition of Sienese art held in Siena in 1904. The panel is still catalogued in Florence as a work of Pietro Lorenzetti.
@@ -237,7 +238,7 @@ The photograph shows the panel in its display case in Palazzo Vecchio. It has be
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-02.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-02-zoom.jpg" alt="A half-length crowned female saint under a round arch on a gold ground, facing front with a pale face and long blond hair; she wears a pink mantle over a pale blue dress patterned with dark gold foliage and a jewelled collar; she holds a green palm in her right hand and a fold of her mantle in her left.">
-  <figcaption>Master of the Loeser Madonna, Saint Catherine of Alexandria, panel of the Loeser polyptych, tempera and gold on panel, 66 × 41.3 cm. New York, Metropolitan Museum of Art, Rogers Fund, 1913, 13.212. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_MET_SF_Lorenzetti.jpg">The Metropolitan Museum of Art</a>, public domain (CC0), via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser, Saint Catherine of Alexandria, panel of the Loeser polyptych, tempera and gold on panel, 66 × 41.3 cm. New York, Metropolitan Museum of Art, Rogers Fund, 1913, 13.212. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Catherine_of_Alexandria_MET_SF_Lorenzetti.jpg">The Metropolitan Museum of Art</a>, public domain (CC0), via Wikimedia Commons.</figcaption>
 </figure>
 
 *This Saint Catherine* is one of the side panels of the Loeser polyptych. It was bought by the Metropolitan Museum in 1913 from the Lucerne dealers Böhler and Steinmeyer. It had earlier been in the collection of G. F. Reber at Barmen, as a work of [Ambrogio Lorenzetti](/Content/Artists/XIV-c/Ambrogio-Lorenzetti.html). The museum catalogues it as a work of Pietro Lorenzetti. Maginnis published it as a work of the master.
@@ -260,7 +261,7 @@ The image comes from the Metropolitan Museum's open-access collection. It shows 
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-03.jpg" alt="A half-length young female saint under a round arch on a gold ground, with a wreath of flowers in her long fair hair and a tooled halo; she wears a red dress with an embroidered border over a pale blue-white sleeve, holds a slender black cross in her left hand and raises her right hand to her breast.">
-  <figcaption>Master of the Loeser Madonna, Female saint (Saint Margaret?), panel of the Loeser polyptych, tempera and gold on panel, 67 × 45.6 cm. Assisi, Museo del Tesoro della Basilica di San Francesco, F. M. Perkins collection. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_santa_cecilia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
+  <figcaption>Maestro della Madonna Loeser, Female saint (Saint Margaret?), panel of the Loeser polyptych, tempera and gold on panel, 67 × 45.6 cm. Assisi, Museo del Tesoro della Basilica di San Francesco, F. M. Perkins collection. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_santa_cecilia.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
 
 *This young saint* belongs to the collection of Frederick Mason Perkins, now kept in the Museo del Tesoro of the basilica of San Francesco at Assisi. Before Perkins, it belonged to the Grassi collection in Florence. It is one of the side panels of the Loeser polyptych. Federico Zeri published it in his catalogue of the Perkins collection in 1988. Maginnis listed it as a Saint Margaret, with a question mark.
@@ -283,7 +284,7 @@ The image comes from Wikimedia Commons, where it is published as a public-domain
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-04.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-04-zoom.jpg" alt="A half-length bald and bearded saint under a round arch on a gold ground, turned three-quarters to the right; he wears a blue tunic and a heavy ochre-yellow mantle draped over his arms, his hands crossed at the waist; tooled halo and damaged red and gold frame at the top.">
-  <figcaption>Master of the Loeser Madonna, Saint (James or John the Evangelist?), panel of the Loeser polyptych, tempera and gold on panel, 68 × 45.5 cm. La Spezia, Museo Civico Amedeo Lia, inv. 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_san_giovanni_evangelista.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser, Saint (James or John the Evangelist?), panel of the Loeser polyptych, tempera and gold on panel, 68 × 45.5 cm. La Spezia, Museo Civico Amedeo Lia, inv. 1. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_san_giovanni_evangelista.JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This saint* is now in the Museo Civico Amedeo Lia at La Spezia, where it bears inventory number 1. Federico Zeri published it in 1968 as a Saint John the Evangelist by Pietro Lorenzetti. In the same article he joined it to the Loeser polyptych. Laclotte, informed by Carlo Volpe, identified the figure instead as Saint James. Maginnis called it Saint James, with a question mark.
@@ -306,7 +307,7 @@ The photograph was taken in the museum by Sailko. It shows the panel without its
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-05.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-05-zoom.jpg" alt="A tall pointed-arched panel with a gold ground: Saint Peter, with short grey curly hair and beard and a dark face, stands at half length in an orange-yellow mantle over a blue tunic, holding two keys in his left hand and raising his right; angels in the dark spandrels above.">
-  <figcaption>Master of the Loeser Madonna, Saint Peter, tempera and gold on panel, 78 × 42 cm. Vatican City, Pinacoteca Vaticana, no. 163. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vatican_Museums_2020_P09_Pietro_Lorenzetti_Saint_Peter.jpg">Fallaner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser, Saint Peter, tempera and gold on panel, 78 × 42 cm. Vatican City, Pinacoteca Vaticana, no. 163. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vatican_Museums_2020_P09_Pietro_Lorenzetti_Saint_Peter.jpg">Fallaner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This Saint Peter* and the Saint John the Baptist that follows are in the Vatican Pinacoteca. They are the largest works that Maginnis gave to the master. [Carlo Ludovico Ragghianti](/scholars.html#ragghianti-carlo-ludovico) recorded their sizes as 78 by 42 and 81 by 41 centimetres. Both are often given to Pietro Lorenzetti. They are usually published under his name.
@@ -329,7 +330,7 @@ The photograph was taken in the Vatican museums in 2020. It shows the figure clo
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-06.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-06-zoom.jpg" alt="A tall pointed-arched panel with a gold ground: Saint John the Baptist, with long dark wavy hair and a long beard, stands at half length in a red-orange cloak knotted on the chest over a garment of camel hair, holding a thin cross-staff in his right hand; angels in the dark spandrels above.">
-  <figcaption>Master of the Loeser Madonna, Saint John the Baptist, tempera and gold on panel, 81 × 41 cm. Vatican City, Pinacoteca Vaticana, no. 166. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vatican_Museums_2020_P08_Pietro_Lorenzetti_Saint_John_the_Baptist.jpg">Fallaner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser, Saint John the Baptist, tempera and gold on panel, 81 × 41 cm. Vatican City, Pinacoteca Vaticana, no. 166. Photo: <a href="https://commons.wikimedia.org/wiki/File:Vatican_Museums_2020_P08_Pietro_Lorenzetti_Saint_John_the_Baptist.jpg">Fallaner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Saint John the Baptist* is the companion of the Saint Peter in the Vatican. The two panels share the same pointed arch, the same angels in the spandrels and the same tooling. Ragghianti, who recorded their sizes, gave them to Pietro. He did not suggest, however, that they belonged together. Maginnis treated them as a pair.
@@ -352,7 +353,7 @@ The photograph was taken in the Vatican museums in 2020. It shows the figure clo
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-07.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-07-zoom.jpg" alt="A half-length Virgin under a pointed arch on a gold ground, in a dark blue mantle with a white veil and a green lining, holds the Child on her left arm; the Child, in a pink tunic and a red cloak, sits upright and looks out at the viewer; worn surface and tooled halos.">
-  <figcaption>Master of the Loeser Madonna (?), Madonna and Child, from San Giovanni Battista at Campriano (Murlo), tempera and gold on panel. Siena, Pinacoteca Nazionale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino,_da_s._g._battista_a_campriano_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser (?), Madonna and Child, from San Giovanni Battista at Campriano (Murlo), tempera and gold on panel. Siena, Pinacoteca Nazionale. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino,_da_s._g._battista_a_campriano_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This Madonna* comes from the church of San Giovanni Battista at Campriano, near Murlo, south of Siena. It is now in the Pinacoteca Nazionale of Siena. Maginnis considered it the earliest work of the master. He dated it to the 1330s. He admitted, however, that its condition made the attribution debatable.
@@ -375,7 +376,7 @@ The photograph was taken in the Pinacoteca by Sailko. The light background besid
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-08.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-08-zoom.jpg" alt="A small panel in a gilded tabernacle frame with a pointed gable, pinnacles and columns: the Virgin in a dark blue mantle sits enthroned with the Child on her lap, between two standing saints, a bishop at left and another saint at right, with two pairs of angels above; marble steps at her feet; black background.">
-  <figcaption>Master of the Loeser Madonna, with assistance, Madonna and Child Enthroned with Saints and Angels, tempera and gold on panel. Baltimore, Walters Art Museum, 37.731. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Virgin_and_Child_with_Saints_and_Angels_-_Walters_37731.jpg">Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser, with assistance, Madonna and Child Enthroned with Saints and Angels, tempera and gold on panel. Baltimore, Walters Art Museum, 37.731. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Pietro_Lorenzetti_-_Virgin_and_Child_with_Saints_and_Angels_-_Walters_37731.jpg">Walters Art Museum</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This small panel* is in the Walters Art Museum at Baltimore. The museum and Federico Zeri, who catalogued it in 1976, give it to Pietro Lorenzetti. Maginnis gave it to the master working with an assistant. He saw in it strong similarities with the Berenson diptych. Its small size suits private devotion.
@@ -398,7 +399,7 @@ The image comes from the Walters Art Museum. The grey background has been darken
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-09.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-09-zoom.jpg" alt="A tall narrow gabled panel with a crocketed gilded frame: in the gable a small half-length Christ blessing; below, the Virgin in a dark blue mantle sits enthroned with the Child in a red robe, between two female saints, Agnes with a lamb at left and Catherine with a wheel at right, and a crowd of angels behind; black background.">
-  <figcaption>Workshop of the Master of the Loeser Madonna (Maginnis), Madonna and Child Enthroned with Saints Agnes and Catherine and Angels, tempera and gold on panel. Milan, Museo Poldi Pezzoli, inv. 1575. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino_tra_le_ss._agnese_e_caterina_d%27alessandria,_1342_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of the Maestro della Madonna Loeser (Maginnis), Madonna and Child Enthroned with Saints Agnes and Catherine and Angels, tempera and gold on panel. Milan, Museo Poldi Pezzoli, inv. 1575. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_madonna_col_bambino_tra_le_ss._agnese_e_caterina_d%27alessandria,_1342_ca..JPG">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This small panel* in the Museo Poldi Pezzoli at Milan was one of the first works in DeWald's group of the Dijon Master. The museum and Zeri give it to Pietro Lorenzetti, and Volpe catalogued it under Pietro in 1989. Maginnis called it a work of the master's workshop. It shares its central design with the Dijon triptych.
@@ -421,7 +422,7 @@ The photograph was taken in the museum by Sailko. The pink wall behind the panel
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-10.jpg" alt="A small open triptych on a black background: in the round-arched centre the Virgin enthroned in a blue mantle holds the Child, among standing saints, including Peter and John the Baptist, and angels; on the left wing the angel of the Annunciation above and Saint Christopher carrying the Child below; on the right wing the Virgin of the Annunciation seated on the ground above and the Crucifixion with the Virgin and Saint John below.">
-  <figcaption>Workshop of the Master of the Loeser Madonna (Maginnis), Triptych, centre panel 44 × 25 cm, wings 41.5 × 13.2 cm, tempera and gold on panel. Dijon, Musée des Beaux-Arts. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_-_Atelier_de_-_La_Vierge_et_l%27Enfant_entour%C3%A9s_de_quatre_anges,_deux_saintes,_saint_Pierre_et_saint_Jean-Baptiste,_vers_1340,_Inv._G_1.jpg">Musée des Beaux-Arts de Dijon</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Workshop of the Maestro della Madonna Loeser (Maginnis), Triptych, centre panel 44 × 25 cm, wings 41.5 × 13.2 cm, tempera and gold on panel. Dijon, Musée des Beaux-Arts. Background darkened for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Lorenzetti_-_Atelier_de_-_La_Vierge_et_l%27Enfant_entour%C3%A9s_de_quatre_anges,_deux_saintes,_saint_Pierre_et_saint_Jean-Baptiste,_vers_1340,_Inv._G_1.jpg">Musée des Beaux-Arts de Dijon</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Dijon triptych* gave its name to DeWald's Master of the Dijon Triptych. It is a small portable altarpiece in the Musée des Beaux-Arts at Dijon. The museum catalogues it as a work of the workshop of the Lorenzetti, about 1340. Zeri, in 1971, also gave it to Pietro's workshop. Maginnis called it a workshop production in which the master had a minimal role.
@@ -444,7 +445,7 @@ The image comes from the museum's database through Wikimedia Commons. It is smal
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-11.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-11-zoom.jpg" alt="A detached fresco fragment with an irregular outline on a grey support: at left the Virgin in a dark blue mantle holds the Child, who reaches out with his right arm; at right Saint John the Baptist with long hair and beard raises his hand and presents a kneeling man in armour with a white hood, who prays before the Child; much of the lower part is lost.">
-  <figcaption>Master of the Loeser Madonna (?), or Pietro Lorenzetti, Madonna and Child with Saint John the Baptist and a Kneeling Knight, detached fresco from the cloister of the convent. Siena, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_Madonna_col_Bambino,_san_Giovanni_Battista_e_un_cavaliere_genuflesso,_dal_chiostro_del_convento,_1325_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser (?), or Pietro Lorenzetti, Madonna and Child with Saint John the Baptist and a Kneeling Knight, detached fresco from the cloister of the convent. Siena, San Domenico. Photo: <a href="https://commons.wikimedia.org/wiki/File:Pietro_lorenzetti,_Madonna_col_Bambino,_san_Giovanni_Battista_e_un_cavaliere_genuflesso,_dal_chiostro_del_convento,_1325_ca.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This fresco fragment* comes from the cloister of the Dominican convent of San Domenico at Siena. It was discovered in the twentieth century and published by Enzo Carli in 1965. Carli saw in it the key to the problem of the Dijon Master. He believed that it proved the identity of that master with Pietro Lorenzetti. Maginnis discussed it at length and left its attribution open.
@@ -490,7 +491,7 @@ The image comes from the Berlin museums and is published as public domain. It sh
 
 <figure>
   <img src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-13.jpg" data-zoom-src="/Images/Maestro-della-Madonna-Loeser/maestro-della-madonna-loeser-13-zoom.jpg" alt="A tall pointed-arched panel in a red and gold frame on a black background: Saint Clare, turned three-quarters to the left and cut below the waist, wears a grey tunic, a brown mantle and a black veil with a white edge; she holds a horn-shaped lamp with flames in her right hand and draws her mantle with her left; worn gold ground.">
-  <figcaption>Master of the Loeser Madonna, Saint Clare, about 1335, tempera and gold on panel, 59.7 × 28.4 cm. Athens (Georgia), Georgia Museum of Art, Samuel H. Kress Study Collection, 1961.1890. Detail cropped for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Claire_by_the_master_of_the_Loeser_Madonna,_1335,_Georgia_Museum_of_Art.jpg">Samuel H. Kress Foundation</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro della Madonna Loeser, Saint Clare, about 1335, tempera and gold on panel, 59.7 × 28.4 cm. Athens (Georgia), Georgia Museum of Art, Samuel H. Kress Study Collection, 1961.1890. Detail cropped for this page. Image: <a href="https://commons.wikimedia.org/wiki/File:Saint_Claire_by_the_master_of_the_Loeser_Madonna,_1335,_Georgia_Museum_of_Art.jpg">Samuel H. Kress Foundation</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This Saint Clare* is in the Georgia Museum of Art at Athens, Georgia. It came there in 1961 with the study collection of the Samuel H. Kress Foundation. Kress had bought it in 1936 from Alessandro Contini Bonacossi in Florence, and it had earlier belonged to Achillito Chiesa in Milan. It was shown at the National Gallery of Art in Washington from 1941 to 1954. Maginnis gave it to the master in 1989.

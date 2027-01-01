@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Maestro di Naumburg (Master of Naumburg)"
+title: "Naumburger Meister"
+english_title: "Master of Naumburg"
 subtitle: "Anonymous sculptor and architect of the thirteenth century, trained in the cathedral workshops of northern France, who worked with his lodge at Mainz, Naumburg and Meissen and carved the founder figures and the Passion screen of the west choir of Naumburg Cathedral"
 dates: "Active about 1230 to the 1260s; at Mainz until 1239, at Naumburg about 1243–1249, at Meissen from about 1250"
 century: "XIII"
@@ -977,7 +978,7 @@ In 2018 UNESCO inscribed the cathedral on the World Heritage List. The committee
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-11.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-11-zoom.jpg" alt="Interior of a Gothic choir: tall stained-glass windows fill the polygonal end; along the walls at mid-height painted statues of men and women stand under carved canopies; below them runs a row of carved arcades above the stalls.">
-  <figcaption>Master of Naumburg and workshop, West choir with the founder figures, between 1243 and 1249, limestone with polychromy and stained glass. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburg_West_Choir.jpg">Mar del Sur</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, West choir with the founder figures, between 1243 and 1249, limestone with polychromy and stained glass. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburg_West_Choir.jpg">Mar del Sur</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *west choir* of Naumburg Cathedral is seen here from its entrance, looking toward the polygon. The space is tall and narrow, closed by five windows of stained glass. Along the walls, at the height of a passage, stand the painted statues of the founders. Under them runs a row of arcades, the back of the seats where the clergy sat. The whole room was planned by the master and built by his lodge in a few years.
@@ -1000,7 +1001,7 @@ The west choir is small compared with the great choirs of French cathedrals. Yet
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-12.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-12-zoom.jpg" alt="Two painted stone statues side by side against a cluster of shafts: at left a man with curly hair and a heavy face holds a shield painted with an inscription and a strap; at right a crowned woman in a red mantle raises its collar to her cheek; a carved mask is visible between them above.">
-  <figcaption>Master of Naumburg, Ekkehard II and Uta, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, north wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dom_Naumburg_24.jpg">FrDr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Ekkehard II and Uta, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, north wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Dom_Naumburg_24.jpg">FrDr</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Ekkehard and Uta* stand together on the north wall of the west choir, where the bay meets the polygon. They face the couple Hermann and Reglindis on the south wall. The two pairs mark the most important place in the cycle of founders. Both were carved, each figure with its own share of the shaft, from blocks set into the wall. In the appeal of 1249 they are named as the margrave Ekkehard and the margravine Uta.
@@ -1023,7 +1024,7 @@ The colours of the two figures are partly old and partly later. The face of Ekke
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-13.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-13-zoom.jpg" alt="Painted stone statue of a woman seen at half length: she wears a gold crown of lilies over a white linen headdress, raises the high collar of a red mantle with blue lining to her face, and gathers the mantle with her left hand at her waist; a round brooch and a rosette mark her chest.">
-  <figcaption>Master of Naumburg, Uta, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, north wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_240.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Uta, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, north wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_240.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Uta* is shown here at half length, in the photograph of her alone. She is the wife of Ekkehard II and the most famous of the twelve founders. The historical Uta came from the family of the counts of Ballenstedt. She died before her husband, who died in 1046. Her statue was carved two centuries after her death.
@@ -1046,7 +1047,7 @@ The colours are partly medieval and partly later. The red of the mantle, the gol
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-14.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-14-zoom.jpg" alt="Painted stone statue of a young man seen from below at half length: wavy hair with drilled curls frames a gentle face turned upward and aside; a row of small round buttons closes his tunic; his left hand rests on the top of a large shield, with the pommel of a sword rising behind it.">
-  <figcaption>Master of Naumburg, Hermann, between 1243 and 1249, limestone with polychromy, height 180 cm. Naumburg, Cathedral of Saints Peter and Paul, west choir, south wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_031.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Hermann, between 1243 and 1249, limestone with polychromy, height 180 cm. Naumburg, Cathedral of Saints Peter and Paul, west choir, south wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_031.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Hermann* stands on the south wall of the west choir, at the point where the bay meets the polygon. He forms a couple with Reglindis, who stands at his left on the other side of the same shaft. The pair faces Ekkehard and Uta across the choir. In the cycle of the founders, Hermann holds the third place. The appeal of 1249 names him first among the first founders.
@@ -1069,7 +1070,7 @@ The colours of the figure are worn but still visible. The surcoat was reddish br
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-15.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-15-zoom.jpg" alt="Painted stone statue of a smiling woman seen from below at half length: she wears a jewelled circlet over a white linen headdress and chin band; her round cheeks lift in a broad smile; with both hands held before her body she gathers a red and green mantle and holds its cord.">
-  <figcaption>Master of Naumburg, Reglindis, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, south wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_030.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Reglindis, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, south wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_030.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Reglindis* stands on the south wall of the west choir, at the left of Hermann. The catalogue of 2011 opens its description of her with a sentence: it is her smile that draws the viewer under her spell. Of the four women in the choir, she alone smiles openly. Her friendly expression sets her apart from the restrained Uta opposite. She is the most approachable of the founders.
@@ -1092,7 +1093,7 @@ Claudia Kunde reads Hermann and Reglindis as a loving couple. Unlike Ekkehard an
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-16.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-16-zoom.jpg" alt="Painted stone statue of a man in a niche between shafts: a large tilted shield painted with golden scrolls on blue covers most of his body, its rim lettered COMES and OCCISUS; he wears a red mantle and a dark cap and grips a sword at his side.">
-  <figcaption>Master of Naumburg, Dietmar, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, polygon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_238.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Dietmar, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, polygon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_238.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Dietmar* is one of the four counts who stand in the polygon of the west choir. His name is painted on the rim of his large shield. The inscription calls him count and adds the word *occisus*, killed. He is one of the two founders who are not named in the appeal of 1249. His presence in the choir has therefore puzzled historians.
@@ -1115,7 +1116,7 @@ The inscription on the shield, like those of other figures, may not be original.
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-17.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-17-zoom.jpg" alt="Painted stone statue of a bearded man in a niche between shafts under a carved canopy: he has thick curly hair and a full beard, an angry frown and an open mouth; a long sword in a wrapped scabbard leans on his right shoulder; a red mantle falls over his left arm.">
-  <figcaption>Master of Naumburg, Syzzo, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, polygon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_032.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Syzzo, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, polygon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_032.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Syzzo* stands in a place of honour in the middle of the polygon of the west choir. He turns his back to the window behind him and faces the choir. Like the other figures of the polygon, he is carved from one block with the shaft behind him. His body stands well forward of the stone, but half of his head remains joined to the shaft. The appeal of 1249 names him as Count Syzzo, the fifth of the first founders.
@@ -1138,7 +1139,7 @@ Claudia Kunde rejects the idea that Syzzo is shown as an old and restless knight
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-18.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-18-zoom.jpg" alt="Painted stone statue of a young man in a niche between shafts: his head leans strongly to one side under a cap; a red mantle is drawn over his right shoulder; with his right hand he holds a sword at his waist; a triangular shield with lettered rim and golden scrolls on blue stands before his legs.">
-  <figcaption>Master of Naumburg, Wilhelm, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, polygon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_034.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Wilhelm, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, polygon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_034.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Wilhelm* is one of the four counts of the polygon of the west choir. An inscription on his shield connects him with Count Wilhelm, named in the appeal of 1249. Scholars identify him with Wilhelm of Camburg, a member of the Wettin family. His brother Dietrich of Brehna also stands among the founders. Another brother, Günther, was bishop of Naumburg from 1079 to 1089.
@@ -1161,7 +1162,7 @@ The figure shows the range of the master's art. Next to the calm Hermann and the
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-19.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-19-zoom.jpg" alt="Painted stone statue of a young man in a niche under a canopy shaped like a church: he has straight chin-length hair and a frowning face turned aside; a green mantle covers his shoulders; his right hand rests on a sword; a large shield painted with a tree on grey-blue and a lettered gold rim stands between his feet.">
-  <figcaption>Master of Naumburg, Timo of Kistritz, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, polygon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_033.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Timo of Kistritz, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, polygon. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_033.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Timo of Kistritz* is the fourth of the counts in the polygon of the west choir. His name, with a record of his gift, is painted on the rim of his shield. The inscription reads TIMO DE KISTERICZ QUI DEDIT ECCLESIE SEPTEM VILLAS. It means: Timo of Kistritz, who gave seven villages to the church. Like Dietmar, he is not named in the appeal of 1249.
@@ -1184,7 +1185,7 @@ Jean Wirth reads Timo as looking with hatred at Ekkehard, who in his view had ki
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-20.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-20-zoom.jpg" alt="Stone statue of a heavy man standing in front of a cluster of shafts under a carved canopy: his head, with curly hair, leans to one side; a mantle hangs from his left shoulder; his right hand rests on a sword set between his feet; a plain green shield hangs from his left arm; carved gables of the stalls appear below.">
-  <figcaption>Master of Naumburg, Dietrich, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, bay. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburg_an_der_Saale,_Dom,_Stifter-20160529-003.jpg">Tilman2007</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Dietrich, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, bay. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburg_an_der_Saale,_Dom,_Stifter-20160529-003.jpg">Tilman2007</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Dietrich* stands in the bay of the west choir, against a cluster of shafts. He is wider than the shafts behind him, and his head rises above their upper joint. For this reason he seems to stand free of the architecture. The catalogue of 2011 notes that he appears as a separate presence in front of the wall. The photograph shows him in the soft light of the choir, with the carved gables of the stalls below.
@@ -1207,7 +1208,7 @@ Scholars identify the historical Dietrich with Dietrich of Brehna, of the Wettin
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-21.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-21-zoom.jpg" alt="Stone statue of a veiled woman in a niche between two columns with leaf capitals, under a carved canopy and a gable: she holds an open book in both hands at her chest and looks out past it; a long mantle falls in deep folds to her feet.">
-  <figcaption>Master of Naumburg, Berchta (formerly called Gepa), between 1243 and 1249, limestone with traces of polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, bay. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_038.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Berchta (formerly called Gepa), between 1243 and 1249, limestone with traces of polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, bay. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_038.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Berchta* stands in the bay of the west choir, in a niche between two columns with leaf capitals. She holds an open book in both hands. Older scholars, such as Hermann Beenken, called this figure Gepa. The catalogue of 2011 names her Berchta, after another countess of the appeal of 1249. The change shows how uncertain the names of the women remain.
@@ -1230,7 +1231,7 @@ The figure has lost most of its colour, and the stone now dominates. This gives 
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-22.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-22-zoom.jpg" alt="Painted stone statue of a woman standing against a cluster of shafts under a carved canopy: she wears a gold circlet over a white headdress; her long mantle hangs open; her right hand, bent at the wrist, holds the edge of the mantle; under her left arm she holds a closed book through the cloth.">
-  <figcaption>Master of Naumburg, Gerburg, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, south wall of the bay. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_036.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Gerburg, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west choir, south wall of the bay. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_036.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Gerburg* is the first figure on the south side of the west choir. Visitors entering through the screen see her at once. Martin Kirves notes that her gaze draws the visitor into the life of the choir. She is carved from one block with the middle cluster of shafts. Yet she is wider than the shafts and, seen from the front, seems to stand free.
@@ -1253,7 +1254,7 @@ Her name rests on her place in the choir, opposite her supposed husband Dietrich
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-23.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-23-zoom.jpg" alt="Stone statue of a man standing in front of a wall between arcades with leaf capitals, under a carved canopy: his head, with shoulder-length wavy hair, turns to one side; his right hand rises to the cord of his mantle; a mantle in red and blue falls over a shield at his side.">
-  <figcaption>Master of Naumburg, Konrad, between 1243 and 1249, limestone with polychromy, head and other parts restored by Bernhard Bleeker in the late 1930s. Naumburg, Cathedral of Saints Peter and Paul, west choir, bay. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburg_an_der_Saale,_Dom,_Stifter-20160529-002.jpg">Tilman2007</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Konrad, between 1243 and 1249, limestone with polychromy, head and other parts restored by Bernhard Bleeker in the late 1930s. Naumburg, Cathedral of Saints Peter and Paul, west choir, bay. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburg_an_der_Saale,_Dom,_Stifter-20160529-002.jpg">Tilman2007</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Konrad* is the most damaged and most restored of the founders. He stands in the bay of the west choir, in front of the wall and not joined to it. His back is flat, unlike the other figures, which are carved with their shafts. Some scholars think that he was never set among the founders, others that he was removed and later returned. The figure that is seen today is partly a work of the twentieth century.
@@ -1276,7 +1277,7 @@ Despite the restorations, much of the medieval figure survives. The body, the dr
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-24.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-24-zoom.jpg" alt="A Gothic stone screen across the west end of a nave: a wall of blind arcades carries a frieze of painted relief scenes under small gables; in the centre a gabled porch with a painted quatrefoil opens onto the choir, where a crucified Christ hangs in the doorway between two standing figures; stained-glass windows glow beyond.">
-  <figcaption>Master of Naumburg and workshop, West screen, between 1243 and 1249, limestone with polychromy; two reliefs replaced in wood by Johann Jacob Lütticke in 1747. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_204.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, West screen, between 1243 and 1249, limestone with polychromy; two reliefs replaced in wood by Johann Jacob Lütticke in 1747. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_204.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *west screen* of Naumburg Cathedral is seen here from the nave. It closes the west end of the nave and separates it from the west choir. Through its central doorway, the stained glass of the choir can be seen. Above the wall runs the frieze of the Passion. In the centre, a gabled porch frames the Crucifixion.
@@ -1299,7 +1300,7 @@ The screen was designed for viewers standing below. The reliefs are set above ey
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-25.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-25-zoom.jpg" alt="Oblique view of a gabled stone porch in a screen: a painted quatrefoil in the gable shows a seated Christ; below, a crucified Christ on a wooden-coloured cross divides two doorways; at left a mourning woman in a niche, at right part of a figure; a painted relief frieze continues on either side.">
-  <figcaption>Master of Naumburg and workshop, Porch of the west screen with the Crucifixion group, between 1243 and 1249, limestone with polychromy; painting of Christ the Judge in the gable. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_208.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, Porch of the west screen with the Crucifixion group, between 1243 and 1249, limestone with polychromy; painting of Christ the Judge in the gable. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_208.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *porch of the west screen* is seen here from the side. Its gable rises above the frieze of the Passion. In the gable, within a moulded quatrefoil, is the painting of Christ as Judge. Below it, the Crucified hangs between the two doorways. On the left, in a niche flanked by columns, stands the mourning Virgin.
@@ -1322,7 +1323,7 @@ The painting has suffered greatly. An examination in 2005 found only a few trace
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-26.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-26-zoom.jpg" alt="Stone figure of Christ crucified in a doorway: the arms are stretched almost horizontally along the crossbeam, the head with a thick crown of thorns leans to one side, a loincloth falls to the knees; two half-length angels with censers appear in the lunettes above the arms; a lattice gate and stained glass are visible beyond.">
-  <figcaption>Master of Naumburg, Crucified Christ, between 1243 and 1249, limestone with remains of polychromy, height 189 cm, width with the cross 183 cm. Naumburg, Cathedral of Saints Peter and Paul, west screen, doorway. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_211.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Crucified Christ, between 1243 and 1249, limestone with remains of polychromy, height 189 cm, width with the cross 183 cm. Naumburg, Cathedral of Saints Peter and Paul, west screen, doorway. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_211.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 The *Crucified Christ* hangs in the doorway of the west screen, at the centre of the porch. He is life-size and carved together with the cross. The upright of the cross forms the central post between the two doorways. Visitors entering the choir pass on either side of his body. The photograph shows him from the nave, with the gate of the choir behind him.
@@ -1345,7 +1346,7 @@ The figure belongs to a series of large crucifixes of the late twelfth and thirt
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-27.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-27-zoom.jpg" alt="Painted stone statue of a mourning woman at half length: a white mantle with red lining covers her head and shoulders; her face is lined with grief, with reddened eyes and a down-turned mouth; her right hand is pressed to her breast over a blue dress.">
-  <figcaption>Master of Naumburg, The Virgin from the Crucifixion group, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west screen, doorway. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_045.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, The Virgin from the Crucifixion group, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul, west screen, doorway. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_045.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Virgin* of the Crucifixion group stands in the porch of the west screen, to the left of the Crucified. She stands on a base, at half the height of the doorway. Two slender columns flank her, with leaf capitals at the height of her shoulders. The photograph shows her upper body close up. It reveals the force of her grief, which can hardly be seen from the floor.
@@ -1368,7 +1369,7 @@ The Virgin of Naumburg belongs to a long tradition of the mourning Mother at the
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-28.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-28-zoom.jpg" alt="Painted stone statue of a young man at half length: thick curly hair frames a face twisted with grief, the brows drawn together and the lips pressed; he turns his head aside; his arms, in a red robe, are folded before his chest, drawing a green mantle against his body.">
-  <figcaption>Master of Naumburg, Saint John from the Crucifixion group, between 1243 and 1249, limestone with polychromy, height 170 cm. Naumburg, Cathedral of Saints Peter and Paul, west screen, doorway. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_046.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister, Saint John from the Crucifixion group, between 1243 and 1249, limestone with polychromy, height 170 cm. Naumburg, Cathedral of Saints Peter and Paul, west screen, doorway. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_046.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Saint John* stands in the porch of the west screen, to the right of the Crucified as the viewer sees him. He is the beloved disciple, who stood at the cross with Mary. Like her, he stands on a base between two slender columns with leaf capitals. His figure is nearly intact. It keeps its medieval paint, except in the lower third.
@@ -1391,7 +1392,7 @@ Markus Hörsch compares this John with the statue of Saint John the Evangelist i
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-29.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-29-zoom.jpg" alt="Painted stone relief under a row of gables: Christ and several apostles sit behind a table covered with a long cloth, eating and drinking; a figure crouches in front of the table at left; painted columns with leaf capitals frame the scene.">
-  <figcaption>Master of Naumburg and workshop, The Last Supper, relief from the west screen, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_214.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, The Last Supper, relief from the west screen, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_214.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Last Supper* opens the frieze of the Passion on the west screen. It stands at the far left, where the story begins. Christ sits at a table with a small group of apostles. The scene is framed by painted columns with leaf capitals and crowned by a row of gables. The figures are carved in deep relief and painted in bright colours.
@@ -1414,7 +1415,7 @@ The relief stands above eye level, and its figures are carved to be seen from be
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-30.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-30-zoom.jpg" alt="Painted stone relief under a row of gables: a man seated at centre hands coins to a bent figure before him; other men crowd close, whispering into each other's ears; columns with leaf capitals frame the scene.">
-  <figcaption>Master of Naumburg and workshop, The Payment of Judas, relief from the west screen, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_215.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, The Payment of Judas, relief from the west screen, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_215.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Payment of Judas* is the second scene of the frieze of the Passion. Judas receives the thirty pieces of silver from the high priest Caiaphas. Caiaphas sits enthroned at the centre, while Judas bends before him. Around them, other men crowd close together and whisper. The scene shows the moment when the betrayal is sealed.
@@ -1437,7 +1438,7 @@ The colours of the relief are strong and partly renewed. Red, blue, green and go
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-31.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-31-zoom.jpg" alt="Painted stone relief under a row of gables: in a dense group, a man in red raises a broad sword over a crouching figure, while behind them a figure embraces another; armed men crowd at the sides; columns with leaf capitals frame the scene.">
-  <figcaption>Master of Naumburg and workshop, The Arrest of Christ, with Peter and Malchus, relief from the west screen, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_216.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, The Arrest of Christ, with Peter and Malchus, relief from the west screen, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_216.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Arrest of Christ* is the third scene of the frieze of the Passion. Several moments are joined in one relief. Judas embraces and kisses Christ, to show him to the soldiers. At the same time Peter attacks Malchus, the servant of the high priest. Soldiers crowd around, one holding a torch.
@@ -1460,7 +1461,7 @@ The scene stands on the left side of the screen, close to the porch. Those who w
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-32.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-32-zoom.jpg" alt="Painted stone relief under a row of gables: a seated man at centre holds out his hands while a servant beside him pours water from a jug into a basin; standing men in pointed hats and long robes surround him; a calm figure stands behind; columns with leaf capitals frame the scene.">
-  <figcaption>Master of Naumburg and workshop, Christ before Pilate, relief from the west screen, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_221.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, Christ before Pilate, relief from the west screen, between 1243 and 1249, limestone with polychromy. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_221.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Christ before Pilate* is the largest scene on the right side of the screen. Pilate, the Roman governor, sits at the centre. A servant pours water over his hands from a jug into a basin. According to the Gospel of Matthew, Pilate washed his hands to declare himself innocent of Christ's blood. The relief shows the moment of judgement and its denial.
@@ -1483,7 +1484,7 @@ The relief closes the original stone part of the right side of the frieze. After
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-33.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-33-zoom.jpg" alt="Painted relief frieze under a row of gables: at left men with raised arms beat a bound figure; at right a bent figure carries a large cross, followed closely by a woman, among soldiers and men in hats; columns with leaf capitals divide the scenes.">
-  <figcaption>Johann Jacob Lütticke, The Flagellation and The Carrying of the Cross, 1747, painted wood, replacing reliefs by the Master of Naumburg damaged in 1532. Naumburg, Cathedral of Saints Peter and Paul, west screen. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_223.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Johann Jacob Lütticke, The Flagellation and The Carrying of the Cross, 1747, painted wood, replacing reliefs by the Naumburger Meister damaged in 1532. Naumburg, Cathedral of Saints Peter and Paul, west screen. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_223.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *The Flagellation and the Carrying of the Cross* close the frieze of the Passion at its right end. They are not the work of the master. They were carved in wood by Johann Jacob Lütticke in 1747, after the original stone reliefs had been badly damaged. The damage was probably caused by the fire of 1532. Jung notes that Lütticke undertook to finish the work within three weeks of his contract of 31 May 1747.
@@ -1506,7 +1507,7 @@ Dehler draws a lesson from the comparison. The differences in motif and above al
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-34.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-34-zoom.jpg" alt="Stone capital on a slender column, carved with leaves and clusters of small round fruits that stand out freely from the bell; above it a square abacus carries two springing arches.">
-  <figcaption>Master of Naumburg and workshop, Leaf capital, between 1243 and 1249, limestone. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_059.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, Leaf capital, between 1243 and 1249, limestone. Naumburg, Cathedral of Saints Peter and Paul. Photo: <a href="https://commons.wikimedia.org/wiki/File:Naumburger_Dom_059.jpg">Thomas Hummel</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This capital* is one of the many leaf capitals carved by the master's lodge at Naumburg. It crowns a slender column and carries two springing arches. Its bell is covered with leaves and clusters of small round fruits. The leaves stand out from the bell, so that light passes between them. The carving shows close observation of real plants.
@@ -1529,7 +1530,7 @@ The capital in the photograph shows the quality of this work. Each leaf has its 
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-35.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-35-zoom.jpg" alt="Stone relief: a young horseman turns in the saddle and cuts his cloak with a sword; at left a half-naked beggar with a crutch reaches for the cloth; the horse steps to the right; a band of leaves runs along the top.">
-  <figcaption>Master of Naumburg (attributed), Saint Martin and the Beggar, before 1239 (?), stone relief. Bassenheim, parish church of Saint Martin. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bassenheimer_Reiter_(2009-10-19_Sp).JPG">Lothar Spurzem</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister (attributed), Saint Martin and the Beggar, before 1239 (?), stone relief. Bassenheim, parish church of Saint Martin. Photo: <a href="https://commons.wikimedia.org/wiki/File:Bassenheimer_Reiter_(2009-10-19_Sp).JPG">Lothar Spurzem</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/de/">CC BY-SA 2.0 DE</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Saint Martin and the Beggar* is a stone relief kept at Bassenheim, a village near Koblenz. It shows the young Martin on horseback, cutting his cloak with his sword to share it with a beggar. The beggar, half naked, stands at the left and reaches for the cloth. A band of leaves runs along the top of the relief. The relief is often called the Bassenheim Rider, a name given to it in the 1930s.
@@ -1552,7 +1553,7 @@ Whatever its origin, the relief is one of the finest works associated with the m
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-36.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-36-zoom.jpg" alt="Two painted stone statues on consoles against a stone wall, each under a carved canopy: at left a crowned empress in a gold robe and ermine-lined blue mantle turns toward the right; at right a crowned emperor in a gold robe and red mantle holds a sceptre and an orb.">
-  <figcaption>Master of Naumburg and workshop, Emperor Otto I and Empress Adelaide, about 1250–1260, stone with polychromy. Meissen, Cathedral, choir, north wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paired_statues_of_Adelheid_von_Burgund_and_Otto_I,_Meissen_Cathedral.jpg">Derbrauni</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, Emperor Otto I and Empress Adelaide, about 1250–1260, stone with polychromy. Meissen, Cathedral, choir, north wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Paired_statues_of_Adelheid_von_Burgund_and_Otto_I,_Meissen_Cathedral.jpg">Derbrauni</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Otto I and Adelaide* stand on the north wall of the choir of Meissen Cathedral. They are the founders of the bishopric of Meissen, established by Otto in 968. Their statues stand in the place of honour in the choir, opposite the patron saints of the cathedral. Each stands on a square base resting on a console set into the wall. Above each, a carved canopy shaped like a small building crowns the figure.
@@ -1575,7 +1576,7 @@ The statues were made a few years after the Naumburg founders. Their style is cl
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-37.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-37-zoom.jpg" alt="Two painted stone statues on inscribed consoles against a stone wall: at left a young saint in a red mantle holds an open book; at right a bishop in mitre and chasuble raises his right hand in blessing and holds a crozier; carved canopies crown them.">
-  <figcaption>Master of Naumburg and workshop, Saint John the Evangelist and Saint Donatus, about 1250–1260, stone with polychromy. Meissen, Cathedral, choir, south wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mei%C3%9Fner_Dom_Sept2015_12.JPG">Bonnlander</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Naumburger Meister and workshop, Saint John the Evangelist and Saint Donatus, about 1250–1260, stone with polychromy. Meissen, Cathedral, choir, south wall. Photo: <a href="https://commons.wikimedia.org/wiki/File:Mei%C3%9Fner_Dom_Sept2015_12.JPG">Bonnlander</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Saint John the Evangelist and Saint Donatus* stand on the south wall of the choir of Meissen Cathedral. They are the patron saints of the cathedral. They face the emperor Otto I and the empress Adelaide across the choir. Like the imperial couple, they stand on bases resting on consoles set into the wall. The consoles carry painted inscriptions with their names.
@@ -1598,7 +1599,7 @@ The photograph shows the two figures from below, as visitors see them. Their can
 
 <figure>
   <img src="/Images/Maestro-Naumburg/maestro-naumburg-38.jpg" data-zoom-src="/Images/Maestro-Naumburg/maestro-naumburg-38-zoom.jpg" alt="Black and white photograph of a crowned stone statue of a woman, lit strongly from the side: she raises the high collar of her mantle to her cheek; a rosette and a jewelled brooch mark her chest; her left hand, wearing a ring, gathers the heavy cloth at her waist.">
-  <figcaption>Walter Hege, photograph of the statue of Uta by the Master of Naumburg, 1923. Naumburg, Cathedral of Saints Peter and Paul, west choir. Photo: <a href="https://commons.wikimedia.org/wiki/File:Uta,_Naumburger_Dom_-_1923_-_Walter_Hege.jpg">Walter Hege</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Walter Hege, photograph of the statue of Uta by the Naumburger Meister, 1923. Naumburg, Cathedral of Saints Peter and Paul, west choir. Photo: <a href="https://commons.wikimedia.org/wiki/File:Uta,_Naumburger_Dom_-_1923_-_Walter_Hege.jpg">Walter Hege</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Uta* is shown here in a photograph by Walter Hege, taken in 1923. Hege was one of the most influential photographers of sculpture in Germany. His photographs of Naumburg illustrated Wilhelm Pinder's book of 1925. They made the founders famous far beyond the circle of scholars. This image is one of the most widely reproduced pictures of Uta.

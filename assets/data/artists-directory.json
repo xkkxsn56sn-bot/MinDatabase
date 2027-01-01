@@ -21,7 +21,7 @@
       "href": "Content/Artists/IX-c/Adelricus.html"
     },
     {
-      "name": "Brun Candidus of Fulda",
+      "name": "Brun Candidus",
       "href": "Content/Artists/IX-c/Candidus-of-Fulda.html"
     },
     {
@@ -35,16 +35,16 @@
   ],
   "X Century": [
     {
-      "name": "Maestro del Registrum Gregorii",
-      "href": "Content/Artists/X-c/Maestro-del-Registrum-Gregorii.html"
-    },
-    {
       "name": "Maestro di Galliano",
       "href": "Content/Artists/X-c/Maestro-di-Galliano.html"
     },
     {
       "name": "Maius",
       "href": "Content/Artists/X-c/Maius.html"
+    },
+    {
+      "name": "Meister des Registrum Gregorii",
+      "href": "Content/Artists/X-c/Maestro-del-Registrum-Gregorii.html"
     }
   ],
   "XI Century": [
@@ -54,11 +54,11 @@
       "section": "insular"
     },
     {
-      "name": "Maestro di Pedret",
+      "name": "Mestre de Pedret",
       "href": "Content/Artists/XI-c/Maestro-di-Pedret.html"
     },
     {
-      "name": "Roger di Helmarshausen",
+      "name": "Roger von Helmarshausen",
       "href": "Content/Artists/XI-c/Roger-di-Helmarshausen.html"
     },
     {
@@ -72,12 +72,12 @@
       "href": "Content/Artists/XII-c/Alberto-Sozio.html"
     },
     {
-      "name": "Anselmo",
-      "href": "Content/Artists/XII-c/Anselmo.html"
-    },
-    {
       "name": "Anselmo da Campione",
       "href": "Content/Artists/XII-c/Anselmo-da-Campione.html"
+    },
+    {
+      "name": "Anselmus",
+      "href": "Content/Artists/XII-c/Anselmo.html"
     },
     {
       "name": "Benedetto Antelami",
@@ -308,10 +308,6 @@
       "href": "Content/Artists/XIII-c/Maestro-di-Faenza.html"
     },
     {
-      "name": "Maestro di Naumburg",
-      "href": "Content/Artists/XIII-c/Maestro-di-Naumburg.html"
-    },
-    {
       "name": "Maestro di San Felice di Giano",
       "href": "Content/Artists/XIII-c/Maestro-di-San-Felice-di-Giano.html"
     },
@@ -352,10 +348,6 @@
       "href": "Content/Artists/XIII-c/Maestro-di-Santa-Maria-Primerana.html"
     },
     {
-      "name": "Maestro di Soriguerola",
-      "href": "Content/Artists/XIII-c/Maestro-di-Soriguerola.html"
-    },
-    {
       "name": "Maestro di Tressa",
       "href": "Content/Artists/XIII-c/Maestro-di-Tressa.html"
     },
@@ -389,12 +381,20 @@
       "href": "Content/Artists/XIII-c/Meliore-di-Jacopo.html"
     },
     {
+      "name": "Mestre de Soriguerola",
+      "href": "Content/Artists/XIII-c/Maestro-di-Soriguerola.html"
+    },
+    {
       "name": "Michele di Baldovino",
       "href": "Content/Artists/XIII-c/Michele-di-Baldovino.html"
     },
     {
       "name": "Montano d'Arezzo",
       "href": "Content/Artists/XIII-c/Montano-di-Arezzo.html"
+    },
+    {
+      "name": "Naumburger Meister",
+      "href": "Content/Artists/XIII-c/Maestro-di-Naumburg.html"
     },
     {
       "name": "Nicola Pisano",

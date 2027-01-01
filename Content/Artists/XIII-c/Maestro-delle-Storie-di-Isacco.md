@@ -1,6 +1,7 @@
 ---
 layout: entry
-title: "Master of the Isaac Stories"
+title: "Maestro delle Storie di Isacco"
+english_title: "Master of the Isaac Stories"
 subtitle: "Anonymous painter of the two Stories of Isaac in the upper church of San Francesco at Assisi, about 1290, whose new space, solid figures and fresco technique opened a long debate on the young Giotto"
 dates: "Active at Assisi about 1290"
 century: "XIII"
@@ -218,7 +219,7 @@ On 26 September 1997 an earthquake struck Assisi. Parts of the vaults of the upp
 
 <figure>
   <img src="/Images/Maestro-Isacco/maestro-isacco-10.jpg" alt="A fresco framed by a painted border: inside a room built like a box, with thin columns, an architrave and red patterned curtains, an old bearded man with a halo lies on a bed at the left; at the right a young man with a halo, in a yellow mantle, holds a dish and stands beside a woman in a blue veil; a large white patch of lost paint covers the centre; the front of the bed is a row of small balusters; at the right a narrow open door.">
-  <figcaption>Master of the Isaac Stories, Isaac Blessing Jacob, about 1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, third bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_of_the_Isaac_Stories_-_Scenes_from_the_Old_Testament_-_Isaac_Blessing_Jacob_-_WGA14569.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro delle Storie di Isacco, Isaac Blessing Jacob, about 1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, third bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_of_the_Isaac_Stories_-_Scenes_from_the_Old_Testament_-_Isaac_Blessing_Jacob_-_WGA14569.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Isaac Blessing Jacob* is the first of the two scenes that give the master his name. It shows the moment told in Genesis 27, when the blind Isaac blesses his younger son Jacob in place of the elder, Esau. The fresco stands on the right wall of the nave of the upper church, in the third bay from the transept. It is the left one of the two scenes painted on either side of the window. A painted border with geometric patterns frames it.
@@ -241,7 +242,7 @@ The photograph comes from the Web Gallery of Art and shows the whole scene with 
 
 <figure>
   <img src="/Images/Maestro-Isacco/maestro-isacco-11.jpg" data-zoom-src="/Images/Maestro-Isacco/maestro-isacco-11-zoom.jpg" alt="Detail of a fresco: a young man with curly reddish-brown hair and a gold halo, seen in three-quarter view, looks to the left; he wears a pale yellow mantle with deep folds over a darker garment, and his hands, covered with a furry material, hold a shallow dish against his chest.">
-  <figcaption>Master of the Isaac Stories, Isaac Blessing Jacob, detail with Jacob, about 1290, fresco. Assisi, basilica of San Francesco, upper church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_079.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro delle Storie di Isacco, Isaac Blessing Jacob, detail with Jacob, about 1290, fresco. Assisi, basilica of San Francesco, upper church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_079.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This detail* shows Jacob, the younger son of Isaac, in the first of the two scenes. He stands at the right of the bed, holding the dish of meat. His face is turned to the left, towards his father. A gold halo surrounds his head. The detail allows us to see the painting at close range.
@@ -264,7 +265,7 @@ The photograph comes from The Yorck Project, a collection of reproductions publi
 
 <figure>
   <img src="/Images/Maestro-Isacco/maestro-isacco-12.jpg" data-zoom-src="/Images/Maestro-Isacco/maestro-isacco-12-zoom.jpg" alt="A fresco of an interior with red patterned curtains: an old man with a white beard and a gold halo, in a red tunic and a pale blue-green blanket, lies on a bed and raises his hand; behind him a young man in a yellow tunic and blue mantle offers a bowl and a spoon, and a woman in a pink dress holds a jug; at the right a damaged figure in blue stands in a doorway; the bed has a front of small balusters; grey patches of lost paint appear at the top.">
-  <figcaption>Master of the Isaac Stories, Isaac and Esau, about 1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, third bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_080.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro delle Storie di Isacco, Isaac and Esau, about 1290, fresco. Assisi, basilica of San Francesco, upper church, right wall of the nave, third bay from the transept. Photo: <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_080.jpg">The Yorck Project</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *Isaac and Esau* is the second scene of the master. It is also called Isaac Rejecting Esau or Esau before Isaac, the title Mather used in 1923. It stands to the right of the window of the bay, beside Isaac Blessing Jacob. It shows the moment when Esau returns with the dish he has prepared. Isaac realizes that he has already blessed another son.
@@ -287,7 +288,7 @@ The photograph comes from The Yorck Project and shows the scene without its bord
 
 <figure>
   <img src="/Images/Maestro-Isacco/maestro-isacco-13.jpg" alt="Detail of a fresco in a horizontal format: an old man with a long white beard and a gold halo reclines and raises one hand; behind him a young man in a yellow tunic and a blue mantle holds a spoon towards him; at the right a young woman in pink with a veil looks on; red patterned curtains fill the background.">
-  <figcaption>Master of the Isaac Stories, Isaac and Esau, detail with Isaac, Esau and Rebecca, about 1290, fresco. Assisi, basilica of San Francesco, upper church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_of_the_Isaac_Stories_-_Scenes_from_the_Old_Testament_-_Isaac_Rejecting_Esau_(detail)_-_WGA14572.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
+  <figcaption>Maestro delle Storie di Isacco, Isaac and Esau, detail with Isaac, Esau and Rebecca, about 1290, fresco. Assisi, basilica of San Francesco, upper church. Photo: <a href="https://commons.wikimedia.org/wiki/File:Master_of_the_Isaac_Stories_-_Scenes_from_the_Old_Testament_-_Isaac_Rejecting_Esau_(detail)_-_WGA14572.jpg">Web Gallery of Art</a>, public domain, via Wikimedia Commons.</figcaption>
 </figure>
 
 *This detail* shows the three main figures of Isaac and Esau. Isaac reclines at the left, Esau stands behind him and Rebecca at the right. The detail brings the faces closer than the photograph of the whole scene. It shows how the master gave each figure a different expression. The three figures form a group joined by their gazes.

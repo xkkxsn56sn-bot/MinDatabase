@@ -1,6 +1,6 @@
 ---
 layout: entry
-title: "Brun Candidus of Fulda"
+title: "Brun Candidus"
 subtitle: "Monk, priest and magister of Fulda, author of the twin prose-and-verse Life of Abbot Eigil, who records in it that he painted the great apse above the tomb of Boniface"
 dates: "Documented 811–813 (?) as a Fulda scribe; Vita Aegil c. 840; d. probably 845"
 
