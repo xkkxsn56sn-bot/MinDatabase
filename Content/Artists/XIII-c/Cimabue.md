@@ -75,6 +75,7 @@ meta:
       - "Dominicans of Arezzo, Vallombrosans of Santa Trinita, Servites of Bologna"
       - "Cathedral works of Pisa and hospital of Santa Chiara"
       - "Assisi: Nicholas III (Boskovits, White) or Nicholas IV (Bellosi, Ciatti)"
+      - "Crosses of Arezzo and Santa Croce: made for the screen between friars and people, according to Giura (2018)"
 
   - title: "RECEPTION AND LEGACY"
     list:
@@ -271,11 +272,13 @@ The cross hangs in the church of San Domenico in Arezzo. Christ is dead. His hea
 
 The Dominicans<a href="/endnotes.html#fn-dominic-guzman" class="footnote"><sup>3</sup></a> came to Arezzo soon after the death of their founder in 1221. Vasari dates their church to 1275, but Ragionieri sees no need to tie the cross to that year. No old writer mentions it. The first notice is in the guide to Arezzo by Oreste Brizi, of 1838.
 
+Giovanni Giura (2018) counts the cross among those made for the *tramezzo*, the screen that separated the friars from the people in the churches of the mendicant orders. In his view a cross of this kind was probably the first great investment of a community, and it could be older than the church that we see today. He gives this cross as an example. It is usually dated before Cimabue's stay in Rome in 1272, while the rebuilding of San Domenico, on the site of an earlier church, began only in 1275. He also asks whether the Dominicans chose smaller crosses than the Franciscans. The cross of San Francesco in the same city, by a follower of Cimabue, measures 576 × 372 cm.
+
 The name of Cimabue came late. In the nineteenth century <a href="/scholars.html#cavalcaselle-giovanni-battista">Giovanni Battista Cavalcaselle</a> thought of Margarito d'Arezzo. Domenico Fiscali restored the cross in 1917, and after this work Toesca attributed it to Cimabue. It was then moved to the main chapel. The surface has losses, and part of the chest is repainted along a joint of the boards.
 
 Others have thought of the circle of Coppo di Marcovaldo. In the past <a href="/scholars.html#siren-osvald">Osvald Sirén</a> gave the cross to Coppo, and Garrison to Coppo's workshop with the help of the young Cimabue. The name of Cimabue was rejected by <a href="/scholars.html#van-marle-raimond">Raimond van Marle</a> and Nyholm. White left the question open between a late work of Coppo's workshop and an early work of Cimabue.
 
-Most of the proposed dates fall between 1260 and 1275. Longhi and Marques chose 1260–1265, Bologna 1265–1270, Boskovits a moment shortly before 1270. For Sindona and Ciatti it is about 1268–1271. Bohl (2025) places it at the end of the 1260s or the beginning of the 1270s.
+Most of the proposed dates fall between 1260 and 1275. Longhi and Marques chose 1260–1265, Bologna 1265–1270, Boskovits a moment shortly before 1270. For Sindona and Ciatti it is about 1268–1271. Bohl (2025) places it at the end of the 1260s or the beginning of the 1270s. Giura calls it a youthful work of the very first years of the 1270s.
 
 Polzer compared the punched plant motifs of the halo with Tuscan panels of the 1260s and 1270s. Bohl found in it the first use of a flower in the shape of a star, here with four petals, which returns in the later panels.
 
@@ -391,6 +394,10 @@ What remains today is a damaged work. Most of the face, the chest and the belly 
 Francesco Albertini named Cimabue as the author in 1510, and Vasari followed him. Martin Wackernagel, Van Marle, <a href="/scholars.html#sandberg-vavala-evelyn">Evelyn Sandberg Vavalà</a> and <a href="/scholars.html#weigelt-curt">Curt Weigelt</a> had doubts. Garrison and White saw a large share of the workshop in it. In 1993, however, White thought the attribution to Cimabue reasonably safe.
 
 Thode observed that <a href="/Content/Artists/XIII-c/Deodato-Orlandi.html">Deodato Orlandi</a> followed this cross in his own of 1288, now in Lucca. The cross must then be older than 1288. Bologna thought of the early 1270s and Marques of about 1270. Boskovits chose 1274–1275, because the cross of Coppo and his son Salerno in Pistoia, of those years, is so close to it. Ciatti and White think of the early 1280s, Bohl of the early or middle 1280s, Garrison, Eugenio Battisti and Sindona of that decade in general. Later still, Salvini and Casazza connected it with the present church, begun in 1295. Ragionieri thinks it was probably painted for the earlier church and used again in the new one.
+
+### Where it stood
+
+Giura also connects the cross with the earlier church. He dates it about 1280 and places it on the *tramezzo* of that building, which was of the middle of the thirteenth century and about 54 metres long. Later it was moved to the new church, but its place there is not known. For the new screen a second and even taller cross was commissioned from the <a href="/Content/Artists/XIV-c/Maestro-di-Figline.html">Maestro di Figline</a>. In a note Giura suspects that Cimabue's cross was placed in the room that served as sacristy and chapter house, on the south wall. He presents this as an idea still to be developed.
 
 ## The three small panels: London, Paris and New York
 
@@ -975,6 +982,8 @@ A Madonna in the church of Santa Maria Nuova in Florence, praised by several ear
 
 Other works named by the old writers survive but are by other hands. The altarpiece of Saint Cecilia in the Uffizi belongs to the <a href="/Content/Artists/XIII-c/Maestro-di-Santa-Cecilia.html">master named after it</a>. The Madonna of Ognissanti is by Giotto. The large panel of Saint Francis in the Bardi Chapel is older than Cimabue, and Bellosi attributed it to Coppo di Marcovaldo. A painted cross and a Saint Francis in San Francesco at Pisa were by Giunta Pisano or his circle. A Madonna from Santa Croce, bought by the National Gallery in London, is now called Sienese.
 
+Andrea De Marchi (2015) supposed that Cimabue directed, about 1280, the first decoration of all the transept chapels of Santa Maria Novella. Only remains in two of them survive: the Evangelists on the vault of the Gondi chapel, and fragments by Duccio in the chapel of the Laudesi. De Marchi brings the Evangelists close to <a href="/Content/Artists/XIII-c/Grifo-di-Tancredi.html">Grifo di Tancredi</a>. Giura, who reports the idea, gives them to a painter very close to Cimabue, about 1285.
+
 Vasari also made Cimabue an architect of the cathedral of Florence. No document supports this.
 
 ## Technique and workshop
@@ -992,6 +1001,8 @@ The team of Ravaud saw an underdrawing in black under the paint of the Louvre Ma
 ### Followers
 
 Many painters in Tuscany learned from him. Longhi called the young Giotto and Duccio "creati di Cimabue", and Ciatti repeats his words. Boskovits prefers to speak, in the case of Duccio, of a fruitful exchange between two painters of nearly the same age. Corso di Buono painted at Montelupo in 1284. Manfredino da Pistoia signed frescoes in Genoa in 1292, and Bohl follows the star-shaped flower in his Madonna of Mosciano. He finds it also in the painted cross of Paterno, in a triptych in La Spezia, in a fragment in Faenza and, more loosely, in the work of the <a href="/Content/Artists/XIII-c/Maestro-di-Varlungo.html">Master of Varlungo</a>. Deodato Orlandi and the Master of San Martino carried his models to Lucca and Pisa.
+
+Giura adds examples from the territory of Arezzo. The crosses of San Francesco in Arezzo and of Castiglion Fiorentino both depend on the cross of San Domenico. He dates the second about 1280. The cross from San Francesco in Cortona, by the <a href="/Content/Artists/XIII-c/Maestro-del-Crocifisso-Loeser.html">Master of the Loeser Crucifix</a>, also depends directly on Cimabue's search for strong feeling. At Asciano, near Siena, a painter perhaps trained in Arezzo made the blessing Christ in the main chapel of San Francesco, between the very last years of the century and the first years of the next. Giura compares the figure with two of the busts of popes beside the papal throne at Assisi.
 
 ## Cimabue and Giotto
 
@@ -1055,9 +1066,13 @@ Ciatti, Marco, "Il 'Dugento' a Firenze: un secolo di grandi cambiamenti nella pi
 
 De Marchi, Andrea, "'Il bel colore gemmato su fondo d'oro': la collezione di Riccardo Gualino", in *I mondi di Riccardo Gualino*, exhibition catalogue, Turin, 2019 (cited by Bohl).
 
+De Marchi, Andrea, "Duccio e Giotto, un abbrivio sconvolgente per la decorazione del tempio domenicano ancora in fieri", in Andrea De Marchi (ed.), *Santa Maria Novella. La basilica e il convento*, I, Florence, 2015, pp. 125–155 (cited by Giura).
+
 Eclercy, Bastian, *Nimbendekor in der toskanischen Dugentomalerei*, dissertation, Westfälische Wilhelms-Universität, Münster, 2007 (cited by Bohl).
 
 Garrison, Edward, *Italian Romanesque Panel Painting: An Illustrated Index*, Florence, 1949 (cited by Boskovits and Tartuferi).
+
+Giura, Giovanni, *San Francesco di Asciano. Opere, fonti e contesti per la storia della Toscana francescana*, Florence, Mandragora, 2018, pp. 77–88, 104–108, 114, 134.
 
 Lauwick, Béatrice, "L'histoire matérielle de La Vierge et l'Enfant en majesté entourés de six anges (Maestà) de Cimabue (MR 159 puis inv. 254)", *Technè*, 58, 2025, pp. 26–35.
 

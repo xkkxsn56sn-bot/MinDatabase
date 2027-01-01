@@ -152,7 +152,7 @@ The halo of Christ is decorated with heart-shaped motifs. Cavigli noted that the
 
 *The* second cross comes from the church of San Francesco in Cortona. It is now in the Museo dell'Accademia Etrusca e della Città di Cortona. In the seventeenth century it stood on the altar of the Baldacchini family in San Francesco. It passed to the Accademia Etrusca before 1808, when the convent was suppressed. It is the only work of the group whose original church is known.
 
-Gianluca Giura has suggested that the cross once stood on the screen that divided the church of San Francesco. No document confirms this. The church was built in the mid-thirteenth century. According to the editors of the Cortona volume, the cross is the only work that survives from that first building. They also suggest that Margherita of Cortona may have prayed before it.
+Giovanni Giura has suggested that the cross once stood on the screen that divided the church of San Francesco. No document confirms this. The church was built in the mid-thirteenth century. According to the editors of the Cortona volume, the cross is the only work that survives from that first building. They also suggest that Margherita of Cortona may have prayed before it.
 
 The cross has had a difficult history. In October 1946 rain leaked through the roof of the museum and damaged it severely. Garrison described it as damaged beyond repair. Leonetto Tintori restored it in 1949–1950. A second restoration, begun by Carlo Guido at the end of the 1980s, was interrupted by his death in 1990.
 
