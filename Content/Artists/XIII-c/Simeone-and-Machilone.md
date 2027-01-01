@@ -165,7 +165,7 @@ The two Spoletans were among the leading painters of Umbria in the central decad
 
 ## Between Alberto Sozio and Giunta Pisano
 
-The starting point of their style is the local tradition. Spoleto possessed, in the generation before them, a painter of distinction, Alberto Sozio, whose signed cross of 1187 hangs in the cathedral. Scholarship has located their formation in this tradition and described their art as a deeply felt Byzantinism of Spoletan derivation, with features of late Comnenian type.
+The starting point of their style is the local tradition. Spoleto possessed, in the generation before them, a painter of distinction, Alberto Sozio, whose cross of 1187, inscribed with the name Alberto, hangs in the cathedral. Scholarship has located their formation in this tradition and described their art as a deeply felt Byzantinism of Spoletan derivation, with features of late Comnenian type.
 
 The Spoletan inheritance is visible in their faces and figures: the long oval faces, the large dark eyes, the long straight noses, the small closed mouths; the angular drapery; the pale thrones with striated backrests; the mourners in three-quarter view at the ends of the cross. These features connect their work with the Spoleto school rather than with the Byzantinism of Tuscany.
 

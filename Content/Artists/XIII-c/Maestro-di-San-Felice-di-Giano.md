@@ -33,7 +33,7 @@ meta:
   - title: "CHRONOLOGY"
     pairs:
       - label: "1187"
-        value: "Alberto Sozio signs the painted cross of Spoleto Cathedral, the start of the Spoletine tradition"
+        value: "Painted cross now in Spoleto Cathedral, inscribed with the name Alberto, the start of the Spoletine tradition"
       - label: "1257–1258"
         value: "Simeone and Machilone sign the cross now in Palazzo Barberini, Rome"
       - label: "1250–1280"
@@ -146,7 +146,7 @@ The date of the dossal is debated. The Galleria Nazionale dates it between 1250 
 
 A small group of other works has been given to the same hand. It includes a panel with the Virgin and Child and stories of the Passion and of Saint Martin, from Manciano near Trevi, and a painted cross from the monastery of the Stella in Spoleto. Two fragments of another dossal, now dispersed, have been given to his workshop. All these attributions rest on style. They go back to the survey of Umbrian painting published by [Filippo Todini](/scholars.html#todini-filippo) in 1989.
 
-The master belongs to a line of painters active in and around Spoleto in the thirteenth century. Before him came [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html), who signed a cross in 1187, and [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html), who signed a cross in 1257 or 1258. Beside or after him worked [Rainaldetto di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html), who signed a cross in 1265. Delpriori sees a direct line from Alberto to Rainaldetto, passing through Simeone and Machilone and the Master of San Felice. The *Enciclopedia dell'Arte Medievale* groups the dossal of Giano with that of Manciano among the Spoletine dossals of the second half of the century.
+The master belongs to a line of painters active in and around Spoleto in the thirteenth century. Before him came [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html), known from a cross inscribed with the name Alberto and the year 1187, and [Simeone and Machilone](/Content/Artists/XIII-c/Simeone-and-Machilone.html), who signed a cross in 1257 or 1258. Beside or after him worked [Rainaldetto di Ranuccio](/Content/Artists/XIII-c/Rainaldetto-di-Ranuccio.html), who signed a cross in 1265. Delpriori sees a direct line from Alberto to Rainaldetto, passing through Simeone and Machilone and the Master of San Felice. The *Enciclopedia dell'Arte Medievale* groups the dossal of Giano with that of Manciano among the Spoletine dossals of the second half of the century.
 
 This page sets out what is known of the master and his works. The catalogue shows the dossal of Giano as a whole and in detail, the painted cross of the Stella and the abbey of Giano. It ends with four painted crosses by other Spoletine and Umbrian masters, for comparison. No free photograph of the panel of Manciano is available, so it is described in the text only.
 
@@ -539,22 +539,22 @@ The photograph was taken in daylight, from the square in front of the church. Th
 
 <figure>
   <img src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-28.jpg" data-zoom-src="/Images/MaestroSanFelicediGiano/maestrosanfelicedigiano-28-zoom.jpg" alt="A painted cross against a black background: Christ, alive, stands upright on the cross with open eyes and a gold halo, his arms stretched straight; he wears a long blue loincloth; beside his body stand small figures of the Virgin and Saint John; a small scene with Christ in glory and angels at the top; the panel behind Christ is dark with red and blue borders; inscriptions at the foot.">
-  <figcaption>Alberto Sozio, Painted cross, signed and dated 1187, tempera and gold on panel. Spoleto, Cathedral. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Alberto Sozio, Painted cross, inscribed with the name Alberto and the year 1187, tempera on parchment laid on panel. Spoleto, Cathedral. Background darkened for this page. Photo: <a href="https://commons.wikimedia.org/wiki/File:Alberto_sotio,_crocifisso_del_duomo_di_spoleto,_1187,_01.jpg">Sailko</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*The cross of Alberto Sozio* is one of the oldest dated painted crosses in Italy. It is signed «Alberto Sot[...]» and dated 1187. It hangs in the cathedral of Spoleto. Delpriori places Alberto at the start of the Spoletine line that leads to the Master of San Felice. Benazzi also named this cross among the sources of the master.
+*The cross of Alberto Sozio* is one of the oldest dated painted crosses in Italy. It is inscribed «Alberto So[...]», with the year 1187. It hangs in the cathedral of Spoleto. Delpriori places Alberto at the start of the Spoletine line that leads to the Master of San Felice. Benazzi also named this cross among the sources of the master.
 
 The cross shows a living Christ, upright and calm. His eyes are open, and his arms are stretched straight along the arms of the cross. This type is called *Christus triumphans*, Christ triumphant over death. It was the usual type in Italy until the middle of the thirteenth century. The Master of San Felice painted instead the dead Christ of the later type.
 
 Christ wears a long loincloth of blue, tied at the waist. Its folds are drawn in fine, regular lines. His body is painted with soft modelling and golden tones. His face is calm, with large eyes. A gold halo surrounds his head.
 
-Beside the body of Christ stand two small figures, the Virgin and Saint John. They mourn their Lord. At the top a small scene shows Christ in glory with angels. Inscriptions on the cross record the signature and the date. The panel behind Christ is dark, with borders of red and blue.
+Beside the body of Christ stand two small figures, the Virgin and Saint John. They mourn their Lord. At the top a small scene shows Christ in glory with angels. The inscription at the foot records the name Alberto and the year. The panel behind Christ is dark, with borders of red and blue.
 
 The *Enciclopedia dell'Arte Medievale* links the cross with the late Byzantine art of the Comnenian period, as seen at Monreale in Sicily. Alberto's art thus brought Byzantine forms to Spoleto at the end of the twelfth century. Benazzi saw a similar Byzantine heritage in the Master of San Felice. The cross of Alberto shows the starting point of this tradition. It also shows how much painting changed in the following century.
 
 The comparison with the dossal of Giano is instructive. Both works use fine gold lines and strong colours. Both have a calm, solemn character. The figures of the dossal, however, are more slender and more animated. Their gestures and turning poses belong to a later generation.
 
-The cross of Alberto is one of the founding works of Umbrian painting. It hangs in the cathedral for which it was probably made. Its painter is also credited with frescoes in the church of Saints John and Paul in Spoleto. The *Enciclopedia dell'Arte Medievale* calls the cross the oldest in Italy after that of Guglielmo at Sarzana. It shows the high level of painting in Spoleto at the end of the twelfth century.
+The cross of Alberto is one of the founding works of Umbrian painting. It comes from the church of Saints John and Paul in Spoleto and now hangs in the cathedral. Its painter is also credited with frescoes in that church. The *Enciclopedia dell'Arte Medievale* calls the cross the oldest in Italy after that of Guglielmo at Sarzana. It shows the high level of painting in Spoleto at the end of the twelfth century.
 
 The photograph shows the whole cross against a white wall. The light is even and the colours are clear. The zoom shows the face of Christ and the small figures beside him. The inscriptions can be studied in the zoom. No people appear in the image.
 

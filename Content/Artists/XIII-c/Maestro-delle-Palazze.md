@@ -446,7 +446,7 @@ Toscano stressed the strongly Cimabuesque character of the frescoes. Delpriori s
 
 - faces marked with red lines;
 - thread-like eyebrows, as in the figures of Rinaldetto di Ranuccio;
-- broken folds like metal sculpture, typical of the older Spoletan images back to [Alberto Sotio](/Content/Artists/XII-c/Alberto-Sozio.html).
+- broken folds like metal sculpture, typical of the older Spoletan images back to [Alberto Sozio](/Content/Artists/XII-c/Alberto-Sozio.html).
 
 For Delpriori he is "un pittore di modesta qualità", a painter of modest quality, but a perfect witness of the change of generation between the painters of the Duecento and those of the new language.
 
