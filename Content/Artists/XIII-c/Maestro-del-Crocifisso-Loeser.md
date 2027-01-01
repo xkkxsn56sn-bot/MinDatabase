@@ -152,7 +152,7 @@ The halo of Christ is decorated with heart-shaped motifs. Cavigli noted that the
 
 *The* second cross comes from the church of San Francesco in Cortona. It is now in the Museo dell'Accademia Etrusca e della Città di Cortona. In the seventeenth century it stood on the altar of the Baldacchini family in San Francesco. It passed to the Accademia Etrusca before 1808, when the convent was suppressed. It is the only work of the group whose original church is known.
 
-Giovanni Giura has suggested that the cross once stood on the screen that divided the church of San Francesco. No document confirms this. The church was built in the mid-thirteenth century. According to the editors of the Cortona volume, the cross is the only work that survives from that first building. They also suggest that Margherita of Cortona may have prayed before it.
+Giovanni Giura has suggested that the cross once stood on the screen that divided the church of San Francesco. No document confirms this. This was the first church, built in the mid-thirteenth century. Giura dates the start of the present one to the end of that century. According to the editors of the Cortona volume, the cross is the only work that survives from that first building. They also suggest that Margherita of Cortona may have prayed before it.
 
 The cross has had a difficult history. In October 1946 rain leaked through the roof of the museum and damaged it severely. Garrison described it as damaged beyond repair. Leonetto Tintori restored it in 1949–1950. A second restoration, begun by Carlo Guido at the end of the 1980s, was interrupted by his death in 1990.
 
@@ -606,10 +606,10 @@ The photograph shows strong reflections on the varnish. They cover parts of the 
 
 <figure>
   <img src="/Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-17.jpg" data-zoom-src="/Images/Maestro-del-Crocifisso-Loeser/maestro-del-crocifisso-loeser-17-zoom.jpg" alt="Large painted cross hanging on a wall with traces of fresco, seen from below. Christ hangs with his body strongly curved to one side and his head fallen on his shoulder, against a dark blue panel with gold borders. At the ends of the arms are half-length figures of the Virgin and Saint John, and at the top a red tabellone and a roundel. Large areas of the paint are lost and filled with neutral colour, especially on the body of Christ. Thin cables hold the cross.">
-  <figcaption>Cimabue, painted cross, c. 1280. Tempera and gold on panel. Florence, Museo dell'Opera di Santa Croce. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue_Kruzifix_ca._1266_Santa_Croce_Florenz-1.jpg">Rufus46</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
+  <figcaption>Cimabue, painted cross, c. 1280. Tempera and gold on panel. Florence, Santa Croce, sacristy. Photo: <a href="https://commons.wikimedia.org/wiki/File:Cimabue_Kruzifix_ca._1266_Santa_Croce_Florenz-1.jpg">Rufus46</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-*This* is the cross painted by Cimabue for the Franciscan church of Santa Croce, Florence. It is now in the Museo dell'Opera di Santa Croce. It is usually dated to the years around 1280. It is one of the most famous crosses of the thirteenth century. It was the model for the crosses of the Master.
+*This* is the cross painted by Cimabue for the Franciscan church of Santa Croce, Florence. It now hangs in the sacristy of the church. It is usually dated to the years around 1280. It is one of the most famous crosses of the thirteenth century. It was the model for the crosses of the Master.
 
 Christ hangs with his body curved in a strong arc. His head falls on his right shoulder. His long arms are stretched along the beam. The mourning Virgin and Saint John appear at the ends of the arms. The tabellone and the roundel complete the cross at the top.
 
