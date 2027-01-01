@@ -517,6 +517,7 @@ html[data-theme="dark"] .entry__content blockquote {
 
 .entry__content figure.figure--right {
   float: right;
+  clear: right; /* never beside an earlier right-hand figure */
   display: block;
   margin: 0 0 1.5rem 2rem;
   max-width: 40%;

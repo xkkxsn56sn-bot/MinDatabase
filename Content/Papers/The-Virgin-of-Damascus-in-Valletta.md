@@ -302,14 +302,14 @@ The church has a door of bronze panels on an iron frame, under the portico in Ar
   <figcaption>The bronze door of the church of Our Lady of Damascus, Valletta, 1951. Photo: <a href="https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_of_Damascus_(92576).jpg">Kavallier09</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-<figure class="figure--right figure--right-400">
+<figure>
   <img src="/Images/Damascena/damascena-09.jpg" data-zoom-src="/Images/Damascena/damascena-09-zoom.jpg" alt="The same bronze door seen almost frontally in daylight, with its square relief panels framed by wide decorated bands and rosettes at the corners" loading="lazy" decoding="async" />
   <figcaption>The bronze door of the church of Our Lady of Damascus, Valletta, 1951. Photo: <a href="https://commons.wikimedia.org/wiki/File:Entrance_door_of_Church_of_Our_Lady_of_Damascus,_Valletta,_June_2018.jpg">No Swan So Fine</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
 Licari and Cassar describe the door as heavily influenced by the main portal of Monreale Cathedral in Sicily. Its scenes are copied almost exactly from twenty-eight of the forty-six panels of that door, but set in square rather than rectangular fields. The main door of Monreale was in place by 1186. It is the work of the Pisan founder and sculptor Bonanno Pisano, whom they call "Bonanus Pisano". In its shape the Valletta door is closer to the smaller side door of Monreale, made about 1190 by Barisano da Trani. Both doors have wide framing bands with scrolls of vine leaves and rosettes at the corners. The scenes of Barisano's door, however, are different in content and style. Barisano also cast the main door of the cathedral of Trani, about 1185, and a door for Ravello (Licari and Cassar).
 
-<figure class="figure--right figure--right-400">
+<figure>
   <img src="/Images/Damascena/damascena-10.jpg" data-zoom-src="/Images/Damascena/damascena-10-zoom.jpg" alt="Bronze relief of the Nativity: the Virgin lying on a mattress, the Child in the manger with the ox and ass, angels and shepherds above, and the washing of the Child below, between bands of scrolls" loading="lazy" decoding="async" />
   <figcaption>The Nativity, panel of the bronze door of the church of Our Lady of Damascus, Valletta, 1951. Photo: <a href="https://commons.wikimedia.org/wiki/File:Nativity_Greek_Church_Valletta.jpg">Sandro Rossi</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
@@ -324,7 +324,7 @@ Licari and Cassar describe the door as heavily influenced by the main portal of 
   <figcaption>Bonanno Pisano, the kiss of Judas, panel of the bronze door of the main portal, by 1186. Monreale Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:1186_wurden_die_Bronzet%C3%BCren_des_Westportals_von_Bonannus_von_Pisa_fertiggestellt._14.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
 
-<figure class="figure--right figure--right-400">
+<figure>
   <img src="/Images/Damascena/damascena-18.jpg" data-zoom-src="/Images/Damascena/damascena-18-zoom.jpg" alt="A rectangular dark bronze door of two wings, with small relief panels framed by bands, set in a marble doorway with a band of inlaid geometric ornament" loading="lazy" decoding="async" />
   <figcaption>Barisano da Trani, bronze door of the side portal, about 1190. Monreale Cathedral. Photo: <a href="https://commons.wikimedia.org/wiki/File:%22Die_Kathedrale_zeigt_in_besonders_eindrucksvoller_Weise_den_normannisch-arabisch-byzantinischen_Baustil%22_07.jpg">Holger Uwe Schmitt</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
 </figure>
@@ -346,7 +346,7 @@ Two full-length angels stood in the upper corners. They were largely lost when t
 
 Buhagiar compares the icon with the Virgin of Vladimir in the Tretyakov Gallery in Moscow. The Vladimir icon comes from the same school of Constantinople but is smaller, 104 by 69 cm. David Talbot Rice examined the Virgin of Damascus in 1968. In a manuscript note in a letter of 13 May 1968 to papàs Vito Borgia, rector of the church, he suggested that it could be the earlier work. He also thought it artistically more accomplished (Buhagiar). The endnotes of Aloisio's chapter in *Full of Grace* place the letter in the archives of the Greek Catholic parish.
 
-<figure class="figure--right figure--right-400">
+<figure>
   <img src="/Images/Damascena/damascena-06.jpg" data-zoom-src="/Images/Damascena/damascena-06-zoom.jpg" alt="The Virgin of Vladimir, an icon of the Virgin pressing her cheek against that of the Child held on her right arm, with a damaged gold ground" loading="lazy" decoding="async" />
   <figcaption>The Virgin of Vladimir. Moscow, State Tretyakov Gallery. Image: <a href="https://commons.wikimedia.org/wiki/File:Virgin_of_Vladimir.jpg">Wikimedia Commons</a>, public domain.</figcaption>
 </figure>
